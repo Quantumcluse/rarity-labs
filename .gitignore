@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+
+# Raw downloads (large, re-fetchable). Committed snapshots live in pipeline/data/snapshot/
+pipeline/data/raw/
+
+# Node / web
+node_modules/
+web/dist/
+web/coverage/
+*.log
+
+# Local QA output
+qa/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Editable-install metadata
+*.egg-info/

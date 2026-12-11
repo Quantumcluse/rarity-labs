@@ -1,0 +1,16 @@
+[project]
+name = "rarity-pipeline"
+version = "0.1.0"
+description = "Offline knowledge and challenge-generation pipeline for RARITY LABS"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "httpx",
+  "pydantic",
+  "rapidfuzz",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
