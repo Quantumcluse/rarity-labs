@@ -25,3 +25,6 @@ Thumbs.db
 
 # Editable-install metadata
 *.egg-info/
+
+# TypeScript incremental build info
+*.tsbuildinfo

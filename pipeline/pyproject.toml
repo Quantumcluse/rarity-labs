@@ -5,8 +5,6 @@ description = "Offline knowledge and challenge-generation pipeline for RARITY LA
 requires-python = ">=3.12,<3.13"
 dependencies = [
   "httpx",
-  "pydantic",
-  "rapidfuzz",
 ]
 
 [project.optional-dependencies]
@@ -14,3 +12,10 @@ test = ["pytest"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["rarity_pipeline"]
