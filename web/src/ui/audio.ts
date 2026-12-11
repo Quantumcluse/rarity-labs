@@ -1,0 +1,98 @@
+import type { Tier } from '../engine/types';
+
+/** Minimal synthesised Web Audio blips. No audio files, no external services. */
+class Sfx {
+  private ctx: AudioContext | null = null;
+  private master: GainNode | null = null;
+  enabled = true;
+  volume = 0.6;
+
+  private ensure(): AudioContext | null {
+    if (!this.enabled) return null;
+    if (!this.ctx) {
+      const Ctor = (window as unknown as { AudioContext?: typeof AudioContext }).AudioContext;
+      if (!Ctor) return null;
+      try {
+        this.ctx = new Ctor();
+        this.master = this.ctx.createGain();
+        this.master.connect(this.ctx.destination);
+      } catch {
+        return null;
+      }
+    }
+    if (this.ctx.state === 'suspended') void this.ctx.resume();
+    this.master!.gain.value = this.volume * 0.35;
+    return this.ctx;
+  }
+
+  configure(enabled: boolean, volume: number) {
+    this.enabled = enabled;
+    this.volume = volume;
+    if (this.master) this.master.gain.value = volume * 0.35;
+  }
+
+  /** Unlock on a user gesture. */
+  unlock() {
+    this.ensure();
+  }
+
+  private tone(freq: number, dur: number, type: OscillatorType = 'square', gain = 0.5, slideTo?: number, delay = 0) {
+    const ctx = this.ensure();
+    if (!ctx || !this.master) return;
+    const t = ctx.currentTime + delay;
+    const osc = ctx.createOscillator();
+    const g = ctx.createGain();
+    osc.type = type;
+    osc.frequency.setValueAtTime(freq, t);
+    if (slideTo) osc.frequency.exponentialRampToValueAtTime(slideTo, t + dur);
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.exponentialRampToValueAtTime(gain, t + 0.008);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    osc.connect(g).connect(this.master);
+    osc.start(t);
+    osc.stop(t + dur + 0.02);
+  }
+
+  place(tier: Tier, depth: number) {
+    const base = [523.25, 659.25, 783.99][depth - 1];
+    this.tone(base, 0.09, 'square', 0.35);
+    this.tone(base * 1.5, 0.12, 'triangle', 0.3, undefined, 0.05);
+    const extra = { common: 0, uncommon: 0, rare: 1, exotic: 2, anomaly: 3 }[tier];
+    for (let i = 0; i < extra; i++) this.tone(base * 2 * (1 + i * 0.25), 0.1, 'triangle', 0.22, undefined, 0.1 + i * 0.06);
+  }
+  decoy() {
+    this.tone(180, 0.32, 'sawtooth', 0.4, 70);
+  }
+  soft() {
+    this.tone(320, 0.05, 'sine', 0.18);
+  }
+  duplicate() {
+    this.tone(260, 0.06, 'sine', 0.2);
+    this.tone(260, 0.06, 'sine', 0.2, undefined, 0.08);
+  }
+  nullArm() {
+    this.tone(440, 0.15, 'sine', 0.3, 220);
+  }
+  nullLock() {
+    this.tone(220, 0.2, 'triangle', 0.35, 330);
+  }
+  verdict(ok: boolean | null) {
+    if (ok === null) this.tone(300, 0.2, 'sine', 0.2);
+    else if (ok) [523, 659, 784].forEach((f, i) => this.tone(f, 0.14, 'triangle', 0.3, undefined, i * 0.07));
+    else this.tone(200, 0.35, 'sawtooth', 0.3, 90);
+  }
+  fullSpectrum() {
+    [523, 659, 784, 1047, 1319].forEach((f, i) => this.tone(f, 0.18, 'square', 0.22, undefined, i * 0.06));
+  }
+  tick() {
+    this.tone(1200, 0.025, 'square', 0.12);
+  }
+  start() {
+    [392, 523, 784].forEach((f, i) => this.tone(f, 0.12, 'square', 0.25, undefined, i * 0.08));
+  }
+  end() {
+    this.tone(660, 0.4, 'triangle', 0.3, 330);
+  }
+}
+
+export const sfx = new Sfx();

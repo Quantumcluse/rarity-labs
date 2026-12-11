@@ -1,10 +1,154 @@
-import { render, screen } from '@testing-library/react';
-import { describe, expect, it } from 'vitest';
+import { act, cleanup, fireEvent, render, screen, within } from '@testing-library/react';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { PACK } from '../engine/pack';
+import { REGIONS } from '../engine/types';
 import { App } from './App';
+import { layout } from './geometry';
+import { STORAGE_KEY, loadSave } from './storage';
 
-describe('App', () => {
-  it('renders the title', () => {
+function startShift() {
+  render(<App seed={1} />);
+  fireEvent.click(screen.getByRole('button', { name: /start shift/i }));
+  expect(screen.getByTestId('intro')).toBeTruthy();
+  fireEvent.click(screen.getByRole('button', { name: /skip/i }));
+  return screen.getByTestId('play');
+}
+
+function type(text: string, opts: { shiftKey?: boolean; ctrlKey?: boolean } = {}) {
+  const input = screen.getByLabelText(/specimen input/i) as HTMLInputElement;
+  fireEvent.change(input, { target: { value: text } });
+  fireEvent.keyDown(input, { key: 'Enter', ...opts });
+}
+
+beforeEach(() => {
+  localStorage.clear();
+});
+afterEach(() => {
+  cleanup();
+  vi.useRealTimers();
+});
+
+describe('Venn layout', () => {
+  it('has room for several tags in every region', () => {
+    const L = layout();
+    const room = Object.fromEntries(REGIONS.map((r) => [r, L.slots[r].length]));
+    for (const r of ['A', 'B', 'C']) expect(room[r]).toBeGreaterThanOrEqual(6);
+    for (const r of ['AB', 'AC', 'BC']) expect(room[r]).toBeGreaterThanOrEqual(2);
+    expect(room.ABC).toBeGreaterThanOrEqual(2);
+  });
+});
+
+describe('App flow', () => {
+  it('shows the title with the estimated-rarity disclaimer in How to play', () => {
     render(<App />);
-    expect(screen.getByText('RARITY LABS')).toBeTruthy();
+    expect(screen.getByRole('heading', { level: 1 }).textContent).toContain('RARITY');
+    fireEvent.click(screen.getByRole('button', { name: /how to play/i }));
+    expect(screen.getByText(/not a measure of how often players recall/i)).toBeTruthy();
+  });
+
+  it('plays a round: placement, decoy penalty, free outcomes, null claim and recap', () => {
+    startShift();
+
+    // find a real member of region A in the current challenge
+    const labelA = document.querySelector('.reagent-label.a')!.textContent!;
+    const current = PACK.challenges.find((c) => labelA.endsWith(c.reagents[0].label) && document.querySelector('.reagent-label.b')!.textContent!.endsWith(c.reagents[1].label))!;
+    const order = PACK.entities.map((e) => e.id);
+    const memberIdx = [...current.cells].findIndex((cell) => cell === '1');
+    const member = PACK.entities.find((e) => e.id === order[memberIdx])!;
+
+    type(member.name.toLowerCase());
+    expect(screen.getByText(/^PLACED$/, { selector: '.fb-tag' })).toBeTruthy();
+    expect(document.querySelectorAll('.chip').length).toBe(1);
+
+    type('Texas');
+    expect(screen.getByText(/not a country/i)).toBeTruthy();
+    expect(document.querySelector('.penalty-pop')?.textContent).toContain('3s');
+
+    type('Kosovo');
+    expect(screen.getByText(/UN member or UN observer/i)).toBeTruthy();
+
+    type('Wakanda');
+    expect(screen.getByText(/No penalty/i)).toBeTruthy();
+
+    // null claim mode via Shift+Enter, claim region 7 (centre) unless it has answers
+    type('', { shiftKey: true });
+    expect(screen.getByText(/NULL CLAIM/)).toBeTruthy();
+    const input = screen.getByLabelText(/specimen input/i);
+    fireEvent.keyDown(input, { key: '7' });
+    expect(screen.getByText(/Null claim locked on ABC/i)).toBeTruthy();
+
+    // end the experiment early
+    type('', { ctrlKey: true });
+    const recap = screen.getByTestId('recap');
+    expect(within(recap).getByText(/Null claim on ABC/i)).toBeTruthy();
+    expect(within(recap).getByText(/1 decoy/)).toBeTruthy();
+  });
+
+  it('asks which country is meant for ambiguous input and accepts a number key', () => {
+    startShift();
+    type('korea');
+    expect(screen.getByRole('group', { name: /which did you mean/i })).toBeTruthy();
+    fireEvent.keyDown(screen.getByLabelText(/specimen input/i), { key: '1' });
+    expect(screen.queryByRole('group', { name: /which did you mean/i })).toBeNull();
+    expect(screen.getAllByText(/South Korea/).length).toBeGreaterThan(0);
+  });
+
+  it('persists flags and records in versioned local storage', () => {
+    startShift();
+    type('wakanda');
+    type('', { ctrlKey: true });
+    fireEvent.click(screen.getAllByRole('button', { name: /^flag$/i })[0]);
+    fireEvent.change(screen.getByLabelText(/flag note/i), { target: { value: 'should count' } });
+    fireEvent.click(screen.getByRole('button', { name: /save/i }));
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY)!);
+    expect(saved.v).toBe(1);
+    expect(saved.flags[0]).toMatchObject({ input: 'wakanda', outcome: 'UNRESOLVED', note: 'should count' });
+    expect(saved.recent.length).toBe(1);
+  });
+
+  it('runs a full five-experiment shift to the shift report and records the best score', () => {
+    startShift();
+    for (let i = 0; i < 5; i++) {
+      if (i > 0) fireEvent.click(screen.getByRole('button', { name: /skip/i }));
+      type('', { ctrlKey: true });
+      fireEvent.click(screen.getByRole('button', { name: i < 4 ? /next experiment/i : /shift report/i }));
+    }
+    expect(screen.getByTestId('results')).toBeTruthy();
+    expect(loadSave().records.sessions).toBe(1);
+  });
+
+  it('times out after 60 seconds, and a decoy removes three seconds', () => {
+    vi.useFakeTimers({ toFake: ['requestAnimationFrame', 'cancelAnimationFrame', 'performance', 'setTimeout', 'setInterval', 'clearTimeout', 'clearInterval', 'Date'] });
+    startShift();
+    type('texas');
+    act(() => {
+      vi.advanceTimersByTime(56_500);
+    });
+    expect(screen.queryByTestId('recap')).toBeNull();
+    act(() => {
+      vi.advanceTimersByTime(1_000);
+    });
+    expect(screen.getByTestId('recap')).toBeTruthy();
+  });
+
+  it('settings: mute toggle with M outside the input, reduced motion class, persisted', () => {
+    render(<App />);
+    fireEvent.keyDown(window, { key: 'm', code: 'KeyM' });
+    expect(loadSave().settings.sound).toBe(false);
+    fireEvent.click(screen.getAllByRole('button', { name: /^settings$/i })[0]);
+    const dialog = screen.getByRole('dialog');
+    fireEvent.change(within(dialog).getByRole('combobox'), { target: { value: 'reduced' } });
+    expect(document.documentElement.classList.contains('reduce-motion')).toBe(true);
+    fireEvent.keyDown(window, { key: 'Escape' });
+    expect(screen.queryByRole('dialog')).toBeNull();
+    expect(loadSave().settings.motion).toBe('reduced');
+  });
+
+  it('recovers from corrupt or future-version storage', () => {
+    localStorage.setItem(STORAGE_KEY, '{"v":99}');
+    expect(loadSave().v).toBe(1);
+    expect(localStorage.getItem(`${STORAGE_KEY}:backup-v99`)).toBe('{"v":99}');
+    localStorage.setItem(STORAGE_KEY, 'not json');
+    expect(loadSave().records.sessions).toBe(0);
   });
 });

@@ -1,0 +1,98 @@
+import type { Tier } from '../engine/types';
+
+/** Versioned local persistence (R13). Everything stays in this browser. */
+export const STORAGE_KEY = 'rarity-labs';
+export const STORAGE_VERSION = 1;
+
+export interface Settings {
+  sound: boolean;
+  volume: number;
+  motion: 'system' | 'reduced' | 'full';
+  patterns: boolean;
+}
+
+export interface RarestFind {
+  id: string;
+  name: string;
+  pct: number;
+  tier: Tier;
+  challengeId: string;
+  at: string;
+}
+
+export interface Flag {
+  challengeId: string;
+  packVersion: string;
+  input: string;
+  outcome: string;
+  entityId?: string;
+  note: string;
+  at: string;
+}
+
+export interface SaveData {
+  v: 1;
+  settings: Settings;
+  records: {
+    sessions: number;
+    bestSession: number;
+    bestRound: Record<string, number>;
+    rarest: RarestFind | null;
+  };
+  recent: string[];
+  flags: Flag[];
+}
+
+export const DEFAULT_SETTINGS: Settings = { sound: true, volume: 0.6, motion: 'system', patterns: false };
+
+export function defaultSave(): SaveData {
+  return {
+    v: 1,
+    settings: { ...DEFAULT_SETTINGS },
+    records: { sessions: 0, bestSession: 0, bestRound: {}, rarest: null },
+    recent: [],
+    flags: [],
+  };
+}
+
+function storage(): Storage | null {
+  try {
+    return typeof window !== 'undefined' ? window.localStorage : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Load, migrating or resetting unknown versions without throwing. */
+export function loadSave(): SaveData {
+  const s = storage();
+  const raw = s?.getItem(STORAGE_KEY);
+  if (!raw) return defaultSave();
+  try {
+    const data = JSON.parse(raw) as Partial<SaveData> & { v?: number };
+    if (data.v !== STORAGE_VERSION) {
+      // unknown or future version: keep a backup and start fresh rather than misread it
+      s?.setItem(`${STORAGE_KEY}:backup-v${data.v ?? 'unknown'}`, raw);
+      return defaultSave();
+    }
+    const d = defaultSave();
+    return {
+      v: 1,
+      settings: { ...d.settings, ...data.settings },
+      records: { ...d.records, ...data.records },
+      recent: Array.isArray(data.recent) ? data.recent.slice(0, 30) : [],
+      flags: Array.isArray(data.flags) ? data.flags : [],
+    };
+  } catch {
+    s?.setItem(`${STORAGE_KEY}:backup-corrupt`, raw);
+    return defaultSave();
+  }
+}
+
+export function writeSave(data: SaveData): void {
+  try {
+    storage()?.setItem(STORAGE_KEY, JSON.stringify(data));
+  } catch {
+    /* storage full or blocked: the game still works for this session */
+  }
+}
