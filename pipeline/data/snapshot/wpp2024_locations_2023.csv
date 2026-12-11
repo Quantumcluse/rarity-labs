@@ -1,0 +1,267 @@
+loc_id,iso3,loc_type,parent_id,location,pop_thousands,density_per_km2
+4,AFG,Country/Area,5501,Afghanistan,41454.761,63.846
+8,ALB,Country/Area,925,Albania,2811.655,102.623
+12,DZA,Country/Area,912,Algeria,46164.219,19.383
+16,ASM,Country/Area,957,American Samoa,47.521,237.605
+20,AND,Country/Area,925,Andorra,80.856,172.034
+24,AGO,Country/Area,911,Angola,36749.906,29.478
+28,ATG,Country/Area,915,Antigua and Barbuda,93.316,212.081
+31,AZE,Country/Area,922,Azerbaijan,10318.207,124.83
+32,ARG,Country/Area,931,Argentina,45538.401,16.311
+36,AUS,Country/Area,927,Australia,26451.124,3.443
+40,AUT,Country/Area,926,Austria,9130.429,110.646
+44,BHS,Country/Area,915,Bahamas,399.44,74.55
+48,BHR,Country/Area,922,Bahrain,1569.666,2004.681
+50,BGD,Country/Area,5501,Bangladesh,171466.99,1317.254
+51,ARM,Country/Area,922,Armenia,2943.393,103.408
+52,BRB,Country/Area,915,Barbados,282.336,656.595
+56,BEL,Country/Area,926,Belgium,11712.893,386.845
+60,BMU,Country/Area,918,Bermuda,64.698,1198.111
+64,BTN,Country/Area,5501,Bhutan,786.385,20.482
+68,BOL,Country/Area,931,Bolivia (Plurinational State of),12244.159,11.303
+70,BIH,Country/Area,925,Bosnia and Herzegovina,3185.073,62.212
+72,BWA,Country/Area,913,Botswana,2480.244,4.376
+76,BRA,Country/Area,931,Brazil,211140.729,25.262
+84,BLZ,Country/Area,916,Belize,411.106,18.023
+90,SLB,Country/Area,928,Solomon Islands,800.005,27.782
+92,VGB,Country/Area,915,British Virgin Islands,38.985,253.149
+96,BRN,Country/Area,920,Brunei Darussalam,458.949,79.609
+100,BGR,Country/Area,923,Bulgaria,6795.803,62.694
+104,MMR,Country/Area,920,Myanmar,54133.798,82.863
+108,BDI,Country/Area,910,Burundi,13689.45,527.532
+112,BLR,Country/Area,923,Belarus,9115.68,44.925
+116,KHM,Country/Area,920,Cambodia,17423.88,96.246
+120,CMR,Country/Area,911,Cameroon,28372.687,60.879
+124,CAN,Country/Area,918,Canada,39299.105,4.322
+132,CPV,Country/Area,914,Cabo Verde,522.331,129.611
+136,CYM,Country/Area,915,Cayman Islands,73.038,303.062
+140,CAF,Country/Area,911,Central African Republic,5152.421,8.271
+144,LKA,Country/Area,5501,Sri Lanka,22971.617,366.344
+148,TCD,Country/Area,911,Chad,19319.064,15.342
+152,CHL,Country/Area,931,Chile,19658.835,26.109
+156,CHN,Country/Area,906,China,1422584.933,148.186
+158,TWN,Country/Area,906,"China, Taiwan Province of China",23317.145,658.49
+170,COL,Country/Area,931,Colombia,52321.152,46.562
+174,COM,Country/Area,910,Comoros,850.387,456.952
+175,MYT,Country/Area,910,Mayotte,316.015,842.708
+178,COG,Country/Area,911,Congo,6182.885,18.105
+180,COD,Country/Area,911,Democratic Republic of the Congo,105789.731,46.664
+184,COK,Country/Area,957,Cook Islands,14.222,59.258
+188,CRI,Country/Area,916,Costa Rica,5105.525,99.991
+191,HRV,Country/Area,925,Croatia,3896.023,69.701
+192,CUB,Country/Area,915,Cuba,11019.931,103.223
+196,CYP,Country/Area,922,Cyprus,1344.976,145.56
+203,CZE,Country/Area,923,Czechia,10809.716,140.017
+204,BEN,Country/Area,914,Benin,14111.034,125.142
+208,DNK,Country/Area,924,Denmark,5948.136,140.306
+212,DMA,Country/Area,915,Dominica,66.51,88.681
+214,DOM,Country/Area,915,Dominican Republic,11331.265,234.548
+218,ECU,Country/Area,931,Ecuador,17980.083,72.395
+222,SLV,Country/Area,916,El Salvador,6309.624,304.519
+226,GNQ,Country/Area,911,Equatorial Guinea,1847.549,65.866
+231,ETH,Country/Area,910,Ethiopia,128691.692,128.692
+232,ERI,Country/Area,910,Eritrea,3470.39,28.647
+233,EST,Country/Area,924,Estonia,1367.196,31.454
+234,FRO,Country/Area,924,Faroe Islands,54.714,39.504
+238,FLK,Country/Area,931,Falkland Islands (Malvinas),3.477,0.286
+242,FJI,Country/Area,928,Fiji,924.145,50.583
+246,FIN,Country/Area,924,Finland,5601.185,18.524
+250,FRA,Country/Area,926,France,66438.822,120.496
+254,GUF,Country/Area,931,French Guiana,303.402,3.691
+258,PYF,Country/Area,957,French Polynesia,281.118,76.308
+262,DJI,Country/Area,910,Djibouti,1152.944,49.739
+266,GAB,Country/Area,911,Gabon,2484.789,9.643
+268,GEO,Country/Area,922,Georgia,3807.492,54.792
+270,GMB,Country/Area,914,Gambia,2697.845,266.586
+275,PSE,Country/Area,922,State of Palestine,5409.202,898.538
+276,DEU,Country/Area,926,Germany,84548.231,242.564
+288,GHA,Country/Area,914,Ghana,33787.914,148.492
+292,GIB,Country/Area,925,Gibraltar,38.471,3847.05
+296,KIR,Country/Area,954,Kiribati,132.53,182.549
+300,GRC,Country/Area,925,Greece,10242.908,78.298
+304,GRL,Country/Area,918,Greenland,55.922,0.136
+308,GRD,Country/Area,915,Grenada,117.081,344.356
+312,GLP,Country/Area,915,Guadeloupe,376.517,231.275
+316,GUM,Country/Area,954,Guam,166.506,307.775
+320,GTM,Country/Area,916,Guatemala,18124.838,169.138
+324,GIN,Country/Area,914,Guinea,14405.468,58.626
+328,GUY,Country/Area,931,Guyana,826.353,4.198
+332,HTI,Country/Area,915,Haiti,11637.398,422.119
+336,VAT,Country/Area,925,Holy See,0.496,1126.136
+340,HND,Country/Area,916,Honduras,10644.851,97.593
+344,HKG,Country/Area,906,"China, Hong Kong SAR",7442.734,6772.279
+348,HUN,Country/Area,923,Hungary,9686.463,106.997
+352,ISL,Country/Area,924,Iceland,387.558,3.866
+356,IND,Country/Area,5501,India,1438069.596,483.679
+360,IDN,Country/Area,920,Indonesia,281190.067,147.148
+364,IRN,Country/Area,5501,Iran (Islamic Republic of),90608.707,55.631
+368,IRQ,Country/Area,922,Iraq,45074.049,103.827
+372,IRL,Country/Area,924,Ireland,5196.63,76.011
+376,ISR,Country/Area,922,Israel,9256.314,427.682
+380,ITA,Country/Area,925,Italy,59499.453,201.029
+384,CIV,Country/Area,914,Côte d'Ivoire,31165.654,98.005
+388,JAM,Country/Area,915,Jamaica,2839.786,262.215
+392,JPN,Country/Area,906,Japan,124370.947,330.05
+398,KAZ,Country/Area,5500,Kazakhstan,20330.104,7.531
+400,JOR,Country/Area,922,Jordan,11439.213,128.829
+404,KEN,Country/Area,910,Kenya,55339.003,95.292
+408,PRK,Country/Area,906,Dem. People's Republic of Korea,26418.204,219.402
+410,KOR,Country/Area,906,Republic of Korea,51748.739,523.016
+412,XKX,Country/Area,925,Kosovo (under UNSC res. 1244),1700.031,155.895
+414,KWT,Country/Area,922,Kuwait,4838.782,271.567
+417,KGZ,Country/Area,5500,Kyrgyzstan,7073.516,36.88
+418,LAO,Country/Area,920,Lao People's Democratic Republic,7664.993,33.211
+422,LBN,Country/Area,922,Lebanon,5773.493,564.369
+426,LSO,Country/Area,913,Lesotho,2311.472,76.135
+428,LVA,Country/Area,924,Latvia,1882.396,30.25
+430,LBR,Country/Area,914,Liberia,5493.031,57.029
+434,LBY,Country/Area,912,Libya,7305.659,4.358
+438,LIE,Country/Area,926,Liechtenstein,39.598,247.488
+440,LTU,Country/Area,924,Lithuania,2854.099,45.577
+442,LUX,Country/Area,926,Luxembourg,665.098,256.795
+446,MAC,Country/Area,906,"China, Macao SAR",713.912,22309.734
+450,MDG,Country/Area,910,Madagascar,31195.932,53.62
+454,MWI,Country/Area,910,Malawi,21104.482,223.205
+458,MYS,Country/Area,920,Malaysia,35126.298,106.913
+462,MDV,Country/Area,5501,Maldives,525.994,1753.313
+466,MLI,Country/Area,914,Mali,23769.127,19.48
+470,MLT,Country/Area,925,Malta,532.956,1691.924
+474,MTQ,Country/Area,915,Martinique,346.002,326.417
+478,MRT,Country/Area,914,Mauritania,5022.441,4.873
+480,MUS,Country/Area,910,Mauritius,1273.588,627.383
+484,MEX,Country/Area,916,Mexico,129739.759,66.219
+492,MCO,Country/Area,926,Monaco,38.956,26145.302
+496,MNG,Country/Area,906,Mongolia,3431.932,2.204
+498,MDA,Country/Area,923,Republic of Moldova,3067.07,93.275
+499,MNE,Country/Area,925,Montenegro,633.552,45.87
+500,MSR,Country/Area,915,Montserrat,4.42,42.917
+504,MAR,Country/Area,912,Morocco,37712.505,84.5
+508,MOZ,Country/Area,910,Mozambique,33635.16,42.772
+512,OMN,Country/Area,922,Oman,5049.269,16.314
+516,NAM,Country/Area,913,Namibia,2963.095,3.599
+520,NRU,Country/Area,954,Nauru,11.875,593.75
+524,NPL,Country/Area,5501,Nepal,29694.614,201.756
+528,NLD,Country/Area,926,Netherlands,18092.524,537.333
+531,CUW,Country/Area,915,Curaçao,185.427,437.328
+533,ABW,Country/Area,915,Aruba,107.939,599.658
+534,SXM,Country/Area,915,Sint Maarten (Dutch part),42.749,1257.324
+535,BES,Country/Area,915,"Bonaire, Sint Eustatius and Saba",29.898,91.154
+540,NCL,Country/Area,928,New Caledonia,289.87,15.857
+548,VUT,Country/Area,928,Vanuatu,320.409,26.285
+554,NZL,Country/Area,927,New Zealand,5172.836,19.527
+558,NIC,Country/Area,916,Nicaragua,6823.613,56.703
+562,NER,Country/Area,914,Niger,26159.867,20.652
+566,NGA,Country/Area,914,Nigeria,227882.945,250.209
+570,NIU,Country/Area,957,Niue,1.817,6.99
+578,NOR,Country/Area,924,Norway,5519.167,18.142
+580,MNP,Country/Area,954,Northern Mariana Islands,45.143,98.781
+583,FSM,Country/Area,954,Micronesia (Fed. States of),112.63,160.901
+584,MHL,Country/Area,954,Marshall Islands,38.827,215.706
+585,PLW,Country/Area,954,Palau,17.727,38.538
+586,PAK,Country/Area,5501,Pakistan,247504.495,321.067
+591,PAN,Country/Area,916,Panama,4458.759,60.11
+598,PNG,Country/Area,928,Papua New Guinea,10389.635,22.942
+600,PRY,Country/Area,931,Paraguay,6844.146,16.922
+604,PER,Country/Area,931,Peru,33845.617,26.44
+608,PHL,Country/Area,920,Philippines,114891.199,382.971
+616,POL,Country/Area,923,Poland,38762.844,126.596
+620,PRT,Country/Area,925,Portugal,10430.738,113.396
+624,GNB,Country/Area,914,Guinea-Bissau,2153.339,76.577
+626,TLS,Country/Area,920,Timor-Leste,1384.286,93.093
+630,PRI,Country/Area,915,Puerto Rico,3242.023,372.989
+634,QAT,Country/Area,922,Qatar,2979.082,257.128
+638,REU,Country/Area,910,Réunion,874.883,349.953
+642,ROU,Country/Area,923,Romania,19118.479,83.096
+643,RUS,Country/Area,923,Russian Federation,145440.5,8.882
+646,RWA,Country/Area,910,Rwanda,13954.471,576.393
+652,BLM,Country/Area,915,Saint Barthélemy,11.085,503.864
+654,SHN,Country/Area,914,Saint Helena,5.289,13.56
+659,KNA,Country/Area,915,Saint Kitts and Nevis,46.758,179.838
+660,AIA,Country/Area,915,Anguilla,14.41,163.75
+662,LCA,Country/Area,915,Saint Lucia,179.285,291.046
+663,MAF,Country/Area,915,Saint Martin (French part),27.515,519.142
+666,SPM,Country/Area,918,Saint Pierre and Miquelon,5.681,24.702
+670,VCT,Country/Area,915,Saint Vincent and the Grenadines,101.323,259.801
+674,SMR,Country/Area,925,San Marino,33.733,552.992
+678,STP,Country/Area,911,Sao Tome and Principe,230.871,240.491
+682,SAU,Country/Area,922,Saudi Arabia,33264.292,15.474
+686,SEN,Country/Area,914,Senegal,18077.573,93.895
+688,SRB,Country/Area,925,Serbia,6773.201,88.266
+690,SYC,Country/Area,910,Seychelles,127.951,279.979
+694,SLE,Country/Area,914,Sierra Leone,8460.512,117.933
+702,SGP,Country/Area,920,Singapore,5789.09,8475.973
+703,SVK,Country/Area,923,Slovakia,5518.055,112.538
+704,VNM,Country/Area,920,Viet Nam,100352.192,320.196
+705,SVN,Country/Area,925,Slovenia,2118.396,105.194
+706,SOM,Country/Area,910,Somalia,18358.615,29.264
+710,ZAF,Country/Area,913,South Africa,63212.384,51.779
+716,ZWE,Country/Area,910,Zimbabwe,16340.822,42.241
+724,ESP,Country/Area,925,Spain,47911.579,95.374
+728,SSD,Country/Area,910,South Sudan,11483.374,20.355
+729,SDN,Country/Area,912,Sudan,50042.791,28.352
+732,ESH,Country/Area,912,Western Sahara,579.729,2.179
+740,SUR,Country/Area,931,Suriname,628.886,4.031
+748,SWZ,Country/Area,913,Eswatini,1230.506,70.869
+752,SWE,Country/Area,924,Sweden,10551.494,25.903
+756,CHE,Country/Area,926,Switzerland,8870.561,221.808
+760,SYR,Country/Area,922,Syrian Arab Republic,23594.623,128.434
+762,TJK,Country/Area,5500,Tajikistan,10389.799,72.605
+764,THA,Country/Area,920,Thailand,71702.435,140.348
+768,TGO,Country/Area,914,Togo,9304.337,171.067
+772,TKL,Country/Area,957,Tokelau,2.397,199.792
+776,TON,Country/Area,957,Tonga,104.597,160.919
+780,TTO,Country/Area,915,Trinidad and Tobago,1502.932,292.969
+784,ARE,Country/Area,922,United Arab Emirates,10642.081,149.838
+788,TUN,Country/Area,912,Tunisia,12200.431,78.495
+792,TUR,Country/Area,922,Türkiye,87270.501,113.397
+795,TKM,Country/Area,5500,Turkmenistan,7364.438,15.671
+796,TCA,Country/Area,915,Turks and Caicos Islands,46.198,48.629
+798,TUV,Country/Area,957,Tuvalu,9.816,327.183
+800,UGA,Country/Area,910,Uganda,48656.601,243.518
+804,UKR,Country/Area,923,Ukraine,37732.836,65.133
+807,MKD,Country/Area,925,North Macedonia,1831.802,73.528
+818,EGY,Country/Area,912,Egypt,114535.772,115.059
+826,GBR,Country/Area,924,United Kingdom,68682.962,282.948
+831,GGY,Country/Area,924,Guernsey,64.017,1000.266
+832,JEY,Country/Area,924,Jersey,103.674,893.746
+833,IMN,Country/Area,924,Isle of Man,84.165,147.142
+834,TZA,Country/Area,910,United Republic of Tanzania,66617.606,75.206
+840,USA,Country/Area,918,United States of America,343477.335,37.548
+850,VIR,Country/Area,915,United States Virgin Islands,85.701,244.86
+854,BFA,Country/Area,914,Burkina Faso,23025.776,84.159
+858,URY,Country/Area,931,Uruguay,3388.081,19.562
+860,UZB,Country/Area,5500,Uzbekistan,35652.307,83.809
+862,VEN,Country/Area,931,Venezuela (Bolivarian Republic of),28300.854,30.881
+876,WLF,Country/Area,957,Wallis and Futuna Islands,11.37,81.218
+882,WSM,Country/Area,957,Samoa,216.663,76.559
+887,YEM,Country/Area,922,Yemen,39390.799,74.608
+894,ZMB,Country/Area,910,Zambia,20723.965,27.878
+900,,World,0,World,8091734.93,62.052
+903,,Geographic region,1840,Africa,1480770.525,50.109
+904,,Geographic region,5505,Latin America and the Caribbean,658891.517,32.513
+905,,Geographic region,5505,Northern America,382902.742,20.529
+906,,Subregion,935,Eastern Asia,1660028.546,140.798
+908,,Geographic region,1840,Europe,745602.875,33.764
+909,,Geographic region,1840,Oceania,45562.787,5.367
+910,,Subregion,903,Eastern Africa,487857.331,73.334
+911,,Subregion,903,Middle Africa,206129.903,31.76
+912,,Subregion,903,Northern Africa,268541.105,34.938
+913,,Subregion,903,Southern Africa,72197.701,27.157
+914,,Subregion,903,Western Africa,446044.485,73.561
+915,,Subregion,904,Caribbean,44249.267,199.781
+916,,Subregion,904,Central America,181618.074,73.691
+920,,Subregion,935,South-Eastern Asia,690117.184,155.075
+922,,Subregion,935,Western Asia,303965.432,63.427
+923,,Subregion,908,Eastern Europe,286047.445,15.846
+924,,Subregion,908,Northern Europe,108297.394,66.11
+925,,Subregion,908,Southern Europe,151720.922,116.441
+926,,Subregion,908,Western Europe,199537.113,183.204
+927,,Subregion,909,Australia/New Zealand,31623.96,3.979
+928,,Subregion,909,Melanesia,12724.064,23.99
+931,,Subregion,904,South America,433024.175,24.632
+935,,Geographic region,1840,Asia,4778004.486,152.343
+954,,Subregion,909,Micronesia,525.24,170.311
+957,,Subregion,909,Polynesia,689.523,85.698
+5500,,Subregion,935,Central Asia,80810.163,20.563
+5501,,Subregion,935,Southern Asia,2043083.16,319.189
+5505,,Geographic region,1840,Americas,1041794.258,26.769

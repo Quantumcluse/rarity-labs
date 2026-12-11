@@ -1,0 +1,57 @@
+[
+ {
+  "a": "kyrgistan",
+  "b": "kyrgyzstan",
+  "d": 2
+ },
+ {
+  "a": "botswanna",
+  "b": "botswana",
+  "d": 1
+ },
+ {
+  "a": "ab",
+  "b": "ba",
+  "d": 1
+ },
+ {
+  "a": "chekia",
+  "b": "czechia",
+  "d": 3
+ },
+ {
+  "a": "austrlia",
+  "b": "australia",
+  "d": 1
+ },
+ {
+  "a": "austrlia",
+  "b": "austria",
+  "d": 1
+ },
+ {
+  "a": "",
+  "b": "abc",
+  "d": 3
+ },
+ {
+  "a": "abc",
+  "b": "",
+  "d": 3
+ },
+ {
+  "a": "ca",
+  "b": "abc",
+  "d": 3
+ },
+ {
+  "a": "liberia",
+  "b": "siberia",
+  "d": 1
+ },
+ {
+  "a": "nigeria",
+  "b": "niger",
+  "d": 2
+ }
+]

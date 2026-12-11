@@ -1,0 +1,7 @@
+fact,expected_true,source
+eu_member,27,https://european-union.europa.eu/principles-countries-history/eu-countries_en
+nato_member,32,https://www.nato.int/cps/en/natohq/topics_52044.htm
+commonwealth_member,56,https://thecommonwealth.org/our-member-countries
+uses_euro,26,"20 euro-area members in 2025 plus Bulgaria (joined 1 January 2026), plus Andorra, Monaco, San Marino, Vatican City (monetary agreements) and Montenegro (unilateral); Kosovo is outside the pool"
+landlocked,44,"curated/landlocked.csv under definition R3"
+island,46,curated/island_countries.csv (whole territory on islands); Wikidata Q112099 cross-check

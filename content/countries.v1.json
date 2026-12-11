@@ -1,0 +1,8235 @@
+{
+ "schema": 1,
+ "packId": "countries",
+ "version": "1.0.0",
+ "pool": {
+  "name": "Countries",
+  "size": 195,
+  "definition": "The 193 UN member states plus the two UN non-member observer states (Holy See, State of Palestine)."
+ },
+ "snapshotSha256": "d5e2b1ffb224144f29b20b2f591deed7548c8bf01401f2059710b4cb77e2df3c",
+ "rarity": {
+  "basis": "Estimated from the median daily English Wikipedia pageviews, 1 Dec 2025 - 30 Nov 2026, as a percentile within the pool. A familiarity proxy, not a measure of player recall.",
+  "thresholds": {
+   "anomaly_below": 5,
+   "exotic_below": 15,
+   "rare_below": 35,
+   "uncommon_below": 60
+  }
+ },
+ "scoring": {
+  "tier_points": [
+   10,
+   30,
+   80
+  ],
+  "multipliers": {
+   "common": 1.0,
+   "uncommon": 1.5,
+   "rare": 2.0,
+   "exotic": 3.0,
+   "anomaly": 5.0
+  },
+  "single_full_count": 3,
+  "double_full_count": 4,
+  "decay": 0.5,
+  "full_spectrum_bonus": 100,
+  "null_confirmed": 60,
+  "null_refuted": -60,
+  "decoy_penalty_seconds": 3,
+  "round_seconds": 60,
+  "unresolved_free": 6,
+  "cooldown_ms": 400,
+  "max_submissions": 80
+ },
+ "entities": [
+  {
+   "id": "AFG",
+   "name": "Afghanistan",
+   "keys": [
+    "affghanistan",
+    "affghanisthan",
+    "affghaunistan",
+    "afghania",
+    "afghanistan",
+    "afghanisthan",
+    "afghaunistan",
+    "afghaunistaun"
+   ],
+   "pct": 82.99,
+   "tier": "common",
+   "views": 6604.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "landlocked": true,
+    "island": false,
+    "population": 41454761,
+    "density": 63.8,
+    "medianAge": 16.9,
+    "growth": 2.85,
+    "capitals": "Kabul",
+    "capitalLats": [
+     34.5328
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "low"
+   }
+  },
+  {
+   "id": "ALB",
+   "name": "Albania",
+   "keys": [
+    "albania",
+    "peoples republic of albania",
+    "peoples socialist republic of albania",
+    "republic of albania",
+    "republika popullore e shqiperise",
+    "republika popullore socialiste e shqiperise",
+    "shqiperise"
+   ],
+   "pct": 73.196,
+   "tier": "common",
+   "views": 5562.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 2811655,
+    "density": 102.6,
+    "medianAge": 36.3,
+    "growth": -0.71,
+    "capitals": "Tirana",
+    "capitalLats": [
+     41.3283
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": true,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "DZA",
+   "name": "Algeria",
+   "keys": [
+    "algeria",
+    "djazair",
+    "dzayer",
+    "peoples democratic republic of algeria"
+   ],
+   "pct": 62.887,
+   "tier": "common",
+   "views": 4760.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 46164219,
+    "density": 19.4,
+    "medianAge": 28.2,
+    "growth": 1.44,
+    "capitals": "Algiers",
+    "capitalLats": [
+     36.7764
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "AND",
+   "name": "Andorra",
+   "keys": [
+    "andorra",
+    "principality of andorra",
+    "principality of the valleys of andorra"
+   ],
+   "pct": 38.144,
+   "tier": "uncommon",
+   "views": 3471.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "landlocked": true,
+    "island": false,
+    "population": 80856,
+    "density": 172.0,
+    "medianAge": 43.2,
+    "growth": 1.39,
+    "capitals": "Andorra la Vella",
+    "capitalLats": [
+     42.5072
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "AGO",
+   "name": "Angola",
+   "keys": [
+    "angola",
+    "ngola",
+    "republic of angola"
+   ],
+   "pct": 23.711,
+   "tier": "rare",
+   "views": 2775.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 36749906,
+    "density": 29.5,
+    "medianAge": 16.5,
+    "growth": 3.06,
+    "capitals": "Luanda",
+    "capitalLats": [
+     -8.815
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "ATG",
+   "name": "Antigua and Barbuda",
+   "keys": [
+    "antigua",
+    "antigua and barbuda",
+    "antigua barbuda"
+   ],
+   "pct": 1.031,
+   "tier": "anomaly",
+   "views": 1461.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "landlocked": false,
+    "island": true,
+    "population": 93316,
+    "density": 212.1,
+    "medianAge": 35.5,
+    "growth": 0.5,
+    "capitals": "St. John's",
+    "capitalLats": [
+     17.1211
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "ARG",
+   "name": "Argentina",
+   "keys": [
+    "argentina",
+    "argentine republic",
+    "republic of argentina",
+    "republica argentina"
+   ],
+   "pct": 78.866,
+   "tier": "common",
+   "views": 6012.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "South America",
+    "landlocked": false,
+    "island": false,
+    "population": 45538401,
+    "density": 16.3,
+    "medianAge": 32.1,
+    "growth": 0.35,
+    "capitals": "Buenos Aires",
+    "capitalLats": [
+     -34.5997
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "ARM",
+   "name": "Armenia",
+   "keys": [
+    "armenia",
+    "hayastani hanrapetutyun",
+    "republic of armenia"
+   ],
+   "pct": 74.742,
+   "tier": "common",
+   "views": 5703.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "landlocked": true,
+    "island": false,
+    "population": 2943393,
+    "density": 103.4,
+    "medianAge": 35.8,
+    "growth": 2.79,
+    "capitals": "Yerevan",
+    "capitalLats": [
+     40.1814
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "AUS",
+   "name": "Australia",
+   "keys": [
+    "aussieland",
+    "australia",
+    "commonwealth of australia",
+    "down under",
+    "new holland",
+    "new hollandia",
+    "nova hollandia",
+    "stralia",
+    "straya",
+    "stria"
+   ],
+   "pct": 97.423,
+   "tier": "common",
+   "views": 11551.0,
+   "facts": {
+    "continent": "Oceania",
+    "subregion": "Australia/New Zealand",
+    "landlocked": false,
+    "island": null,
+    "population": 26451124,
+    "density": 3.4,
+    "medianAge": 37.8,
+    "growth": 0.98,
+    "capitals": "Canberra",
+    "capitalLats": [
+     -35.2931
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "AUT",
+   "name": "Austria",
+   "keys": [
+    "austria",
+    "republic of austria"
+   ],
+   "pct": 64.948,
+   "tier": "common",
+   "views": 4904.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "landlocked": true,
+    "island": false,
+    "population": 9130429,
+    "density": 110.6,
+    "medianAge": 43.1,
+    "growth": -0.12,
+    "capitals": "Vienna",
+    "capitalLats": [
+     48.2083
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": false,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "AZE",
+   "name": "Azerbaijan",
+   "keys": [
+    "azerbaijan",
+    "republic of azerbaijan"
+   ],
+   "pct": 67.01,
+   "tier": "common",
+   "views": 4974.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "landlocked": true,
+    "island": false,
+    "population": 10318207,
+    "density": 124.8,
+    "medianAge": 32.6,
+    "growth": -0.26,
+    "capitals": "Baku",
+    "capitalLats": [
+     40.3667
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "BHS",
+   "name": "Bahamas",
+   "keys": [
+    "bahama islands",
+    "bahamas",
+    "bahamas the",
+    "commonwealth of the bahamas"
+   ],
+   "pct": 34.536,
+   "tier": "rare",
+   "views": 3370.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "landlocked": false,
+    "island": true,
+    "population": 399440,
+    "density": 74.5,
+    "medianAge": 34.6,
+    "growth": 0.46,
+    "capitals": "Nassau",
+    "capitalLats": [
+     25.0781
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "BHR",
+   "name": "Bahrain",
+   "keys": [
+    "bahrain",
+    "bahrein islands",
+    "dawlat al bahrain",
+    "kingdom of bahrain",
+    "mamlakat al bahrayn"
+   ],
+   "pct": 53.608,
+   "tier": "uncommon",
+   "views": 4244.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "landlocked": false,
+    "island": true,
+    "population": 1569666,
+    "density": 2004.7,
+    "medianAge": 32.9,
+    "growth": 2.31,
+    "capitals": "Manama",
+    "capitalLats": [
+     26.2167
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "BGD",
+   "name": "Bangladesh",
+   "keys": [
+    "bangla desh",
+    "bangladesh",
+    "country of bengal",
+    "land of bengal",
+    "peoples republic of bangladesh"
+   ],
+   "pct": 85.567,
+   "tier": "common",
+   "views": 6792.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 171466990,
+    "density": 1317.3,
+    "medianAge": 25.3,
+    "growth": 1.21,
+    "capitals": "Dhaka",
+    "capitalLats": [
+     23.7289
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "BRB",
+   "name": "Barbados",
+   "keys": [
+    "bar",
+    "barbadoes",
+    "barbados"
+   ],
+   "pct": 26.804,
+   "tier": "rare",
+   "views": 2911.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "landlocked": false,
+    "island": true,
+    "population": 282336,
+    "density": 656.6,
+    "medianAge": 38.9,
+    "growth": 0.03,
+    "capitals": "Bridgetown",
+    "capitalLats": [
+     13.0975
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "BLR",
+   "name": "Belarus",
+   "keys": [
+    "belarus",
+    "belorussia",
+    "bielarus",
+    "bielorussia",
+    "byeloruss",
+    "byelorussia",
+    "republic of belarus",
+    "respublika belarus",
+    "respublika bielarus",
+    "white russia",
+    "white ruthenia"
+   ],
+   "pct": 60.825,
+   "tier": "common",
+   "views": 4668.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "landlocked": true,
+    "island": false,
+    "population": 9115680,
+    "density": 44.9,
+    "medianAge": 40.5,
+    "growth": -0.65,
+    "capitals": "Minsk",
+    "capitalLats": [
+     53.9022
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "BEL",
+   "name": "Belgium",
+   "keys": [
+    "belgium",
+    "kingdom of belgium"
+   ],
+   "pct": 69.588,
+   "tier": "common",
+   "views": 5162.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 11712893,
+    "density": 386.8,
+    "medianAge": 41.4,
+    "growth": 0.25,
+    "capitals": "Brussels",
+    "capitalLats": [
+     50.8467
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": true,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "BLZ",
+   "name": "Belize",
+   "keys": [
+    "belize"
+   ],
+   "pct": 35.567,
+   "tier": "uncommon",
+   "views": 3401.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "Central America",
+    "landlocked": false,
+    "island": false,
+    "population": 411106,
+    "density": 18.0,
+    "medianAge": 25.9,
+    "growth": 1.46,
+    "capitals": "Belmopan",
+    "capitalLats": [
+     17.25
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "BEN",
+   "name": "Benin",
+   "keys": [
+    "benin",
+    "dahomey",
+    "republic of benin"
+   ],
+   "pct": 17.526,
+   "tier": "rare",
+   "views": 2456.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 14111034,
+    "density": 125.1,
+    "medianAge": 17.8,
+    "growth": 2.51,
+    "capitals": "Porto-Novo, Cotonou",
+    "capitalLats": [
+     6.3667,
+     6.4833
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "BTN",
+   "name": "Bhutan",
+   "keys": [
+    "bhu",
+    "bhutan",
+    "kingdom of bhutan"
+   ],
+   "pct": 41.237,
+   "tier": "uncommon",
+   "views": 3673.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "landlocked": true,
+    "island": false,
+    "population": 786385,
+    "density": 20.5,
+    "medianAge": 29.4,
+    "growth": 0.69,
+    "capitals": "Thimphu",
+    "capitalLats": [
+     27.4714
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "BOL",
+   "name": "Bolivia",
+   "keys": [
+    "bolivia",
+    "bolivia plurinational state of",
+    "plurinational state of bolivia",
+    "republic of bolivia"
+   ],
+   "pct": 25.773,
+   "tier": "rare",
+   "views": 2866.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "South America",
+    "landlocked": true,
+    "island": false,
+    "population": 12244159,
+    "density": 11.3,
+    "medianAge": 24.7,
+    "growth": 1.38,
+    "capitals": "La Paz, Sucre",
+    "capitalLats": [
+     -19.0475,
+     -16.4958
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "BIH",
+   "name": "Bosnia and Herzegovina",
+   "keys": [
+    "b and h",
+    "bosnia",
+    "bosnia and hercegovina",
+    "bosnia and herzegovina",
+    "bosnia herzegovina"
+   ],
+   "pct": 61.856,
+   "tier": "common",
+   "views": 4713.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 3185073,
+    "density": 62.2,
+    "medianAge": 44.9,
+    "growth": -0.59,
+    "capitals": "Sarajevo",
+    "capitalLats": [
+     43.8564
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "BWA",
+   "name": "Botswana",
+   "keys": [
+    "bechuanaland",
+    "botswana",
+    "lefatshe la botswana",
+    "republic of botswana"
+   ],
+   "pct": 17.01,
+   "tier": "rare",
+   "views": 2430.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Southern Africa",
+    "landlocked": true,
+    "island": false,
+    "population": 2480244,
+    "density": 4.4,
+    "medianAge": 22.9,
+    "growth": 1.64,
+    "capitals": "Gaborone",
+    "capitalLats": [
+     -24.6569
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "BRA",
+   "name": "Brazil",
+   "keys": [
+    "brazil",
+    "federative republic of brazil"
+   ],
+   "pct": 90.722,
+   "tier": "common",
+   "views": 8094.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "South America",
+    "landlocked": false,
+    "island": false,
+    "population": 211140729,
+    "density": 25.3,
+    "medianAge": 33.9,
+    "growth": 0.41,
+    "capitals": "Brasília",
+    "capitalLats": [
+     -15.7939
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "BRN",
+   "name": "Brunei",
+   "keys": [
+    "brunei",
+    "brunei darussalam",
+    "nation of brunei the abode of peace",
+    "negara brunei darussalam"
+   ],
+   "pct": 38.66,
+   "tier": "uncommon",
+   "views": 3485.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "landlocked": false,
+    "island": true,
+    "population": 458949,
+    "density": 79.6,
+    "medianAge": 31.8,
+    "growth": 0.84,
+    "capitals": "Bandar Seri Begawan",
+    "capitalLats": [
+     4.9167
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "BGR",
+   "name": "Bulgaria",
+   "keys": [
+    "bulgaria",
+    "bulgarian republic",
+    "republic of bulgaria"
+   ],
+   "pct": 56.959,
+   "tier": "uncommon",
+   "views": 4395.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 6795803,
+    "density": 62.7,
+    "medianAge": 44.3,
+    "growth": -0.52,
+    "capitals": "Sofia",
+    "capitalLats": [
+     42.6979
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": true,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "BFA",
+   "name": "Burkina Faso",
+   "keys": [
+    "burkina faso",
+    "republic of burkina faso",
+    "upper volta"
+   ],
+   "pct": 54.124,
+   "tier": "uncommon",
+   "views": 4276.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "landlocked": true,
+    "island": false,
+    "population": 23025776,
+    "density": 84.2,
+    "medianAge": 17.3,
+    "growth": 2.26,
+    "capitals": "Ouagadougou",
+    "capitalLats": [
+     12.3686
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "BDI",
+   "name": "Burundi",
+   "keys": [
+    "burundi",
+    "gouvernement du burundi",
+    "republic of burundi",
+    "republika yuburundi"
+   ],
+   "pct": 9.278,
+   "tier": "exotic",
+   "views": 2037.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "landlocked": true,
+    "island": false,
+    "population": 13689450,
+    "density": 527.5,
+    "medianAge": 15.9,
+    "growth": 2.71,
+    "capitals": "Gitega",
+    "capitalLats": [
+     -3.4283
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "CPV",
+   "name": "Cabo Verde",
+   "keys": [
+    "cabo verde",
+    "cape verde",
+    "cape verde islands",
+    "republic of cabo verde",
+    "republic of cape verde"
+   ],
+   "pct": 53.093,
+   "tier": "uncommon",
+   "views": 4228.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "landlocked": false,
+    "island": true,
+    "population": 522331,
+    "density": 129.6,
+    "medianAge": 27.9,
+    "growth": 0.49,
+    "capitals": "Praia",
+    "capitalLats": [
+     14.9177
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "KHM",
+   "name": "Cambodia",
+   "keys": [
+    "cambodia",
+    "camboya",
+    "campuchia",
+    "kambodzha",
+    "kamboja",
+    "kampuchea",
+    "kingdom of cambodia"
+   ],
+   "pct": 44.588,
+   "tier": "uncommon",
+   "views": 3783.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 17423880,
+    "density": 96.2,
+    "medianAge": 25.8,
+    "growth": 1.25,
+    "capitals": "Phnom Penh",
+    "capitalLats": [
+     11.5696
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "CMR",
+   "name": "Cameroon",
+   "keys": [
+    "cameroon",
+    "republic of cameroon"
+   ],
+   "pct": 18.041,
+   "tier": "rare",
+   "views": 2457.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 28372687,
+    "density": 60.9,
+    "medianAge": 17.8,
+    "growth": 2.64,
+    "capitals": "Yaoundé",
+    "capitalLats": [
+     3.8578
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "CAN",
+   "name": "Canada",
+   "keys": [
+    "can",
+    "canada"
+   ],
+   "pct": 97.938,
+   "tier": "common",
+   "views": 11559.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "Northern America",
+    "landlocked": false,
+    "island": false,
+    "population": 39299105,
+    "density": 4.3,
+    "medianAge": 40.3,
+    "growth": 1.22,
+    "capitals": "Ottawa",
+    "capitalLats": [
+     45.4247
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": true,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "CAF",
+   "name": "Central African Republic",
+   "keys": [
+    "car",
+    "central africa",
+    "central african republic"
+   ],
+   "pct": 10.825,
+   "tier": "exotic",
+   "views": 2115.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "landlocked": true,
+    "island": false,
+    "population": 5152421,
+    "density": 8.3,
+    "medianAge": 14.3,
+    "growth": 3.41,
+    "capitals": "Bangui",
+    "capitalLats": [
+     4.3732
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "TCD",
+   "name": "Chad",
+   "keys": [
+    "cha",
+    "chad",
+    "gum",
+    "republic of chad"
+   ],
+   "pct": 12.371,
+   "tier": "exotic",
+   "views": 2179.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "landlocked": true,
+    "island": false,
+    "population": 19319064,
+    "density": 15.3,
+    "medianAge": 15.4,
+    "growth": 5.71,
+    "capitals": "N'Djamena",
+    "capitalLats": [
+     12.11
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "CHL",
+   "name": "Chile",
+   "keys": [
+    "chi",
+    "chile",
+    "republic of chile"
+   ],
+   "pct": 42.268,
+   "tier": "uncommon",
+   "views": 3734.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "South America",
+    "landlocked": false,
+    "island": false,
+    "population": 19658835,
+    "density": 26.1,
+    "medianAge": 36.0,
+    "growth": 0.57,
+    "capitals": "Santiago",
+    "capitalLats": [
+     -33.4375
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "CHN",
+   "name": "China",
+   "keys": [
+    "china",
+    "china pr",
+    "communist china",
+    "peoples republic of china",
+    "pr china",
+    "prc",
+    "red china"
+   ],
+   "pct": 98.454,
+   "tier": "common",
+   "views": 12705.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Eastern Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 1422584933,
+    "density": 148.2,
+    "medianAge": 39.1,
+    "growth": -0.24,
+    "capitals": "Beijing",
+    "capitalLats": [
+     39.904
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "COL",
+   "name": "Colombia",
+   "keys": [
+    "colombia",
+    "republic of colombia"
+   ],
+   "pct": 63.402,
+   "tier": "common",
+   "views": 4770.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "South America",
+    "landlocked": false,
+    "island": false,
+    "population": 52321152,
+    "density": 46.6,
+    "medianAge": 31.6,
+    "growth": 1.1,
+    "capitals": "Bogotá",
+    "capitalLats": [
+     4.6097
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "COM",
+   "name": "Comoros",
+   "keys": [
+    "al ittihad al qumuri",
+    "comoros",
+    "juzur al qamar",
+    "juzur al qumur",
+    "massiwa ya komori",
+    "ouvoimoja wakomori",
+    "udzima wa komori",
+    "union des comores",
+    "union of the comoros"
+   ],
+   "pct": 3.608,
+   "tier": "anomaly",
+   "views": 1638.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "landlocked": false,
+    "island": true,
+    "population": 850387,
+    "density": 457.0,
+    "medianAge": 20.3,
+    "growth": 1.91,
+    "capitals": "Moroni",
+    "capitalLats": [
+     -11.7036
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "CRI",
+   "name": "Costa Rica",
+   "keys": [
+    "costa rica",
+    "republic of costa rica"
+   ],
+   "pct": 24.742,
+   "tier": "rare",
+   "views": 2825.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "Central America",
+    "landlocked": false,
+    "island": false,
+    "population": 5105525,
+    "density": 100.0,
+    "medianAge": 34.1,
+    "growth": 0.49,
+    "capitals": "San José",
+    "capitalLats": [
+     9.9327
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "HRV",
+   "name": "Croatia",
+   "keys": [
+    "croatia",
+    "republic of croatia"
+   ],
+   "pct": 72.165,
+   "tier": "common",
+   "views": 5438.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 3896023,
+    "density": 69.7,
+    "medianAge": 44.8,
+    "growth": -0.34,
+    "capitals": "Zagreb",
+    "capitalLats": [
+     45.8131
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": true,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "CUB",
+   "name": "Cuba",
+   "keys": [
+    "cuba",
+    "republic of cuba"
+   ],
+   "pct": 58.763,
+   "tier": "uncommon",
+   "views": 4531.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "landlocked": false,
+    "island": true,
+    "population": 11019931,
+    "density": 103.2,
+    "medianAge": 41.7,
+    "growth": -0.35,
+    "capitals": "Havana",
+    "capitalLats": [
+     23.1367
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "CYP",
+   "name": "Cyprus",
+   "keys": [
+    "cyprus",
+    "greek administration of southern cyprus",
+    "greek cypriot state",
+    "republic of cyprus"
+   ],
+   "pct": 79.897,
+   "tier": "common",
+   "views": 6109.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "landlocked": false,
+    "island": true,
+    "population": 1344976,
+    "density": 145.6,
+    "medianAge": 37.8,
+    "growth": 1.02,
+    "capitals": "Nicosia",
+    "capitalLats": [
+     35.1725
+    ],
+    "drivesLeft": true,
+    "eu": true,
+    "nato": false,
+    "commonwealth": true,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "CZE",
+   "name": "Czechia",
+   "keys": [
+    "czech republic",
+    "czechia"
+   ],
+   "pct": 83.505,
+   "tier": "common",
+   "views": 6710.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "landlocked": true,
+    "island": false,
+    "population": 10809716,
+    "density": 140.0,
+    "medianAge": 42.7,
+    "growth": -0.34,
+    "capitals": "Prague",
+    "capitalLats": [
+     50.0875
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": true,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "CIV",
+   "name": "Côte d'Ivoire",
+   "keys": [
+    "cote divoire",
+    "cote dlvoire",
+    "cote ivoire",
+    "ivory coast",
+    "republic of cote divoire",
+    "republic of ivory coast",
+    "republic of the ivory coast"
+   ],
+   "pct": 22.68,
+   "tier": "rare",
+   "views": 2770.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 31165654,
+    "density": 98.0,
+    "medianAge": 18.1,
+    "growth": 2.45,
+    "capitals": "Yamoussoukro",
+    "capitalLats": [
+     6.8161
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "COD",
+   "name": "DR Congo",
+   "keys": [
+    "cod",
+    "congo",
+    "congo kinshasa",
+    "dem rep congo",
+    "dem republic of congo",
+    "dem republic of the congo",
+    "democratic republic of congo",
+    "democratic republic of the congo",
+    "dr congo",
+    "drc",
+    "zaire"
+   ],
+   "pct": 71.649,
+   "tier": "common",
+   "views": 5326.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 105789731,
+    "density": 46.7,
+    "medianAge": 15.8,
+    "growth": 3.26,
+    "capitals": "Kinshasa",
+    "capitalLats": [
+     -4.3219
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "low"
+   }
+  },
+  {
+   "id": "DNK",
+   "name": "Denmark",
+   "keys": [
+    "danemark",
+    "dania",
+    "danmark",
+    "denmark",
+    "denmark proper",
+    "metropolitan denmark",
+    "tan"
+   ],
+   "pct": 65.464,
+   "tier": "common",
+   "views": 4912.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 5948136,
+    "density": 140.3,
+    "medianAge": 41.2,
+    "growth": 0.53,
+    "capitals": "Copenhagen",
+    "capitalLats": [
+     55.6761
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": true,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "DJI",
+   "name": "Djibouti",
+   "keys": [
+    "djibouti",
+    "gabuuti",
+    "jabuuti",
+    "jibuti",
+    "republic of djibouti"
+   ],
+   "pct": 13.402,
+   "tier": "exotic",
+   "views": 2217.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 1152944,
+    "density": 49.7,
+    "medianAge": 24.4,
+    "growth": 1.38,
+    "capitals": "Djibouti",
+    "capitalLats": [
+     11.595
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "DMA",
+   "name": "Dominica",
+   "keys": [
+    "commonwealth of dominica",
+    "dom",
+    "dominica",
+    "island of dominica",
+    "waitu kubuli"
+   ],
+   "pct": 8.247,
+   "tier": "exotic",
+   "views": 1930.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "landlocked": false,
+    "island": true,
+    "population": 66510,
+    "density": 88.7,
+    "medianAge": 35.6,
+    "growth": -0.47,
+    "capitals": "Roseau",
+    "capitalLats": [
+     15.3
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "DOM",
+   "name": "Dominican Republic",
+   "keys": [
+    "dominican republic",
+    "dominicana",
+    "domrep",
+    "republica dominicana"
+   ],
+   "pct": 51.546,
+   "tier": "uncommon",
+   "views": 4094.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "landlocked": false,
+    "island": true,
+    "population": 11331265,
+    "density": 234.5,
+    "medianAge": 27.7,
+    "growth": 0.86,
+    "capitals": "Santo Domingo",
+    "capitalLats": [
+     18.4625
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "ECU",
+   "name": "Ecuador",
+   "keys": [
+    "ecuador",
+    "ecuadorian state",
+    "republic of ecuador",
+    "republic of equator",
+    "republic of the equator"
+   ],
+   "pct": 21.134,
+   "tier": "rare",
+   "views": 2694.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "South America",
+    "landlocked": false,
+    "island": false,
+    "population": 17980083,
+    "density": 72.4,
+    "medianAge": 28.4,
+    "growth": 0.87,
+    "capitals": "Quito",
+    "capitalLats": [
+     -0.22
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "EGY",
+   "name": "Egypt",
+   "keys": [
+    "arab rep egypt",
+    "arab republic of egypt",
+    "egypt",
+    "misr",
+    "rep egypt",
+    "republic of egypt"
+   ],
+   "pct": 77.835,
+   "tier": "common",
+   "views": 5923.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 114535772,
+    "density": 115.1,
+    "medianAge": 24.0,
+    "growth": 1.82,
+    "capitals": "Cairo",
+    "capitalLats": [
+     30.0444
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "SLV",
+   "name": "El Salvador",
+   "keys": [
+    "el salvador",
+    "esa",
+    "republic of el salvador",
+    "salvador"
+   ],
+   "pct": 40.206,
+   "tier": "uncommon",
+   "views": 3564.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "Central America",
+    "landlocked": false,
+    "island": false,
+    "population": 6309624,
+    "density": 304.5,
+    "medianAge": 27.0,
+    "growth": 0.46,
+    "capitals": "San Salvador",
+    "capitalLats": [
+     13.6976
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "GNQ",
+   "name": "Equatorial Guinea",
+   "keys": [
+    "equatorial guinea",
+    "geq",
+    "republic of equatorial guinea"
+   ],
+   "pct": 19.588,
+   "tier": "rare",
+   "views": 2539.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 1847549,
+    "density": 65.9,
+    "medianAge": 21.0,
+    "growth": 2.39,
+    "capitals": "Ciudad de la Paz",
+    "capitalLats": [
+     1.5917
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "ERI",
+   "name": "Eritrea",
+   "keys": [
+    "eritrea",
+    "ertra",
+    "iritriya",
+    "state of eritrea"
+   ],
+   "pct": 48.454,
+   "tier": "uncommon",
+   "views": 3895.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 3470390,
+    "density": 28.6,
+    "medianAge": 18.7,
+    "growth": 1.81,
+    "capitals": "Asmara",
+    "capitalLats": [
+     15.3333
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "low"
+   }
+  },
+  {
+   "id": "EST",
+   "name": "Estonia",
+   "keys": [
+    "eesti vabariik",
+    "estland",
+    "estonia",
+    "republic of estonia"
+   ],
+   "pct": 44.588,
+   "tier": "uncommon",
+   "views": 3783.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 1367196,
+    "density": 31.5,
+    "medianAge": 41.9,
+    "growth": 0.0,
+    "capitals": "Tallinn",
+    "capitalLats": [
+     59.4372
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": true,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "SWZ",
+   "name": "Eswatini",
+   "keys": [
+    "eswatini",
+    "kingdom of swaziland",
+    "swaziland",
+    "umbuso weswatini"
+   ],
+   "pct": 37.113,
+   "tier": "uncommon",
+   "views": 3426.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Southern Africa",
+    "landlocked": true,
+    "island": false,
+    "population": 1230506,
+    "density": 70.9,
+    "medianAge": 22.0,
+    "growth": 0.94,
+    "capitals": "Lobamba, Mbabane",
+    "capitalLats": [
+     -26.4465,
+     -26.3167
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "ETH",
+   "name": "Ethiopia",
+   "keys": [
+    "ethiopia",
+    "federal democratic republic of ethiopia"
+   ],
+   "pct": 67.526,
+   "tier": "common",
+   "views": 5046.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "landlocked": true,
+    "island": false,
+    "population": 128691692,
+    "density": 128.7,
+    "medianAge": 18.7,
+    "growth": 2.58,
+    "capitals": "Addis Ababa",
+    "capitalLats": [
+     9.0358
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "FJI",
+   "name": "Fiji",
+   "keys": [
+    "fiji",
+    "fiji ganarajya",
+    "matanitu tugalala o viti",
+    "republic of fiji",
+    "republic of the fiji islands",
+    "viti"
+   ],
+   "pct": 39.691,
+   "tier": "uncommon",
+   "views": 3513.0,
+   "facts": {
+    "continent": "Oceania",
+    "subregion": "Melanesia",
+    "landlocked": false,
+    "island": true,
+    "population": 924145,
+    "density": 50.6,
+    "medianAge": 27.7,
+    "growth": 0.52,
+    "capitals": "Suva",
+    "capitalLats": [
+     -18.1267
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "FIN",
+   "name": "Finland",
+   "keys": [
+    "finland",
+    "finnia",
+    "land of thousand lakes",
+    "republic of finland",
+    "republiken finland",
+    "suomen tasavalta"
+   ],
+   "pct": 64.433,
+   "tier": "common",
+   "views": 4829.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 5601185,
+    "density": 18.5,
+    "medianAge": 42.8,
+    "growth": 0.39,
+    "capitals": "Helsinki",
+    "capitalLats": [
+     60.1708
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": true,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "FRA",
+   "name": "France",
+   "keys": [
+    "france",
+    "french republic"
+   ],
+   "pct": 93.299,
+   "tier": "common",
+   "views": 9262.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 66438822,
+    "density": 120.5,
+    "medianAge": 41.8,
+    "growth": 0.17,
+    "capitals": "Paris",
+    "capitalLats": [
+     48.8567
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": true,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "GAB",
+   "name": "Gabon",
+   "keys": [
+    "gab",
+    "gabon",
+    "gabonese republic",
+    "republique gabonaise"
+   ],
+   "pct": 4.639,
+   "tier": "anomaly",
+   "views": 1708.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 2484789,
+    "density": 9.6,
+    "medianAge": 21.5,
+    "growth": 2.18,
+    "capitals": "Libreville",
+    "capitalLats": [
+     0.4078
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "GMB",
+   "name": "Gambia",
+   "keys": [
+    "gambia",
+    "islamic republic of the gambia",
+    "republic of the gambia"
+   ],
+   "pct": 8.763,
+   "tier": "exotic",
+   "views": 2008.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 2697845,
+    "density": 266.6,
+    "medianAge": 18.2,
+    "growth": 2.3,
+    "capitals": "Banjul",
+    "capitalLats": [
+     13.4531
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "GEO",
+   "name": "Georgia",
+   "keys": [
+    "georgia",
+    "georgia country",
+    "georgia sakartvelo",
+    "republic of georgia",
+    "sakartvelo"
+   ],
+   "pct": 79.381,
+   "tier": "common",
+   "views": 6105.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 3807492,
+    "density": 54.8,
+    "medianAge": 36.8,
+    "growth": 0.02,
+    "capitals": "Tbilisi",
+    "capitalLats": [
+     41.7225
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "DEU",
+   "name": "Germany",
+   "keys": [
+    "brd",
+    "deu",
+    "federal republic of germany",
+    "frg",
+    "germany"
+   ],
+   "pct": 94.845,
+   "tier": "common",
+   "views": 10589.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 84548231,
+    "density": 242.6,
+    "medianAge": 45.1,
+    "growth": 0.35,
+    "capitals": "Berlin",
+    "capitalLats": [
+     52.5167
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": true,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "GHA",
+   "name": "Ghana",
+   "keys": [
+    "ghana"
+   ],
+   "pct": 47.423,
+   "tier": "uncommon",
+   "views": 3866.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 33787914,
+    "density": 148.5,
+    "medianAge": 20.9,
+    "growth": 1.9,
+    "capitals": "Accra",
+    "capitalLats": [
+     5.556
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "GRC",
+   "name": "Greece",
+   "keys": [
+    "greece",
+    "greek republic",
+    "hellas greece",
+    "hellenic republic"
+   ],
+   "pct": 70.103,
+   "tier": "common",
+   "views": 5217.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 10242908,
+    "density": 78.3,
+    "medianAge": 45.7,
+    "growth": -2.08,
+    "capitals": "Athens",
+    "capitalLats": [
+     37.9842
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": true,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "GRD",
+   "name": "Grenada",
+   "keys": [
+    "grenada",
+    "grn"
+   ],
+   "pct": 13.918,
+   "tier": "exotic",
+   "views": 2238.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "landlocked": false,
+    "island": true,
+    "population": 117081,
+    "density": 344.4,
+    "medianAge": 33.4,
+    "growth": 0.13,
+    "capitals": "St. George's",
+    "capitalLats": [
+     12.0525
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "GTM",
+   "name": "Guatemala",
+   "keys": [
+    "gtm",
+    "guatemala",
+    "republic of guatemala"
+   ],
+   "pct": 22.165,
+   "tier": "rare",
+   "views": 2766.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "Central America",
+    "landlocked": false,
+    "island": false,
+    "population": 18124838,
+    "density": 169.1,
+    "medianAge": 22.6,
+    "growth": 1.55,
+    "capitals": "Guatemala City",
+    "capitalLats": [
+     14.6417
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "GIN",
+   "name": "Guinea",
+   "keys": [
+    "gui",
+    "guinea",
+    "guinea conakry",
+    "republic of guinea"
+   ],
+   "pct": 7.216,
+   "tier": "exotic",
+   "views": 1861.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 14405468,
+    "density": 58.6,
+    "medianAge": 18.0,
+    "growth": 2.44,
+    "capitals": "Conakry",
+    "capitalLats": [
+     9.5092
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "GNB",
+   "name": "Guinea-Bissau",
+   "keys": [
+    "gbs",
+    "guinea bissau",
+    "republic of guinea bissau"
+   ],
+   "pct": 2.062,
+   "tier": "anomaly",
+   "views": 1511.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 2153339,
+    "density": 76.6,
+    "medianAge": 18.9,
+    "growth": 2.23,
+    "capitals": "Bissau",
+    "capitalLats": [
+     11.86
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "GUY",
+   "name": "Guyana",
+   "keys": [
+    "co operative republic of guyana",
+    "guyana",
+    "republic of guyana"
+   ],
+   "pct": 63.918,
+   "tier": "common",
+   "views": 4793.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "South America",
+    "landlocked": false,
+    "island": false,
+    "population": 826353,
+    "density": 4.2,
+    "medianAge": 25.6,
+    "growth": 0.55,
+    "capitals": "Georgetown",
+    "capitalLats": [
+     6.8058
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "HTI",
+   "name": "Haiti",
+   "keys": [
+    "ayiti",
+    "hai",
+    "haiti",
+    "haitian republic",
+    "hayti",
+    "republic of haiti"
+   ],
+   "pct": 43.814,
+   "tier": "uncommon",
+   "views": 3777.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "landlocked": false,
+    "island": true,
+    "population": 11637398,
+    "density": 422.1,
+    "medianAge": 23.5,
+    "growth": 1.17,
+    "capitals": "Port-au-Prince",
+    "capitalLats": [
+     18.5469
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "HND",
+   "name": "Honduras",
+   "keys": [
+    "hon",
+    "honduran republic",
+    "honduras",
+    "republic of honduras"
+   ],
+   "pct": 12.887,
+   "tier": "exotic",
+   "views": 2202.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "Central America",
+    "landlocked": false,
+    "island": false,
+    "population": 10644851,
+    "density": 97.6,
+    "medianAge": 23.5,
+    "growth": 1.7,
+    "capitals": "Tegucigalpa",
+    "capitalLats": [
+     14.1058
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "HUN",
+   "name": "Hungary",
+   "keys": [
+    "hungary"
+   ],
+   "pct": 58.247,
+   "tier": "uncommon",
+   "views": 4486.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "landlocked": true,
+    "island": false,
+    "population": 9686463,
+    "density": 107.0,
+    "medianAge": 43.3,
+    "growth": 0.07,
+    "capitals": "Budapest",
+    "capitalLats": [
+     47.4983
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": true,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "ISL",
+   "name": "Iceland",
+   "keys": [
+    "iceland",
+    "icelandic republic",
+    "isl",
+    "republic of iceland",
+    "ysland"
+   ],
+   "pct": 65.979,
+   "tier": "common",
+   "views": 4943.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "landlocked": false,
+    "island": true,
+    "population": 387558,
+    "density": 3.9,
+    "medianAge": 35.8,
+    "growth": 1.64,
+    "capitals": "Reykjavík",
+    "capitalLats": [
+     64.1475
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": true,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "IND",
+   "name": "India",
+   "keys": [
+    "al hind",
+    "bharat ganarajya",
+    "bharata",
+    "bharatvarsh",
+    "hindoostan",
+    "hindustan",
+    "india",
+    "indostan",
+    "republic of india",
+    "tenjiku",
+    "tianzhu"
+   ],
+   "pct": 98.969,
+   "tier": "common",
+   "views": 16931.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 1438069596,
+    "density": 483.7,
+    "medianAge": 28.1,
+    "growth": 0.89,
+    "capitals": "New Delhi",
+    "capitalLats": [
+     28.6139
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "IDN",
+   "name": "Indonesia",
+   "keys": [
+    "indonesia",
+    "republic of indonesia"
+   ],
+   "pct": 90.206,
+   "tier": "common",
+   "views": 8043.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "landlocked": false,
+    "island": true,
+    "population": 281190067,
+    "density": 147.1,
+    "medianAge": 29.8,
+    "growth": 0.83,
+    "capitals": "Nusantara, Jakarta",
+    "capitalLats": [
+     -6.1753,
+     -0.973
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "IRN",
+   "name": "Iran",
+   "keys": [
+    "iran",
+    "iran islamic republic of",
+    "iri",
+    "islamic rep iran",
+    "islamic republic of iran",
+    "persia"
+   ],
+   "pct": 94.33,
+   "tier": "common",
+   "views": 10444.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 90608707,
+    "density": 55.6,
+    "medianAge": 32.9,
+    "growth": 1.12,
+    "capitals": "Tehran",
+    "capitalLats": [
+     35.6889
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "IRQ",
+   "name": "Iraq",
+   "keys": [
+    "iraq",
+    "republic of iraq"
+   ],
+   "pct": 52.062,
+   "tier": "uncommon",
+   "views": 4141.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 45074049,
+    "density": 103.8,
+    "medianAge": 20.3,
+    "growth": 2.15,
+    "capitals": "Baghdad",
+    "capitalLats": [
+     33.3153
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "low"
+   }
+  },
+  {
+   "id": "IRL",
+   "name": "Ireland",
+   "keys": [
+    "ireland",
+    "irish republic",
+    "republic of ireland",
+    "southern ireland"
+   ],
+   "pct": 59.278,
+   "tier": "uncommon",
+   "views": 4557.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "landlocked": false,
+    "island": true,
+    "population": 5196630,
+    "density": 76.0,
+    "medianAge": 38.4,
+    "growth": 1.19,
+    "capitals": "Dublin",
+    "capitalLats": [
+     53.3497
+    ],
+    "drivesLeft": true,
+    "eu": true,
+    "nato": false,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "ISR",
+   "name": "Israel",
+   "keys": [
+    "israel",
+    "state of israel",
+    "yisrael"
+   ],
+   "pct": 96.392,
+   "tier": "common",
+   "views": 11126.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 9256314,
+    "density": 427.7,
+    "medianAge": 29.1,
+    "growth": 1.42,
+    "capitals": "Jerusalem, Tel Aviv",
+    "capitalLats": [
+     31.7767,
+     32.08
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "ITA",
+   "name": "Italy",
+   "keys": [
+    "italian republic",
+    "italy",
+    "republic of italy"
+   ],
+   "pct": 87.113,
+   "tier": "common",
+   "views": 7300.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 59499453,
+    "density": 201.0,
+    "medianAge": 47.5,
+    "growth": -0.22,
+    "capitals": "Rome",
+    "capitalLats": [
+     41.8931
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": true,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "JAM",
+   "name": "Jamaica",
+   "keys": [
+    "commonwealth of jamaica",
+    "jamaica"
+   ],
+   "pct": 36.598,
+   "tier": "uncommon",
+   "views": 3425.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "landlocked": false,
+    "island": true,
+    "population": 2839786,
+    "density": 262.2,
+    "medianAge": 31.7,
+    "growth": 0.0,
+    "capitals": "Kingston",
+    "capitalLats": [
+     17.9714
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "JPN",
+   "name": "Japan",
+   "keys": [
+    "iapan",
+    "iapon",
+    "japan",
+    "land of rising sun",
+    "land of the rising sun",
+    "nihon koku",
+    "nippon koku",
+    "state of japan"
+   ],
+   "pct": 95.876,
+   "tier": "common",
+   "views": 11103.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Eastern Asia",
+    "landlocked": false,
+    "island": true,
+    "population": 124370947,
+    "density": 330.1,
+    "medianAge": 49.0,
+    "growth": -0.48,
+    "capitals": "Tokyo",
+    "capitalLats": [
+     35.6894
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "JOR",
+   "name": "Jordan",
+   "keys": [
+    "giordania",
+    "hashemite kingdom of jordan",
+    "hkj",
+    "jordan",
+    "kingdom of jordan",
+    "state of jordan",
+    "yarden"
+   ],
+   "pct": 50.0,
+   "tier": "uncommon",
+   "views": 4011.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 11439213,
+    "density": 128.8,
+    "medianAge": 24.3,
+    "growth": 1.6,
+    "capitals": "Amman",
+    "capitalLats": [
+     31.931,
+     31.95
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "KAZ",
+   "name": "Kazakhstan",
+   "keys": [
+    "kazakhstan",
+    "republic of kazakhstan",
+    "republic of qazaqstan"
+   ],
+   "pct": 84.021,
+   "tier": "common",
+   "views": 6712.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Central Asia",
+    "landlocked": true,
+    "island": false,
+    "population": 20330104,
+    "density": 7.5,
+    "medianAge": 29.5,
+    "growth": 1.32,
+    "capitals": "Astana",
+    "capitalLats": [
+     51.1333
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "KEN",
+   "name": "Kenya",
+   "keys": [
+    "kenya",
+    "republic of kenya"
+   ],
+   "pct": 31.959,
+   "tier": "rare",
+   "views": 3243.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 55339003,
+    "density": 95.3,
+    "medianAge": 19.5,
+    "growth": 1.97,
+    "capitals": "Nairobi",
+    "capitalLats": [
+     -1.2864
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "KIR",
+   "name": "Kiribati",
+   "keys": [
+    "kiribati",
+    "republic of kiribati"
+   ],
+   "pct": 25.258,
+   "tier": "rare",
+   "views": 2839.0,
+   "facts": {
+    "continent": "Oceania",
+    "subregion": "Micronesia",
+    "landlocked": false,
+    "island": true,
+    "population": 132530,
+    "density": 182.5,
+    "medianAge": 22.7,
+    "growth": 1.5,
+    "capitals": "South Tarawa",
+    "capitalLats": [
+     1.3333
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "KWT",
+   "name": "Kuwait",
+   "keys": [
+    "kuwait",
+    "state of kuwait"
+   ],
+   "pct": 31.443,
+   "tier": "rare",
+   "views": 3228.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 4838782,
+    "density": 271.6,
+    "medianAge": 34.5,
+    "growth": 1.88,
+    "capitals": "Kuwait City",
+    "capitalLats": [
+     29.375
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "KGZ",
+   "name": "Kyrgyzstan",
+   "keys": [
+    "kyrgyz republic",
+    "kyrgyzstan"
+   ],
+   "pct": 57.732,
+   "tier": "uncommon",
+   "views": 4455.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Central Asia",
+    "landlocked": true,
+    "island": false,
+    "population": 7073516,
+    "density": 36.9,
+    "medianAge": 25.1,
+    "growth": 1.61,
+    "capitals": "Bishkek",
+    "capitalLats": [
+     42.8667
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "LAO",
+   "name": "Laos",
+   "keys": [
+    "lao",
+    "lao pdr",
+    "lao peoples democratic republic",
+    "laos"
+   ],
+   "pct": 28.866,
+   "tier": "rare",
+   "views": 3144.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "landlocked": true,
+    "island": false,
+    "population": 7664993,
+    "density": 33.2,
+    "medianAge": 24.3,
+    "growth": 1.38,
+    "capitals": "Vientiane",
+    "capitalLats": [
+     17.98
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "LVA",
+   "name": "Latvia",
+   "keys": [
+    "latveja",
+    "latvejas republika",
+    "latvia",
+    "latvian republic",
+    "latvija",
+    "latvijas republika",
+    "letm",
+    "letm vabam",
+    "republic of latvia"
+   ],
+   "pct": 43.299,
+   "tier": "uncommon",
+   "views": 3776.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 1882396,
+    "density": 30.2,
+    "medianAge": 43.1,
+    "growth": -0.29,
+    "capitals": "Riga",
+    "capitalLats": [
+     56.9475
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": true,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "LBN",
+   "name": "Lebanon",
+   "keys": [
+    "lebanese republic",
+    "lebanon",
+    "lubnan",
+    "republic of lebanon",
+    "state of lebanon"
+   ],
+   "pct": 60.309,
+   "tier": "common",
+   "views": 4656.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 5773493,
+    "density": 564.4,
+    "medianAge": 28.3,
+    "growth": 0.43,
+    "capitals": "Beirut",
+    "capitalLats": [
+     33.8869
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "low"
+   }
+  },
+  {
+   "id": "LSO",
+   "name": "Lesotho",
+   "keys": [
+    "basutoland",
+    "kingdom of lesotho",
+    "les",
+    "lesotho",
+    "mountain kingdom"
+   ],
+   "pct": 11.34,
+   "tier": "exotic",
+   "views": 2142.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Southern Africa",
+    "landlocked": true,
+    "island": false,
+    "population": 2311472,
+    "density": 76.1,
+    "medianAge": 21.4,
+    "growth": 1.12,
+    "capitals": "Maseru",
+    "capitalLats": [
+     -29.31
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "LBR",
+   "name": "Liberia",
+   "keys": [
+    "liber",
+    "liberia",
+    "republic of liberia"
+   ],
+   "pct": 33.505,
+   "tier": "rare",
+   "views": 3318.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 5493031,
+    "density": 57.0,
+    "medianAge": 18.4,
+    "growth": 2.2,
+    "capitals": "Monrovia",
+    "capitalLats": [
+     6.3106
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "LBY",
+   "name": "Libya",
+   "keys": [
+    "lba",
+    "libya",
+    "state of libya"
+   ],
+   "pct": 37.629,
+   "tier": "uncommon",
+   "views": 3442.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 7305659,
+    "density": 4.4,
+    "medianAge": 27.2,
+    "growth": 1.01,
+    "capitals": "Tripoli",
+    "capitalLats": [
+     32.8875
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "LIE",
+   "name": "Liechtenstein",
+   "keys": [
+    "liechtenstein",
+    "principality of liechtenstein"
+   ],
+   "pct": 54.639,
+   "tier": "uncommon",
+   "views": 4278.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "landlocked": true,
+    "island": false,
+    "population": 39598,
+    "density": 247.5,
+    "medianAge": 44.2,
+    "growth": 0.7,
+    "capitals": "Vaduz",
+    "capitalLats": [
+     47.1406
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "LTU",
+   "name": "Lithuania",
+   "keys": [
+    "lithuania",
+    "republic of lithuania"
+   ],
+   "pct": 59.794,
+   "tier": "uncommon",
+   "views": 4648.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 2854099,
+    "density": 45.6,
+    "medianAge": 42.1,
+    "growth": 0.89,
+    "capitals": "Vilnius",
+    "capitalLats": [
+     54.6872
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": true,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "LUX",
+   "name": "Luxembourg",
+   "keys": [
+    "grand duchy of luxembourg",
+    "luxembourg"
+   ],
+   "pct": 55.67,
+   "tier": "uncommon",
+   "views": 4295.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "landlocked": true,
+    "island": false,
+    "population": 665098,
+    "density": 256.8,
+    "medianAge": 38.9,
+    "growth": 1.24,
+    "capitals": "Luxembourg",
+    "capitalLats": [
+     49.6114
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": true,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "MDG",
+   "name": "Madagascar",
+   "keys": [
+    "madagascar",
+    "malagascar",
+    "malagaskar",
+    "republic of madagascar"
+   ],
+   "pct": 48.969,
+   "tier": "uncommon",
+   "views": 3962.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "landlocked": false,
+    "island": true,
+    "population": 31195932,
+    "density": 53.6,
+    "medianAge": 18.9,
+    "growth": 2.45,
+    "capitals": "Antananarivo",
+    "capitalLats": [
+     -18.91
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "MWI",
+   "name": "Malawi",
+   "keys": [
+    "malawi",
+    "maw",
+    "nyasaland",
+    "republic of malawi"
+   ],
+   "pct": 4.124,
+   "tier": "anomaly",
+   "views": 1695.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "landlocked": true,
+    "island": false,
+    "population": 21104482,
+    "density": 223.2,
+    "medianAge": 17.6,
+    "growth": 2.57,
+    "capitals": "Lilongwe",
+    "capitalLats": [
+     -13.9864
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "MYS",
+   "name": "Malaysia",
+   "keys": [
+    "federation of malaysia",
+    "malaysia",
+    "malaysia federation"
+   ],
+   "pct": 81.443,
+   "tier": "common",
+   "views": 6395.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 35126298,
+    "density": 106.9,
+    "medianAge": 30.1,
+    "growth": 1.24,
+    "capitals": "Putrajaya, Kuala Lumpur",
+    "capitalLats": [
+     2.93,
+     3.1478
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "MDV",
+   "name": "Maldives",
+   "keys": [
+    "maldives",
+    "mdv",
+    "republic of maldives"
+   ],
+   "pct": 61.34,
+   "tier": "common",
+   "views": 4669.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "landlocked": false,
+    "island": true,
+    "population": 525994,
+    "density": 1753.3,
+    "medianAge": 31.1,
+    "growth": 0.32,
+    "capitals": "Malé",
+    "capitalLats": [
+     4.175
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "MLI",
+   "name": "Mali",
+   "keys": [
+    "mali",
+    "republic of mali"
+   ],
+   "pct": 20.103,
+   "tier": "rare",
+   "views": 2548.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "landlocked": true,
+    "island": false,
+    "population": 23769127,
+    "density": 19.5,
+    "medianAge": 15.5,
+    "growth": 2.97,
+    "capitals": "Bamako",
+    "capitalLats": [
+     12.6458
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "MLT",
+   "name": "Malta",
+   "keys": [
+    "malta",
+    "republic of malta"
+   ],
+   "pct": 76.289,
+   "tier": "common",
+   "views": 5804.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "landlocked": false,
+    "island": true,
+    "population": 532956,
+    "density": 1691.9,
+    "medianAge": 40.3,
+    "growth": 1.29,
+    "capitals": "Valletta",
+    "capitalLats": [
+     35.8978
+    ],
+    "drivesLeft": true,
+    "eu": true,
+    "nato": false,
+    "commonwealth": true,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "MHL",
+   "name": "Marshall Islands",
+   "keys": [
+    "marshall islands",
+    "republic of the marshall islands"
+   ],
+   "pct": 5.67,
+   "tier": "exotic",
+   "views": 1806.0,
+   "facts": {
+    "continent": "Oceania",
+    "subregion": "Micronesia",
+    "landlocked": false,
+    "island": true,
+    "population": 38827,
+    "density": 215.7,
+    "medianAge": 20.7,
+    "growth": -3.32,
+    "capitals": "Majuro",
+    "capitalLats": [
+     7.0918
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "MRT",
+   "name": "Mauritania",
+   "keys": [
+    "agawej",
+    "gannaar",
+    "islamic republic of mauritania",
+    "mauretania",
+    "mauritania",
+    "moritani",
+    "muritanya",
+    "murutaane"
+   ],
+   "pct": 32.99,
+   "tier": "rare",
+   "views": 3309.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 5022441,
+    "density": 4.9,
+    "medianAge": 17.1,
+    "growth": 2.95,
+    "capitals": "Nouakchott",
+    "capitalLats": [
+     18.0858
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "MUS",
+   "name": "Mauritius",
+   "keys": [
+    "maurice",
+    "mauritius",
+    "moris",
+    "mri",
+    "republic of mauritius"
+   ],
+   "pct": 81.959,
+   "tier": "common",
+   "views": 6516.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "landlocked": false,
+    "island": true,
+    "population": 1273588,
+    "density": 627.4,
+    "medianAge": 36.9,
+    "growth": -0.17,
+    "capitals": "Port Louis",
+    "capitalLats": [
+     -20.1619
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "MEX",
+   "name": "Mexico",
+   "keys": [
+    "mexican republic",
+    "mexican united states",
+    "mexico",
+    "mxn",
+    "united mexican states",
+    "united states of mexico",
+    "us of m"
+   ],
+   "pct": 91.753,
+   "tier": "common",
+   "views": 8149.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "Central America",
+    "landlocked": false,
+    "island": false,
+    "population": 129739759,
+    "density": 66.2,
+    "medianAge": 28.9,
+    "growth": 0.88,
+    "capitals": "Mexico City",
+    "capitalLats": [
+     19.3538
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "FSM",
+   "name": "Micronesia",
+   "keys": [
+    "fed sts micronesia",
+    "fed sts of micronesia",
+    "federated states of micronesia",
+    "federated states of micronesia fsm",
+    "fsm",
+    "micronesia",
+    "micronesia fed states of"
+   ],
+   "pct": 0.0,
+   "tier": "anomaly",
+   "views": 1258.0,
+   "facts": {
+    "continent": "Oceania",
+    "subregion": "Micronesia",
+    "landlocked": false,
+    "island": true,
+    "population": 112630,
+    "density": 160.9,
+    "medianAge": 22.9,
+    "growth": 0.47,
+    "capitals": "Palikir",
+    "capitalLats": [
+     6.9178
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "MDA",
+   "name": "Moldova",
+   "keys": [
+    "moldova",
+    "republic of moldova"
+   ],
+   "pct": 35.052,
+   "tier": "uncommon",
+   "views": 3384.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "landlocked": true,
+    "island": false,
+    "population": 3067070,
+    "density": 93.3,
+    "medianAge": 37.8,
+    "growth": -0.89,
+    "capitals": "Chișinău",
+    "capitalLats": [
+     47.0228
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "MCO",
+   "name": "Monaco",
+   "keys": [
+    "fort hercule",
+    "monaco",
+    "munegu",
+    "principality and diocese of monaco",
+    "principality of monaco",
+    "principato di monaco",
+    "principatu de munegu",
+    "principaute de monaco"
+   ],
+   "pct": 77.32,
+   "tier": "common",
+   "views": 5882.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 38956,
+    "density": 26145.3,
+    "medianAge": 54.4,
+    "growth": -0.92,
+    "capitals": "Monaco",
+    "capitalLats": [
+     43.7311
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "MNG",
+   "name": "Mongolia",
+   "keys": [
+    "mongol state",
+    "mongolia",
+    "state of mongolia"
+   ],
+   "pct": 56.186,
+   "tier": "uncommon",
+   "views": 4378.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Eastern Asia",
+    "landlocked": true,
+    "island": false,
+    "population": 3431932,
+    "density": 2.2,
+    "medianAge": 26.8,
+    "growth": 1.3,
+    "capitals": "Ulaanbaatar",
+    "capitalLats": [
+     47.9214
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "MNE",
+   "name": "Montenegro",
+   "keys": [
+    "cernogoria",
+    "montenegro",
+    "republic of montenegro"
+   ],
+   "pct": 66.495,
+   "tier": "common",
+   "views": 4950.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 633552,
+    "density": 45.9,
+    "medianAge": 39.3,
+    "growth": 1.86,
+    "capitals": "Podgorica",
+    "capitalLats": [
+     42.4414
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": true,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "MAR",
+   "name": "Morocco",
+   "keys": [
+    "al magrib",
+    "kingdom of morocco",
+    "lmagrib",
+    "maroc",
+    "marocco",
+    "morocco"
+   ],
+   "pct": 74.227,
+   "tier": "common",
+   "views": 5685.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 37712505,
+    "density": 84.5,
+    "medianAge": 29.2,
+    "growth": 1.0,
+    "capitals": "Rabat",
+    "capitalLats": [
+     34.0211
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "MOZ",
+   "name": "Mozambique",
+   "keys": [
+    "mocambique",
+    "mozambique",
+    "republic of mozambique",
+    "republica de mocambique"
+   ],
+   "pct": 15.979,
+   "tier": "rare",
+   "views": 2379.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 33635160,
+    "density": 42.8,
+    "medianAge": 16.3,
+    "growth": 2.94,
+    "capitals": "Maputo",
+    "capitalLats": [
+     -25.9689
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "MMR",
+   "name": "Myanmar",
+   "keys": [
+    "birmania",
+    "burma",
+    "mmr",
+    "myanmar",
+    "republic of the union of myanmar",
+    "union of burma"
+   ],
+   "pct": 76.804,
+   "tier": "common",
+   "views": 5832.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 54133798,
+    "density": 82.9,
+    "medianAge": 29.5,
+    "growth": 0.69,
+    "capitals": "Naypyidaw",
+    "capitalLats": [
+     19.7475
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "NAM",
+   "name": "Namibia",
+   "keys": [
+    "namibia",
+    "republic of namibia"
+   ],
+   "pct": 34.021,
+   "tier": "rare",
+   "views": 3353.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Southern Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 2963095,
+    "density": 3.6,
+    "medianAge": 21.0,
+    "growth": 2.37,
+    "capitals": "Windhoek",
+    "capitalLats": [
+     -22.57
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "NRU",
+   "name": "Nauru",
+   "keys": [
+    "naoero",
+    "nauru",
+    "pleasant island",
+    "republic of naoero",
+    "republic of nauru"
+   ],
+   "pct": 20.619,
+   "tier": "rare",
+   "views": 2683.0,
+   "facts": {
+    "continent": "Oceania",
+    "subregion": "Micronesia",
+    "landlocked": false,
+    "island": true,
+    "population": 11875,
+    "density": 593.8,
+    "medianAge": 20.4,
+    "growth": 0.51,
+    "capitals": "Yaren District",
+    "capitalLats": [
+     -0.5477
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "NPL",
+   "name": "Nepal",
+   "keys": [
+    "bal bo",
+    "bal poi yul",
+    "bal yul",
+    "balbo",
+    "balpo",
+    "balpo yul",
+    "federal democratic republic of nepal",
+    "naipal",
+    "naipala",
+    "ne pel",
+    "necbal",
+    "nehpal",
+    "nei pal",
+    "nekbal",
+    "nekpal",
+    "nepaal",
+    "nepal",
+    "nepall",
+    "nepaul",
+    "nercerri",
+    "ni po lo",
+    "ni po louo",
+    "niepal",
+    "nipal",
+    "pa eul pou",
+    "pa le pou",
+    "pa lo pou",
+    "pai pou",
+    "palpa",
+    "palpou"
+   ],
+   "pct": 62.371,
+   "tier": "common",
+   "views": 4740.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "landlocked": true,
+    "island": false,
+    "population": 29694614,
+    "density": 201.8,
+    "medianAge": 24.7,
+    "growth": -0.14,
+    "capitals": "Kathmandu",
+    "capitalLats": [
+     27.71
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "NLD",
+   "name": "Netherlands",
+   "keys": [
+    "holland",
+    "kingdom of netherlands",
+    "kingdom of the netherlands",
+    "nederlanden",
+    "netherlands"
+   ],
+   "pct": 89.175,
+   "tier": "common",
+   "views": 7762.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 18092524,
+    "density": 537.3,
+    "medianAge": 41.4,
+    "growth": 0.81,
+    "capitals": "The Hague, Amsterdam",
+    "capitalLats": [
+     52.08,
+     52.3667
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": true,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "NZL",
+   "name": "New Zealand",
+   "keys": [
+    "aotearoa",
+    "aotearoa new zealand",
+    "dominion of new zealand",
+    "new zealand",
+    "nzl"
+   ],
+   "pct": 88.66,
+   "tier": "common",
+   "views": 7630.0,
+   "facts": {
+    "continent": "Oceania",
+    "subregion": "Australia/New Zealand",
+    "landlocked": false,
+    "island": true,
+    "population": 5172836,
+    "density": 19.5,
+    "medianAge": 37.3,
+    "growth": 0.83,
+    "capitals": "Wellington",
+    "capitalLats": [
+     -41.2889
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "NIC",
+   "name": "Nicaragua",
+   "keys": [
+    "nca",
+    "nic",
+    "nicaragua",
+    "republic of nicaragua"
+   ],
+   "pct": 24.227,
+   "tier": "rare",
+   "views": 2785.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "Central America",
+    "landlocked": false,
+    "island": false,
+    "population": 6823613,
+    "density": 56.7,
+    "medianAge": 25.3,
+    "growth": 1.36,
+    "capitals": "Managua",
+    "capitalLats": [
+     12.1547
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "NER",
+   "name": "Niger",
+   "keys": [
+    "niger",
+    "republic niger",
+    "republic of niger",
+    "republic of the niger"
+   ],
+   "pct": 15.464,
+   "tier": "rare",
+   "views": 2331.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "landlocked": true,
+    "island": false,
+    "population": 26159867,
+    "density": 20.7,
+    "medianAge": 15.2,
+    "growth": 3.31,
+    "capitals": "Niamey",
+    "capitalLats": [
+     13.515
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "NGA",
+   "name": "Nigeria",
+   "keys": [
+    "federal republic of nigeria",
+    "naija",
+    "nigeria"
+   ],
+   "pct": 73.711,
+   "tier": "common",
+   "views": 5588.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 227882945,
+    "density": 250.2,
+    "medianAge": 17.8,
+    "growth": 2.1,
+    "capitals": "Abuja",
+    "capitalLats": [
+     9.0556
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "PRK",
+   "name": "North Korea",
+   "keys": [
+    "dem peoples republic of korea",
+    "democratic peoples republic of korea",
+    "dpr korea",
+    "dprk",
+    "korea",
+    "n korea",
+    "north korea"
+   ],
+   "pct": 86.598,
+   "tier": "common",
+   "views": 7036.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Eastern Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 26418204,
+    "density": 219.4,
+    "medianAge": 36.0,
+    "growth": 0.32,
+    "capitals": "Pyongyang",
+    "capitalLats": [
+     39.0167
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "MKD",
+   "name": "North Macedonia",
+   "keys": [
+    "former yugoslav republic of macedonia",
+    "fyr macedonia",
+    "macedonia",
+    "makedonia",
+    "mkd",
+    "north macedonia",
+    "republic of macedonia",
+    "republic of north macedonia"
+   ],
+   "pct": 49.485,
+   "tier": "uncommon",
+   "views": 4004.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "landlocked": true,
+    "island": false,
+    "population": 1831802,
+    "density": 73.5,
+    "medianAge": 40.3,
+    "growth": -0.47,
+    "capitals": "Skopje",
+    "capitalLats": [
+     41.9961
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": true,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "NOR",
+   "name": "Norway",
+   "keys": [
+    "kingdom of norway",
+    "norway"
+   ],
+   "pct": 72.68,
+   "tier": "common",
+   "views": 5518.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 5519167,
+    "density": 18.1,
+    "medianAge": 39.5,
+    "growth": 1.11,
+    "capitals": "Q585",
+    "capitalLats": [
+     59.9133
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": true,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "OMN",
+   "name": "Oman",
+   "keys": [
+    "oman",
+    "omn",
+    "sultanate of oman",
+    "uman"
+   ],
+   "pct": 55.155,
+   "tier": "uncommon",
+   "views": 4284.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 5049269,
+    "density": 16.3,
+    "medianAge": 29.3,
+    "growth": 4.59,
+    "capitals": "Muscat",
+    "capitalLats": [
+     23.6139
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "PAK",
+   "name": "Pakistan",
+   "keys": [
+    "hoi quoc",
+    "islamic republic of pakistan",
+    "pakistan",
+    "republic of pakistan",
+    "tay hoi"
+   ],
+   "pct": 92.268,
+   "tier": "common",
+   "views": 8393.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 247504495,
+    "density": 321.1,
+    "medianAge": 20.3,
+    "growth": 1.48,
+    "capitals": "Islamabad",
+    "capitalLats": [
+     33.6989
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "PLW",
+   "name": "Palau",
+   "keys": [
+    "belau",
+    "palau",
+    "peeloo",
+    "pelew",
+    "pelew islands",
+    "pellew",
+    "republic of belau",
+    "republic of palau"
+   ],
+   "pct": 11.856,
+   "tier": "exotic",
+   "views": 2155.0,
+   "facts": {
+    "continent": "Oceania",
+    "subregion": "Micronesia",
+    "landlocked": false,
+    "island": true,
+    "population": 17727,
+    "density": 38.5,
+    "medianAge": 37.8,
+    "growth": -0.23,
+    "capitals": "Ngerulmud",
+    "capitalLats": [
+     7.5006
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "PSE",
+   "name": "Palestine",
+   "keys": [
+    "palestine",
+    "pse",
+    "state of palestine"
+   ],
+   "pct": 75.773,
+   "tier": "common",
+   "views": 5796.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 5409202,
+    "density": 898.5,
+    "medianAge": 19.8,
+    "growth": 1.52,
+    "capitals": "Jerusalem, Ramallah, East Jerusalem",
+    "capitalLats": [
+     31.7767,
+     31.7834,
+     31.8969
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "PAN",
+   "name": "Panama",
+   "keys": [
+    "panama",
+    "republic of panama"
+   ],
+   "pct": 16.495,
+   "tier": "rare",
+   "views": 2412.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "Central America",
+    "landlocked": false,
+    "island": false,
+    "population": 4458759,
+    "density": 60.1,
+    "medianAge": 29.6,
+    "growth": 1.29,
+    "capitals": "Panama City",
+    "capitalLats": [
+     8.9711
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "PNG",
+   "name": "Papua New Guinea",
+   "keys": [
+    "independent state of papua new guinea",
+    "papua new guinea",
+    "png"
+   ],
+   "pct": 41.753,
+   "tier": "uncommon",
+   "views": 3732.0,
+   "facts": {
+    "continent": "Oceania",
+    "subregion": "Melanesia",
+    "landlocked": false,
+    "island": true,
+    "population": 10389635,
+    "density": 22.9,
+    "medianAge": 22.3,
+    "growth": 1.8,
+    "capitals": "Port Moresby",
+    "capitalLats": [
+     -9.4789
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "PRY",
+   "name": "Paraguay",
+   "keys": [
+    "heart of south america",
+    "paraguay",
+    "republic of paraguay"
+   ],
+   "pct": 14.948,
+   "tier": "exotic",
+   "views": 2258.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "South America",
+    "landlocked": true,
+    "island": false,
+    "population": 6844146,
+    "density": 16.9,
+    "medianAge": 26.3,
+    "growth": 1.25,
+    "capitals": "Asunción",
+    "capitalLats": [
+     -25.28
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "PER",
+   "name": "Peru",
+   "keys": [
+    "per",
+    "peru",
+    "republic of peru",
+    "republica del peru"
+   ],
+   "pct": 30.928,
+   "tier": "rare",
+   "views": 3217.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "South America",
+    "landlocked": false,
+    "island": false,
+    "population": 33845617,
+    "density": 26.4,
+    "medianAge": 29.5,
+    "growth": 1.12,
+    "capitals": "Lima",
+    "capitalLats": [
+     -12.06
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "PHL",
+   "name": "Philippines",
+   "keys": [
+    "philippine islands",
+    "philippines",
+    "republic of the philippines"
+   ],
+   "pct": 92.784,
+   "tier": "common",
+   "views": 8447.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "landlocked": false,
+    "island": true,
+    "population": 114891199,
+    "density": 383.0,
+    "medianAge": 25.3,
+    "growth": 0.83,
+    "capitals": "Manila",
+    "capitalLats": [
+     14.5958
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "POL",
+   "name": "Poland",
+   "keys": [
+    "poland",
+    "republic of poland"
+   ],
+   "pct": 86.082,
+   "tier": "common",
+   "views": 6908.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 38762844,
+    "density": 126.6,
+    "medianAge": 41.3,
+    "growth": -0.26,
+    "capitals": "Warsaw",
+    "capitalLats": [
+     52.23
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": true,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "PRT",
+   "name": "Portugal",
+   "keys": [
+    "por",
+    "portugal",
+    "portuguese republic"
+   ],
+   "pct": 71.134,
+   "tier": "common",
+   "views": 5306.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 10430738,
+    "density": 113.4,
+    "medianAge": 46.2,
+    "growth": -0.0,
+    "capitals": "Lisbon",
+    "capitalLats": [
+     38.708
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": true,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "QAT",
+   "name": "Qatar",
+   "keys": [
+    "qat",
+    "qatar",
+    "state of qatar"
+   ],
+   "pct": 50.515,
+   "tier": "uncommon",
+   "views": 4050.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 2979082,
+    "density": 257.1,
+    "medianAge": 33.2,
+    "growth": 2.24,
+    "capitals": "Doha",
+    "capitalLats": [
+     25.2861
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "COG",
+   "name": "Republic of the Congo",
+   "keys": [
+    "congo",
+    "congo brazzaville",
+    "congo republic",
+    "rep congo",
+    "republic of congo",
+    "republic of the congo",
+    "republique du congo"
+   ],
+   "pct": 5.155,
+   "tier": "exotic",
+   "views": 1779.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 6182885,
+    "density": 18.1,
+    "medianAge": 18.3,
+    "growth": 2.42,
+    "capitals": "Brazzaville",
+    "capitalLats": [
+     -4.2694
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "ROU",
+   "name": "Romania",
+   "keys": [
+    "romania",
+    "roumania",
+    "rumania"
+   ],
+   "pct": 68.041,
+   "tier": "common",
+   "views": 5050.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 19118479,
+    "density": 83.1,
+    "medianAge": 42.6,
+    "growth": -0.53,
+    "capitals": "Bucharest",
+    "capitalLats": [
+     44.4134
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": true,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "RUS",
+   "name": "Russia",
+   "keys": [
+    "russia",
+    "russian federation"
+   ],
+   "pct": 96.907,
+   "tier": "common",
+   "views": 11244.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 145440500,
+    "density": 8.9,
+    "medianAge": 39.5,
+    "growth": -0.32,
+    "capitals": "Moscow",
+    "capitalLats": [
+     55.7506
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "RWA",
+   "name": "Rwanda",
+   "keys": [
+    "land of a thousand hills",
+    "republic of rwanda",
+    "rwanda"
+   ],
+   "pct": 29.381,
+   "tier": "rare",
+   "views": 3147.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "landlocked": true,
+    "island": false,
+    "population": 13954471,
+    "density": 576.4,
+    "medianAge": 19.4,
+    "growth": 2.18,
+    "capitals": "Kigali",
+    "capitalLats": [
+     -1.9525
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "KNA",
+   "name": "Saint Kitts and Nevis",
+   "keys": [
+    "federation of saint christopher and nevis",
+    "federation of saint kitts and nevis",
+    "kitts and nevis",
+    "saint christopher and nevis",
+    "saint kitts and nevis",
+    "st kitts",
+    "st kitts and nevis"
+   ],
+   "pct": 6.186,
+   "tier": "exotic",
+   "views": 1819.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "landlocked": false,
+    "island": true,
+    "population": 46758,
+    "density": 179.8,
+    "medianAge": 35.3,
+    "growth": 0.19,
+    "capitals": "Basseterre",
+    "capitalLats": [
+     17.2983
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "LCA",
+   "name": "Saint Lucia",
+   "keys": [
+    "hewanorra",
+    "iyonola",
+    "lca",
+    "saint lucia",
+    "st lucia"
+   ],
+   "pct": 9.794,
+   "tier": "exotic",
+   "views": 2063.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "landlocked": false,
+    "island": true,
+    "population": 179285,
+    "density": 291.0,
+    "medianAge": 33.7,
+    "growth": 0.27,
+    "capitals": "Castries",
+    "capitalLats": [
+     14.0108
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "VCT",
+   "name": "Saint Vincent and the Grenadines",
+   "keys": [
+    "saint vincent",
+    "saint vincent and the grenadines",
+    "st vincent",
+    "st vincent and the grenadines",
+    "vct"
+   ],
+   "pct": 0.515,
+   "tier": "anomaly",
+   "views": 1426.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "landlocked": false,
+    "island": true,
+    "population": 101323,
+    "density": 259.8,
+    "medianAge": 33.9,
+    "growth": -0.7,
+    "capitals": "Kingstown",
+    "capitalLats": [
+     13.1553
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "WSM",
+   "name": "Samoa",
+   "keys": [
+    "independent state of samoa",
+    "sam",
+    "samoa",
+    "western samoa"
+   ],
+   "pct": 14.433,
+   "tier": "exotic",
+   "views": 2242.0,
+   "facts": {
+    "continent": "Oceania",
+    "subregion": "Polynesia",
+    "landlocked": false,
+    "island": true,
+    "population": 216663,
+    "density": 76.6,
+    "medianAge": 19.9,
+    "growth": 0.63,
+    "capitals": "Apia",
+    "capitalLats": [
+     -13.8333
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "SMR",
+   "name": "San Marino",
+   "keys": [
+    "most serene republic of san marino",
+    "san marino"
+   ],
+   "pct": 26.289,
+   "tier": "rare",
+   "views": 2875.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "landlocked": true,
+    "island": false,
+    "population": 33733,
+    "density": 553.0,
+    "medianAge": 47.4,
+    "growth": -0.74,
+    "capitals": "San Marino",
+    "capitalLats": [
+     43.932
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "SAU",
+   "name": "Saudi Arabia",
+   "keys": [
+    "kingdom of saudi arabia",
+    "saudi",
+    "saudi arabia"
+   ],
+   "pct": 88.144,
+   "tier": "common",
+   "views": 7527.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 33264292,
+    "density": 15.5,
+    "medianAge": 29.2,
+    "growth": 2.39,
+    "capitals": "Riyadh",
+    "capitalLats": [
+     24.6383
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "SEN",
+   "name": "Senegal",
+   "keys": [
+    "republic of senegal",
+    "senegal"
+   ],
+   "pct": 23.196,
+   "tier": "rare",
+   "views": 2773.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 18077573,
+    "density": 93.9,
+    "medianAge": 19.1,
+    "growth": 2.33,
+    "capitals": "Dakar",
+    "capitalLats": [
+     14.6726
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "SRB",
+   "name": "Serbia",
+   "keys": [
+    "republic of serbia",
+    "serbia"
+   ],
+   "pct": 70.619,
+   "tier": "common",
+   "views": 5301.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "landlocked": true,
+    "island": false,
+    "population": 6773201,
+    "density": 88.3,
+    "medianAge": 43.9,
+    "growth": -0.44,
+    "capitals": "Belgrade",
+    "capitalLats": [
+     44.8178
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "SYC",
+   "name": "Seychelles",
+   "keys": [
+    "republic of seychelles",
+    "sey",
+    "seychelles"
+   ],
+   "pct": 40.722,
+   "tier": "uncommon",
+   "views": 3656.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "landlocked": false,
+    "island": true,
+    "population": 127951,
+    "density": 280.0,
+    "medianAge": 33.7,
+    "growth": 1.96,
+    "capitals": "Victoria",
+    "capitalLats": [
+     -4.6236
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "SLE",
+   "name": "Sierra Leone",
+   "keys": [
+    "republic of sierra leone",
+    "sierra leone",
+    "sle"
+   ],
+   "pct": 18.557,
+   "tier": "rare",
+   "views": 2462.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 8460512,
+    "density": 117.9,
+    "medianAge": 19.3,
+    "growth": 2.18,
+    "capitals": "Freetown",
+    "capitalLats": [
+     8.4872
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "SGP",
+   "name": "Singapore",
+   "keys": [
+    "garden city",
+    "lion city",
+    "republic of singapore",
+    "singapore",
+    "singapore city",
+    "spore"
+   ],
+   "pct": 95.361,
+   "tier": "common",
+   "views": 10668.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "landlocked": false,
+    "island": true,
+    "population": 5789090,
+    "density": 8476.0,
+    "medianAge": 35.1,
+    "growth": 0.81,
+    "capitals": "Singapore",
+    "capitalLats": [
+     1.3
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "SVK",
+   "name": "Slovakia",
+   "keys": [
+    "slovak republic",
+    "slovakia",
+    "svk"
+   ],
+   "pct": 46.907,
+   "tier": "uncommon",
+   "views": 3842.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "landlocked": true,
+    "island": false,
+    "population": 5518055,
+    "density": 112.5,
+    "medianAge": 41.3,
+    "growth": 0.06,
+    "capitals": "Bratislava",
+    "capitalLats": [
+     48.1517
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": true,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "SVN",
+   "name": "Slovenia",
+   "keys": [
+    "republic of slovenia",
+    "slo",
+    "slovenia",
+    "slovenija",
+    "svn"
+   ],
+   "pct": 52.577,
+   "tier": "uncommon",
+   "views": 4164.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 2118396,
+    "density": 105.2,
+    "medianAge": 43.9,
+    "growth": 0.08,
+    "capitals": "Ljubljana",
+    "capitalLats": [
+     46.0514
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": true,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "SLB",
+   "name": "Solomon Islands",
+   "keys": [
+    "sol",
+    "solomon islands"
+   ],
+   "pct": 2.577,
+   "tier": "anomaly",
+   "views": 1548.0,
+   "facts": {
+    "continent": "Oceania",
+    "subregion": "Melanesia",
+    "landlocked": false,
+    "island": true,
+    "population": 800005,
+    "density": 27.8,
+    "medianAge": 20.3,
+    "growth": 2.38,
+    "capitals": "Honiara",
+    "capitalLats": [
+     -9.4333
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "SOM",
+   "name": "Somalia",
+   "keys": [
+    "federal republic of somalia",
+    "somalia"
+   ],
+   "pct": 47.938,
+   "tier": "uncommon",
+   "views": 3887.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 18358615,
+    "density": 29.3,
+    "medianAge": 15.4,
+    "growth": 3.56,
+    "capitals": "Mogadishu",
+    "capitalLats": [
+     2.0392
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "low"
+   }
+  },
+  {
+   "id": "ZAF",
+   "name": "South Africa",
+   "keys": [
+    "republic of south africa",
+    "rsa",
+    "south africa",
+    "zaf"
+   ],
+   "pct": 87.629,
+   "tier": "common",
+   "views": 7482.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Southern Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 63212384,
+    "density": 51.8,
+    "medianAge": 28.2,
+    "growth": 1.31,
+    "capitals": "Bloemfontein, Pretoria, Cape Town",
+    "capitalLats": [
+     -33.9253,
+     -29.1,
+     -25.7464
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "KOR",
+   "name": "South Korea",
+   "keys": [
+    "choson",
+    "daehan minguk",
+    "daehanminguk",
+    "hanguk",
+    "korea",
+    "korea republic",
+    "korea south",
+    "rep korea",
+    "republic of korea",
+    "s korea",
+    "silla",
+    "south korea"
+   ],
+   "pct": 80.412,
+   "tier": "common",
+   "views": 6121.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Eastern Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 51748739,
+    "density": 523.0,
+    "medianAge": 44.5,
+    "growth": -0.04,
+    "capitals": "Seoul",
+    "capitalLats": [
+     37.56
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "SSD",
+   "name": "South Sudan",
+   "keys": [
+    "republic of south sudan",
+    "south sudan",
+    "southern sudan"
+   ],
+   "pct": 27.32,
+   "tier": "rare",
+   "views": 2927.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "landlocked": true,
+    "island": false,
+    "population": 11483374,
+    "density": 20.4,
+    "medianAge": 18.0,
+    "growth": 5.86,
+    "capitals": "Juba",
+    "capitalLats": [
+     4.8539
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "ESP",
+   "name": "Spain",
+   "keys": [
+    "kingdom of spain",
+    "spain"
+   ],
+   "pct": 89.691,
+   "tier": "common",
+   "views": 7924.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 47911579,
+    "density": 95.4,
+    "medianAge": 44.9,
+    "growth": 0.02,
+    "capitals": "Madrid",
+    "capitalLats": [
+     40.4169
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": true,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "LKA",
+   "name": "Sri Lanka",
+   "keys": [
+    "ceylan",
+    "ceylon",
+    "democratic socialist republic of sri lanka",
+    "lanka sri",
+    "lke",
+    "serendib",
+    "sri",
+    "sri lanka",
+    "srilanka",
+    "taprobane"
+   ],
+   "pct": 80.928,
+   "tier": "common",
+   "views": 6187.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "landlocked": false,
+    "island": true,
+    "population": 22971617,
+    "density": 366.3,
+    "medianAge": 32.8,
+    "growth": 0.58,
+    "capitals": "Colombo, Sri Jayawardenepura Kotte",
+    "capitalLats": [
+     6.9,
+     6.9267
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "SDN",
+   "name": "Sudan",
+   "keys": [
+    "al sudan",
+    "as sudan",
+    "north sudan",
+    "republic of sudan",
+    "republic of the sudan",
+    "soudan",
+    "sud",
+    "sudan"
+   ],
+   "pct": 36.082,
+   "tier": "uncommon",
+   "views": 3423.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 50042791,
+    "density": 28.4,
+    "medianAge": 18.3,
+    "growth": 0.02,
+    "capitals": "Khartoum",
+    "capitalLats": [
+     15.6031
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "SUR",
+   "name": "Suriname",
+   "keys": [
+    "dutch guiana",
+    "republic of surinam",
+    "republic of suriname",
+    "surinam",
+    "suriname",
+    "surrinam"
+   ],
+   "pct": 39.175,
+   "tier": "uncommon",
+   "views": 3505.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "South America",
+    "landlocked": false,
+    "island": false,
+    "population": 628886,
+    "density": 4.0,
+    "medianAge": 28.1,
+    "growth": 0.91,
+    "capitals": "Paramaribo",
+    "capitalLats": [
+     5.8667
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "SWE",
+   "name": "Sweden",
+   "keys": [
+    "kingdom of sweden",
+    "sweden",
+    "swedish kingdom"
+   ],
+   "pct": 78.351,
+   "tier": "common",
+   "views": 5982.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 10551494,
+    "density": 25.9,
+    "medianAge": 39.9,
+    "growth": 0.56,
+    "capitals": "Stockholm",
+    "capitalLats": [
+     59.3294
+    ],
+    "drivesLeft": false,
+    "eu": true,
+    "nato": true,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "CHE",
+   "name": "Switzerland",
+   "keys": [
+    "confoederatio helvetica",
+    "swiss",
+    "swiss confederation",
+    "switzerland"
+   ],
+   "pct": 85.052,
+   "tier": "common",
+   "views": 6721.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "landlocked": true,
+    "island": false,
+    "population": 8870561,
+    "density": 221.8,
+    "medianAge": 42.3,
+    "growth": 0.62,
+    "capitals": "Bern",
+    "capitalLats": [
+     46.948
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "SYR",
+   "name": "Syria",
+   "keys": [
+    "suriya",
+    "syria",
+    "syrian arab republic"
+   ],
+   "pct": 69.072,
+   "tier": "common",
+   "views": 5095.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 23594623,
+    "density": 128.4,
+    "medianAge": 22.2,
+    "growth": 4.92,
+    "capitals": "Damascus",
+    "capitalLats": [
+     33.513,
+     33.5131
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "STP",
+   "name": "São Tomé and Príncipe",
+   "keys": [
+    "democratic republic of sao tome and principe",
+    "sao tome",
+    "sao tome and principe",
+    "sao tome og principe"
+   ],
+   "pct": 3.093,
+   "tier": "anomaly",
+   "views": 1595.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "landlocked": false,
+    "island": true,
+    "population": 230871,
+    "density": 240.5,
+    "medianAge": 19.1,
+    "growth": 2.0,
+    "capitals": "São Tomé",
+    "capitalLats": [
+     0.3375
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "TJK",
+   "name": "Tajikistan",
+   "keys": [
+    "republic of tajikistan",
+    "tajikistan"
+   ],
+   "pct": 27.835,
+   "tier": "rare",
+   "views": 2956.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Central Asia",
+    "landlocked": true,
+    "island": false,
+    "population": 10389799,
+    "density": 72.6,
+    "medianAge": 21.9,
+    "growth": 1.96,
+    "capitals": "Dushanbe",
+    "capitalLats": [
+     38.5731
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "TZA",
+   "name": "Tanzania",
+   "keys": [
+    "tanzania",
+    "tanzania united republic of",
+    "tza",
+    "united republic of tanganyika and zanzibar",
+    "united republic of tanzania"
+   ],
+   "pct": 45.876,
+   "tier": "uncommon",
+   "views": 3798.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 66617606,
+    "density": 75.2,
+    "medianAge": 17.2,
+    "growth": 2.88,
+    "capitals": "Dodoma",
+    "capitalLats": [
+     -6.1835
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "THA",
+   "name": "Thailand",
+   "keys": [
+    "kingdom of siam",
+    "kingdom of thailand",
+    "prathet thai",
+    "ratcha anachak thai",
+    "siam",
+    "thai",
+    "thailand"
+   ],
+   "pct": 75.258,
+   "tier": "common",
+   "views": 5738.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 71702435,
+    "density": 140.3,
+    "medianAge": 39.7,
+    "growth": -0.04,
+    "capitals": "Bangkok",
+    "capitalLats": [
+     13.75
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "TLS",
+   "name": "Timor-Leste",
+   "keys": [
+    "democratic republic of timor leste",
+    "east timor",
+    "timor leste"
+   ],
+   "pct": 21.649,
+   "tier": "rare",
+   "views": 2734.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "landlocked": false,
+    "island": true,
+    "population": 1384286,
+    "density": 93.1,
+    "medianAge": 21.0,
+    "growth": 1.07,
+    "capitals": "Dili",
+    "capitalLats": [
+     -8.5536
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "TGO",
+   "name": "Togo",
+   "keys": [
+    "togo",
+    "togolese republic"
+   ],
+   "pct": 1.546,
+   "tier": "anomaly",
+   "views": 1499.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 9304337,
+    "density": 171.1,
+    "medianAge": 18.8,
+    "growth": 2.32,
+    "capitals": "Lomé",
+    "capitalLats": [
+     6.13
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "TON",
+   "name": "Tonga",
+   "keys": [
+    "friendly islands",
+    "kingdom of tonga",
+    "tonga",
+    "tonga islands"
+   ],
+   "pct": 6.701,
+   "tier": "exotic",
+   "views": 1850.0,
+   "facts": {
+    "continent": "Oceania",
+    "subregion": "Polynesia",
+    "landlocked": false,
+    "island": true,
+    "population": 104597,
+    "density": 160.9,
+    "medianAge": 20.7,
+    "growth": -0.42,
+    "capitals": "Nukuʻalofa",
+    "capitalLats": [
+     -21.1343
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "TTO",
+   "name": "Trinidad and Tobago",
+   "keys": [
+    "republic of trinidad and tobago",
+    "trinidad",
+    "trinidad and tobago"
+   ],
+   "pct": 28.351,
+   "tier": "rare",
+   "views": 3028.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "Caribbean",
+    "landlocked": false,
+    "island": true,
+    "population": 1502932,
+    "density": 293.0,
+    "medianAge": 36.7,
+    "growth": 0.38,
+    "capitals": "Port of Spain",
+    "capitalLats": [
+     10.6667
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "TUN",
+   "name": "Tunisia",
+   "keys": [
+    "republic of tunisia",
+    "tunisia",
+    "tunisian republic"
+   ],
+   "pct": 32.474,
+   "tier": "rare",
+   "views": 3290.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "landlocked": false,
+    "island": false,
+    "population": 12200431,
+    "density": 78.5,
+    "medianAge": 32.1,
+    "growth": 0.65,
+    "capitals": "Tunis",
+    "capitalLats": [
+     36.8008
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "TKM",
+   "name": "Turkmenistan",
+   "keys": [
+    "turkmenia",
+    "turkmenistan"
+   ],
+   "pct": 45.361,
+   "tier": "uncommon",
+   "views": 3788.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Central Asia",
+    "landlocked": true,
+    "island": false,
+    "population": 7364438,
+    "density": 15.7,
+    "medianAge": 26.2,
+    "growth": 1.8,
+    "capitals": "Ashgabat",
+    "capitalLats": [
+     37.95
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "TUV",
+   "name": "Tuvalu",
+   "keys": [
+    "ellice islands",
+    "tuv",
+    "tuvalu"
+   ],
+   "pct": 7.732,
+   "tier": "exotic",
+   "views": 1878.0,
+   "facts": {
+    "continent": "Oceania",
+    "subregion": "Polynesia",
+    "landlocked": false,
+    "island": true,
+    "population": 9816,
+    "density": 327.2,
+    "medianAge": 24.3,
+    "growth": -1.8,
+    "capitals": "Funafuti",
+    "capitalLats": [
+     -8.5048
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "TUR",
+   "name": "Türkiye",
+   "keys": [
+    "republic of turkey",
+    "republic of turkiye",
+    "turkey",
+    "turkiye"
+   ],
+   "pct": 93.814,
+   "tier": "common",
+   "views": 9397.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 87270501,
+    "density": 113.4,
+    "medianAge": 32.5,
+    "growth": 0.23,
+    "capitals": "Ankara",
+    "capitalLats": [
+     39.9358
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": true,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "UGA",
+   "name": "Uganda",
+   "keys": [
+    "ouganda",
+    "pearl of africa",
+    "republic of uganda",
+    "uganda",
+    "ugandah"
+   ],
+   "pct": 29.897,
+   "tier": "rare",
+   "views": 3176.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "landlocked": true,
+    "island": false,
+    "population": 48656601,
+    "density": 243.5,
+    "medianAge": 16.5,
+    "growth": 2.78,
+    "capitals": "Kampala",
+    "capitalLats": [
+     0.3136
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "UKR",
+   "name": "Ukraine",
+   "keys": [
+    "ukr",
+    "ukraina",
+    "ukraine",
+    "ukrainia"
+   ],
+   "pct": 82.474,
+   "tier": "common",
+   "views": 6576.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "landlocked": false,
+    "island": false,
+    "population": 37732836,
+    "density": 65.1,
+    "medianAge": 42.0,
+    "growth": -1.55,
+    "capitals": "Kyiv",
+    "capitalLats": [
+     50.45
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "low"
+   }
+  },
+  {
+   "id": "ARE",
+   "name": "United Arab Emirates",
+   "keys": [
+    "emirates",
+    "uae",
+    "united arab emirates"
+   ],
+   "pct": 91.237,
+   "tier": "common",
+   "views": 8096.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 10642081,
+    "density": 149.8,
+    "medianAge": 31.2,
+    "growth": 3.7,
+    "capitals": "Abu Dhabi",
+    "capitalLats": [
+     24.4511
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "GBR",
+   "name": "United Kingdom",
+   "keys": [
+    "britain",
+    "great britain",
+    "great britain and northern ireland",
+    "uk",
+    "united kingdom",
+    "united kingdom of great britain and northern ireland"
+   ],
+   "pct": 99.485,
+   "tier": "common",
+   "views": 17854.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "landlocked": false,
+    "island": true,
+    "population": 68682962,
+    "density": 282.9,
+    "medianAge": 39.8,
+    "growth": 0.7,
+    "capitals": "London",
+    "capitalLats": [
+     51.5072
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": true,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "USA",
+   "name": "United States",
+   "keys": [
+    "america",
+    "merica",
+    "murica",
+    "states",
+    "united states",
+    "united states of america",
+    "us",
+    "us of a",
+    "us of america",
+    "usa"
+   ],
+   "pct": 100.0,
+   "tier": "common",
+   "views": 36016.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "Northern America",
+    "landlocked": false,
+    "island": false,
+    "population": 343477335,
+    "density": 37.5,
+    "medianAge": 38.0,
+    "growth": 0.58,
+    "capitals": "Washington, D.C.",
+    "capitalLats": [
+     38.895
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": true,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "URY",
+   "name": "Uruguay",
+   "keys": [
+    "eastern republic of uruguay",
+    "oriental republic of uruguay",
+    "uru",
+    "uruguay"
+   ],
+   "pct": 30.412,
+   "tier": "rare",
+   "views": 3202.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "South America",
+    "landlocked": false,
+    "island": false,
+    "population": 3388081,
+    "density": 19.6,
+    "medianAge": 35.8,
+    "growth": -0.04,
+    "capitals": "Montevideo",
+    "capitalLats": [
+     -34.9059
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "UZB",
+   "name": "Uzbekistan",
+   "keys": [
+    "republic of uzbekistan",
+    "uzbekistan"
+   ],
+   "pct": 68.557,
+   "tier": "common",
+   "views": 5067.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Central Asia",
+    "landlocked": true,
+    "island": false,
+    "population": 35652307,
+    "density": 83.8,
+    "medianAge": 26.9,
+    "growth": 2.01,
+    "capitals": "Tashkent",
+    "capitalLats": [
+     41.3111
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "low"
+   }
+  },
+  {
+   "id": "VUT",
+   "name": "Vanuatu",
+   "keys": [
+    "republic of vanuatu",
+    "van",
+    "vanuatu",
+    "vut"
+   ],
+   "pct": 19.072,
+   "tier": "rare",
+   "views": 2469.0,
+   "facts": {
+    "continent": "Oceania",
+    "subregion": "Melanesia",
+    "landlocked": false,
+    "island": true,
+    "population": 320409,
+    "density": 26.3,
+    "medianAge": 20.1,
+    "growth": 2.29,
+    "capitals": "Port Vila",
+    "capitalLats": [
+     -17.7333
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "VAT",
+   "name": "Vatican City",
+   "keys": [
+    "citta del vaticano",
+    "holy see",
+    "papal state",
+    "state of vatican city",
+    "stato della citta del vaticano",
+    "status civitatis vaticanae",
+    "vatican",
+    "vatican city",
+    "vatican city state"
+   ],
+   "pct": 46.392,
+   "tier": "uncommon",
+   "views": 3826.0,
+   "facts": {
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "landlocked": true,
+    "island": false,
+    "population": 496,
+    "density": 1126.1,
+    "medianAge": 59.6,
+    "growth": -1.82,
+    "capitals": "Vatican City",
+    "capitalLats": [
+     41.904
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": true,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "VEN",
+   "name": "Venezuela",
+   "keys": [
+    "bolivarian republic of venezuela",
+    "br venezuela",
+    "republic of venezuela",
+    "venezuela",
+    "venezuela bolivarian republic of"
+   ],
+   "pct": 56.959,
+   "tier": "uncommon",
+   "views": 4395.0,
+   "facts": {
+    "continent": "Americas",
+    "subregion": "South America",
+    "landlocked": false,
+    "island": false,
+    "population": 28300854,
+    "density": 30.9,
+    "medianAge": 29.0,
+    "growth": 0.35,
+    "capitals": "Caracas",
+    "capitalLats": [
+     10.5061
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "VNM",
+   "name": "Vietnam",
+   "keys": [
+    "socialist republic of viet nam",
+    "srv",
+    "vie",
+    "viet nam",
+    "vietnam",
+    "vnm"
+   ],
+   "pct": 84.536,
+   "tier": "common",
+   "views": 6718.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 100352192,
+    "density": 320.2,
+    "medianAge": 32.4,
+    "growth": 0.64,
+    "capitals": "Hanoi",
+    "capitalLats": [
+     21.0245
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "YEM",
+   "name": "Yemen",
+   "keys": [
+    "rep yemen",
+    "republic of yemen",
+    "yemen"
+   ],
+   "pct": 51.031,
+   "tier": "uncommon",
+   "views": 4093.0,
+   "facts": {
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "landlocked": false,
+    "island": false,
+    "population": 39390799,
+    "density": 74.6,
+    "medianAge": 18.2,
+    "growth": 3.03,
+    "capitals": "Aden, Sanaa",
+    "capitalLats": [
+     12.8,
+     15.35
+    ],
+    "drivesLeft": false,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "ZMB",
+   "name": "Zambia",
+   "keys": [
+    "republic of zambia",
+    "zambia",
+    "zed"
+   ],
+   "pct": 10.309,
+   "tier": "exotic",
+   "views": 2102.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "landlocked": true,
+    "island": false,
+    "population": 20723965,
+    "density": 27.9,
+    "medianAge": 17.5,
+    "growth": 2.83,
+    "capitals": "Lusaka",
+    "capitalLats": [
+     -15.4167
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": true,
+    "euro": false,
+    "reliability": "normal"
+   }
+  },
+  {
+   "id": "ZWE",
+   "name": "Zimbabwe",
+   "keys": [
+    "republic of zimbabwe",
+    "rhodesia",
+    "southern rhodesia",
+    "zimbabwe",
+    "zimbabwe rhodesia"
+   ],
+   "pct": 42.784,
+   "tier": "uncommon",
+   "views": 3753.0,
+   "facts": {
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "landlocked": true,
+    "island": false,
+    "population": 16340822,
+    "density": 42.2,
+    "medianAge": 17.8,
+    "growth": 1.68,
+    "capitals": "Harare",
+    "capitalLats": [
+     -17.8292
+    ],
+    "drivesLeft": true,
+    "eu": false,
+    "nato": false,
+    "commonwealth": false,
+    "euro": false,
+    "reliability": "normal"
+   }
+  }
+ ],
+ "decoys": [
+  {
+   "label": "Texas",
+   "kind": "a US state",
+   "keys": [
+    "texas"
+   ]
+  },
+  {
+   "label": "California",
+   "kind": "a US state",
+   "keys": [
+    "california"
+   ]
+  },
+  {
+   "label": "Florida",
+   "kind": "a US state",
+   "keys": [
+    "florida"
+   ]
+  },
+  {
+   "label": "Alaska",
+   "kind": "a US state",
+   "keys": [
+    "alaska"
+   ]
+  },
+  {
+   "label": "Hawaii",
+   "kind": "a US state",
+   "keys": [
+    "hawaii"
+   ]
+  },
+  {
+   "label": "Arizona",
+   "kind": "a US state",
+   "keys": [
+    "arizona"
+   ]
+  },
+  {
+   "label": "Nevada",
+   "kind": "a US state",
+   "keys": [
+    "nevada"
+   ]
+  },
+  {
+   "label": "Colorado",
+   "kind": "a US state",
+   "keys": [
+    "colorado"
+   ]
+  },
+  {
+   "label": "Oregon",
+   "kind": "a US state",
+   "keys": [
+    "oregon"
+   ]
+  },
+  {
+   "label": "Ohio",
+   "kind": "a US state",
+   "keys": [
+    "ohio"
+   ]
+  },
+  {
+   "label": "Michigan",
+   "kind": "a US state",
+   "keys": [
+    "michigan"
+   ]
+  },
+  {
+   "label": "Illinois",
+   "kind": "a US state",
+   "keys": [
+    "illinois"
+   ]
+  },
+  {
+   "label": "Massachusetts",
+   "kind": "a US state",
+   "keys": [
+    "massachusetts"
+   ]
+  },
+  {
+   "label": "Pennsylvania",
+   "kind": "a US state",
+   "keys": [
+    "pennsylvania"
+   ]
+  },
+  {
+   "label": "Virginia",
+   "kind": "a US state",
+   "keys": [
+    "virginia",
+    "west virginia"
+   ]
+  },
+  {
+   "label": "Carolina",
+   "kind": "a US state name",
+   "keys": [
+    "carolina",
+    "north carolina",
+    "south carolina"
+   ]
+  },
+  {
+   "label": "Dakota",
+   "kind": "a US state name",
+   "keys": [
+    "north dakota",
+    "south dakota"
+   ]
+  },
+  {
+   "label": "Louisiana",
+   "kind": "a US state",
+   "keys": [
+    "louisiana"
+   ]
+  },
+  {
+   "label": "Alabama",
+   "kind": "a US state",
+   "keys": [
+    "alabama"
+   ]
+  },
+  {
+   "label": "Tennessee",
+   "kind": "a US state",
+   "keys": [
+    "tennessee"
+   ]
+  },
+  {
+   "label": "Kentucky",
+   "kind": "a US state",
+   "keys": [
+    "kentucky"
+   ]
+  },
+  {
+   "label": "Montana",
+   "kind": "a US state",
+   "keys": [
+    "montana"
+   ]
+  },
+  {
+   "label": "Wyoming",
+   "kind": "a US state",
+   "keys": [
+    "wyoming"
+   ]
+  },
+  {
+   "label": "Utah",
+   "kind": "a US state",
+   "keys": [
+    "utah"
+   ]
+  },
+  {
+   "label": "Idaho",
+   "kind": "a US state",
+   "keys": [
+    "idaho"
+   ]
+  },
+  {
+   "label": "Washington",
+   "kind": "a US state and a US city",
+   "keys": [
+    "washington",
+    "washington dc"
+   ]
+  },
+  {
+   "label": "New York",
+   "kind": "a US state and city",
+   "keys": [
+    "new york",
+    "new york city",
+    "nyc"
+   ]
+  },
+  {
+   "label": "New Jersey",
+   "kind": "a US state",
+   "keys": [
+    "new jersey"
+   ]
+  },
+  {
+   "label": "Minnesota",
+   "kind": "a US state",
+   "keys": [
+    "minnesota"
+   ]
+  },
+  {
+   "label": "Wisconsin",
+   "kind": "a US state",
+   "keys": [
+    "wisconsin"
+   ]
+  },
+  {
+   "label": "Mississippi",
+   "kind": "a US state",
+   "keys": [
+    "mississippi"
+   ]
+  },
+  {
+   "label": "Missouri",
+   "kind": "a US state",
+   "keys": [
+    "missouri"
+   ]
+  },
+  {
+   "label": "Ontario",
+   "kind": "a Canadian province",
+   "keys": [
+    "ontario"
+   ]
+  },
+  {
+   "label": "Quebec",
+   "kind": "a Canadian province",
+   "keys": [
+    "quebec"
+   ]
+  },
+  {
+   "label": "British Columbia",
+   "kind": "a Canadian province",
+   "keys": [
+    "british columbia"
+   ]
+  },
+  {
+   "label": "Queensland",
+   "kind": "an Australian state",
+   "keys": [
+    "queensland"
+   ]
+  },
+  {
+   "label": "New South Wales",
+   "kind": "an Australian state",
+   "keys": [
+    "new south wales"
+   ]
+  },
+  {
+   "label": "Bavaria",
+   "kind": "a German state",
+   "keys": [
+    "bavaria"
+   ]
+  },
+  {
+   "label": "Patagonia",
+   "kind": "a region of Argentina and Chile",
+   "keys": [
+    "patagonia"
+   ]
+  },
+  {
+   "label": "Scandinavia",
+   "kind": "a region of several countries",
+   "keys": [
+    "scandinavia"
+   ]
+  },
+  {
+   "label": "Balkans",
+   "kind": "a region of several countries",
+   "keys": [
+    "balkans"
+   ]
+  },
+  {
+   "label": "Sahara",
+   "kind": "a desert",
+   "keys": [
+    "sahara"
+   ]
+  },
+  {
+   "label": "Amazon",
+   "kind": "a river and rainforest",
+   "keys": [
+    "amazon"
+   ]
+  },
+  {
+   "label": "Himalaya",
+   "kind": "a mountain range",
+   "keys": [
+    "himalaya",
+    "himalayas"
+   ]
+  },
+  {
+   "label": "Europe",
+   "kind": "a continent",
+   "keys": [
+    "europe"
+   ]
+  },
+  {
+   "label": "Asia",
+   "kind": "a continent",
+   "keys": [
+    "asia"
+   ]
+  },
+  {
+   "label": "Antarctica",
+   "kind": "a continent",
+   "keys": [
+    "antarctica"
+   ]
+  },
+  {
+   "label": "North America",
+   "kind": "a continent",
+   "keys": [
+    "north america"
+   ]
+  },
+  {
+   "label": "Mediterranean",
+   "kind": "a sea",
+   "keys": [
+    "mediterranean"
+   ]
+  },
+  {
+   "label": "Caribbean",
+   "kind": "a region",
+   "keys": [
+    "caribbean"
+   ]
+  },
+  {
+   "label": "London",
+   "kind": "a city",
+   "keys": [
+    "london"
+   ]
+  },
+  {
+   "label": "Paris",
+   "kind": "a city",
+   "keys": [
+    "paris"
+   ]
+  },
+  {
+   "label": "Tokyo",
+   "kind": "a city",
+   "keys": [
+    "tokyo"
+   ]
+  },
+  {
+   "label": "Madrid",
+   "kind": "a city",
+   "keys": [
+    "madrid"
+   ]
+  },
+  {
+   "label": "Moscow",
+   "kind": "a city",
+   "keys": [
+    "moscow"
+   ]
+  },
+  {
+   "label": "Beijing",
+   "kind": "a city",
+   "keys": [
+    "beijing"
+   ]
+  },
+  {
+   "label": "Sydney",
+   "kind": "a city",
+   "keys": [
+    "sydney"
+   ]
+  },
+  {
+   "label": "Dubai",
+   "kind": "a city",
+   "keys": [
+    "dubai"
+   ]
+  },
+  {
+   "label": "Cairo",
+   "kind": "a city",
+   "keys": [
+    "cairo"
+   ]
+  },
+  {
+   "label": "Rio de Janeiro",
+   "kind": "a city",
+   "keys": [
+    "rio",
+    "rio de janeiro"
+   ]
+  },
+  {
+   "label": "Los Angeles",
+   "kind": "a city",
+   "keys": [
+    "los angeles"
+   ]
+  },
+  {
+   "label": "Mumbai",
+   "kind": "a city",
+   "keys": [
+    "bombay",
+    "mumbai"
+   ]
+  },
+  {
+   "label": "Istanbul",
+   "kind": "a city",
+   "keys": [
+    "istanbul"
+   ]
+  },
+  {
+   "label": "Bangkok",
+   "kind": "a city",
+   "keys": [
+    "bangkok"
+   ]
+  },
+  {
+   "label": "Hollywood",
+   "kind": "a district of Los Angeles",
+   "keys": [
+    "hollywood"
+   ]
+  },
+  {
+   "label": "Atlantis",
+   "kind": "a legendary island",
+   "keys": [
+    "atlantis"
+   ]
+  }
+ ],
+ "policy": [
+  {
+   "label": "Kosovo",
+   "reason": "Not in this game's pool: Kosovo is not a UN member or UN observer state (pool policy R1).",
+   "keys": [
+    "kosovo"
+   ]
+  },
+  {
+   "label": "Taiwan",
+   "reason": "Not in this game's pool: Taiwan is not a UN member or UN observer state (pool policy R1).",
+   "keys": [
+    "republic of china",
+    "roc",
+    "taiwan"
+   ]
+  },
+  {
+   "label": "Scotland",
+   "reason": "Not a separate entry in this game: part of the United Kingdom.",
+   "keys": [
+    "scotland"
+   ]
+  },
+  {
+   "label": "England",
+   "reason": "Not a separate entry in this game: part of the United Kingdom.",
+   "keys": [
+    "england"
+   ]
+  },
+  {
+   "label": "Wales",
+   "reason": "Not a separate entry in this game: part of the United Kingdom.",
+   "keys": [
+    "wales"
+   ]
+  },
+  {
+   "label": "Northern Ireland",
+   "reason": "Not a separate entry in this game: part of the United Kingdom.",
+   "keys": [
+    "northern ireland"
+   ]
+  },
+  {
+   "label": "Greenland",
+   "reason": "Not a separate entry in this game: part of the Kingdom of Denmark.",
+   "keys": [
+    "greenland"
+   ]
+  },
+  {
+   "label": "Faroe Islands",
+   "reason": "Not a separate entry in this game: part of the Kingdom of Denmark.",
+   "keys": [
+    "faroe islands",
+    "faroes"
+   ]
+  },
+  {
+   "label": "Puerto Rico",
+   "reason": "Not a separate entry in this game: a US territory.",
+   "keys": [
+    "puerto rico"
+   ]
+  },
+  {
+   "label": "Hong Kong",
+   "reason": "Not a separate entry in this game: a special administrative region of China.",
+   "keys": [
+    "hong kong"
+   ]
+  },
+  {
+   "label": "Macau",
+   "reason": "Not a separate entry in this game: a special administrative region of China.",
+   "keys": [
+    "macao",
+    "macau"
+   ]
+  },
+  {
+   "label": "Western Sahara",
+   "reason": "Not in this game's pool: not a UN member or UN observer state.",
+   "keys": [
+    "sahrawi arab democratic republic",
+    "sahrawi republic",
+    "western sahara"
+   ]
+  },
+  {
+   "label": "Somaliland",
+   "reason": "Not in this game's pool: not a UN member or UN observer state.",
+   "keys": [
+    "somaliland"
+   ]
+  },
+  {
+   "label": "Northern Cyprus",
+   "reason": "Not in this game's pool: not a UN member or UN observer state.",
+   "keys": [
+    "northern cyprus",
+    "turkish republic of northern cyprus"
+   ]
+  },
+  {
+   "label": "Abkhazia",
+   "reason": "Not in this game's pool: not a UN member or UN observer state.",
+   "keys": [
+    "abkhazia"
+   ]
+  },
+  {
+   "label": "South Ossetia",
+   "reason": "Not in this game's pool: not a UN member or UN observer state.",
+   "keys": [
+    "south ossetia"
+   ]
+  },
+  {
+   "label": "Transnistria",
+   "reason": "Not in this game's pool: not a UN member or UN observer state.",
+   "keys": [
+    "transnistria"
+   ]
+  },
+  {
+   "label": "Cook Islands",
+   "reason": "Not in this game's pool: not a UN member or UN observer state.",
+   "keys": [
+    "cook islands"
+   ]
+  },
+  {
+   "label": "Niue",
+   "reason": "Not in this game's pool: not a UN member or UN observer state.",
+   "keys": [
+    "niue"
+   ]
+  },
+  {
+   "label": "Catalonia",
+   "reason": "Not a separate entry in this game: part of Spain.",
+   "keys": [
+    "catalonia"
+   ]
+  },
+  {
+   "label": "Tibet",
+   "reason": "Not a separate entry in this game: part of China.",
+   "keys": [
+    "tibet"
+   ]
+  },
+  {
+   "label": "Kurdistan",
+   "reason": "Not a separate entry in this game: a region spanning several countries.",
+   "keys": [
+    "kurdistan"
+   ]
+  },
+  {
+   "label": "Soviet Union",
+   "reason": "No longer exists: dissolved in 1991.",
+   "keys": [
+    "soviet union",
+    "ussr"
+   ]
+  },
+  {
+   "label": "Yugoslavia",
+   "reason": "No longer exists: dissolved 1991-2006.",
+   "keys": [
+    "yugoslavia"
+   ]
+  },
+  {
+   "label": "Czechoslovakia",
+   "reason": "No longer exists: dissolved in 1993.",
+   "keys": [
+    "czechoslovakia"
+   ]
+  },
+  {
+   "label": "East Germany",
+   "reason": "No longer exists: reunified with Germany in 1990.",
+   "keys": [
+    "east germany",
+    "gdr"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "EXP-01",
+   "key": "landlocked+drives_left+eastern_africa",
+   "title": "Landlocked · Drives on the left · In Eastern Africa",
+   "difficulty": "easy",
+   "reagents": [
+    {
+     "id": "landlocked",
+     "family": "coast",
+     "label": "Landlocked",
+     "short": "LANDLOCKED",
+     "kind": "bool",
+     "field": "landlocked",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "No coastline on the open ocean or a sea connected to it. A Caspian-only coast counts as landlocked."
+    },
+    {
+     "id": "drives_left",
+     "family": "traffic",
+     "label": "Drives on the left",
+     "short": "DRIVES LEFT",
+     "kind": "bool",
+     "field": "drives_left",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "Road traffic keeps to the left (Wikidata P1622)."
+    },
+    {
+     "id": "eastern_africa",
+     "family": "continent",
+     "label": "In Eastern Africa",
+     "short": "E. AFRICA",
+     "kind": "category",
+     "field": "subregion",
+     "op": "==",
+     "value": "Eastern Africa",
+     "unit": "",
+     "detail": "UN M49 geographic subregion 'Eastern Africa'."
+    }
+   ],
+   "cells": "100102012112022100031030201500001100040002100042000004035200000000200020010220020022016201100300101472212006001010060223020100100200021000000005222210016021024205020201001622022012070020010100077",
+   "voids": {},
+   "certifiedEmpty": [],
+   "regionCounts": {
+    "A": 31,
+    "B": 40,
+    "C": 5,
+    "AB": 5,
+    "AC": 4,
+    "BC": 5,
+    "ABC": 4
+   },
+   "stats": {
+    "total_valid": 94,
+    "void_count": 0,
+    "evenness": 0.754,
+    "rare_plus": 38,
+    "rare_plus_regions": 7,
+    "max_mutual_information": 0.017,
+    "simulation": {
+     "novice": {
+      "single_spam": 114.6,
+      "farm_one": 151.8,
+      "hunter": 206.0,
+      "balanced": 215.0
+     },
+     "regular": {
+      "single_spam": 107.1,
+      "farm_one": 203.6,
+      "hunter": 460.5,
+      "balanced": 501.4
+     },
+     "expert": {
+      "single_spam": 105.2,
+      "farm_one": 263.7,
+      "hunter": 812.8,
+      "balanced": 674.1
+     },
+     "farm_ratio": {
+      "regular": 0.406,
+      "expert": 0.324
+     }
+    },
+    "difficulty": "easy"
+   }
+  },
+  {
+   "id": "EXP-02",
+   "key": "landlocked+euro+pop_lt_1m",
+   "title": "Landlocked · Uses the euro · Population under 1 million",
+   "difficulty": "easy",
+   "reagents": [
+    {
+     "id": "landlocked",
+     "family": "coast",
+     "label": "Landlocked",
+     "short": "LANDLOCKED",
+     "kind": "bool",
+     "field": "landlocked",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "No coastline on the open ocean or a sea connected to it. A Caspian-only coast counts as landlocked."
+    },
+    {
+     "id": "euro",
+     "family": "currency",
+     "label": "Uses the euro",
+     "short": "EURO",
+     "kind": "bool",
+     "field": "uses_euro",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "The euro is the national currency: euro-area members plus Andorra, Monaco, San Marino, Vatican City and Montenegro."
+    },
+    {
+     "id": "pop_lt_1m",
+     "family": "population",
+     "label": "Population under 1 million",
+     "short": "POP < 1M",
+     "kind": "numeric",
+     "field": "population",
+     "op": "<",
+     "value": 1000000,
+     "unit": "people",
+     "detail": "UN World Population Prospects 2024, 2023 estimate."
+    }
+   ],
+   "cells": "100704010314004124051010421140001100040202100004000000211v22000202400040014000020200010401120100527010416400041616000041200100100040001000200001444470014003240001200401041000040014010000014700011",
+   "voids": {
+    "FJI": "POP < 1M: too close to the threshold to call"
+   },
+   "certifiedEmpty": [],
+   "regionCounts": {
+    "A": 36,
+    "B": 17,
+    "C": 28,
+    "AB": 2,
+    "AC": 2,
+    "BC": 3,
+    "ABC": 4
+   },
+   "stats": {
+    "total_valid": 92,
+    "void_count": 1,
+    "evenness": 0.748,
+    "rare_plus": 37,
+    "rare_plus_regions": 3,
+    "max_mutual_information": 0.004,
+    "simulation": {
+     "novice": {
+      "single_spam": 113.4,
+      "farm_one": 155.7,
+      "hunter": 255.7,
+      "balanced": 284.6
+     },
+     "regular": {
+      "single_spam": 105.0,
+      "farm_one": 161.1,
+      "hunter": 490.5,
+      "balanced": 525.1
+     },
+     "expert": {
+      "single_spam": 102.4,
+      "farm_one": 160.2,
+      "hunter": 677.6,
+      "balanced": 599.0
+     },
+     "farm_ratio": {
+      "regular": 0.307,
+      "expert": 0.236
+     }
+    },
+    "difficulty": "easy"
+   }
+  },
+  {
+   "id": "EXP-03",
+   "key": "africa+landlocked+commonwealth",
+   "title": "In Africa · Landlocked · Commonwealth member",
+   "difficulty": "easy",
+   "reagents": [
+    {
+     "id": "africa",
+     "family": "continent",
+     "label": "In Africa",
+     "short": "AFRICA",
+     "kind": "category",
+     "field": "continent",
+     "op": "==",
+     "value": "Africa",
+     "unit": "",
+     "detail": "UN M49 geographic region Africa."
+    },
+    {
+     "id": "landlocked",
+     "family": "coast",
+     "label": "Landlocked",
+     "short": "LANDLOCKED",
+     "kind": "bool",
+     "field": "landlocked",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "No coastline on the open ocean or a sea connected to it. A Caspian-only coast counts as landlocked."
+    },
+    {
+     "id": "commonwealth",
+     "family": "commonwealth",
+     "label": "Commonwealth member",
+     "short": "COMMONWEALTH",
+     "kind": "bool",
+     "field": "commonwealth_member",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "Member of the Commonwealth of Nations (56)."
+    }
+   ],
+   "cells": "201214024224044204122070403310543300010004211014001011073400550050401140020400000040025402200711202174434015002020150542040350200400042000001007444420125542041503041002012500544124070040024200073",
+   "voids": {},
+   "certifiedEmpty": [
+    "BC"
+   ],
+   "regionCounts": {
+    "A": 24,
+    "B": 28,
+    "C": 35,
+    "AB": 9,
+    "AC": 14,
+    "BC": 0,
+    "ABC": 7
+   },
+   "stats": {
+    "total_valid": 117,
+    "void_count": 0,
+    "evenness": 0.847,
+    "rare_plus": 55,
+    "rare_plus_regions": 6,
+    "max_mutual_information": 0.018,
+    "simulation": {
+     "novice": {
+      "single_spam": 124.0,
+      "farm_one": 196.7,
+      "hunter": 261.0,
+      "balanced": 275.4
+     },
+     "regular": {
+      "single_spam": 130.1,
+      "farm_one": 263.5,
+      "hunter": 538.5,
+      "balanced": 506.6
+     },
+     "expert": {
+      "single_spam": 136.9,
+      "farm_one": 350.0,
+      "hunter": 946.5,
+      "balanced": 584.4
+     },
+     "farm_ratio": {
+      "regular": 0.489,
+      "expert": 0.37
+     }
+    },
+    "difficulty": "easy"
+   }
+  },
+  {
+   "id": "EXP-04",
+   "key": "africa+drives_left+sparse_lt_10",
+   "title": "In Africa · Drives on the left · Fewer than 10 people per km²",
+   "difficulty": "medium",
+   "reagents": [
+    {
+     "id": "africa",
+     "family": "continent",
+     "label": "In Africa",
+     "short": "AFRICA",
+     "kind": "category",
+     "field": "continent",
+     "op": "==",
+     "value": "Africa",
+     "unit": "",
+     "detail": "UN M49 geographic region Africa."
+    },
+    {
+     "id": "drives_left",
+     "family": "traffic",
+     "label": "Drives on the left",
+     "short": "DRIVES LEFT",
+     "kind": "bool",
+     "field": "drives_left",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "Road traffic keeps to the left (Wikidata P1622)."
+    },
+    {
+     "id": "sparse_lt_10",
+     "family": "density",
+     "label": "Fewer than 10 people per km²",
+     "short": "DENSITY < 10",
+     "kind": "numeric",
+     "field": "density",
+     "op": "<",
+     "value": 10.0,
+     "unit": "per km²",
+     "detail": "UN World Population Prospects 2024, 2023 estimate."
+    }
+   ],
+   "cells": "001012006002022000120070201110145100010002011012001011031200v10010201160004220020022043200000315000132212053000040130722020110000200020000001041222200103120021301021600010322122102030020000000033",
+   "voids": {
+    "GAB": "DENSITY < 10: too close to the threshold to call"
+   },
+   "certifiedEmpty": [],
+   "regionCounts": {
+    "A": 36,
+    "B": 37,
+    "C": 5,
+    "AB": 12,
+    "AC": 3,
+    "BC": 3,
+    "ABC": 2
+   },
+   "stats": {
+    "total_valid": 98,
+    "void_count": 1,
+    "evenness": 0.739,
+    "rare_plus": 49,
+    "rare_plus_regions": 5,
+    "max_mutual_information": 0.003,
+    "simulation": {
+     "novice": {
+      "single_spam": 113.3,
+      "farm_one": 183.6,
+      "hunter": 235.2,
+      "balanced": 238.6
+     },
+     "regular": {
+      "single_spam": 130.4,
+      "farm_one": 254.4,
+      "hunter": 424.3,
+      "balanced": 384.8
+     },
+     "expert": {
+      "single_spam": 122.2,
+      "farm_one": 340.9,
+      "hunter": 564.6,
+      "balanced": 590.0
+     },
+     "farm_ratio": {
+      "regular": 0.6,
+      "expert": 0.578
+     }
+    },
+    "difficulty": "medium"
+   }
+  },
+  {
+   "id": "EXP-05",
+   "key": "americas+nato+pop_lt_1m",
+   "title": "In the Americas · NATO member · Population under 1 million",
+   "difficulty": "medium",
+   "reagents": [
+    {
+     "id": "americas",
+     "family": "continent",
+     "label": "In the Americas",
+     "short": "AMERICAS",
+     "kind": "category",
+     "field": "continent",
+     "op": "==",
+     "value": "Americas",
+     "unit": "",
+     "detail": "UN M49 Latin America and the Caribbean plus Northern America."
+    },
+    {
+     "id": "nato",
+     "family": "nato",
+     "label": "NATO member",
+     "short": "NATO",
+     "kind": "bool",
+     "field": "nato_member",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "Member of the North Atlantic Treaty Organization (32)."
+    },
+    {
+     "id": "pop_lt_1m",
+     "family": "population",
+     "label": "Population under 1 million",
+     "short": "POP < 1M",
+     "kind": "numeric",
+     "field": "population",
+     "op": "<",
+     "value": 1000000,
+     "unit": "people",
+     "detail": "UN World Population Prospects 2024, 2023 estimate."
+    }
+   ],
+   "cells": "020405100005005025041001420040030010141210200205110100200v22000202510051126000000210000400020000426000404400140406000040201000220040101102200200555440004002240000200520040000041004200023104410000",
+   "voids": {
+    "FJI": "POP < 1M: too close to the threshold to call"
+   },
+   "certifiedEmpty": [
+    "ABC"
+   ],
+   "regionCounts": {
+    "A": 22,
+    "B": 27,
+    "C": 23,
+    "AB": 2,
+    "AC": 11,
+    "BC": 3,
+    "ABC": 0
+   },
+   "stats": {
+    "total_valid": 88,
+    "void_count": 1,
+    "evenness": 0.782,
+    "rare_plus": 32,
+    "rare_plus_regions": 3,
+    "max_mutual_information": 0.016,
+    "simulation": {
+     "novice": {
+      "single_spam": 112.0,
+      "farm_one": 163.0,
+      "hunter": 218.6,
+      "balanced": 280.3
+     },
+     "regular": {
+      "single_spam": 130.4,
+      "farm_one": 238.7,
+      "hunter": 333.4,
+      "balanced": 404.7
+     },
+     "expert": {
+      "single_spam": 132.3,
+      "farm_one": 356.6,
+      "hunter": 465.2,
+      "balanced": 406.4
+     },
+     "farm_ratio": {
+      "regular": 0.59,
+      "expert": 0.767
+     }
+    },
+    "difficulty": "medium"
+   }
+  },
+  {
+   "id": "EXP-06",
+   "key": "asia+landlocked+sparse_lt_10",
+   "title": "In Asia · Landlocked · Fewer than 10 people per km²",
+   "difficulty": "hard",
+   "reagents": [
+    {
+     "id": "asia",
+     "family": "continent",
+     "label": "In Asia",
+     "short": "ASIA",
+     "kind": "category",
+     "field": "continent",
+     "op": "==",
+     "value": "Asia",
+     "unit": "",
+     "detail": "UN M49 geographic region Asia (includes Cyprus, Türkiye and the Caucasus)."
+    },
+    {
+     "id": "landlocked",
+     "family": "coast",
+     "label": "Landlocked",
+     "short": "LANDLOCKED",
+     "kind": "bool",
+     "field": "landlocked",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "No coastline on the open ocean or a sea connected to it. A Caspian-only coast counts as landlocked."
+    },
+    {
+     "id": "sparse_lt_10",
+     "family": "density",
+     "label": "Fewer than 10 people per km²",
+     "short": "DENSITY < 10",
+     "kind": "numeric",
+     "field": "density",
+     "op": "<",
+     "value": 10.0,
+     "unit": "per km²",
+     "detail": "UN World Population Prospects 2024, 2023 estimate."
+    }
+   ],
+   "cells": "300200034230110200032060102201046201000001200000000000022000v01000000040024111101001170013301204202021120040002070001403000201201101002010010042000021020012000012010402103011000030120100030201122",
+   "voids": {
+    "GAB": "DENSITY < 10: too close to the threshold to call"
+   },
+   "certifiedEmpty": [
+    "AC"
+   ],
+   "regionCounts": {
+    "A": 36,
+    "B": 30,
+    "C": 9,
+    "AB": 10,
+    "AC": 0,
+    "BC": 2,
+    "ABC": 2
+   },
+   "stats": {
+    "total_valid": 89,
+    "void_count": 1,
+    "evenness": 0.709,
+    "rare_plus": 21,
+    "rare_plus_regions": 5,
+    "max_mutual_information": 0.003,
+    "simulation": {
+     "novice": {
+      "single_spam": 90.0,
+      "farm_one": 182.7,
+      "hunter": 280.6,
+      "balanced": 288.4
+     },
+     "regular": {
+      "single_spam": 90.0,
+      "farm_one": 234.9,
+      "hunter": 395.9,
+      "balanced": 367.1
+     },
+     "expert": {
+      "single_spam": 90.0,
+      "farm_one": 270.4,
+      "hunter": 438.2,
+      "balanced": 487.8
+     },
+     "farm_ratio": {
+      "regular": 0.593,
+      "expert": 0.554
+     }
+    },
+    "difficulty": "hard"
+   }
+  },
+  {
+   "id": "EXP-07",
+   "key": "landlocked+eu+southern_europe",
+   "title": "Landlocked · EU member · In Southern Europe",
+   "difficulty": "medium",
+   "reagents": [
+    {
+     "id": "landlocked",
+     "family": "coast",
+     "label": "Landlocked",
+     "short": "LANDLOCKED",
+     "kind": "bool",
+     "field": "landlocked",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "No coastline on the open ocean or a sea connected to it. A Caspian-only coast counts as landlocked."
+    },
+    {
+     "id": "eu",
+     "family": "eu",
+     "label": "EU member",
+     "short": "EU MEMBER",
+     "kind": "bool",
+     "field": "eu_member",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "Member state of the European Union (27)."
+    },
+    {
+     "id": "southern_europe",
+     "family": "continent",
+     "label": "In Southern Europe",
+     "short": "S. EUROPE",
+     "kind": "category",
+     "field": "subregion",
+     "op": "==",
+     "value": "Southern Europe",
+     "unit": "",
+     "detail": "UN M49 geographic subregion 'Southern Europe'."
+    }
+   ],
+   "cells": "140500010310000120011410021100001100000602300200000000211022000206000000030000020600010001120100123010016000001014000001200100500000001002600201000050050003600001600021001000000010010000010500011",
+   "voids": {},
+   "certifiedEmpty": [
+    "ABC"
+   ],
+   "regionCounts": {
+    "A": 34,
+    "B": 15,
+    "C": 3,
+    "AB": 5,
+    "AC": 5,
+    "BC": 7,
+    "ABC": 0
+   },
+   "stats": {
+    "total_valid": 69,
+    "void_count": 0,
+    "evenness": 0.735,
+    "rare_plus": 17,
+    "rare_plus_regions": 2,
+    "max_mutual_information": 0.039,
+    "simulation": {
+     "novice": {
+      "single_spam": 116.0,
+      "farm_one": 203.6,
+      "hunter": 284.7,
+      "balanced": 336.1
+     },
+     "regular": {
+      "single_spam": 112.4,
+      "farm_one": 212.1,
+      "hunter": 362.7,
+      "balanced": 401.6
+     },
+     "expert": {
+      "single_spam": 108.3,
+      "farm_one": 216.8,
+      "hunter": 349.6,
+      "balanced": 400.4
+     },
+     "farm_ratio": {
+      "regular": 0.528,
+      "expert": 0.541
+     }
+    },
+    "difficulty": "medium"
+   }
+  },
+  {
+   "id": "EXP-08",
+   "key": "asia+drives_left+pop_ge_100m",
+   "title": "In Asia · Drives on the left · Population 100 million or more",
+   "difficulty": "easy",
+   "reagents": [
+    {
+     "id": "asia",
+     "family": "continent",
+     "label": "In Asia",
+     "short": "ASIA",
+     "kind": "category",
+     "field": "continent",
+     "op": "==",
+     "value": "Asia",
+     "unit": "",
+     "detail": "UN M49 geographic region Asia (includes Cyprus, Türkiye and the Caucasus)."
+    },
+    {
+     "id": "drives_left",
+     "family": "traffic",
+     "label": "Drives on the left",
+     "short": "DRIVES LEFT",
+     "kind": "bool",
+     "field": "drives_left",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "Road traffic keeps to the left (Wikidata P1622)."
+    },
+    {
+     "id": "pop_ge_100m",
+     "family": "population",
+     "label": "Population 100 million or more",
+     "short": "POP 100M+",
+     "kind": "numeric",
+     "field": "population",
+     "op": ">=",
+     "value": 100000000,
+     "unit": "people",
+     "detail": "UN World Population Prospects 2024, 2023 estimate."
+    }
+   ],
+   "cells": "10000201201217200003002430000100000500000300v00200400002420000100020002000077v12102711221110120000002330200240001002122302004100170102005001004022220100203002021003020010123302201212012401000v122",
+   "voids": {
+    "COD": "POP 100M+: estimate uncertain (no recent census) and close to the threshold",
+    "IRN": "POP 100M+: too close to the threshold to call",
+    "VNM": "POP 100M+: too close to the threshold to call"
+   },
+   "certifiedEmpty": [
+    "BC"
+   ],
+   "regionCounts": {
+    "A": 29,
+    "B": 39,
+    "C": 7,
+    "AB": 10,
+    "AC": 2,
+    "BC": 0,
+    "ABC": 5
+   },
+   "stats": {
+    "total_valid": 92,
+    "void_count": 3,
+    "evenness": 0.723,
+    "rare_plus": 27,
+    "rare_plus_regions": 3,
+    "max_mutual_information": 0.018,
+    "simulation": {
+     "novice": {
+      "single_spam": 100.7,
+      "farm_one": 194.3,
+      "hunter": 508.4,
+      "balanced": 444.9
+     },
+     "regular": {
+      "single_spam": 90.8,
+      "farm_one": 227.3,
+      "hunter": 529.9,
+      "balanced": 440.7
+     },
+     "expert": {
+      "single_spam": 90.0,
+      "farm_one": 249.2,
+      "hunter": 534.4,
+      "balanced": 440.0
+     },
+     "farm_ratio": {
+      "regular": 0.429,
+      "expert": 0.466
+     }
+    },
+    "difficulty": "easy"
+   }
+  },
+  {
+   "id": "EXP-09",
+   "key": "africa+island+eu",
+   "title": "In Africa · Island country · EU member",
+   "difficulty": "hard",
+   "reagents": [
+    {
+     "id": "africa",
+     "family": "continent",
+     "label": "In Africa",
+     "short": "AFRICA",
+     "kind": "category",
+     "field": "continent",
+     "op": "==",
+     "value": "Africa",
+     "unit": "",
+     "detail": "UN M49 geographic region Africa."
+    },
+    {
+     "id": "island",
+     "family": "coast",
+     "label": "Island country",
+     "short": "ISLAND",
+     "kind": "bool",
+     "field": "island",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "The whole territory lies on islands (shared islands such as Hispaniola count). Australia is not scored: continent or island is definition-dependent."
+    },
+    {
+     "id": "eu",
+     "family": "eu",
+     "label": "EU member",
+     "short": "EU MEMBER",
+     "kind": "bool",
+     "field": "eu_member",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "Member state of the European Union (27)."
+    }
+   ],
+   "cells": "00101200v402202040100010241130101100030426411412201011411244110414201102042020060422001200040111044310216213020000110120420110000020020024401401222200103124421101421040030102122102010020002000011",
+   "voids": {
+    "AUS": "ISLAND: fact unknown or contested in the source"
+   },
+   "certifiedEmpty": [
+    "AC",
+    "ABC"
+   ],
+   "regionCounts": {
+    "A": 48,
+    "B": 37,
+    "C": 24,
+    "AB": 6,
+    "AC": 0,
+    "BC": 3,
+    "ABC": 0
+   },
+   "stats": {
+    "total_valid": 118,
+    "void_count": 1,
+    "evenness": 0.667,
+    "rare_plus": 54,
+    "rare_plus_regions": 3,
+    "max_mutual_information": 0.071,
+    "simulation": {
+     "novice": {
+      "single_spam": 120.2,
+      "farm_one": 174.9,
+      "hunter": 208.0,
+      "balanced": 305.4
+     },
+     "regular": {
+      "single_spam": 122.5,
+      "farm_one": 217.3,
+      "hunter": 276.2,
+      "balanced": 377.6
+     },
+     "expert": {
+      "single_spam": 114.8,
+      "farm_one": 275.3,
+      "hunter": 353.4,
+      "balanced": 393.6
+     },
+     "farm_ratio": {
+      "regular": 0.575,
+      "expert": 0.699
+     }
+    },
+    "difficulty": "hard"
+   }
+  },
+  {
+   "id": "EXP-10",
+   "key": "drives_left+caribbean+pop_lt_1m",
+   "title": "Drives on the left · In the Caribbean · Population under 1 million",
+   "difficulty": "medium",
+   "reagents": [
+    {
+     "id": "drives_left",
+     "family": "traffic",
+     "label": "Drives on the left",
+     "short": "DRIVES LEFT",
+     "kind": "bool",
+     "field": "drives_left",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "Road traffic keeps to the left (Wikidata P1622)."
+    },
+    {
+     "id": "caribbean",
+     "family": "continent",
+     "label": "In the Caribbean",
+     "short": "CARIBBEAN",
+     "kind": "category",
+     "field": "subregion",
+     "op": "==",
+     "value": "Caribbean",
+     "unit": "",
+     "detail": "UN M49 geographic subregion 'Caribbean'."
+    },
+    {
+     "id": "pop_lt_1m",
+     "family": "population",
+     "label": "Population under 1 million",
+     "short": "POP < 1M",
+     "kind": "numeric",
+     "field": "population",
+     "op": "<",
+     "value": 1000000,
+     "unit": "people",
+     "detail": "UN World Population Prospects 2024, 2023 estimate."
+    }
+   ],
+   "cells": "000407001007017004050010500040000000040021000007200000010v00000000700052004110010031001500000100404011505401040404010151010000000140010000000000777540005010050100010500040111053005010010004400011",
+   "voids": {
+    "FJI": "POP < 1M: too close to the threshold to call"
+   },
+   "certifiedEmpty": [
+    "BC"
+   ],
+   "regionCounts": {
+    "A": 30,
+    "B": 3,
+    "C": 16,
+    "AB": 2,
+    "AC": 13,
+    "BC": 0,
+    "ABC": 8
+   },
+   "stats": {
+    "total_valid": 72,
+    "void_count": 1,
+    "evenness": 0.763,
+    "rare_plus": 31,
+    "rare_plus_regions": 5,
+    "max_mutual_information": 0.067,
+    "simulation": {
+     "novice": {
+      "single_spam": 99.5,
+      "farm_one": 152.6,
+      "hunter": 183.3,
+      "balanced": 210.4
+     },
+     "regular": {
+      "single_spam": 90.1,
+      "farm_one": 234.3,
+      "hunter": 459.4,
+      "balanced": 467.2
+     },
+     "expert": {
+      "single_spam": 90.0,
+      "farm_one": 331.1,
+      "hunter": 1012.7,
+      "balanced": 722.6
+     },
+     "farm_ratio": {
+      "regular": 0.501,
+      "expert": 0.327
+     }
+    },
+    "difficulty": "medium"
+   }
+  },
+  {
+   "id": "EXP-11",
+   "key": "nato+commonwealth+western_africa",
+   "title": "NATO member · Commonwealth member · In Western Africa",
+   "difficulty": "hard",
+   "reagents": [
+    {
+     "id": "nato",
+     "family": "nato",
+     "label": "NATO member",
+     "short": "NATO",
+     "kind": "bool",
+     "field": "nato_member",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "Member of the North Atlantic Treaty Organization (32)."
+    },
+    {
+     "id": "commonwealth",
+     "family": "commonwealth",
+     "label": "Commonwealth member",
+     "short": "COMMONWEALTH",
+     "kind": "bool",
+     "field": "commonwealth_member",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "Member of the Commonwealth of Nations (56)."
+    },
+    {
+     "id": "western_africa",
+     "family": "continent",
+     "label": "In Western Africa",
+     "short": "W. AFRICA",
+     "kind": "category",
+     "field": "subregion",
+     "op": "==",
+     "value": "Western Africa",
+     "unit": "",
+     "detail": "UN M49 geographic subregion 'Western Africa'."
+    }
+   ],
+   "cells": "010002002002022012400020214040230000000102140102000000120211260161204420011200000120002200010240011022242042000001020220120460110200020001100102222200402621120200120010000200622002120031002000020",
+   "voids": {},
+   "certifiedEmpty": [
+    "AC",
+    "ABC"
+   ],
+   "regionCounts": {
+    "A": 30,
+    "B": 49,
+    "C": 11,
+    "AB": 2,
+    "AC": 0,
+    "BC": 5,
+    "ABC": 0
+   },
+   "stats": {
+    "total_valid": 97,
+    "void_count": 0,
+    "evenness": 0.61,
+    "rare_plus": 39,
+    "rare_plus_regions": 3,
+    "max_mutual_information": 0.044,
+    "simulation": {
+     "novice": {
+      "single_spam": 92.5,
+      "farm_one": 134.6,
+      "hunter": 161.1,
+      "balanced": 236.3
+     },
+     "regular": {
+      "single_spam": 90.0,
+      "farm_one": 149.5,
+      "hunter": 200.7,
+      "balanced": 342.6
+     },
+     "expert": {
+      "single_spam": 90.0,
+      "farm_one": 237.4,
+      "hunter": 289.0,
+      "balanced": 388.1
+     },
+     "farm_ratio": {
+      "regular": 0.436,
+      "expert": 0.612
+     }
+    },
+    "difficulty": "hard"
+   }
+  }
+ ],
+ "hash": "76c8ce8edeceaf3156f25155be7ebbd7f8d9820c49b98cb1e42532fde076445c"
+}

@@ -1,0 +1,79 @@
+# RARITY LABS content generator configuration (content pack: countries v1).
+# Every numeric threshold used to accept or reject a challenge lives here.
+# Changing a value changes the generated pack; CHALLENGE_REVIEW.md records the values used.
+
+[pool]
+reference_year = 2023        # UN WPP 2024: last estimate year (2024+ are projections)
+census_window_years = 20     # a WPP estimate is "normal" reliability if a census was completed in [2003, 2023]
+
+[margins]
+# A fact within this margin of a reagent threshold is VOID for that challenge (no points, no penalty).
+population_rel = 0.10
+population_rel_low = 0.50    # low-reliability estimates (no census in the window), e.g. Eritrea
+density_rel = 0.10
+density_rel_low = 0.50
+median_age_abs = 1.0         # years
+median_age_abs_low = 3.0
+growth_abs = 0.10            # percentage points
+growth_abs_low = 0.50
+capital_lat_abs = 1.0        # degrees from the Equator
+
+[rarity]
+# Estimated rarity tiers from the within-pool percentile of median daily English Wikipedia views.
+# p = 100 * (rank - 1) / (N - 1), rank 1 = fewest views, ties share the average rank.
+anomaly_below = 5
+exotic_below = 15
+rare_below = 35
+uncommon_below = 60
+
+[scoring]
+tier_points = [10, 30, 80]            # 1, 2, 3 circles
+multipliers = { common = 1.0, uncommon = 1.5, rare = 2.0, exotic = 3.0, anomaly = 5.0 }
+single_full_count = 3                 # single-circle: 4th and later answers in a region x decay
+double_full_count = 4                 # two-circle (V1): 5th and later answers in a region x decay
+decay = 0.5
+full_spectrum_bonus = 100
+null_confirmed = 60
+null_refuted = -60
+decoy_penalty_seconds = 3
+round_seconds = 60
+unresolved_free = 6                   # after this many unresolved inputs in a round...
+cooldown_ms = 400                     # ...each further submission waits this long
+max_submissions = 80
+
+[constraints]
+single_min = 3
+single_max = 60
+double_min = 2
+double_max = 15
+centre_min = 2
+centre_max = 8
+allow_null_centre = true      # a certified-empty centre is allowed (a deliberate Null design)
+max_empty_regions = 2
+total_min = 35
+max_void = 3
+reagent_void_max = 4          # a reagent (threshold) is only usable if at most this many pool entities are VOID for it
+evenness_min = 0.55           # normalised Shannon entropy of answers over the 7 regions
+rare_plus_min = 4             # answers estimated Rare or rarer ...
+rare_plus_regions_min = 2     # ... spread over at least this many regions
+mutual_information_max = 0.30 # bits, between any two reagents over the pool
+farm_ratio_max = 0.80         # farming one two-circle region must earn < 80% of the best strategy
+
+[simulation]
+runs = 300
+seed = 20261212
+round_seconds = 60
+seconds_per_answer = [4.0, 5.0, 7.0]   # 1, 2, 3 circles: recall + typing time
+skills = { novice = 65.0, regular = 40.0, expert = 15.0 }   # familiarity percentile at 50% recall
+recall_slope = 12.0
+
+[selection]
+# Variety rules for the shipped shortlist. These choose AMONG validated challenges; they never
+# admit a challenge that failed a [constraints] check.
+target = 20
+max_shared_reagents = 1       # two shipped challenges share at most one reagent (stricter than v2's "at most 2")
+max_pair_uses = 1             # consequently, a pair of reagents is used at most once
+max_reagent_uses = 5          # a reagent appears in at most this many shipped challenges
+max_family_uses = 10          # a fact family (e.g. geography) appears in at most this many shipped challenges
+max_null_centre_share = 0.40  # at most 40% of the target size may be certified-empty-centre (Null) designs
+restarts = 400                # seeded multi-start greedy search over the validated candidates

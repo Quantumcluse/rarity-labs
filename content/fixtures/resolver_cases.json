@@ -1,0 +1,261 @@
+[
+ {
+  "input": "swaziland",
+  "kind": "entity",
+  "stage": "alias",
+  "note": "former name",
+  "id": "SWZ"
+ },
+ {
+  "input": "  The Gambia!",
+  "kind": "entity",
+  "stage": "alias",
+  "note": "article and punctuation stripped",
+  "id": "GMB"
+ },
+ {
+  "input": "Côte d'Ivoire",
+  "kind": "entity",
+  "stage": "exact",
+  "note": "accents and apostrophe",
+  "id": "CIV"
+ },
+ {
+  "input": "cote divoire",
+  "kind": "entity",
+  "stage": "exact",
+  "note": "",
+  "id": "CIV"
+ },
+ {
+  "input": "ivory coast",
+  "kind": "entity",
+  "stage": "alias",
+  "note": "English name",
+  "id": "CIV"
+ },
+ {
+  "input": "kyrgistan",
+  "kind": "entity",
+  "stage": "typo",
+  "note": "one missing letter",
+  "id": "KGZ"
+ },
+ {
+  "input": "botswanna",
+  "kind": "entity",
+  "stage": "typo",
+  "note": "doubled letter",
+  "id": "BWA"
+ },
+ {
+  "input": "austrlia",
+  "kind": "ambiguous",
+  "stage": "typo",
+  "note": "one edit from both Australia and Austria: the player chooses",
+  "ids": [
+   "AUS",
+   "AUT"
+  ]
+ },
+ {
+  "input": "holland",
+  "kind": "entity",
+  "stage": "alias",
+  "note": "",
+  "id": "NLD"
+ },
+ {
+  "input": "burma",
+  "kind": "entity",
+  "stage": "alias",
+  "note": "",
+  "id": "MMR"
+ },
+ {
+  "input": "usa",
+  "kind": "entity",
+  "stage": "alias",
+  "note": "",
+  "id": "USA"
+ },
+ {
+  "input": "U.S.A.",
+  "kind": "entity",
+  "stage": "alias",
+  "note": "full stops removed",
+  "id": "USA"
+ },
+ {
+  "input": "uk",
+  "kind": "entity",
+  "stage": "alias",
+  "note": "",
+  "id": "GBR"
+ },
+ {
+  "input": "georgia",
+  "kind": "entity",
+  "stage": "exact",
+  "note": "a country first; never a decoy",
+  "id": "GEO"
+ },
+ {
+  "input": "niger",
+  "kind": "entity",
+  "stage": "exact",
+  "note": "display name wins over Nigeria",
+  "id": "NER"
+ },
+ {
+  "input": "nigeria",
+  "kind": "entity",
+  "stage": "exact",
+  "note": "",
+  "id": "NGA"
+ },
+ {
+  "input": "dominica",
+  "kind": "entity",
+  "stage": "exact",
+  "note": "",
+  "id": "DMA"
+ },
+ {
+  "input": "dominican republic",
+  "kind": "entity",
+  "stage": "exact",
+  "note": "",
+  "id": "DOM"
+ },
+ {
+  "input": "guinea",
+  "kind": "entity",
+  "stage": "exact",
+  "note": "display name wins over the other Guineas",
+  "id": "GIN"
+ },
+ {
+  "input": "vatican",
+  "kind": "entity",
+  "stage": "alias",
+  "note": "",
+  "id": "VAT"
+ },
+ {
+  "input": "holy see",
+  "kind": "entity",
+  "stage": "alias",
+  "note": "",
+  "id": "VAT"
+ },
+ {
+  "input": "palestine",
+  "kind": "entity",
+  "stage": "exact",
+  "note": "",
+  "id": "PSE"
+ },
+ {
+  "input": "CHAD.",
+  "kind": "entity",
+  "stage": "exact",
+  "note": "case and punctuation",
+  "id": "TCD"
+ },
+ {
+  "input": "congo",
+  "kind": "ambiguous",
+  "stage": "alias",
+  "note": "player chooses",
+  "ids": [
+   "COD",
+   "COG"
+  ]
+ },
+ {
+  "input": "korea",
+  "kind": "ambiguous",
+  "stage": "alias",
+  "note": "player chooses",
+  "ids": [
+   "KOR",
+   "PRK"
+  ]
+ },
+ {
+  "input": "texas",
+  "kind": "decoy",
+  "stage": "decoy",
+  "note": "costs 3 seconds",
+  "label": "Texas"
+ },
+ {
+  "input": "new york",
+  "kind": "decoy",
+  "stage": "decoy",
+  "note": "",
+  "label": "New York"
+ },
+ {
+  "input": "paris",
+  "kind": "decoy",
+  "stage": "decoy",
+  "note": "",
+  "label": "Paris"
+ },
+ {
+  "input": "kosovo",
+  "kind": "policy",
+  "stage": "policy",
+  "note": "no penalty",
+  "label": "Kosovo"
+ },
+ {
+  "input": "taiwan",
+  "kind": "policy",
+  "stage": "policy",
+  "note": "no penalty",
+  "label": "Taiwan"
+ },
+ {
+  "input": "scotland",
+  "kind": "policy",
+  "stage": "policy",
+  "note": "no penalty",
+  "label": "Scotland"
+ },
+ {
+  "input": "greenland",
+  "kind": "policy",
+  "stage": "policy",
+  "note": "no penalty",
+  "label": "Greenland"
+ },
+ {
+  "input": "wakanda",
+  "kind": "unresolved",
+  "stage": "unresolved",
+  "note": "fictional; no penalty"
+ },
+ {
+  "input": "xq",
+  "kind": "unresolved",
+  "stage": "unresolved",
+  "note": "too short for typo matching"
+ },
+ {
+  "input": "siberia",
+  "kind": "entity",
+  "stage": "typo",
+  "note": "not a decoy (it is within typo distance of Liberia), so it resolves to Liberia: the tag shows the resolved name",
+  "id": "LBR"
+ },
+ {
+  "input": "chekia",
+  "kind": "entity",
+  "stage": "phonetic",
+  "note": "sound-alike of Czechia (TypeScript phonetic stage)",
+  "id": "CZE"
+ }
+]

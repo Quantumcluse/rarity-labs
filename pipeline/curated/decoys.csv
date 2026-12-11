@@ -1,0 +1,67 @@
+label,kind,keys
+Texas,a US state,texas
+California,a US state,california
+Florida,a US state,florida
+Alaska,a US state,alaska
+Hawaii,a US state,hawaii;hawai'i
+Arizona,a US state,arizona
+Nevada,a US state,nevada
+Colorado,a US state,colorado
+Oregon,a US state,oregon
+Ohio,a US state,ohio
+Michigan,a US state,michigan
+Illinois,a US state,illinois
+Massachusetts,a US state,massachusetts
+Pennsylvania,a US state,pennsylvania
+Virginia,a US state,virginia;west virginia
+Carolina,a US state name,north carolina;south carolina;carolina
+Dakota,a US state name,north dakota;south dakota
+Louisiana,a US state,louisiana
+Alabama,a US state,alabama
+Tennessee,a US state,tennessee
+Kentucky,a US state,kentucky
+Montana,a US state,montana
+Wyoming,a US state,wyoming
+Utah,a US state,utah
+Idaho,a US state,idaho
+Washington,a US state and a US city,washington;washington dc
+New York,a US state and city,new york;new york city;nyc
+New Jersey,a US state,new jersey
+Minnesota,a US state,minnesota
+Wisconsin,a US state,wisconsin
+Mississippi,a US state,mississippi
+Missouri,a US state,missouri
+Ontario,a Canadian province,ontario
+Quebec,a Canadian province,quebec
+British Columbia,a Canadian province,british columbia
+Queensland,an Australian state,queensland
+New South Wales,an Australian state,new south wales
+Bavaria,a German state,bavaria
+Patagonia,a region of Argentina and Chile,patagonia
+Scandinavia,a region of several countries,scandinavia
+Balkans,a region of several countries,balkans
+Sahara,a desert,sahara
+Amazon,a river and rainforest,amazon
+Himalaya,a mountain range,himalaya;himalayas
+Europe,a continent,europe
+Asia,a continent,asia
+Antarctica,a continent,antarctica
+North America,a continent,north america
+Mediterranean,a sea,mediterranean
+Caribbean,a region,caribbean
+London,a city,london
+Paris,a city,paris
+Tokyo,a city,tokyo
+Madrid,a city,madrid
+Moscow,a city,moscow
+Beijing,a city,beijing
+Sydney,a city,sydney
+Dubai,a city,dubai
+Cairo,a city,cairo
+Rio de Janeiro,a city,rio de janeiro;rio
+Los Angeles,a city,los angeles
+Mumbai,a city,mumbai;bombay
+Istanbul,a city,istanbul
+Bangkok,a city,bangkok
+Hollywood,a district of Los Angeles,hollywood
+Atlantis,a legendary island,atlantis

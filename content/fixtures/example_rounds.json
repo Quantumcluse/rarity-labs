@@ -1,0 +1,319 @@
+[
+ {
+  "challenge": "EXP-01",
+  "inputs": [
+   {
+    "input": "afghanistan",
+    "kind": "entity",
+    "id": "AFG",
+    "outcome": "placed",
+    "region": "A"
+   },
+   {
+    "input": "antigua and barbuda",
+    "kind": "entity",
+    "id": "ATG",
+    "outcome": "placed",
+    "region": "B"
+   },
+   {
+    "input": "comoros",
+    "kind": "entity",
+    "id": "COM",
+    "outcome": "placed",
+    "region": "C"
+   },
+   {
+    "input": "bhutan",
+    "kind": "entity",
+    "id": "BTN",
+    "outcome": "placed",
+    "region": "AB"
+   },
+   {
+    "input": "burundi",
+    "kind": "entity",
+    "id": "BDI",
+    "outcome": "placed",
+    "region": "AC"
+   },
+   {
+    "input": "kenya",
+    "kind": "entity",
+    "id": "KEN",
+    "outcome": "placed",
+    "region": "BC"
+   },
+   {
+    "input": "malawi",
+    "kind": "entity",
+    "id": "MWI",
+    "outcome": "placed",
+    "region": "ABC"
+   },
+   {
+    "input": "Albania",
+    "kind": "entity",
+    "id": "ALB",
+    "outcome": "outside"
+   },
+   {
+    "input": "texas",
+    "kind": "decoy",
+    "outcome": "decoy"
+   },
+   {
+    "input": "kosovo",
+    "kind": "policy",
+    "outcome": "policy"
+   },
+   {
+    "input": "wakanda",
+    "kind": "unresolved_or_phonetic",
+    "outcome": "unresolved"
+   },
+   {
+    "input": "AFGHANISTAN.",
+    "kind": "entity",
+    "id": "AFG",
+    "outcome": "duplicate"
+   }
+  ],
+  "nullClaim": {
+   "region": "ABC",
+   "verdict": "refuted"
+  },
+  "expected": {
+   "points": 745,
+   "answer_points": [
+    10,
+    50,
+    50,
+    45,
+    90,
+    60,
+    400,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -60
+   ],
+   "full_spectrum": true,
+   "full_spectrum_bonus": 100,
+   "time_penalty_seconds": 3
+  }
+ },
+ {
+  "challenge": "EXP-02",
+  "inputs": [
+   {
+    "input": "afghanistan",
+    "kind": "entity",
+    "id": "AFG",
+    "outcome": "placed",
+    "region": "A"
+   },
+   {
+    "input": "belgium",
+    "kind": "entity",
+    "id": "BEL",
+    "outcome": "placed",
+    "region": "B"
+   },
+   {
+    "input": "antigua and barbuda",
+    "kind": "entity",
+    "id": "ATG",
+    "outcome": "placed",
+    "region": "C"
+   },
+   {
+    "input": "austria",
+    "kind": "entity",
+    "id": "AUT",
+    "outcome": "placed",
+    "region": "AB"
+   },
+   {
+    "input": "bhutan",
+    "kind": "entity",
+    "id": "BTN",
+    "outcome": "placed",
+    "region": "AC"
+   },
+   {
+    "input": "malta",
+    "kind": "entity",
+    "id": "MLT",
+    "outcome": "placed",
+    "region": "BC"
+   },
+   {
+    "input": "andorra",
+    "kind": "entity",
+    "id": "AND",
+    "outcome": "placed",
+    "region": "ABC"
+   },
+   {
+    "input": "Albania",
+    "kind": "entity",
+    "id": "ALB",
+    "outcome": "outside"
+   },
+   {
+    "input": "Fiji",
+    "kind": "entity",
+    "id": "FJI",
+    "outcome": "void"
+   },
+   {
+    "input": "texas",
+    "kind": "decoy",
+    "outcome": "decoy"
+   },
+   {
+    "input": "kosovo",
+    "kind": "policy",
+    "outcome": "policy"
+   },
+   {
+    "input": "wakanda",
+    "kind": "unresolved_or_phonetic",
+    "outcome": "unresolved"
+   },
+   {
+    "input": "AFGHANISTAN.",
+    "kind": "entity",
+    "id": "AFG",
+    "outcome": "duplicate"
+   }
+  ],
+  "nullClaim": {
+   "region": "ABC",
+   "verdict": "refuted"
+  },
+  "expected": {
+   "points": 335,
+   "answer_points": [
+    10,
+    10,
+    50,
+    30,
+    45,
+    30,
+    120,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -60
+   ],
+   "full_spectrum": true,
+   "full_spectrum_bonus": 100,
+   "time_penalty_seconds": 3
+  }
+ },
+ {
+  "challenge": "EXP-03",
+  "inputs": [
+   {
+    "input": "algeria",
+    "kind": "entity",
+    "id": "DZA",
+    "outcome": "placed",
+    "region": "A"
+   },
+   {
+    "input": "afghanistan",
+    "kind": "entity",
+    "id": "AFG",
+    "outcome": "placed",
+    "region": "B"
+   },
+   {
+    "input": "antigua and barbuda",
+    "kind": "entity",
+    "id": "ATG",
+    "outcome": "placed",
+    "region": "C"
+   },
+   {
+    "input": "burkina faso",
+    "kind": "entity",
+    "id": "BFA",
+    "outcome": "placed",
+    "region": "AB"
+   },
+   {
+    "input": "cameroon",
+    "kind": "entity",
+    "id": "CMR",
+    "outcome": "placed",
+    "region": "AC"
+   },
+   {
+    "input": "botswana",
+    "kind": "entity",
+    "id": "BWA",
+    "outcome": "placed",
+    "region": "ABC"
+   },
+   {
+    "input": "Albania",
+    "kind": "entity",
+    "id": "ALB",
+    "outcome": "outside"
+   },
+   {
+    "input": "texas",
+    "kind": "decoy",
+    "outcome": "decoy"
+   },
+   {
+    "input": "kosovo",
+    "kind": "policy",
+    "outcome": "policy"
+   },
+   {
+    "input": "wakanda",
+    "kind": "unresolved_or_phonetic",
+    "outcome": "unresolved"
+   },
+   {
+    "input": "ALGERIA.",
+    "kind": "entity",
+    "id": "DZA",
+    "outcome": "duplicate"
+   }
+  ],
+  "nullClaim": {
+   "region": "BC",
+   "verdict": "confirmed"
+  },
+  "expected": {
+   "points": 495,
+   "answer_points": [
+    10,
+    10,
+    50,
+    45,
+    60,
+    160,
+    0,
+    0,
+    0,
+    0,
+    0,
+    60
+   ],
+   "full_spectrum": true,
+   "full_spectrum_bonus": 100,
+   "time_penalty_seconds": 3
+  }
+ }
+]

@@ -1,0 +1,631 @@
+{
+ "scoring": {
+  "tier_points": [
+   10,
+   30,
+   80
+  ],
+  "multipliers": {
+   "common": 1.0,
+   "uncommon": 1.5,
+   "rare": 2.0,
+   "exotic": 3.0,
+   "anomaly": 5.0
+  },
+  "single_full_count": 3,
+  "double_full_count": 4,
+  "decay": 0.5,
+  "full_spectrum_bonus": 100,
+  "null_confirmed": 60,
+  "null_refuted": -60,
+  "decoy_penalty_seconds": 3,
+  "round_seconds": 60,
+  "unresolved_free": 6,
+  "cooldown_ms": 400,
+  "max_submissions": 80
+ },
+ "cases": [
+  {
+   "name": "single circle full value then decay from the 4th",
+   "events": [
+    {
+     "kind": "placed",
+     "region": "A",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "A",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "A",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "A",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "A",
+     "tier": "common"
+    }
+   ],
+   "scoringRegions": [
+    "A",
+    "B"
+   ],
+   "expected": {
+    "points": 40,
+    "answer_points": [
+     10,
+     10,
+     10,
+     5,
+     5
+    ],
+    "full_spectrum": false,
+    "full_spectrum_bonus": 0,
+    "time_penalty_seconds": 0
+   }
+  },
+  {
+   "name": "two-circle decay from the 5th (V1)",
+   "events": [
+    {
+     "kind": "placed",
+     "region": "AB",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "AB",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "AB",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "AB",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "AB",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "AB",
+     "tier": "common"
+    }
+   ],
+   "scoringRegions": [
+    "AB"
+   ],
+   "expected": {
+    "points": 250,
+    "answer_points": [
+     30,
+     30,
+     30,
+     30,
+     15,
+     15
+    ],
+    "full_spectrum": true,
+    "full_spectrum_bonus": 100,
+    "time_penalty_seconds": 0
+   }
+  },
+  {
+   "name": "centre never decays",
+   "events": [
+    {
+     "kind": "placed",
+     "region": "ABC",
+     "tier": "rare"
+    },
+    {
+     "kind": "placed",
+     "region": "ABC",
+     "tier": "rare"
+    },
+    {
+     "kind": "placed",
+     "region": "ABC",
+     "tier": "rare"
+    },
+    {
+     "kind": "placed",
+     "region": "ABC",
+     "tier": "rare"
+    }
+   ],
+   "scoringRegions": [
+    "ABC"
+   ],
+   "expected": {
+    "points": 740,
+    "answer_points": [
+     160,
+     160,
+     160,
+     160
+    ],
+    "full_spectrum": true,
+    "full_spectrum_bonus": 100,
+    "time_penalty_seconds": 0
+   }
+  },
+  {
+   "name": "rounding: uncommon single after decay 7.5 -> 8",
+   "events": [
+    {
+     "kind": "placed",
+     "region": "A",
+     "tier": "uncommon"
+    },
+    {
+     "kind": "placed",
+     "region": "A",
+     "tier": "uncommon"
+    },
+    {
+     "kind": "placed",
+     "region": "A",
+     "tier": "uncommon"
+    },
+    {
+     "kind": "placed",
+     "region": "A",
+     "tier": "uncommon"
+    }
+   ],
+   "scoringRegions": [
+    "A"
+   ],
+   "expected": {
+    "points": 153,
+    "answer_points": [
+     15,
+     15,
+     15,
+     8
+    ],
+    "full_spectrum": true,
+    "full_spectrum_bonus": 100,
+    "time_penalty_seconds": 0
+   }
+  },
+  {
+   "name": "multipliers",
+   "events": [
+    {
+     "kind": "placed",
+     "region": "A",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "B",
+     "tier": "uncommon"
+    },
+    {
+     "kind": "placed",
+     "region": "C",
+     "tier": "rare"
+    },
+    {
+     "kind": "placed",
+     "region": "AB",
+     "tier": "exotic"
+    },
+    {
+     "kind": "placed",
+     "region": "ABC",
+     "tier": "anomaly"
+    }
+   ],
+   "scoringRegions": [],
+   "expected": {
+    "points": 535,
+    "answer_points": [
+     10,
+     15,
+     20,
+     90,
+     400
+    ],
+    "full_spectrum": false,
+    "full_spectrum_bonus": 0,
+    "time_penalty_seconds": 0
+   }
+  },
+  {
+   "name": "full spectrum when every non-empty region is filled",
+   "events": [
+    {
+     "kind": "placed",
+     "region": "A",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "B",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "C",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "AB",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "ABC",
+     "tier": "common"
+    }
+   ],
+   "scoringRegions": [
+    "A",
+    "B",
+    "C",
+    "AB",
+    "ABC"
+   ],
+   "expected": {
+    "points": 240,
+    "answer_points": [
+     10,
+     10,
+     10,
+     30,
+     80
+    ],
+    "full_spectrum": true,
+    "full_spectrum_bonus": 100,
+    "time_penalty_seconds": 0
+   }
+  },
+  {
+   "name": "no full spectrum when a non-empty region is missing",
+   "events": [
+    {
+     "kind": "placed",
+     "region": "A",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "B",
+     "tier": "common"
+    }
+   ],
+   "scoringRegions": [
+    "A",
+    "B",
+    "C"
+   ],
+   "expected": {
+    "points": 20,
+    "answer_points": [
+     10,
+     10
+    ],
+    "full_spectrum": false,
+    "full_spectrum_bonus": 0,
+    "time_penalty_seconds": 0
+   }
+  },
+  {
+   "name": "decoy costs time, never points",
+   "events": [
+    {
+     "kind": "decoy"
+    },
+    {
+     "kind": "decoy"
+    },
+    {
+     "kind": "placed",
+     "region": "A",
+     "tier": "common"
+    }
+   ],
+   "scoringRegions": [
+    "A"
+   ],
+   "expected": {
+    "points": 110,
+    "answer_points": [
+     0,
+     0,
+     10
+    ],
+    "full_spectrum": true,
+    "full_spectrum_bonus": 100,
+    "time_penalty_seconds": 6
+   }
+  },
+  {
+   "name": "free outcomes cost nothing",
+   "events": [
+    {
+     "kind": "outside"
+    },
+    {
+     "kind": "void"
+    },
+    {
+     "kind": "policy"
+    },
+    {
+     "kind": "unresolved"
+    },
+    {
+     "kind": "duplicate"
+    },
+    {
+     "kind": "ambiguous"
+    }
+   ],
+   "scoringRegions": [
+    "A"
+   ],
+   "expected": {
+    "points": 0,
+    "answer_points": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "full_spectrum": false,
+    "full_spectrum_bonus": 0,
+    "time_penalty_seconds": 0
+   }
+  },
+  {
+   "name": "null confirmed",
+   "events": [
+    {
+     "kind": "null",
+     "region": "ABC",
+     "verdict": "confirmed"
+    }
+   ],
+   "scoringRegions": [
+    "A"
+   ],
+   "expected": {
+    "points": 60,
+    "answer_points": [
+     60
+    ],
+    "full_spectrum": false,
+    "full_spectrum_bonus": 0,
+    "time_penalty_seconds": 0
+   }
+  },
+  {
+   "name": "null refuted",
+   "events": [
+    {
+     "kind": "placed",
+     "region": "A",
+     "tier": "common"
+    },
+    {
+     "kind": "null",
+     "region": "AB",
+     "verdict": "refuted"
+    }
+   ],
+   "scoringRegions": [
+    "A",
+    "AB"
+   ],
+   "expected": {
+    "points": -50,
+    "answer_points": [
+     10,
+     -60
+    ],
+    "full_spectrum": false,
+    "full_spectrum_bonus": 0,
+    "time_penalty_seconds": 0
+   }
+  },
+  {
+   "name": "null inconclusive scores 0",
+   "events": [
+    {
+     "kind": "null",
+     "region": "BC",
+     "verdict": "inconclusive"
+    }
+   ],
+   "scoringRegions": [
+    "A"
+   ],
+   "expected": {
+    "points": 0,
+    "answer_points": [
+     0
+    ],
+    "full_spectrum": false,
+    "full_spectrum_bonus": 0,
+    "time_penalty_seconds": 0
+   }
+  },
+  {
+   "name": "ten commons spread over three single circles",
+   "events": [
+    {
+     "kind": "placed",
+     "region": "A",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "B",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "C",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "A",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "B",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "C",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "A",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "B",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "C",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "A",
+     "tier": "common"
+    }
+   ],
+   "scoringRegions": [
+    "A",
+    "B",
+    "C"
+   ],
+   "expected": {
+    "points": 195,
+    "answer_points": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     5
+    ],
+    "full_spectrum": true,
+    "full_spectrum_bonus": 100,
+    "time_penalty_seconds": 0
+   }
+  },
+  {
+   "name": "one rare centre answer",
+   "events": [
+    {
+     "kind": "placed",
+     "region": "ABC",
+     "tier": "rare"
+    }
+   ],
+   "scoringRegions": [
+    "A",
+    "B",
+    "C",
+    "ABC"
+   ],
+   "expected": {
+    "points": 160,
+    "answer_points": [
+     160
+    ],
+    "full_spectrum": false,
+    "full_spectrum_bonus": 0,
+    "time_penalty_seconds": 0
+   }
+  },
+  {
+   "name": "v2 round 5: five C-only commons and a refuted centre claim",
+   "events": [
+    {
+     "kind": "placed",
+     "region": "C",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "C",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "C",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "C",
+     "tier": "common"
+    },
+    {
+     "kind": "placed",
+     "region": "C",
+     "tier": "common"
+    },
+    {
+     "kind": "null",
+     "region": "ABC",
+     "verdict": "refuted"
+    }
+   ],
+   "scoringRegions": [
+    "C",
+    "ABC"
+   ],
+   "expected": {
+    "points": -20,
+    "answer_points": [
+     10,
+     10,
+     10,
+     5,
+     5,
+     -60
+    ],
+    "full_spectrum": false,
+    "full_spectrum_bonus": 0,
+    "time_penalty_seconds": 0
+   }
+  }
+ ]
+}

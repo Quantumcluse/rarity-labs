@@ -1,0 +1,37 @@
+input,kind,expected,stage,note
+swaziland,entity,SWZ,alias,former name
+  The Gambia!,entity,GMB,alias,article and punctuation stripped
+Côte d'Ivoire,entity,CIV,exact,accents and apostrophe
+cote divoire,entity,CIV,exact,
+ivory coast,entity,CIV,alias,English name
+kyrgistan,entity,KGZ,typo,one missing letter
+botswanna,entity,BWA,typo,doubled letter
+austrlia,ambiguous,AUS|AUT,typo,one edit from both Australia and Austria: the player chooses
+holland,entity,NLD,alias,
+burma,entity,MMR,alias,
+usa,entity,USA,alias,
+U.S.A.,entity,USA,alias,full stops removed
+uk,entity,GBR,alias,
+georgia,entity,GEO,exact,a country first; never a decoy
+niger,entity,NER,exact,display name wins over Nigeria
+nigeria,entity,NGA,exact,
+dominica,entity,DMA,exact,
+dominican republic,entity,DOM,exact,
+guinea,entity,GIN,exact,display name wins over the other Guineas
+vatican,entity,VAT,alias,
+holy see,entity,VAT,alias,
+palestine,entity,PSE,exact,
+CHAD.,entity,TCD,exact,case and punctuation
+congo,ambiguous,COD|COG,alias,player chooses
+korea,ambiguous,KOR|PRK,alias,player chooses
+texas,decoy,Texas,decoy,costs 3 seconds
+new york,decoy,New York,decoy,
+paris,decoy,Paris,decoy,
+kosovo,policy,Kosovo,policy,no penalty
+taiwan,policy,Taiwan,policy,no penalty
+scotland,policy,Scotland,policy,no penalty
+greenland,policy,Greenland,policy,no penalty
+wakanda,unresolved,,unresolved,fictional; no penalty
+xq,unresolved,,unresolved,too short for typo matching
+siberia,entity,LBR,typo,"not a decoy (it is within typo distance of Liberia), so it resolves to Liberia: the tag shows the resolved name"
+chekia,entity,CZE,phonetic,sound-alike of Czechia (TypeScript phonetic stage)

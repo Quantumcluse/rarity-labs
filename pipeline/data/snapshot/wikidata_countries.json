@@ -1,0 +1,7854 @@
+{
+ "AFG": {
+  "iso3": "AFG",
+  "member_of": [],
+  "official_languages": [
+   "Arabic",
+   "Balochi",
+   "Dari",
+   "Nuristani",
+   "Pamir",
+   "Pashayi",
+   "Pashto",
+   "Turkmen",
+   "Uzbek"
+  ],
+  "currencies": [
+   "afghani"
+  ],
+  "qid": "Q889",
+  "label": "Afghanistan",
+  "enwiki_title": "Afghanistan",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Affghanistan",
+   "Affghanisthan",
+   "Affghaunistan",
+   "Afghania",
+   "Afghanisthan",
+   "Afghaunistan",
+   "Afghaunistaun"
+  ],
+  "capitals": [
+   {
+    "qid": "Q5838",
+    "label": "Kabul",
+    "coords": [
+     [
+      34.5328,
+      69.1658
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "AGO": {
+  "iso3": "AGO",
+  "member_of": [],
+  "official_languages": [
+   "Portuguese"
+  ],
+  "currencies": [
+   "Angolan angolar",
+   "Angolan escudo",
+   "Angolan real",
+   "kwanza"
+  ],
+  "qid": "Q916",
+  "label": "Q916",
+  "enwiki_title": "Angola",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Ngola",
+   "Republic of Angola",
+   "ao"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3897",
+    "label": "Luanda",
+    "coords": [
+     [
+      -8.815,
+      13.23
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "ALB": {
+  "iso3": "ALB",
+  "member_of": [
+   "Q7184"
+  ],
+  "official_languages": [
+   "Albanian"
+  ],
+  "currencies": [
+   "Albanian lek"
+  ],
+  "qid": "Q222",
+  "label": "Albania",
+  "enwiki_title": "Albania",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "People's Republic of Albania",
+   "People's Socialist Republic of Albania",
+   "Republic of Albania",
+   "Republika Popullore Socialiste e Shqiperise",
+   "Republika Popullore e Shqiperise",
+   "Shqipërisë"
+  ],
+  "capitals": [
+   {
+    "qid": "Q19689",
+    "label": "Tirana",
+    "coords": [
+     [
+      41.3283,
+      19.8181
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "AND": {
+  "iso3": "AND",
+  "member_of": [],
+  "official_languages": [
+   "Catalan"
+  ],
+  "currencies": [
+   "euro"
+  ],
+  "qid": "Q228",
+  "label": "Andorra",
+  "enwiki_title": "Andorra",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Principality of Andorra",
+   "Principality of the Valleys of Andorra"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1863",
+    "label": "Andorra la Vella",
+    "coords": [
+     [
+      42.5072,
+      1.5222
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "ARE": {
+  "iso3": "ARE",
+  "member_of": [],
+  "official_languages": [
+   "Arabic"
+  ],
+  "currencies": [
+   "United Arab Emirates dirham"
+  ],
+  "qid": "Q878",
+  "label": "United Arab Emirates",
+  "enwiki_title": "United Arab Emirates",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Emirates",
+   "U.A.E.",
+   "ae",
+   "the Emirates",
+   "the U.A.E.",
+   "the UAE",
+   "the United Arab Emirates"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1519",
+    "label": "Abu Dhabi",
+    "coords": [
+     [
+      24.4511,
+      54.3969
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "ARG": {
+  "iso3": "ARG",
+  "member_of": [],
+  "official_languages": [
+   "Spanish"
+  ],
+  "currencies": [
+   "Argentine convertible peso"
+  ],
+  "qid": "Q414",
+  "label": "Argentina",
+  "enwiki_title": "Argentina",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Argentine Republic",
+   "Republic of Argentina",
+   "Republica Argentina"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1486",
+    "label": "Buenos Aires",
+    "coords": [
+     [
+      -34.5997,
+      -58.3819
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left",
+   "right"
+  ]
+ },
+ "ARM": {
+  "iso3": "ARM",
+  "member_of": [],
+  "official_languages": [
+   "Armenian"
+  ],
+  "currencies": [
+   "Armenian dram"
+  ],
+  "qid": "Q399",
+  "label": "Armenia",
+  "enwiki_title": "Armenia",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Hayastani Hanrapetut’yun",
+   "Republic of Armenia",
+   "Հայաստան"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1953",
+    "label": "Yerevan",
+    "coords": [
+     [
+      40.1814,
+      44.5144
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "ATG": {
+  "iso3": "ATG",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "Spanish"
+  ],
+  "currencies": [
+   "Eastern Caribbean dollar"
+  ],
+  "qid": "Q781",
+  "label": "Antigua and Barbuda",
+  "enwiki_title": "Antigua and Barbuda",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Antigua & Barbuda",
+   "Antigua-Barbuda",
+   "Antigua–Barbuda"
+  ],
+  "capitals": [
+   {
+    "qid": "Q36262",
+    "label": "St. John's",
+    "coords": [
+     [
+      17.1211,
+      -61.8447
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "AUS": {
+  "iso3": "AUS",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "Auslan",
+   "Australian English",
+   "English"
+  ],
+  "currencies": [
+   "Australian dollar"
+  ],
+  "qid": "Q408",
+  "label": "Australia",
+  "enwiki_title": "Australia",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "'Straya",
+   "Aussieland",
+   "Commonwealth of Australia",
+   "Down Under",
+   "New Holland",
+   "New Hollandia",
+   "Nova Hollandia",
+   "Oz",
+   "Stralia",
+   "Straya",
+   "Stria",
+   "The Commonwealth of Australia"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3114",
+    "label": "Canberra",
+    "coords": [
+     [
+      -35.2931,
+      149.1269
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "AUT": {
+  "iso3": "AUT",
+  "member_of": [
+   "Q458"
+  ],
+  "official_languages": [
+   "Austrian Sign Language",
+   "German"
+  ],
+  "currencies": [
+   "euro"
+  ],
+  "qid": "Q40",
+  "label": "Austria",
+  "enwiki_title": "Austria",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Austria"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1741",
+    "label": "Vienna",
+    "coords": [
+     [
+      48.2083,
+      16.3725
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "AZE": {
+  "iso3": "AZE",
+  "member_of": [],
+  "official_languages": [
+   "Azerbaijani",
+   "Azerbaijani Sign Language"
+  ],
+  "currencies": [
+   "Azerbaijani manat"
+  ],
+  "qid": "Q227",
+  "label": "Azerbaijan",
+  "enwiki_title": "Azerbaijan",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Azerbaijan"
+  ],
+  "capitals": [
+   {
+    "qid": "Q9248",
+    "label": "Baku",
+    "coords": [
+     [
+      40.3667,
+      49.8352
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "BDI": {
+  "iso3": "BDI",
+  "member_of": [],
+  "official_languages": [
+   "English",
+   "French",
+   "Kirundi"
+  ],
+  "currencies": [
+   "Burundian franc"
+  ],
+  "qid": "Q967",
+  "label": "Burundi",
+  "enwiki_title": "Burundi",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Gouvernement du Burundi",
+   "Republic of Burundi",
+   "Republika y'Uburundi",
+   "bi"
+  ],
+  "capitals": [
+   {
+    "qid": "Q167551",
+    "label": "Gitega",
+    "coords": [
+     [
+      -3.4283,
+      29.925
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "BEL": {
+  "iso3": "BEL",
+  "member_of": [
+   "Q458",
+   "Q7184"
+  ],
+  "official_languages": [
+   "Dutch",
+   "French",
+   "German"
+  ],
+  "currencies": [
+   "euro"
+  ],
+  "qid": "Q31",
+  "label": "Belgium",
+  "enwiki_title": "Belgium",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Kingdom of Belgium"
+  ],
+  "capitals": [
+   {
+    "qid": "Q239",
+    "label": "Brussels",
+    "coords": [
+     [
+      50.8467,
+      4.3517
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "BEN": {
+  "iso3": "BEN",
+  "member_of": [],
+  "official_languages": [
+   "French"
+  ],
+  "currencies": [
+   "West African CFA franc"
+  ],
+  "qid": "Q962",
+  "label": "Benin",
+  "enwiki_title": "Benin",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Benin"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3799",
+    "label": "Porto-Novo",
+    "coords": [
+     [
+      6.4833,
+      2.6167
+     ]
+    ]
+   },
+   {
+    "qid": "Q43595",
+    "label": "Cotonou",
+    "coords": [
+     [
+      6.3667,
+      2.4167
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "BFA": {
+  "iso3": "BFA",
+  "member_of": [],
+  "official_languages": [
+   "Bissa",
+   "Dioula",
+   "Mooré"
+  ],
+  "currencies": [
+   "West African CFA franc"
+  ],
+  "qid": "Q965",
+  "label": "Burkina Faso",
+  "enwiki_title": "Burkina Faso",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Burkina Faso",
+   "Republic of Upper Volta (-1984)",
+   "bf"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3777",
+    "label": "Ouagadougou",
+    "coords": [
+     [
+      12.3686,
+      -1.5275
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "BGD": {
+  "iso3": "BGD",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "Bangla"
+  ],
+  "currencies": [
+   "Bangladeshi taka"
+  ],
+  "qid": "Q902",
+  "label": "Bangladesh",
+  "enwiki_title": "Bangladesh",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Bangla Desh",
+   "Country of Bengal",
+   "Land of Bengal",
+   "People's Republic of Bangladesh",
+   "bd"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1354",
+    "label": "Dhaka",
+    "coords": [
+     [
+      23.7289,
+      90.3944
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "BGR": {
+  "iso3": "BGR",
+  "member_of": [
+   "Q458",
+   "Q7184"
+  ],
+  "official_languages": [
+   "Bulgarian"
+  ],
+  "currencies": [
+   "euro"
+  ],
+  "qid": "Q219",
+  "label": "Bulgaria",
+  "enwiki_title": "Bulgaria",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Bulgarian Republic",
+   "Republic of Bulgaria"
+  ],
+  "capitals": [
+   {
+    "qid": "Q472",
+    "label": "Sofia",
+    "coords": [
+     [
+      42.6979,
+      23.3217
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "BHR": {
+  "iso3": "BHR",
+  "member_of": [],
+  "official_languages": [
+   "Arabic"
+  ],
+  "currencies": [
+   "Bahraini dinar"
+  ],
+  "qid": "Q398",
+  "label": "Bahrain",
+  "enwiki_title": "Bahrain",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Bahrein Islands",
+   "Dawlat al-Bahrain",
+   "ISO 3166-1:BH",
+   "Kingdom of Bahrain",
+   "Mamlakat al-Baḥrayn",
+   "bh"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3882",
+    "label": "Manama",
+    "coords": [
+     [
+      26.2167,
+      50.5833
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "BHS": {
+  "iso3": "BHS",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English"
+  ],
+  "currencies": [
+   "Bahamian dollar"
+  ],
+  "qid": "Q778",
+  "label": "The Bahamas",
+  "enwiki_title": "The Bahamas",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Bahama Islands",
+   "Bahamas",
+   "Bahamas, The",
+   "Commonwealth of The Bahamas",
+   "Commonwealth of the Bahamas",
+   "bs"
+  ],
+  "capitals": [
+   {
+    "qid": "Q2467",
+    "label": "Nassau",
+    "coords": [
+     [
+      25.0781,
+      -77.3386
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "BIH": {
+  "iso3": "BIH",
+  "member_of": [],
+  "official_languages": [
+   "Bosnian",
+   "Croatian",
+   "Serbian"
+  ],
+  "currencies": [
+   "convertible mark"
+  ],
+  "qid": "Q225",
+  "label": "Bosnia and Herzegovina",
+  "enwiki_title": "Bosnia and Herzegovina",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "B&H",
+   "Bosnia & Herzegovina",
+   "Bosnia and Hercegovina",
+   "Bosnia-Herzegovina",
+   "ba"
+  ],
+  "capitals": [
+   {
+    "qid": "Q11194",
+    "label": "Sarajevo",
+    "coords": [
+     [
+      43.8564,
+      18.4131
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "BLR": {
+  "iso3": "BLR",
+  "member_of": [],
+  "official_languages": [
+   "Belarusian",
+   "Russian"
+  ],
+  "currencies": [
+   "Belarusian ruble"
+  ],
+  "qid": "Q184",
+  "label": "Belarus",
+  "enwiki_title": "Belarus",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Belorussia",
+   "Bielaruś",
+   "Bielorussia",
+   "Byeloruss",
+   "Byelorussia",
+   "Republic of Belarus",
+   "Respublika Belarus'",
+   "Respublika Bielaruś",
+   "White Russia",
+   "White Ruthenia",
+   "by"
+  ],
+  "capitals": [
+   {
+    "qid": "Q2280",
+    "label": "Minsk",
+    "coords": [
+     [
+      53.9022,
+      27.5618
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "BLZ": {
+  "iso3": "BLZ",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English"
+  ],
+  "currencies": [
+   "Belize dollar"
+  ],
+  "qid": "Q242",
+  "label": "Belize",
+  "enwiki_title": "Belize",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "bz"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3043",
+    "label": "Belmopan",
+    "coords": [
+     [
+      17.25,
+      -88.7675
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "BOL": {
+  "iso3": "BOL",
+  "member_of": [],
+  "official_languages": [
+   "Aymara",
+   "Guarani",
+   "Quechua",
+   "Spanish"
+  ],
+  "currencies": [
+   "Bolivian peso",
+   "Bolivian scudo",
+   "Bolivian sol",
+   "boliviano"
+  ],
+  "qid": "Q750",
+  "label": "Bolivia",
+  "enwiki_title": "Bolivia",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Bolivia (Plurinational State of)",
+   "Plurinational State of Bolivia",
+   "Republic of Bolivia"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1491",
+    "label": "La Paz",
+    "coords": [
+     [
+      -16.4958,
+      -68.1333
+     ]
+    ]
+   },
+   {
+    "qid": "Q2907",
+    "label": "Sucre",
+    "coords": [
+     [
+      -19.0475,
+      -65.26
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "BRA": {
+  "iso3": "BRA",
+  "member_of": [],
+  "official_languages": [
+   "Brazilian Sign Language",
+   "Portuguese"
+  ],
+  "currencies": [
+   "Brazilian real"
+  ],
+  "qid": "Q155",
+  "label": "Brazil",
+  "enwiki_title": "Brazil",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Federative Republic of Brazil"
+  ],
+  "capitals": [
+   {
+    "qid": "Q2844",
+    "label": "Brasília",
+    "coords": [
+     [
+      -15.7939,
+      -47.8828
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "BRB": {
+  "iso3": "BRB",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "Bajan Creole",
+   "English"
+  ],
+  "currencies": [
+   "Barbadian dollar"
+  ],
+  "qid": "Q244",
+  "label": "Barbados",
+  "enwiki_title": "Barbados",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "BAR",
+   "Barbadoes",
+   "bb"
+  ],
+  "capitals": [
+   {
+    "qid": "Q36168",
+    "label": "Bridgetown",
+    "coords": [
+     [
+      13.0975,
+      -59.6167
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "BRN": {
+  "iso3": "BRN",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "British English",
+   "Malay"
+  ],
+  "currencies": [
+   "Brunei dollar"
+  ],
+  "qid": "Q921",
+  "label": "Brunei",
+  "enwiki_title": "Brunei",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Nation of Brunei, the Abode of Peace",
+   "Negara Brunei Darussalam",
+   "bn"
+  ],
+  "capitals": [
+   {
+    "qid": "Q9279",
+    "label": "Bandar Seri Begawan",
+    "coords": [
+     [
+      4.9167,
+      114.9167
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "BTN": {
+  "iso3": "BTN",
+  "member_of": [],
+  "official_languages": [
+   "Dzongkha"
+  ],
+  "currencies": [
+   "ngultrum"
+  ],
+  "qid": "Q917",
+  "label": "Bhutan",
+  "enwiki_title": "Bhutan",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "BHU",
+   "Kingdom of Bhutan"
+  ],
+  "capitals": [
+   {
+    "qid": "Q9270",
+    "label": "Thimphu",
+    "coords": [
+     [
+      27.4714,
+      89.6337
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "BWA": {
+  "iso3": "BWA",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English"
+  ],
+  "currencies": [
+   "Botswana pula"
+  ],
+  "qid": "Q963",
+  "label": "Botswana",
+  "enwiki_title": "Botswana",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Lefatshe la Botswana",
+   "Republic of Botswana",
+   "bw"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3919",
+    "label": "Gaborone",
+    "coords": [
+     [
+      -24.6569,
+      25.9086
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "CAF": {
+  "iso3": "CAF",
+  "member_of": [],
+  "official_languages": [
+   "French",
+   "Sango"
+  ],
+  "currencies": [
+   "Central African CFA franc"
+  ],
+  "qid": "Q929",
+  "label": "Central African Republic",
+  "enwiki_title": "Central African Republic",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Central Africa",
+   "cf"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3832",
+    "label": "Bangui",
+    "coords": [
+     [
+      4.3732,
+      18.5628
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "CAN": {
+  "iso3": "CAN",
+  "member_of": [
+   "Q7184",
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "French"
+  ],
+  "currencies": [
+   "Canadian dollar"
+  ],
+  "qid": "Q16",
+  "label": "Canada",
+  "enwiki_title": "Canada",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "CA",
+   "CAN"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1930",
+    "label": "Ottawa",
+    "coords": [
+     [
+      45.4247,
+      -75.695
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "CHE": {
+  "iso3": "CHE",
+  "member_of": [],
+  "official_languages": [
+   "French",
+   "German",
+   "Italian",
+   "Romansh"
+  ],
+  "currencies": [
+   "Swiss franc"
+  ],
+  "qid": "Q39",
+  "label": "Switzerland",
+  "enwiki_title": "Switzerland",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Confoederatio Helvetica",
+   "Swiss",
+   "Swiss Confederation"
+  ],
+  "capitals": [
+   {
+    "qid": "Q70",
+    "label": "Bern",
+    "coords": [
+     [
+      46.948,
+      7.4474
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "CHL": {
+  "iso3": "CHL",
+  "member_of": [],
+  "official_languages": [
+   "Spanish"
+  ],
+  "currencies": [
+   "Chilean peso",
+   "Unidad de Fomento"
+  ],
+  "qid": "Q298",
+  "label": "Chile",
+  "enwiki_title": "Chile",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "CHI",
+   "Republic of Chile"
+  ],
+  "capitals": [
+   {
+    "qid": "Q2887",
+    "label": "Santiago",
+    "coords": [
+     [
+      -33.4375,
+      -70.65
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "CHN": {
+  "iso3": "CHN",
+  "member_of": [],
+  "official_languages": [
+   "Chinese",
+   "Putonghua",
+   "Standard Chinese",
+   "languages of China"
+  ],
+  "currencies": [
+   "renminbi"
+  ],
+  "qid": "Q148",
+  "label": "People's Republic of China",
+  "enwiki_title": "China",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "China PR",
+   "Communist China",
+   "P.R.C.",
+   "PR China",
+   "Red China",
+   "The PRC",
+   "cn",
+   "the People's Republic of China"
+  ],
+  "capitals": [
+   {
+    "qid": "Q956",
+    "label": "Beijing",
+    "coords": [
+     [
+      39.904,
+      116.4075
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "CIV": {
+  "iso3": "CIV",
+  "member_of": [],
+  "official_languages": [
+   "French"
+  ],
+  "currencies": [
+   "West African CFA franc"
+  ],
+  "qid": "Q1008",
+  "label": "Ivory Coast",
+  "enwiki_title": "Ivory Coast",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Cote Ivoire",
+   "Cote d'Ivoire",
+   "Cote d'lvoire",
+   "Cote-d'Ivoire",
+   "Côte-d'Ivoire",
+   "Republic of Cote d'Ivoire",
+   "Republic of Côte d'Ivoire",
+   "Republic of Ivory Coast",
+   "Republic of the Ivory Coast",
+   "The Ivory Coast",
+   "ci"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3768",
+    "label": "Yamoussoukro",
+    "coords": [
+     [
+      6.8161,
+      -5.2742
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "CMR": {
+  "iso3": "CMR",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "French"
+  ],
+  "currencies": [
+   "Central African CFA franc"
+  ],
+  "qid": "Q1009",
+  "label": "Cameroon",
+  "enwiki_title": "Cameroon",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Cameroon"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3808",
+    "label": "Yaoundé",
+    "coords": [
+     [
+      3.8578,
+      11.5181
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "COD": {
+  "iso3": "COD",
+  "member_of": [],
+  "official_languages": [
+   "French"
+  ],
+  "currencies": [
+   "Congolese franc"
+  ],
+  "qid": "Q974",
+  "label": "Democratic Republic of the Congo",
+  "enwiki_title": "Democratic Republic of the Congo",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "COD",
+   "Congo (Kinshasa)",
+   "D.R.C.",
+   "DR Congo",
+   "DRC",
+   "Dem. Rep. Congo",
+   "Dem. Republic of Congo",
+   "Dem. Republic of the Congo",
+   "Democratic Republic of Congo",
+   "cd"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3838",
+    "label": "Kinshasa",
+    "coords": [
+     [
+      -4.3219,
+      15.3119
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "COG": {
+  "iso3": "COG",
+  "member_of": [],
+  "official_languages": [
+   "French"
+  ],
+  "currencies": [
+   "Central African CFA franc"
+  ],
+  "qid": "Q971",
+  "label": "Republic of the Congo",
+  "enwiki_title": "Republic of the Congo",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Congo (Brazzaville)",
+   "Congo Republic",
+   "Rep. Congo",
+   "Republic of Congo",
+   "Republique du Congo",
+   "République du Congo",
+   "cg"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3844",
+    "label": "Brazzaville",
+    "coords": [
+     [
+      -4.2694,
+      15.2711
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "COL": {
+  "iso3": "COL",
+  "member_of": [],
+  "official_languages": [
+   "Spanish"
+  ],
+  "currencies": [
+   "Colombian peso"
+  ],
+  "qid": "Q739",
+  "label": "Colombia",
+  "enwiki_title": "Colombia",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Colombiá",
+   "Republic of Colombia",
+   "The Republic of Colombia"
+  ],
+  "capitals": [
+   {
+    "qid": "Q2841",
+    "label": "Bogotá",
+    "coords": [
+     [
+      4.6097,
+      -74.0817
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "COM": {
+  "iso3": "COM",
+  "member_of": [],
+  "official_languages": [
+   "Arabic",
+   "Comorian",
+   "French"
+  ],
+  "currencies": [
+   "Comorian franc"
+  ],
+  "qid": "Q970",
+  "label": "Comoros",
+  "enwiki_title": "Comoros",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Juzur al-Qamar",
+   "Juzur al-Qumur",
+   "Massiwa ya komori",
+   "Udzima wa Komori",
+   "Union des Comores",
+   "Union of the Comoros",
+   "al-Ittiḥād al-Qumurī",
+   "km",
+   "ouvoimoja wakomori",
+   "the Comoros"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3901",
+    "label": "Moroni",
+    "coords": [
+     [
+      -11.7036,
+      43.2536
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "CPV": {
+  "iso3": "CPV",
+  "member_of": [],
+  "official_languages": [
+   "Cape Verdean Creole",
+   "Portuguese"
+  ],
+  "currencies": [
+   "Cape Verdean escudo"
+  ],
+  "qid": "Q1011",
+  "label": "Cape Verde",
+  "enwiki_title": "Cape Verde",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Cape Verde Islands",
+   "Republic of Cabo Verde",
+   "Republic of Cape Verde"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3751",
+    "label": "Praia",
+    "coords": [
+     [
+      14.9177,
+      -23.5092
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "CRI": {
+  "iso3": "CRI",
+  "member_of": [],
+  "official_languages": [
+   "Spanish"
+  ],
+  "currencies": [
+   "Costa Rican colón"
+  ],
+  "qid": "Q800",
+  "label": "Costa Rica",
+  "enwiki_title": "Costa Rica",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Costa Rica",
+   "cr"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3070",
+    "label": "San José",
+    "coords": [
+     [
+      9.9327,
+      -84.0796
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "CUB": {
+  "iso3": "CUB",
+  "member_of": [],
+  "official_languages": [
+   "Spanish"
+  ],
+  "currencies": [
+   "Cuban peso",
+   "convertible peso"
+  ],
+  "qid": "Q241",
+  "label": "Cuba",
+  "enwiki_title": "Cuba",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Republic of Cuba",
+   "cu"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1563",
+    "label": "Havana",
+    "coords": [
+     [
+      23.1367,
+      -82.3589
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "CYP": {
+  "iso3": "CYP",
+  "member_of": [
+   "Q458",
+   "Q7785"
+  ],
+  "official_languages": [
+   "Modern Greek",
+   "Turkish"
+  ],
+  "currencies": [
+   "All-Russian Classifier of Currencies",
+   "euro"
+  ],
+  "qid": "Q229",
+  "label": "Cyprus",
+  "enwiki_title": "Cyprus",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Greek Administration of Southern Cyprus",
+   "Greek Cypriot State",
+   "Republic of Cyprus"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3856",
+    "label": "Nicosia",
+    "coords": [
+     [
+      35.1725,
+      33.365
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "CZE": {
+  "iso3": "CZE",
+  "member_of": [
+   "Q458",
+   "Q7184"
+  ],
+  "official_languages": [
+   "Czech"
+  ],
+  "currencies": [
+   "Czech koruna"
+  ],
+  "qid": "Q213",
+  "label": "Czech Republic",
+  "enwiki_title": "Czech Republic",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Czechia",
+   "the Czech Republic"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1085",
+    "label": "Prague",
+    "coords": [
+     [
+      50.0875,
+      14.4214
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "DEU": {
+  "iso3": "DEU",
+  "member_of": [
+   "Q458",
+   "Q7184"
+  ],
+  "official_languages": [
+   "German"
+  ],
+  "currencies": [
+   "euro"
+  ],
+  "qid": "Q183",
+  "label": "Germany",
+  "enwiki_title": "Germany",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "BRD",
+   "DE",
+   "DEU",
+   "FRG",
+   "Federal Republic of Germany"
+  ],
+  "capitals": [
+   {
+    "qid": "Q64",
+    "label": "Berlin",
+    "coords": [
+     [
+      52.5167,
+      13.3833
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "DJI": {
+  "iso3": "DJI",
+  "member_of": [],
+  "official_languages": [
+   "Arabic",
+   "French"
+  ],
+  "currencies": [
+   "Djiboutian franc"
+  ],
+  "qid": "Q977",
+  "label": "Djibouti",
+  "enwiki_title": "Djibouti",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Gabuuti",
+   "Jabuuti",
+   "Jībūtī",
+   "Republic of Djibouti",
+   "dj"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3604",
+    "label": "Djibouti",
+    "coords": [
+     [
+      11.595,
+      43.1481
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "DMA": {
+  "iso3": "DMA",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English"
+  ],
+  "currencies": [
+   "Eastern Caribbean dollar"
+  ],
+  "qid": "Q784",
+  "label": "Dominica",
+  "enwiki_title": "Dominica",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Commonwealth of Dominica",
+   "DOM",
+   "Island of Dominica",
+   "The Commonwealth of Dominica",
+   "Wai'tu kubuli",
+   "Wai‘tu kubuli",
+   "dm"
+  ],
+  "capitals": [
+   {
+    "qid": "Q36281",
+    "label": "Roseau",
+    "coords": [
+     [
+      15.3,
+      -61.3833
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "DNK": {
+  "iso3": "DNK",
+  "member_of": [
+   "Q458"
+  ],
+  "official_languages": [
+   "Danish"
+  ],
+  "currencies": [
+   "Danish krone"
+  ],
+  "qid": "Q35",
+  "label": "Denmark",
+  "enwiki_title": "Denmark",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Danemark",
+   "Dania",
+   "Danmark",
+   "Denmark proper",
+   "TAN",
+   "dk",
+   "metropolitan Denmark"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1748",
+    "label": "Copenhagen",
+    "coords": [
+     [
+      55.6761,
+      12.5689
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "DOM": {
+  "iso3": "DOM",
+  "member_of": [],
+  "official_languages": [
+   "Spanish"
+  ],
+  "currencies": [
+   "Dominican peso"
+  ],
+  "qid": "Q786",
+  "label": "Dominican Republic",
+  "enwiki_title": "Dominican Republic",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "DomRep",
+   "Dominicana",
+   "RD",
+   "Republica Dominicana",
+   "República Dominicana"
+  ],
+  "capitals": [
+   {
+    "qid": "Q34820",
+    "label": "Santo Domingo",
+    "coords": [
+     [
+      18.4625,
+      -69.9361
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "DZA": {
+  "iso3": "DZA",
+  "member_of": [],
+  "official_languages": [
+   "Arabic",
+   "Standard Algerian Berber"
+  ],
+  "currencies": [
+   "Algerian dinar"
+  ],
+  "qid": "Q262",
+  "label": "Algeria",
+  "enwiki_title": "Algeria",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Djazaïr",
+   "Dzayer",
+   "People's Democratic Republic of Algeria"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3561",
+    "label": "Algiers",
+    "coords": [
+     [
+      36.7764,
+      3.0586
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "ECU": {
+  "iso3": "ECU",
+  "member_of": [],
+  "official_languages": [
+   "Northern Quichua",
+   "Shuar",
+   "Spanish"
+  ],
+  "currencies": [
+   "United States dollar"
+  ],
+  "qid": "Q736",
+  "label": "Ecuador",
+  "enwiki_title": "Ecuador",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Ecuador",
+   "Republic of Equator",
+   "Republic of the Equator",
+   "The Ecuadorian State"
+  ],
+  "capitals": [
+   {
+    "qid": "Q2900",
+    "label": "Quito",
+    "coords": [
+     [
+      -0.22,
+      -78.5125
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "EGY": {
+  "iso3": "EGY",
+  "member_of": [],
+  "official_languages": [
+   "Arabic"
+  ],
+  "currencies": [
+   "Egyptian pound"
+  ],
+  "qid": "Q79",
+  "label": "Egypt",
+  "enwiki_title": "Egypt",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Arab Rep. Egypt",
+   "Arab Republic of Egypt",
+   "Misr",
+   "Rep. Egypt",
+   "Republic of Egypt"
+  ],
+  "capitals": [
+   {
+    "qid": "Q85",
+    "label": "Cairo",
+    "coords": [
+     [
+      30.0444,
+      31.2358
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "ERI": {
+  "iso3": "ERI",
+  "member_of": [],
+  "official_languages": [
+   "Arabic",
+   "English",
+   "Tigrinya"
+  ],
+  "currencies": [
+   "nakfa"
+  ],
+  "qid": "Q986",
+  "label": "Eritrea",
+  "enwiki_title": "Eritrea",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Ertrā",
+   "Iritriyā",
+   "State of Eritrea",
+   "er"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3642",
+    "label": "Asmara",
+    "coords": [
+     [
+      15.3333,
+      38.9167
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "ESP": {
+  "iso3": "ESP",
+  "member_of": [
+   "Q458",
+   "Q7184"
+  ],
+  "official_languages": [
+   "Basque",
+   "Catalan",
+   "Galician",
+   "Occitan",
+   "Spanish"
+  ],
+  "currencies": [
+   "euro"
+  ],
+  "qid": "Q29",
+  "label": "Spain",
+  "enwiki_title": "Spain",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Kingdom of Spain"
+  ],
+  "capitals": [
+   {
+    "qid": "Q2807",
+    "label": "Madrid",
+    "coords": [
+     [
+      40.4169,
+      -3.7033
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "EST": {
+  "iso3": "EST",
+  "member_of": [
+   "Q458",
+   "Q7184"
+  ],
+  "official_languages": [
+   "Estonian"
+  ],
+  "currencies": [
+   "euro"
+  ],
+  "qid": "Q191",
+  "label": "Estonia",
+  "enwiki_title": "Estonia",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Eesti Vabariik",
+   "Estland",
+   "Republic of Estonia",
+   "ee"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1770",
+    "label": "Tallinn",
+    "coords": [
+     [
+      59.4372,
+      24.745
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "ETH": {
+  "iso3": "ETH",
+  "member_of": [],
+  "official_languages": [
+   "Amharic"
+  ],
+  "currencies": [
+   "bir"
+  ],
+  "qid": "Q115",
+  "label": "Ethiopia",
+  "enwiki_title": "Ethiopia",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Federal Democratic Republic of Ethiopia",
+   "et"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3624",
+    "label": "Addis Ababa",
+    "coords": [
+     [
+      9.0358,
+      38.7525
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "FIN": {
+  "iso3": "FIN",
+  "member_of": [
+   "Q458",
+   "Q7184"
+  ],
+  "official_languages": [
+   "Finnish",
+   "Swedish"
+  ],
+  "currencies": [
+   "euro"
+  ],
+  "qid": "Q33",
+  "label": "Finland",
+  "enwiki_title": "Finland",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Finnia",
+   "Land of Thousand Lakes",
+   "Republic of Finland",
+   "Republiken Finland",
+   "Suomen tasavalta",
+   "fi"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1757",
+    "label": "Helsinki",
+    "coords": [
+     [
+      60.1708,
+      24.9375
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "FJI": {
+  "iso3": "FJI",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "Fiji Hindi",
+   "Fijian"
+  ],
+  "currencies": [
+   "Fijian dollar"
+  ],
+  "qid": "Q712",
+  "label": "Fiji",
+  "enwiki_title": "Fiji",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Fijī",
+   "Fijī Gaṇarājya",
+   "Matanitu Tugalala o Viti",
+   "Republic of Fiji",
+   "Republic of the Fiji Islands",
+   "Viti",
+   "fj"
+  ],
+  "capitals": [
+   {
+    "qid": "Q38807",
+    "label": "Suva",
+    "coords": [
+     [
+      -18.1267,
+      178.44
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "FRA": {
+  "iso3": "FRA",
+  "member_of": [
+   "Q458",
+   "Q7184"
+  ],
+  "official_languages": [
+   "French"
+  ],
+  "currencies": [
+   "CFP Franc",
+   "euro"
+  ],
+  "qid": "Q142",
+  "label": "France",
+  "enwiki_title": "France",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "French Republic"
+  ],
+  "capitals": [
+   {
+    "qid": "Q90",
+    "label": "Paris",
+    "coords": [
+     [
+      48.8567,
+      2.3522
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "FSM": {
+  "iso3": "FSM",
+  "member_of": [],
+  "official_languages": [
+   "English"
+  ],
+  "currencies": [
+   "United States dollar"
+  ],
+  "qid": "Q702",
+  "label": "Federated States of Micronesia",
+  "enwiki_title": "Federated States of Micronesia",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "FSM",
+   "Fed. Sts. Micronesia",
+   "Fed. Sts. of Micronesia",
+   "Federated States of Micronesia, FSM",
+   "Micronesia",
+   "fm"
+  ],
+  "capitals": [
+   {
+    "qid": "Q42751",
+    "label": "Palikir",
+    "coords": [
+     [
+      6.9178,
+      158.185
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "GAB": {
+  "iso3": "GAB",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "French"
+  ],
+  "currencies": [
+   "Central African CFA franc"
+  ],
+  "qid": "Q1000",
+  "label": "Gabon",
+  "enwiki_title": "Gabon",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "GAB",
+   "Gabonese Republic",
+   "Republique Gabonaise",
+   "République Gabonaise",
+   "ga"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3825",
+    "label": "Libreville",
+    "coords": [
+     [
+      0.4078,
+      9.4403
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "GBR": {
+  "iso3": "GBR",
+  "member_of": [
+   "Q7184"
+  ],
+  "official_languages": [
+   "British Sign Language",
+   "Cornish",
+   "English",
+   "Irish",
+   "Scots",
+   "Scottish Gaelic",
+   "Ulster Scots",
+   "Welsh"
+  ],
+  "currencies": [
+   "pound sterling"
+  ],
+  "qid": "Q145",
+  "label": "United Kingdom",
+  "enwiki_title": "United Kingdom",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "G B",
+   "Great Britain",
+   "Great Britain and Northern Ireland",
+   "U K",
+   "United Kingdom of Great Britain and Northern Ireland",
+   "the UK",
+   "the United Kingdom",
+   "the United Kingdom of Great Britain and Northern Ireland"
+  ],
+  "capitals": [
+   {
+    "qid": "Q84",
+    "label": "London",
+    "coords": [
+     [
+      51.5072,
+      -0.1275
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "GEO": {
+  "iso3": "GEO",
+  "member_of": [],
+  "official_languages": [
+   "Abkhaz",
+   "Georgian"
+  ],
+  "currencies": [
+   "Georgian lari"
+  ],
+  "qid": "Q230",
+  "label": "Georgia",
+  "enwiki_title": "Georgia (country)",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Georgia (Sakartvelo)",
+   "Georgia (country)",
+   "Republic of Georgia",
+   "Sakartvelo"
+  ],
+  "capitals": [
+   {
+    "qid": "Q994",
+    "label": "Tbilisi",
+    "coords": [
+     [
+      41.7225,
+      44.7925
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "GHA": {
+  "iso3": "GHA",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English"
+  ],
+  "currencies": [
+   "Ghana Pesewa",
+   "Ghana cedi"
+  ],
+  "qid": "Q117",
+  "label": "Ghana",
+  "enwiki_title": "Ghana",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [],
+  "capitals": [
+   {
+    "qid": "Q3761",
+    "label": "Accra",
+    "coords": [
+     [
+      5.556,
+      -0.1969
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "GIN": {
+  "iso3": "GIN",
+  "member_of": [],
+  "official_languages": [
+   "French",
+   "languages of Guinea"
+  ],
+  "currencies": [
+   "Guinean franc"
+  ],
+  "qid": "Q1006",
+  "label": "Guinea",
+  "enwiki_title": "Guinea",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "GUI",
+   "Guinea-Conakry",
+   "Republic of Guinea",
+   "gn"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3733",
+    "label": "Conakry",
+    "coords": [
+     [
+      9.5092,
+      -13.7122
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "GMB": {
+  "iso3": "GMB",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English"
+  ],
+  "currencies": [
+   "dalasi"
+  ],
+  "qid": "Q1005",
+  "label": "The Gambia",
+  "enwiki_title": "The Gambia",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Gambia",
+   "Islamic Republic of the Gambia",
+   "Republic of the Gambia"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3726",
+    "label": "Banjul",
+    "coords": [
+     [
+      13.4531,
+      -16.5775
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "GNB": {
+  "iso3": "GNB",
+  "member_of": [],
+  "official_languages": [
+   "Portuguese"
+  ],
+  "currencies": [
+   "Guinea-Bissau peso",
+   "West African CFA franc"
+  ],
+  "qid": "Q1007",
+  "label": "Guinea-Bissau",
+  "enwiki_title": "Guinea-Bissau",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "GBS",
+   "Republic of Guinea-Bissau",
+   "gw"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3739",
+    "label": "Bissau",
+    "coords": [
+     [
+      11.86,
+      -15.5833
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "GNQ": {
+  "iso3": "GNQ",
+  "member_of": [],
+  "official_languages": [
+   "French",
+   "Portuguese",
+   "Spanish"
+  ],
+  "currencies": [
+   "Central African CFA franc"
+  ],
+  "qid": "Q983",
+  "label": "Equatorial Guinea",
+  "enwiki_title": "Equatorial Guinea",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "GEQ",
+   "Republic of Equatorial Guinea",
+   "gq"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1140136",
+    "label": "Ciudad de la Paz",
+    "coords": [
+     [
+      1.5917,
+      10.8222
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "GRC": {
+  "iso3": "GRC",
+  "member_of": [
+   "Q458",
+   "Q7184"
+  ],
+  "official_languages": [
+   "Demotic Greek",
+   "Greek",
+   "Modern Greek"
+  ],
+  "currencies": [
+   "euro"
+  ],
+  "qid": "Q41",
+  "label": "Greece",
+  "enwiki_title": "Greece",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Greek Republic",
+   "Hellas, Greece",
+   "Hellenic Republic",
+   "el",
+   "gr"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1524",
+    "label": "Athens",
+    "coords": [
+     [
+      37.9842,
+      23.7281
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "GRD": {
+  "iso3": "GRD",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "Grenadian Creole English"
+  ],
+  "currencies": [
+   "Eastern Caribbean dollar"
+  ],
+  "qid": "Q769",
+  "label": "Grenada",
+  "enwiki_title": "Grenada",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "GRN",
+   "gd"
+  ],
+  "capitals": [
+   {
+    "qid": "Q41547",
+    "label": "St. George's",
+    "coords": [
+     [
+      12.0525,
+      -61.7531
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "GTM": {
+  "iso3": "GTM",
+  "member_of": [],
+  "official_languages": [
+   "Spanish"
+  ],
+  "currencies": [
+   "quetzal"
+  ],
+  "qid": "Q774",
+  "label": "Guatemala",
+  "enwiki_title": "Guatemala",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "GT",
+   "GTM",
+   "Republic of Guatemala",
+   "gt"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1555",
+    "label": "Guatemala City",
+    "coords": [
+     [
+      14.6417,
+      -90.5133
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "GUY": {
+  "iso3": "GUY",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English"
+  ],
+  "currencies": [
+   "Guyanese dollar"
+  ],
+  "qid": "Q734",
+  "label": "Guyana",
+  "enwiki_title": "Guyana",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Co-operative Republic of Guyana",
+   "Republic of Guyana",
+   "gy"
+  ],
+  "capitals": [
+   {
+    "qid": "Q10717",
+    "label": "Georgetown",
+    "coords": [
+     [
+      6.8058,
+      -58.1508
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "HND": {
+  "iso3": "HND",
+  "member_of": [],
+  "official_languages": [
+   "Spanish"
+  ],
+  "currencies": [
+   "Honduran lempira"
+  ],
+  "qid": "Q783",
+  "label": "Honduras",
+  "enwiki_title": "Honduras",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "HON",
+   "Honduran Republic",
+   "Republic of Honduras",
+   "hn"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3238",
+    "label": "Tegucigalpa",
+    "coords": [
+     [
+      14.1058,
+      -87.2047
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "HRV": {
+  "iso3": "HRV",
+  "member_of": [
+   "Q458",
+   "Q7184"
+  ],
+  "official_languages": [
+   "Croatian"
+  ],
+  "currencies": [
+   "euro"
+  ],
+  "qid": "Q224",
+  "label": "Croatia",
+  "enwiki_title": "Croatia",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "RH",
+   "Republic of Croatia"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1435",
+    "label": "Zagreb",
+    "coords": [
+     [
+      45.8131,
+      15.9772
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "HTI": {
+  "iso3": "HTI",
+  "member_of": [],
+  "official_languages": [
+   "French",
+   "Haitian Creole"
+  ],
+  "currencies": [
+   "United States dollar",
+   "gourde"
+  ],
+  "qid": "Q790",
+  "label": "Haiti",
+  "enwiki_title": "Haiti",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Ayiti",
+   "HAI",
+   "Haitian Republic",
+   "Hayti",
+   "Republic of Haiti",
+   "ht"
+  ],
+  "capitals": [
+   {
+    "qid": "Q34261",
+    "label": "Port-au-Prince",
+    "coords": [
+     [
+      18.5469,
+      -72.3403
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "HUN": {
+  "iso3": "HUN",
+  "member_of": [
+   "Q458",
+   "Q7184"
+  ],
+  "official_languages": [
+   "Hungarian"
+  ],
+  "currencies": [
+   "forint"
+  ],
+  "qid": "Q28",
+  "label": "Hungary",
+  "enwiki_title": "Hungary",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [],
+  "capitals": [
+   {
+    "qid": "Q1781",
+    "label": "Budapest",
+    "coords": [
+     [
+      47.4983,
+      19.0408
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "IDN": {
+  "iso3": "IDN",
+  "member_of": [],
+  "official_languages": [
+   "Indonesian"
+  ],
+  "currencies": [
+   "rupiah"
+  ],
+  "qid": "Q252",
+  "label": "Indonesia",
+  "enwiki_title": "Indonesia",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Republic of Indonesia",
+   "id"
+  ],
+  "capitals": [
+   {
+    "qid": "Q110601629",
+    "label": "Nusantara",
+    "coords": [
+     [
+      -0.973,
+      116.7088
+     ]
+    ]
+   },
+   {
+    "qid": "Q3630",
+    "label": "Jakarta",
+    "coords": [
+     [
+      -6.1753,
+      106.8269
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "IND": {
+  "iso3": "IND",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "Hindi"
+  ],
+  "currencies": [
+   "Indian rupee"
+  ],
+  "qid": "Q668",
+  "label": "India",
+  "enwiki_title": "India",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Al Hind",
+   "Bharat Ganarajya",
+   "Bharata",
+   "Bharatvarsh",
+   "Hindoostan",
+   "Hindustan",
+   "Indostan",
+   "Republic of India",
+   "Tenjiku",
+   "Tianzhu"
+  ],
+  "capitals": [
+   {
+    "qid": "Q987",
+    "label": "New Delhi",
+    "coords": [
+     [
+      28.6139,
+      77.2089
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "IRL": {
+  "iso3": "IRL",
+  "member_of": [
+   "Q458"
+  ],
+  "official_languages": [
+   "English",
+   "Irish"
+  ],
+  "currencies": [
+   "Irish euro coin",
+   "euro"
+  ],
+  "qid": "Q27",
+  "label": "Ireland",
+  "enwiki_title": "Republic of Ireland",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Irish Republic",
+   "Republic of Ireland",
+   "Southern Ireland"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1761",
+    "label": "Dublin",
+    "coords": [
+     [
+      53.3497,
+      -6.2603
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "IRN": {
+  "iso3": "IRN",
+  "member_of": [],
+  "official_languages": [
+   "Persian"
+  ],
+  "currencies": [
+   "Iranian rial"
+  ],
+  "qid": "Q794",
+  "label": "Iran",
+  "enwiki_title": "Iran",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "IRI",
+   "Islamic Rep. Iran",
+   "Islamic Republic of Iran",
+   "ir"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3616",
+    "label": "Tehran",
+    "coords": [
+     [
+      35.6889,
+      51.3897
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "IRQ": {
+  "iso3": "IRQ",
+  "member_of": [],
+  "official_languages": [
+   "Arabic",
+   "Kurdish language"
+  ],
+  "currencies": [
+   "Iraqi dinar"
+  ],
+  "qid": "Q796",
+  "label": "Iraq",
+  "enwiki_title": "Iraq",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Iraq",
+   "iq"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1530",
+    "label": "Baghdad",
+    "coords": [
+     [
+      33.3153,
+      44.3661
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "ISL": {
+  "iso3": "ISL",
+  "member_of": [
+   "Q7184"
+  ],
+  "official_languages": [
+   "Icelandic"
+  ],
+  "currencies": [
+   "Icelandic króna"
+  ],
+  "qid": "Q189",
+  "label": "Iceland",
+  "enwiki_title": "Iceland",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Icelandic republic",
+   "Isl.",
+   "Republic of Iceland",
+   "Ysland"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1764",
+    "label": "Reykjavík",
+    "coords": [
+     [
+      64.1475,
+      -21.935
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "ISR": {
+  "iso3": "ISR",
+  "member_of": [],
+  "official_languages": [
+   "Hebrew"
+  ],
+  "currencies": [
+   "new shekel"
+  ],
+  "qid": "Q801",
+  "label": "Israel",
+  "enwiki_title": "Israel",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "State of Israel",
+   "Yisrael",
+   "il"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1218",
+    "label": "Jerusalem",
+    "coords": [
+     [
+      31.7767,
+      35.2342
+     ]
+    ]
+   },
+   {
+    "qid": "Q33935",
+    "label": "Tel Aviv",
+    "coords": [
+     [
+      32.08,
+      34.78
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "ITA": {
+  "iso3": "ITA",
+  "member_of": [
+   "Q458",
+   "Q7184"
+  ],
+  "official_languages": [
+   "Italian"
+  ],
+  "currencies": [
+   "euro"
+  ],
+  "qid": "Q38",
+  "label": "Italy",
+  "enwiki_title": "Italy",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Italian Republic",
+   "Republic of Italy"
+  ],
+  "capitals": [
+   {
+    "qid": "Q220",
+    "label": "Rome",
+    "coords": [
+     [
+      41.8931,
+      12.4828
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "JAM": {
+  "iso3": "JAM",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "Jamaican Patois"
+  ],
+  "currencies": [
+   "Jamaican dollar"
+  ],
+  "qid": "Q766",
+  "label": "Jamaica",
+  "enwiki_title": "Jamaica",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Commonwealth of Jamaica",
+   "JA"
+  ],
+  "capitals": [
+   {
+    "qid": "Q34692",
+    "label": "Kingston",
+    "coords": [
+     [
+      17.9714,
+      -76.7931
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "JOR": {
+  "iso3": "JOR",
+  "member_of": [],
+  "official_languages": [
+   "Arabic"
+  ],
+  "currencies": [
+   "Jordanian dinar"
+  ],
+  "qid": "Q810",
+  "label": "Jordan",
+  "enwiki_title": "Jordan",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Giordania",
+   "HKJ",
+   "Hashemite Kingdom of Jordan",
+   "ISO 3166-1:JO",
+   "Kingdom of Jordan",
+   "State of Jordan",
+   "Yarden"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3805",
+    "label": "Amman",
+    "coords": [
+     [
+      31.931,
+      35.9261
+     ],
+     [
+      31.95,
+      35.9333
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "JPN": {
+  "iso3": "JPN",
+  "member_of": [],
+  "official_languages": [
+   "Japanese"
+  ],
+  "currencies": [
+   "yen"
+  ],
+  "qid": "Q17",
+  "label": "Japan",
+  "enwiki_title": "Japan",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Iapan",
+   "Iapon",
+   "Land of Rising Sun",
+   "Land of the Rising Sun",
+   "Nihon-koku",
+   "Nippon-koku",
+   "State of Japan"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1490",
+    "label": "Tokyo",
+    "coords": [
+     [
+      35.6894,
+      139.6917
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "KAZ": {
+  "iso3": "KAZ",
+  "member_of": [],
+  "official_languages": [
+   "Kazakh",
+   "Russian"
+  ],
+  "currencies": [
+   "Kazakhstani tenge"
+  ],
+  "qid": "Q232",
+  "label": "Kazakhstan",
+  "enwiki_title": "Kazakhstan",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Kazakhstan",
+   "Republic of Qazaqstan",
+   "kz"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1520",
+    "label": "Astana",
+    "coords": [
+     [
+      51.1333,
+      71.4333
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "KEN": {
+  "iso3": "KEN",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "Swahili"
+  ],
+  "currencies": [
+   "Kenyan shilling"
+  ],
+  "qid": "Q114",
+  "label": "Kenya",
+  "enwiki_title": "Kenya",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Kenya",
+   "ke"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3870",
+    "label": "Nairobi",
+    "coords": [
+     [
+      -1.2864,
+      36.8172
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "KGZ": {
+  "iso3": "KGZ",
+  "member_of": [],
+  "official_languages": [
+   "Kyrgyz",
+   "Russian"
+  ],
+  "currencies": [
+   "Kyrgyz som"
+  ],
+  "qid": "Q813",
+  "label": "Kyrgyzstan",
+  "enwiki_title": "Kyrgyzstan",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Kyrgyz Republic",
+   "kg"
+  ],
+  "capitals": [
+   {
+    "qid": "Q9361",
+    "label": "Bishkek",
+    "coords": [
+     [
+      42.8667,
+      74.5667
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "KHM": {
+  "iso3": "KHM",
+  "member_of": [],
+  "official_languages": [
+   "Khmer"
+  ],
+  "currencies": [
+   "riel"
+  ],
+  "qid": "Q424",
+  "label": "Cambodia",
+  "enwiki_title": "Cambodia",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Camboya",
+   "Campuchia",
+   "Kambodzha",
+   "Kamboja",
+   "Kampuchea",
+   "Kingdom of Cambodia",
+   "kh"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1850",
+    "label": "Phnom Penh",
+    "coords": [
+     [
+      11.5696,
+      104.921
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "KIR": {
+  "iso3": "KIR",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "Gilbertese"
+  ],
+  "currencies": [
+   "Australian dollar",
+   "Kiribati dollar"
+  ],
+  "qid": "Q710",
+  "label": "Kiribati",
+  "enwiki_title": "Kiribati",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Republic of Kiribati",
+   "ki"
+  ],
+  "capitals": [
+   {
+    "qid": "Q131233",
+    "label": "South Tarawa",
+    "coords": [
+     [
+      1.3333,
+      172.9667
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "KNA": {
+  "iso3": "KNA",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English"
+  ],
+  "currencies": [
+   "Eastern Caribbean dollar"
+  ],
+  "qid": "Q763",
+  "label": "Saint Kitts and Nevis",
+  "enwiki_title": "Saint Kitts and Nevis",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Federation of Saint Christopher and Nevis",
+   "Federation of Saint Kitts and Nevis",
+   "Kitts & Nevis",
+   "Kitts and Nevis",
+   "Saint Christopher and Nevis",
+   "St Kitts & Nevis",
+   "St Kitts and Nevis",
+   "St. Kitts & Nevis",
+   "St. Kitts and Nevis"
+  ],
+  "capitals": [
+   {
+    "qid": "Q41295",
+    "label": "Basseterre",
+    "coords": [
+     [
+      17.2983,
+      -62.7342
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "KOR": {
+  "iso3": "KOR",
+  "member_of": [],
+  "official_languages": [
+   "Korean",
+   "Korean Sign Language"
+  ],
+  "currencies": [
+   "won"
+  ],
+  "qid": "Q884",
+  "label": "South Korea",
+  "enwiki_title": "South Korea",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Choson",
+   "Daehan Minguk",
+   "Daehanminguk",
+   "Hanguk",
+   "Korea (South)",
+   "Korea Republic",
+   "Rep. Korea",
+   "Republic of Korea",
+   "S. Korea",
+   "Silla"
+  ],
+  "capitals": [
+   {
+    "qid": "Q8684",
+    "label": "Seoul",
+    "coords": [
+     [
+      37.56,
+      126.99
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "KWT": {
+  "iso3": "KWT",
+  "member_of": [],
+  "official_languages": [
+   "Arabic"
+  ],
+  "currencies": [
+   "Kuwaiti dinar"
+  ],
+  "qid": "Q817",
+  "label": "Kuwait",
+  "enwiki_title": "Kuwait",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "State of Kuwait",
+   "kw"
+  ],
+  "capitals": [
+   {
+    "qid": "Q35178",
+    "label": "Kuwait City",
+    "coords": [
+     [
+      29.375,
+      47.98
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "LAO": {
+  "iso3": "LAO",
+  "member_of": [],
+  "official_languages": [
+   "Lao"
+  ],
+  "currencies": [
+   "Lao kip"
+  ],
+  "qid": "Q819",
+  "label": "Laos",
+  "enwiki_title": "Laos",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Lao PDR",
+   "Lao People's Democratic Republic",
+   "la"
+  ],
+  "capitals": [
+   {
+    "qid": "Q9326",
+    "label": "Vientiane",
+    "coords": [
+     [
+      17.98,
+      102.63
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "LBN": {
+  "iso3": "LBN",
+  "member_of": [],
+  "official_languages": [
+   "Arabic"
+  ],
+  "currencies": [
+   "Lebanese pound"
+  ],
+  "qid": "Q822",
+  "label": "Lebanon",
+  "enwiki_title": "Lebanon",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Lebanese Republic",
+   "Lubnan",
+   "Republic of Lebanon",
+   "State of Lebanon",
+   "lb"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3820",
+    "label": "Beirut",
+    "coords": [
+     [
+      33.8869,
+      35.5131
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "LBR": {
+  "iso3": "LBR",
+  "member_of": [],
+  "official_languages": [
+   "English"
+  ],
+  "currencies": [
+   "Liberian dollar",
+   "United States dollar"
+  ],
+  "qid": "Q1014",
+  "label": "Liberia",
+  "enwiki_title": "Liberia",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Liber",
+   "Republic of Liberia",
+   "lr"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3748",
+    "label": "Monrovia",
+    "coords": [
+     [
+      6.3106,
+      -10.8047
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "LBY": {
+  "iso3": "LBY",
+  "member_of": [],
+  "official_languages": [
+   "Arabic",
+   "Modern Standard Arabic"
+  ],
+  "currencies": [
+   "Libyan dinar"
+  ],
+  "qid": "Q1016",
+  "label": "Libya",
+  "enwiki_title": "Libya",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "LBA",
+   "State of Libya",
+   "ly"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3579",
+    "label": "Tripoli",
+    "coords": [
+     [
+      32.8875,
+      13.1875
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "LCA": {
+  "iso3": "LCA",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English"
+  ],
+  "currencies": [
+   "Eastern Caribbean dollar"
+  ],
+  "qid": "Q760",
+  "label": "Saint Lucia",
+  "enwiki_title": "Saint Lucia",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Hewanorra",
+   "Iyonola",
+   "St Lucia",
+   "St. Lucia",
+   "lc",
+   "lca"
+  ],
+  "capitals": [
+   {
+    "qid": "Q41699",
+    "label": "Castries",
+    "coords": [
+     [
+      14.0108,
+      -60.9894
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "LIE": {
+  "iso3": "LIE",
+  "member_of": [],
+  "official_languages": [
+   "German"
+  ],
+  "currencies": [
+   "Swiss franc"
+  ],
+  "qid": "Q347",
+  "label": "Liechtenstein",
+  "enwiki_title": "Liechtenstein",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "FL",
+   "Principality of Liechtenstein",
+   "li"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1844",
+    "label": "Vaduz",
+    "coords": [
+     [
+      47.1406,
+      9.5222
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "LKA": {
+  "iso3": "LKA",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "Sinhala",
+   "Tamil"
+  ],
+  "currencies": [
+   "Sri Lankan rupee"
+  ],
+  "qid": "Q854",
+  "label": "Sri Lanka",
+  "enwiki_title": "Sri Lanka",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Ceylan",
+   "Democratic Socialist Republic of Sri Lanka",
+   "Lanka, Sri",
+   "SRI",
+   "Serendib",
+   "Srilanka",
+   "Taprobane",
+   "ce",
+   "lk",
+   "lke",
+   "sri"
+  ],
+  "capitals": [
+   {
+    "qid": "Q35381",
+    "label": "Colombo",
+    "coords": [
+     [
+      6.9267,
+      79.8606
+     ]
+    ]
+   },
+   {
+    "qid": "Q41963",
+    "label": "Sri Jayawardenepura Kotte",
+    "coords": [
+     [
+      6.9,
+      79.9164
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "LSO": {
+  "iso3": "LSO",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "Sesotho"
+  ],
+  "currencies": [
+   "loti",
+   "rand"
+  ],
+  "qid": "Q1013",
+  "label": "Lesotho",
+  "enwiki_title": "Lesotho",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Kingdom of Lesotho",
+   "LES",
+   "The Mountain Kingdom",
+   "ls"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3909",
+    "label": "Maseru",
+    "coords": [
+     [
+      -29.31,
+      27.48
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "LTU": {
+  "iso3": "LTU",
+  "member_of": [
+   "Q458",
+   "Q7184"
+  ],
+  "official_languages": [
+   "Lithuanian"
+  ],
+  "currencies": [
+   "Lithuanian talonas",
+   "euro"
+  ],
+  "qid": "Q37",
+  "label": "Lithuania",
+  "enwiki_title": "Lithuania",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Lithuania"
+  ],
+  "capitals": [
+   {
+    "qid": "Q216",
+    "label": "Vilnius",
+    "coords": [
+     [
+      54.6872,
+      25.28
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "LUX": {
+  "iso3": "LUX",
+  "member_of": [
+   "Q458",
+   "Q7184"
+  ],
+  "official_languages": [
+   "French",
+   "German",
+   "Luxembourgish"
+  ],
+  "currencies": [
+   "euro"
+  ],
+  "qid": "Q32",
+  "label": "Luxembourg",
+  "enwiki_title": "Luxembourg",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Grand Duchy of Luxembourg"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1842",
+    "label": "Luxembourg",
+    "coords": [
+     [
+      49.6114,
+      6.13
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "LVA": {
+  "iso3": "LVA",
+  "member_of": [
+   "Q458",
+   "Q7184"
+  ],
+  "official_languages": [
+   "Latvian"
+  ],
+  "currencies": [
+   "euro"
+  ],
+  "qid": "Q211",
+  "label": "Latvia",
+  "enwiki_title": "Latvia",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Latveja",
+   "Latvejas Republika",
+   "Latvian Republic",
+   "Latvija",
+   "Latvijas Republika",
+   "Leţmо̄",
+   "Leţmо̄ Vabāmо̄",
+   "Republic of Latvia",
+   "lv"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1773",
+    "label": "Riga",
+    "coords": [
+     [
+      56.9475,
+      24.1069
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "MAR": {
+  "iso3": "MAR",
+  "member_of": [],
+  "official_languages": [
+   "Arabic",
+   "Standard Moroccan Tamazight"
+  ],
+  "currencies": [
+   "Moroccan dirham"
+  ],
+  "qid": "Q1028",
+  "label": "Morocco",
+  "enwiki_title": "Morocco",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Kingdom of Morocco",
+   "Lmaġrib",
+   "Maroc",
+   "Marocco",
+   "al-Maġrib"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3551",
+    "label": "Rabat",
+    "coords": [
+     [
+      34.0211,
+      -6.8414
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "MCO": {
+  "iso3": "MCO",
+  "member_of": [],
+  "official_languages": [
+   "French"
+  ],
+  "currencies": [
+   "euro"
+  ],
+  "qid": "Q235",
+  "label": "Monaco",
+  "enwiki_title": "Monaco",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Fort-Hercule",
+   "Mùnegu",
+   "Principality and Diocese of Monaco",
+   "Principality of Monaco",
+   "Principato di Monaco",
+   "Principatu de Mu̍negu",
+   "Principauté de Monaco",
+   "Prinçipatu de Mùnegu",
+   "mc"
+  ],
+  "capitals": [
+   {
+    "qid": "Q235",
+    "label": "Monaco",
+    "coords": [
+     [
+      43.7311,
+      7.42
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "MDA": {
+  "iso3": "MDA",
+  "member_of": [],
+  "official_languages": [
+   "Romanian"
+  ],
+  "currencies": [
+   "Moldovan leu"
+  ],
+  "qid": "Q217",
+  "label": "Moldova",
+  "enwiki_title": "Moldova",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Moldova"
+  ],
+  "capitals": [
+   {
+    "qid": "Q21197",
+    "label": "Chișinău",
+    "coords": [
+     [
+      47.0228,
+      28.8353
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "MDG": {
+  "iso3": "MDG",
+  "member_of": [],
+  "official_languages": [
+   "French",
+   "Malagasy"
+  ],
+  "currencies": [
+   "ariary"
+  ],
+  "qid": "Q1019",
+  "label": "Madagascar",
+  "enwiki_title": "Madagascar",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Malagascar",
+   "Malagaskar",
+   "Republic of Madagascar",
+   "mg"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3915",
+    "label": "Antananarivo",
+    "coords": [
+     [
+      -18.91,
+      47.525
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "MDV": {
+  "iso3": "MDV",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "Maldivian"
+  ],
+  "currencies": [
+   "Maldivian rufiyaa"
+  ],
+  "qid": "Q826",
+  "label": "Maldives",
+  "enwiki_title": "Maldives",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "MDV",
+   "Republic of Maldives",
+   "mv"
+  ],
+  "capitals": [
+   {
+    "qid": "Q9347",
+    "label": "Malé",
+    "coords": [
+     [
+      4.175,
+      73.5083
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "MEX": {
+  "iso3": "MEX",
+  "member_of": [],
+  "official_languages": [
+   "Nahuatl",
+   "Spanish",
+   "Yucatec Maya"
+  ],
+  "currencies": [
+   "peso"
+  ],
+  "qid": "Q96",
+  "label": "Mexico",
+  "enwiki_title": "Mexico",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "MXN",
+   "Mexican Republic",
+   "Mexican United States",
+   "US of M",
+   "United Mexican States",
+   "United States of Mexico",
+   "mx"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1489",
+    "label": "Mexico City",
+    "coords": [
+     [
+      19.3538,
+      -99.1359
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "MHL": {
+  "iso3": "MHL",
+  "member_of": [],
+  "official_languages": [
+   "English",
+   "Marshallese"
+  ],
+  "currencies": [
+   "SOV",
+   "United States dollar"
+  ],
+  "qid": "Q709",
+  "label": "Marshall Islands",
+  "enwiki_title": "Marshall Islands",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Republic of the Marshall Islands",
+   "mh"
+  ],
+  "capitals": [
+   {
+    "qid": "Q12919",
+    "label": "Majuro",
+    "coords": [
+     [
+      7.0918,
+      171.3802
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "MKD": {
+  "iso3": "MKD",
+  "member_of": [
+   "Q7184"
+  ],
+  "official_languages": [
+   "Albanian",
+   "Macedonian"
+  ],
+  "currencies": [
+   "Macedonian denar"
+  ],
+  "qid": "Q221",
+  "label": "North Macedonia",
+  "enwiki_title": "North Macedonia",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "FYR Macedonia",
+   "Former Yugoslav Republic of Macedonia",
+   "MK",
+   "MKD",
+   "Macedonia",
+   "Makedonia",
+   "NM",
+   "Republic of Macedonia",
+   "Republic of North Macedonia"
+  ],
+  "capitals": [
+   {
+    "qid": "Q384",
+    "label": "Skopje",
+    "coords": [
+     [
+      41.9961,
+      21.4317
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "MLI": {
+  "iso3": "MLI",
+  "member_of": [],
+  "official_languages": [
+   "Bambara",
+   "Bobo",
+   "Bozo",
+   "Dogon",
+   "Fula",
+   "Hassaniya Arabic",
+   "Kassonke",
+   "Maninka",
+   "Minyanka",
+   "Senufo",
+   "Songhay",
+   "Soninke",
+   "Tamasheq"
+  ],
+  "currencies": [
+   "Malian franc",
+   "West African CFA franc"
+  ],
+  "qid": "Q912",
+  "label": "Mali",
+  "enwiki_title": "Mali",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Mali",
+   "ml"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3703",
+    "label": "Bamako",
+    "coords": [
+     [
+      12.6458,
+      -7.9922
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "MLT": {
+  "iso3": "MLT",
+  "member_of": [
+   "Q458",
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "Maltese"
+  ],
+  "currencies": [
+   "euro"
+  ],
+  "qid": "Q233",
+  "label": "Malta",
+  "enwiki_title": "Malta",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Malta"
+  ],
+  "capitals": [
+   {
+    "qid": "Q23800",
+    "label": "Valletta",
+    "coords": [
+     [
+      35.8978,
+      14.5125
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "MMR": {
+  "iso3": "MMR",
+  "member_of": [],
+  "official_languages": [
+   "Burmese"
+  ],
+  "currencies": [
+   "kyat"
+  ],
+  "qid": "Q836",
+  "label": "Myanmar",
+  "enwiki_title": "Myanmar",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Birmania",
+   "MM",
+   "MMR",
+   "Republic of the Union of Myanmar",
+   "Union of Burma"
+  ],
+  "capitals": [
+   {
+    "qid": "Q37400",
+    "label": "Naypyidaw",
+    "coords": [
+     [
+      19.7475,
+      96.115
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "MNE": {
+  "iso3": "MNE",
+  "member_of": [
+   "Q7184"
+  ],
+  "official_languages": [
+   "Albanian",
+   "Bosnian",
+   "Croatian",
+   "Montenegrin",
+   "Serbian"
+  ],
+  "currencies": [
+   "euro"
+  ],
+  "qid": "Q236",
+  "label": "Montenegro",
+  "enwiki_title": "Montenegro",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Cernogoria",
+   "Republic of Montenegro"
+  ],
+  "capitals": [
+   {
+    "qid": "Q23564",
+    "label": "Podgorica",
+    "coords": [
+     [
+      42.4414,
+      19.2628
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "MNG": {
+  "iso3": "MNG",
+  "member_of": [],
+  "official_languages": [
+   "Mongolian"
+  ],
+  "currencies": [
+   "Mongolian tögrög"
+  ],
+  "qid": "Q711",
+  "label": "Mongolia",
+  "enwiki_title": "Mongolia",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Mongol State",
+   "State of Mongolia"
+  ],
+  "capitals": [
+   {
+    "qid": "Q23430",
+    "label": "Ulaanbaatar",
+    "coords": [
+     [
+      47.9214,
+      106.9055
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "MOZ": {
+  "iso3": "MOZ",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "Portuguese"
+  ],
+  "currencies": [
+   "Mozambican metical"
+  ],
+  "qid": "Q1029",
+  "label": "Mozambique",
+  "enwiki_title": "Mozambique",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Moçambique",
+   "Republic of Mozambique",
+   "República de Moçambique",
+   "mz"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3889",
+    "label": "Maputo",
+    "coords": [
+     [
+      -25.9689,
+      32.5733
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "MRT": {
+  "iso3": "MRT",
+  "member_of": [],
+  "official_languages": [
+   "Arabic",
+   "French"
+  ],
+  "currencies": [
+   "Mauritanian ouguiya"
+  ],
+  "qid": "Q1025",
+  "label": "Mauritania",
+  "enwiki_title": "Mauritania",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Agawej",
+   "Gannaar",
+   "Gànnaar",
+   "Islamic Republic of Mauritania",
+   "Mauretania",
+   "Moritani",
+   "Muritanya",
+   "Murutaane",
+   "mr"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3688",
+    "label": "Nouakchott",
+    "coords": [
+     [
+      18.0858,
+      -15.9785
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "MUS": {
+  "iso3": "MUS",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "French"
+  ],
+  "currencies": [
+   "Mauritian rupee"
+  ],
+  "qid": "Q1027",
+  "label": "Mauritius",
+  "enwiki_title": "Mauritius",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "MRI",
+   "MU",
+   "Maurice",
+   "Moris",
+   "Republic of Mauritius"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3929",
+    "label": "Port Louis",
+    "coords": [
+     [
+      -20.1619,
+      57.4989
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "MWI": {
+  "iso3": "MWI",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "Chewa",
+   "English",
+   "Tumbuka"
+  ],
+  "currencies": [
+   "Malawian kwacha"
+  ],
+  "qid": "Q1020",
+  "label": "Malawi",
+  "enwiki_title": "Malawi",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "MAW",
+   "Republic of Malawi",
+   "mw"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3876",
+    "label": "Lilongwe",
+    "coords": [
+     [
+      -13.9864,
+      33.7681
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "MYS": {
+  "iso3": "MYS",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "Malay"
+  ],
+  "currencies": [
+   "Malaysian ringgit"
+  ],
+  "qid": "Q833",
+  "label": "Malaysia",
+  "enwiki_title": "Malaysia",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Federation of Malaysia",
+   "Malaysia Federation"
+  ],
+  "capitals": [
+   {
+    "qid": "Q182378",
+    "label": "Putrajaya",
+    "coords": [
+     [
+      2.93,
+      101.69
+     ]
+    ]
+   },
+   {
+    "qid": "Q1865",
+    "label": "Kuala Lumpur",
+    "coords": [
+     [
+      3.1478,
+      101.6953
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "NAM": {
+  "iso3": "NAM",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English"
+  ],
+  "currencies": [
+   "Namibian dollar",
+   "rand"
+  ],
+  "qid": "Q1030",
+  "label": "Namibia",
+  "enwiki_title": "Namibia",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Namibia",
+   "na"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3935",
+    "label": "Windhoek",
+    "coords": [
+     [
+      -22.57,
+      17.0836
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "NER": {
+  "iso3": "NER",
+  "member_of": [],
+  "official_languages": [
+   "Hausa"
+  ],
+  "currencies": [
+   "West African CFA franc"
+  ],
+  "qid": "Q1032",
+  "label": "Niger",
+  "enwiki_title": "Niger",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Republic Niger",
+   "Republic of Niger",
+   "Republic of the Niger",
+   "The Niger",
+   "ne"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3674",
+    "label": "Niamey",
+    "coords": [
+     [
+      13.515,
+      2.1175
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "NGA": {
+  "iso3": "NGA",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English"
+  ],
+  "currencies": [
+   "naira"
+  ],
+  "qid": "Q1033",
+  "label": "Nigeria",
+  "enwiki_title": "Nigeria",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Federal Republic of Nigeria",
+   "Naija"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3787",
+    "label": "Abuja",
+    "coords": [
+     [
+      9.0556,
+      7.4914
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "NIC": {
+  "iso3": "NIC",
+  "member_of": [],
+  "official_languages": [
+   "Spanish"
+  ],
+  "currencies": [
+   "Nicaraguan córdoba"
+  ],
+  "qid": "Q811",
+  "label": "Nicaragua",
+  "enwiki_title": "Nicaragua",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "NCA",
+   "NI",
+   "NIC",
+   "Republic of Nicaragua",
+   "ni"
+  ],
+  "capitals": [
+   {
+    "qid": "Q131546626",
+    "label": "Managua",
+    "coords": [
+     [
+      12.1547,
+      -86.2737
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "NLD": {
+  "iso3": "NLD",
+  "member_of": [],
+  "official_languages": [
+   "Dutch"
+  ],
+  "currencies": [
+   "Aruban florin",
+   "Caribbean guilder",
+   "United States dollar",
+   "euro"
+  ],
+  "qid": "Q29999",
+  "label": "Kingdom of the Netherlands",
+  "enwiki_title": "Kingdom of the Netherlands",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Kingdom of Netherlands",
+   "Nederlanden",
+   "Netherlands",
+   "the Netherlands"
+  ],
+  "capitals": [
+   {
+    "qid": "Q36600",
+    "label": "The Hague",
+    "coords": [
+     [
+      52.08,
+      4.31
+     ]
+    ]
+   },
+   {
+    "qid": "Q727",
+    "label": "Amsterdam",
+    "coords": [
+     [
+      52.3667,
+      4.8833
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "NOR": {
+  "iso3": "NOR",
+  "member_of": [
+   "Q7184"
+  ],
+  "official_languages": [
+   "Bokmål",
+   "Norwegian",
+   "Nynorsk",
+   "Sámi"
+  ],
+  "currencies": [
+   "Norwegian krone"
+  ],
+  "qid": "Q20",
+  "label": "Norway",
+  "enwiki_title": "Norway",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Kingdom of Norway"
+  ],
+  "capitals": [
+   {
+    "qid": "Q585",
+    "label": "Q585",
+    "coords": [
+     [
+      59.9133,
+      10.7389
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "NPL": {
+  "iso3": "NPL",
+  "member_of": [],
+  "official_languages": [
+   "Nepali"
+  ],
+  "currencies": [
+   "Nepalese rupee"
+  ],
+  "qid": "Q837",
+  "label": "Nepal",
+  "enwiki_title": "Nepal",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Bal-bo",
+   "Bal-po'i yul",
+   "Bal-yul",
+   "Balbo",
+   "Balpo",
+   "Balpo-yul",
+   "Federal Democratic Republic of Nepal",
+   "Naipala",
+   "Naipál",
+   "Naipála",
+   "Ne-pel",
+   "Necbal",
+   "Nehpal",
+   "Nei-pal",
+   "Nekbal",
+   "Nekpal",
+   "Nepall",
+   "Nepaul",
+   "Nepál",
+   "Nercerri",
+   "Ni-po-lo",
+   "Ni-po-louo",
+   "Niepal",
+   "Nipal",
+   "Népaal",
+   "Népál",
+   "Pa-eul-pou",
+   "Pa-le-pou",
+   "Pa-lo-pou",
+   "Pai-pou",
+   "Palpa",
+   "Palpou",
+   "Paï-pou"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3037",
+    "label": "Kathmandu",
+    "coords": [
+     [
+      27.71,
+      85.32
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "NRU": {
+  "iso3": "NRU",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "Nauruan"
+  ],
+  "currencies": [
+   "Australian dollar"
+  ],
+  "qid": "Q697",
+  "label": "Nauru",
+  "enwiki_title": "Nauru",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Naoero",
+   "Pleasant Island",
+   "Republic of Naoero",
+   "Republic of Nauru"
+  ],
+  "capitals": [
+   {
+    "qid": "Q31026",
+    "label": "Yaren District",
+    "coords": [
+     [
+      -0.5477,
+      166.9209
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "NZL": {
+  "iso3": "NZL",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "Māori",
+   "New Zealand Sign Language"
+  ],
+  "currencies": [
+   "New Zealand dollar"
+  ],
+  "qid": "Q664",
+  "label": "New Zealand",
+  "enwiki_title": "New Zealand",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Aotearoa New Zealand",
+   "Dominion of New Zealand",
+   "NZ",
+   "NZL"
+  ],
+  "capitals": [
+   {
+    "qid": "Q23661",
+    "label": "Wellington",
+    "coords": [
+     [
+      -41.2889,
+      174.7772
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "OMN": {
+  "iso3": "OMN",
+  "member_of": [],
+  "official_languages": [
+   "Arabic"
+  ],
+  "currencies": [
+   "Omani rial"
+  ],
+  "qid": "Q842",
+  "label": "Oman",
+  "enwiki_title": "Oman",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Sultanate of Oman",
+   "Uman",
+   "om",
+   "omn"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3826",
+    "label": "Muscat",
+    "coords": [
+     [
+      23.6139,
+      58.5922
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "PAK": {
+  "iso3": "PAK",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "Urdu"
+  ],
+  "currencies": [
+   "Pakistani rupee"
+  ],
+  "qid": "Q843",
+  "label": "Pakistan",
+  "enwiki_title": "Pakistan",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Hồi Quốc",
+   "Islamic Republic of Pakistan",
+   "Republic of Pakistan",
+   "Tây Hồi",
+   "pk"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1362",
+    "label": "Islamabad",
+    "coords": [
+     [
+      33.6989,
+      73.0369
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "PAN": {
+  "iso3": "PAN",
+  "member_of": [],
+  "official_languages": [
+   "Spanish"
+  ],
+  "currencies": [
+   "Panamanian balboa",
+   "United States dollar"
+  ],
+  "qid": "Q804",
+  "label": "Panama",
+  "enwiki_title": "Panama",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Panama",
+   "pa"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3306",
+    "label": "Panama City",
+    "coords": [
+     [
+      8.9711,
+      -79.5347
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "PER": {
+  "iso3": "PER",
+  "member_of": [],
+  "official_languages": [
+   "Aymara",
+   "Quechua",
+   "Spanish"
+  ],
+  "currencies": [
+   "Nuevo sol"
+  ],
+  "qid": "Q419",
+  "label": "Peru",
+  "enwiki_title": "Peru",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Peru",
+   "Republica del Peru",
+   "pe",
+   "per"
+  ],
+  "capitals": [
+   {
+    "qid": "Q2868",
+    "label": "Lima",
+    "coords": [
+     [
+      -12.06,
+      -77.0375
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "PHL": {
+  "iso3": "PHL",
+  "member_of": [],
+  "official_languages": [
+   "English",
+   "Filipino",
+   "Taglish"
+  ],
+  "currencies": [
+   "Philippine peso"
+  ],
+  "qid": "Q928",
+  "label": "Philippines",
+  "enwiki_title": "Philippines",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Philippine Islands",
+   "RP",
+   "Republic of the Philippines",
+   "The Philippines"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1461",
+    "label": "Manila",
+    "coords": [
+     [
+      14.5958,
+      120.9772
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "PLW": {
+  "iso3": "PLW",
+  "member_of": [],
+  "official_languages": [
+   "English",
+   "Japanese",
+   "Palauan"
+  ],
+  "currencies": [
+   "United States dollar"
+  ],
+  "qid": "Q695",
+  "label": "Palau",
+  "enwiki_title": "Palau",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Belau",
+   "Peeloo",
+   "Pelew",
+   "Pelew islands",
+   "Pellew",
+   "Republic of Belau",
+   "Republic of Palau",
+   "pw"
+  ],
+  "capitals": [
+   {
+    "qid": "Q515229",
+    "label": "Ngerulmud",
+    "coords": [
+     [
+      7.5006,
+      134.6242
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "PNG": {
+  "iso3": "PNG",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "Hiri Motu",
+   "Papua New Guinean Sign Language",
+   "Tok Pisin"
+  ],
+  "currencies": [
+   "kina"
+  ],
+  "qid": "Q691",
+  "label": "Papua New Guinea",
+  "enwiki_title": "Papua New Guinea",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Independent State of Papua New Guinea"
+  ],
+  "capitals": [
+   {
+    "qid": "Q36526",
+    "label": "Port Moresby",
+    "coords": [
+     [
+      -9.4789,
+      147.1494
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "POL": {
+  "iso3": "POL",
+  "member_of": [
+   "Q458",
+   "Q7184"
+  ],
+  "official_languages": [
+   "Belarusian",
+   "Kashubian",
+   "Polish",
+   "Silesian"
+  ],
+  "currencies": [
+   "złoty"
+  ],
+  "qid": "Q36",
+  "label": "Poland",
+  "enwiki_title": "Poland",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Poland"
+  ],
+  "capitals": [
+   {
+    "qid": "Q270",
+    "label": "Warsaw",
+    "coords": [
+     [
+      52.23,
+      21.0111
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "PRK": {
+  "iso3": "PRK",
+  "member_of": [],
+  "official_languages": [
+   "Korean",
+   "North Korean standard language"
+  ],
+  "currencies": [
+   "North Korean won"
+  ],
+  "qid": "Q423",
+  "label": "North Korea",
+  "enwiki_title": "North Korea",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "DPR Korea",
+   "DPRK",
+   "Democratic People's Republic of Korea",
+   "N. Korea",
+   "kp"
+  ],
+  "capitals": [
+   {
+    "qid": "Q18808",
+    "label": "Pyongyang",
+    "coords": [
+     [
+      39.0167,
+      125.7475
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "PRT": {
+  "iso3": "PRT",
+  "member_of": [
+   "Q458",
+   "Q7184"
+  ],
+  "official_languages": [
+   "Mirandese",
+   "Portuguese"
+  ],
+  "currencies": [
+   "euro"
+  ],
+  "qid": "Q45",
+  "label": "Portugal",
+  "enwiki_title": "Portugal",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "POR",
+   "Portuguese Republic"
+  ],
+  "capitals": [
+   {
+    "qid": "Q597",
+    "label": "Lisbon",
+    "coords": [
+     [
+      38.708,
+      -9.139
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "PRY": {
+  "iso3": "PRY",
+  "member_of": [],
+  "official_languages": [
+   "Guarani",
+   "Spanish"
+  ],
+  "currencies": [
+   "Paraguayan guaraní"
+  ],
+  "qid": "Q733",
+  "label": "Paraguay",
+  "enwiki_title": "Paraguay",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Heart of South America",
+   "Republic of Paraguay"
+  ],
+  "capitals": [
+   {
+    "qid": "Q2933",
+    "label": "Asunción",
+    "coords": [
+     [
+      -25.28,
+      -57.6344
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "PSE": {
+  "iso3": "PSE",
+  "member_of": [],
+  "official_languages": [
+   "Arabic"
+  ],
+  "currencies": [
+   "Egyptian pound",
+   "Jordanian dinar",
+   "new shekel"
+  ],
+  "qid": "Q219060",
+  "label": "Palestine",
+  "enwiki_title": "Palestine",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "PSE",
+   "State of Palestine"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1218",
+    "label": "Jerusalem",
+    "coords": [
+     [
+      31.7767,
+      35.2342
+     ]
+    ]
+   },
+   {
+    "qid": "Q158119",
+    "label": "Ramallah",
+    "coords": [
+     [
+      31.8969,
+      35.2017
+     ]
+    ]
+   },
+   {
+    "qid": "Q212938",
+    "label": "East Jerusalem",
+    "coords": [
+     [
+      31.7834,
+      35.2339
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "QAT": {
+  "iso3": "QAT",
+  "member_of": [],
+  "official_languages": [
+   "Arabic"
+  ],
+  "currencies": [
+   "Qatari riyal"
+  ],
+  "qid": "Q846",
+  "label": "Qatar",
+  "enwiki_title": "Qatar",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "State of Qatar",
+   "qa",
+   "qat"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3861",
+    "label": "Doha",
+    "coords": [
+     [
+      25.2861,
+      51.5294
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "ROU": {
+  "iso3": "ROU",
+  "member_of": [
+   "Q458",
+   "Q7184"
+  ],
+  "official_languages": [
+   "Romanian"
+  ],
+  "currencies": [
+   "Romanian leu"
+  ],
+  "qid": "Q218",
+  "label": "Romania",
+  "enwiki_title": "Romania",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Roumania",
+   "Rumania"
+  ],
+  "capitals": [
+   {
+    "qid": "Q19660",
+    "label": "Bucharest",
+    "coords": [
+     [
+      44.4134,
+      26.0978
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "RUS": {
+  "iso3": "RUS",
+  "member_of": [],
+  "official_languages": [
+   "Abaza",
+   "Adyghe",
+   "Aghul",
+   "Avar",
+   "Azerbaijani",
+   "Bashkir",
+   "Buryat",
+   "Chechen",
+   "Chuvash",
+   "Crimean Tatar",
+   "Dargwa",
+   "Erzya",
+   "Ingush",
+   "Kabardian",
+   "Kalmyk",
+   "Karachay-Balkar",
+   "Khakas",
+   "Komi",
+   "Kumyk",
+   "Lak",
+   "Lezgian",
+   "Mari",
+   "Moksha",
+   "Nogai",
+   "Ossetian",
+   "Russian",
+   "Rutulian",
+   "Southern Altai",
+   "Tabasaran",
+   "Tat",
+   "Tatar",
+   "Tsakhur",
+   "Tuvan",
+   "Udmurt",
+   "Ukrainian",
+   "Yakut"
+  ],
+  "currencies": [
+   "Russian ruble"
+  ],
+  "qid": "Q159",
+  "label": "Russia",
+  "enwiki_title": "Russia",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Russian Federation"
+  ],
+  "capitals": [
+   {
+    "qid": "Q649",
+    "label": "Moscow",
+    "coords": [
+     [
+      55.7506,
+      37.6175
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "RWA": {
+  "iso3": "RWA",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "French",
+   "Kinyarwanda",
+   "Swahili"
+  ],
+  "currencies": [
+   "Rwandan franc"
+  ],
+  "qid": "Q1037",
+  "label": "Rwanda",
+  "enwiki_title": "Rwanda",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Rwanda",
+   "The Land of a Thousand Hills"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3859",
+    "label": "Kigali",
+    "coords": [
+     [
+      -1.9525,
+      30.115
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "SAU": {
+  "iso3": "SAU",
+  "member_of": [],
+  "official_languages": [
+   "Arabic"
+  ],
+  "currencies": [
+   "Saudi riyal"
+  ],
+  "qid": "Q851",
+  "label": "Saudi Arabia",
+  "enwiki_title": "Saudi Arabia",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Kingdom of Saudi Arabia",
+   "Saudi"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3692",
+    "label": "Riyadh",
+    "coords": [
+     [
+      24.6383,
+      46.715
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "SDN": {
+  "iso3": "SDN",
+  "member_of": [],
+  "official_languages": [
+   "Arabic",
+   "English"
+  ],
+  "currencies": [
+   "Sudanese pound"
+  ],
+  "qid": "Q1049",
+  "label": "Sudan",
+  "enwiki_title": "Sudan",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "North Sudan",
+   "Republic of Sudan",
+   "Republic of the Sudan",
+   "SUD",
+   "Soudan",
+   "al-Sudan",
+   "as-Sudan",
+   "as-Sūdān",
+   "sd",
+   "the Sudan"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1963",
+    "label": "Khartoum",
+    "coords": [
+     [
+      15.6031,
+      32.5265
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "SEN": {
+  "iso3": "SEN",
+  "member_of": [],
+  "official_languages": [
+   "Badyara",
+   "Balanta",
+   "French",
+   "Wolof"
+  ],
+  "currencies": [
+   "West African CFA franc"
+  ],
+  "qid": "Q1041",
+  "label": "Senegal",
+  "enwiki_title": "Senegal",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Senegal"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3718",
+    "label": "Dakar",
+    "coords": [
+     [
+      14.6726,
+      -17.432
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "SGP": {
+  "iso3": "SGP",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "Malay",
+   "Standard Chinese",
+   "Tamil"
+  ],
+  "currencies": [
+   "Singapore dollar"
+  ],
+  "qid": "Q334",
+  "label": "Singapore",
+  "enwiki_title": "Singapore",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Garden City",
+   "Lion City",
+   "Republic of Singapore",
+   "S'pore",
+   "Singapore City",
+   "sg"
+  ],
+  "capitals": [
+   {
+    "qid": "Q334",
+    "label": "Singapore",
+    "coords": [
+     [
+      1.3,
+      103.8
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "SLB": {
+  "iso3": "SLB",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English"
+  ],
+  "currencies": [
+   "Solomon Islands dollar"
+  ],
+  "qid": "Q685",
+  "label": "Solomon Islands",
+  "enwiki_title": "Solomon Islands",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "SOL",
+   "sb",
+   "the Solomon Islands"
+  ],
+  "capitals": [
+   {
+    "qid": "Q40921",
+    "label": "Honiara",
+    "coords": [
+     [
+      -9.4333,
+      159.95
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "SLE": {
+  "iso3": "SLE",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "Krio"
+  ],
+  "currencies": [
+   "leone"
+  ],
+  "qid": "Q1044",
+  "label": "Sierra Leone",
+  "enwiki_title": "Sierra Leone",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Sierra Leone",
+   "SLE",
+   "sl"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3780",
+    "label": "Freetown",
+    "coords": [
+     [
+      8.4872,
+      -13.2356
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "SLV": {
+  "iso3": "SLV",
+  "member_of": [],
+  "official_languages": [
+   "Spanish"
+  ],
+  "currencies": [
+   "Bitcoin",
+   "United States dollar"
+  ],
+  "qid": "Q792",
+  "label": "El Salvador",
+  "enwiki_title": "El Salvador",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "ESA",
+   "Republic of El Salvador",
+   "Salvador",
+   "sv"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3110",
+    "label": "San Salvador",
+    "coords": [
+     [
+      13.6976,
+      -89.1912
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "SMR": {
+  "iso3": "SMR",
+  "member_of": [],
+  "official_languages": [
+   "Italian"
+  ],
+  "currencies": [
+   "euro"
+  ],
+  "qid": "Q238",
+  "label": "San Marino",
+  "enwiki_title": "San Marino",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Most Serene Republic of San Marino",
+   "sm"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1848",
+    "label": "San Marino",
+    "coords": [
+     [
+      43.932,
+      12.4484
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "SOM": {
+  "iso3": "SOM",
+  "member_of": [],
+  "official_languages": [
+   "Arabic",
+   "Somali"
+  ],
+  "currencies": [
+   "Somali shilling"
+  ],
+  "qid": "Q1045",
+  "label": "Somalia",
+  "enwiki_title": "Somalia",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Federal Republic of Somalia"
+  ],
+  "capitals": [
+   {
+    "qid": "Q2449",
+    "label": "Mogadishu",
+    "coords": [
+     [
+      2.0392,
+      45.3419
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "SRB": {
+  "iso3": "SRB",
+  "member_of": [],
+  "official_languages": [
+   "Serbian"
+  ],
+  "currencies": [
+   "Serbian dinar"
+  ],
+  "qid": "Q403",
+  "label": "Serbia",
+  "enwiki_title": "Serbia",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "RS",
+   "Republic of Serbia"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3711",
+    "label": "Belgrade",
+    "coords": [
+     [
+      44.8178,
+      20.4569
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "SSD": {
+  "iso3": "SSD",
+  "member_of": [],
+  "official_languages": [
+   "English"
+  ],
+  "currencies": [
+   "South Sudanese pound"
+  ],
+  "qid": "Q958",
+  "label": "South Sudan",
+  "enwiki_title": "South Sudan",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Republic of South Sudan",
+   "Southern Sudan",
+   "ss"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1947",
+    "label": "Juba",
+    "coords": [
+     [
+      4.8539,
+      31.5825
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "STP": {
+  "iso3": "STP",
+  "member_of": [],
+  "official_languages": [
+   "Portuguese"
+  ],
+  "currencies": [
+   "São Tomé and Príncipe dobra"
+  ],
+  "qid": "Q1039",
+  "label": "São Tomé and Príncipe",
+  "enwiki_title": "São Tomé and Príncipe",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Democratic Republic of São Tomé and Príncipe",
+   "Sao Tome & Principe",
+   "Sao Tome and Principe",
+   "São Tomé og Príncipe",
+   "st"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3932",
+    "label": "São Tomé",
+    "coords": [
+     [
+      0.3375,
+      6.7283
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "SUR": {
+  "iso3": "SUR",
+  "member_of": [],
+  "official_languages": [
+   "Dutch"
+  ],
+  "currencies": [
+   "Surinamese dollar"
+  ],
+  "qid": "Q730",
+  "label": "Suriname",
+  "enwiki_title": "Suriname",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Dutch Guiana",
+   "Republic of Surinam",
+   "Republic of Suriname",
+   "Surinam",
+   "Surrinam",
+   "sr"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3001",
+    "label": "Paramaribo",
+    "coords": [
+     [
+      5.8667,
+      -55.1667
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "SVK": {
+  "iso3": "SVK",
+  "member_of": [
+   "Q458",
+   "Q7184"
+  ],
+  "official_languages": [
+   "Slovak"
+  ],
+  "currencies": [
+   "euro"
+  ],
+  "qid": "Q214",
+  "label": "Slovakia",
+  "enwiki_title": "Slovakia",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "SK",
+   "SVK",
+   "Slovak Republic"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1780",
+    "label": "Bratislava",
+    "coords": [
+     [
+      48.1517,
+      17.1093
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "SVN": {
+  "iso3": "SVN",
+  "member_of": [
+   "Q458",
+   "Q7184"
+  ],
+  "official_languages": [
+   "Hungarian",
+   "Italian",
+   "Slovene"
+  ],
+  "currencies": [
+   "euro"
+  ],
+  "qid": "Q215",
+  "label": "Slovenia",
+  "enwiki_title": "Slovenia",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Slovenia",
+   "Slovenija",
+   "si",
+   "slo",
+   "svn"
+  ],
+  "capitals": [
+   {
+    "qid": "Q437",
+    "label": "Ljubljana",
+    "coords": [
+     [
+      46.0514,
+      14.5061
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "SWE": {
+  "iso3": "SWE",
+  "member_of": [
+   "Q458",
+   "Q7184"
+  ],
+  "official_languages": [
+   "Finnish",
+   "Meänkieli",
+   "Romani",
+   "Swedish",
+   "Sámi",
+   "Yiddish"
+  ],
+  "currencies": [
+   "Swedish krona"
+  ],
+  "qid": "Q34",
+  "label": "Sweden",
+  "enwiki_title": "Sweden",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Kingdom of Sweden",
+   "Swedish Kingdom",
+   "se"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1754",
+    "label": "Stockholm",
+    "coords": [
+     [
+      59.3294,
+      18.0686
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "SWZ": {
+  "iso3": "SWZ",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "Swazi"
+  ],
+  "currencies": [
+   "lilangeni"
+  ],
+  "qid": "Q1050",
+  "label": "Eswatini",
+  "enwiki_title": "Eswatini",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Kingdom of Swaziland",
+   "Umbuso weSwatini",
+   "eSwatini",
+   "sz"
+  ],
+  "capitals": [
+   {
+    "qid": "Q101418",
+    "label": "Lobamba",
+    "coords": [
+     [
+      -26.4465,
+      31.2064
+     ]
+    ]
+   },
+   {
+    "qid": "Q3904",
+    "label": "Mbabane",
+    "coords": [
+     [
+      -26.3167,
+      31.1333
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "SYC": {
+  "iso3": "SYC",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "French",
+   "Seychellois Creole"
+  ],
+  "currencies": [
+   "Seychellois rupee"
+  ],
+  "qid": "Q1042",
+  "label": "Seychelles",
+  "enwiki_title": "Seychelles",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Republic of Seychelles",
+   "SEY",
+   "sc"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3940",
+    "label": "Victoria",
+    "coords": [
+     [
+      -4.6236,
+      55.4544
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "SYR": {
+  "iso3": "SYR",
+  "member_of": [],
+  "official_languages": [
+   "Arabic"
+  ],
+  "currencies": [
+   "Syrian pound"
+  ],
+  "qid": "Q858",
+  "label": "Syria",
+  "enwiki_title": "Syria",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Syrian Arab Republic",
+   "Sūriyā"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3766",
+    "label": "Damascus",
+    "coords": [
+     [
+      33.513,
+      36.292
+     ],
+     [
+      33.5131,
+      36.2919
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "TCD": {
+  "iso3": "TCD",
+  "member_of": [],
+  "official_languages": [
+   "Arabic",
+   "French"
+  ],
+  "currencies": [
+   "Central African CFA franc"
+  ],
+  "qid": "Q657",
+  "label": "Chad",
+  "enwiki_title": "Chad",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "CHA",
+   "GUM",
+   "Republic of Chad",
+   "td"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3659",
+    "label": "N'Djamena",
+    "coords": [
+     [
+      12.11,
+      15.05
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "TGO": {
+  "iso3": "TGO",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "French"
+  ],
+  "currencies": [
+   "West African CFA franc"
+  ],
+  "qid": "Q945",
+  "label": "Togo",
+  "enwiki_title": "Togo",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Togolese Republic",
+   "tg"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3792",
+    "label": "Lomé",
+    "coords": [
+     [
+      6.13,
+      1.2158
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "THA": {
+  "iso3": "THA",
+  "member_of": [],
+  "official_languages": [
+   "Thai"
+  ],
+  "currencies": [
+   "baht"
+  ],
+  "qid": "Q869",
+  "label": "Thailand",
+  "enwiki_title": "Thailand",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Kingdom of Siam",
+   "Kingdom of Thailand",
+   "Prathet Thai",
+   "Ratcha-anachak Thai",
+   "Thai",
+   "The Kingdom of Siam",
+   "The Kingdom of Thailand",
+   "th"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1861",
+    "label": "Bangkok",
+    "coords": [
+     [
+      13.75,
+      100.5167
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "TJK": {
+  "iso3": "TJK",
+  "member_of": [],
+  "official_languages": [
+   "Russian",
+   "Tajik"
+  ],
+  "currencies": [
+   "Tajikistani somoni"
+  ],
+  "qid": "Q863",
+  "label": "Tajikistan",
+  "enwiki_title": "Tajikistan",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Tajikistan",
+   "tj"
+  ],
+  "capitals": [
+   {
+    "qid": "Q9365",
+    "label": "Dushanbe",
+    "coords": [
+     [
+      38.5731,
+      68.7864
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "TKM": {
+  "iso3": "TKM",
+  "member_of": [],
+  "official_languages": [
+   "Turkmen"
+  ],
+  "currencies": [
+   "Turkmenistan new manat"
+  ],
+  "qid": "Q874",
+  "label": "Turkmenistan",
+  "enwiki_title": "Turkmenistan",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Turkmenia",
+   "tm"
+  ],
+  "capitals": [
+   {
+    "qid": "Q23438",
+    "label": "Ashgabat",
+    "coords": [
+     [
+      37.95,
+      58.3833
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "TLS": {
+  "iso3": "TLS",
+  "member_of": [],
+  "official_languages": [
+   "Portuguese",
+   "Tetum"
+  ],
+  "currencies": [
+   "East Timor centavo coins",
+   "United States dollar"
+  ],
+  "qid": "Q574",
+  "label": "Timor-Leste",
+  "enwiki_title": "Timor-Leste",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Democratic Republic of Timor-Leste",
+   "East Timor"
+  ],
+  "capitals": [
+   {
+    "qid": "Q9310",
+    "label": "Dili",
+    "coords": [
+     [
+      -8.5536,
+      125.5783
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "TON": {
+  "iso3": "TON",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "Tongan"
+  ],
+  "currencies": [
+   "Tongan paʻanga"
+  ],
+  "qid": "Q678",
+  "label": "Tonga",
+  "enwiki_title": "Tonga",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Friendly Islands",
+   "Kingdom of Tonga",
+   "Tonga Islands",
+   "to"
+  ],
+  "capitals": [
+   {
+    "qid": "Q38834",
+    "label": "Nukuʻalofa",
+    "coords": [
+     [
+      -21.1343,
+      -175.2018
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "TTO": {
+  "iso3": "TTO",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English"
+  ],
+  "currencies": [
+   "Trinidad and Tobago dollar"
+  ],
+  "qid": "Q754",
+  "label": "Trinidad and Tobago",
+  "enwiki_title": "Trinidad and Tobago",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Republic of Trinidad and Tobago",
+   "Trinidad & Tobago",
+   "tt"
+  ],
+  "capitals": [
+   {
+    "qid": "Q39178",
+    "label": "Port of Spain",
+    "coords": [
+     [
+      10.6667,
+      -61.5167
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "TUN": {
+  "iso3": "TUN",
+  "member_of": [],
+  "official_languages": [
+   "Arabic"
+  ],
+  "currencies": [
+   "Tunisian dinar"
+  ],
+  "qid": "Q948",
+  "label": "Tunisia",
+  "enwiki_title": "Tunisia",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Tunisia",
+   "Tunisian Republic",
+   "tn"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3572",
+    "label": "Tunis",
+    "coords": [
+     [
+      36.8008,
+      10.18
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "TUR": {
+  "iso3": "TUR",
+  "member_of": [
+   "Q7184"
+  ],
+  "official_languages": [
+   "Turkish"
+  ],
+  "currencies": [
+   "Turkish lira"
+  ],
+  "qid": "Q43",
+  "label": "Turkey",
+  "enwiki_title": "Turkey",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Turkey",
+   "Republic of Türkiye"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3640",
+    "label": "Ankara",
+    "coords": [
+     [
+      39.9358,
+      32.8387
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "TUV": {
+  "iso3": "TUV",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "Tuvaluan"
+  ],
+  "currencies": [
+   "Australian dollar",
+   "Tuvaluan dollar"
+  ],
+  "qid": "Q672",
+  "label": "Tuvalu",
+  "enwiki_title": "Tuvalu",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Ellice Islands",
+   "TUV",
+   "tv"
+  ],
+  "capitals": [
+   {
+    "qid": "Q34126",
+    "label": "Funafuti",
+    "coords": [
+     [
+      -8.5048,
+      179.1174
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "TZA": {
+  "iso3": "TZA",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "Swahili"
+  ],
+  "currencies": [
+   "Tanzanian shilling"
+  ],
+  "qid": "Q924",
+  "label": "Tanzania",
+  "enwiki_title": "Tanzania",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Tanzania, United Republic of",
+   "United Republic of Tanganyika and Zanzibar",
+   "United Republic of Tanzania",
+   "tz",
+   "tza"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3866",
+    "label": "Dodoma",
+    "coords": [
+     [
+      -6.1835,
+      35.746
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "UGA": {
+  "iso3": "UGA",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "Swahili"
+  ],
+  "currencies": [
+   "Ugandan shilling"
+  ],
+  "qid": "Q1036",
+  "label": "Uganda",
+  "enwiki_title": "Uganda",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "+256",
+   "Ouganda",
+   "Pearl of Africa",
+   "Republic of Uganda",
+   "The Republic of Uganda",
+   "Ugandah",
+   "ug"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3894",
+    "label": "Kampala",
+    "coords": [
+     [
+      0.3136,
+      32.5811
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "UKR": {
+  "iso3": "UKR",
+  "member_of": [],
+  "official_languages": [
+   "Ukrainian"
+  ],
+  "currencies": [
+   "hryvnia"
+  ],
+  "qid": "Q212",
+  "label": "Ukraine",
+  "enwiki_title": "Ukraine",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Ukr.",
+   "Ukrainia",
+   "Ukraïna"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1899",
+    "label": "Kyiv",
+    "coords": [
+     [
+      50.45,
+      30.5236
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "URY": {
+  "iso3": "URY",
+  "member_of": [],
+  "official_languages": [],
+  "currencies": [
+   "Uruguayan peso"
+  ],
+  "qid": "Q77",
+  "label": "Uruguay",
+  "enwiki_title": "Uruguay",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Eastern Republic of Uruguay",
+   "Oriental Republic of Uruguay",
+   "URU",
+   "uy"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1335",
+    "label": "Montevideo",
+    "coords": [
+     [
+      -34.9059,
+      -56.1913
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "USA": {
+  "iso3": "USA",
+  "member_of": [
+   "Q7184"
+  ],
+  "official_languages": [
+   "Carolinian",
+   "Chamorro",
+   "English",
+   "Hawaiian",
+   "Samoan",
+   "Spanish"
+  ],
+  "currencies": [
+   "United States dollar"
+  ],
+  "qid": "Q30",
+  "label": "United States",
+  "enwiki_title": "United States",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "'Murica",
+   "Merica",
+   "Murica",
+   "U. S.",
+   "U. S. A.",
+   "U.S. of America",
+   "US of A",
+   "US of America",
+   "United States of America",
+   "the States",
+   "the U.S.",
+   "the U.S. of A",
+   "the U.S. of America",
+   "the U.S.A.",
+   "the US",
+   "the US of A",
+   "the US of America",
+   "the USA",
+   "the United States",
+   "the United States of America"
+  ],
+  "capitals": [
+   {
+    "qid": "Q61",
+    "label": "Washington, D.C.",
+    "coords": [
+     [
+      38.895,
+      -77.0367
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "UZB": {
+  "iso3": "UZB",
+  "member_of": [],
+  "official_languages": [
+   "Uzbek"
+  ],
+  "currencies": [
+   "Uzbek som"
+  ],
+  "qid": "Q265",
+  "label": "Uzbekistan",
+  "enwiki_title": "Uzbekistan",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Uzbekistan"
+  ],
+  "capitals": [
+   {
+    "qid": "Q269",
+    "label": "Tashkent",
+    "coords": [
+     [
+      41.3111,
+      69.2797
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "VAT": {
+  "iso3": "VAT",
+  "member_of": [],
+  "official_languages": [
+   "French",
+   "Italian",
+   "Latin"
+  ],
+  "currencies": [
+   "euro"
+  ],
+  "qid": "Q237",
+  "label": "Vatican City",
+  "enwiki_title": "Vatican City",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Città del Vaticano",
+   "Holy See",
+   "Papal State",
+   "State of Vatican City",
+   "Stato della Città del Vaticano",
+   "Status Civitatis Vaticanae",
+   "The Vatican",
+   "Vatican",
+   "Vatican City State"
+  ],
+  "capitals": [
+   {
+    "qid": "Q237",
+    "label": "Vatican City",
+    "coords": [
+     [
+      41.904,
+      12.453
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "VCT": {
+  "iso3": "VCT",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English"
+  ],
+  "currencies": [
+   "Eastern Caribbean dollar"
+  ],
+  "qid": "Q757",
+  "label": "Saint Vincent and the Grenadines",
+  "enwiki_title": "Saint Vincent and the Grenadines",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Saint Vincent",
+   "St Vincent",
+   "St Vincent and the Grenadines",
+   "St. Vincent",
+   "St. Vincent and the Grenadines",
+   "vc",
+   "vct"
+  ],
+  "capitals": [
+   {
+    "qid": "Q41474",
+    "label": "Kingstown",
+    "coords": [
+     [
+      13.1553,
+      -61.2274
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "VEN": {
+  "iso3": "VEN",
+  "member_of": [],
+  "official_languages": [
+   "Spanish",
+   "Venezuelan Sign Language"
+  ],
+  "currencies": [
+   "digital bolívar",
+   "sovereign bolivar"
+  ],
+  "qid": "Q717",
+  "label": "Venezuela",
+  "enwiki_title": "Venezuela",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "BR Venezuela",
+   "Bolivarian Republic of Venezuela",
+   "Republic of Venezuela"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1533",
+    "label": "Caracas",
+    "coords": [
+     [
+      10.5061,
+      -66.9144
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "VNM": {
+  "iso3": "VNM",
+  "member_of": [],
+  "official_languages": [
+   "Vietnamese"
+  ],
+  "currencies": [
+   "Vietnamese đồng"
+  ],
+  "qid": "Q881",
+  "label": "Vietnam",
+  "enwiki_title": "Vietnam",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "SRV",
+   "Socialist Republic of Viet Nam",
+   "VIE",
+   "VNM"
+  ],
+  "capitals": [
+   {
+    "qid": "Q1858",
+    "label": "Hanoi",
+    "coords": [
+     [
+      21.0245,
+      105.8412
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "VUT": {
+  "iso3": "VUT",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "Bislama",
+   "English",
+   "French"
+  ],
+  "currencies": [
+   "Vanuatu vatus"
+  ],
+  "qid": "Q686",
+  "label": "Vanuatu",
+  "enwiki_title": "Vanuatu",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Republic of Vanuatu",
+   "VAN",
+   "van",
+   "vu",
+   "vut"
+  ],
+  "capitals": [
+   {
+    "qid": "Q37806",
+    "label": "Port Vila",
+    "coords": [
+     [
+      -17.7333,
+      168.3167
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "WSM": {
+  "iso3": "WSM",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English",
+   "Samoan"
+  ],
+  "currencies": [
+   "Samoan tālā"
+  ],
+  "qid": "Q683",
+  "label": "Samoa",
+  "enwiki_title": "Samoa",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": true,
+  "aliases": [
+   "Independent State of Samoa",
+   "SAM",
+   "Western Samoa",
+   "ws"
+  ],
+  "capitals": [
+   {
+    "qid": "Q36260",
+    "label": "Apia",
+    "coords": [
+     [
+      -13.8333,
+      -171.8333
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "YEM": {
+  "iso3": "YEM",
+  "member_of": [],
+  "official_languages": [
+   "Arabic"
+  ],
+  "currencies": [
+   "Yemeni rial"
+  ],
+  "qid": "Q805",
+  "label": "Yemen",
+  "enwiki_title": "Yemen",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "Rep. Yemen",
+   "Republic of Yemen",
+   "ye"
+  ],
+  "capitals": [
+   {
+    "qid": "Q131694",
+    "label": "Aden",
+    "coords": [
+     [
+      12.8,
+      45.0333
+     ]
+    ]
+   },
+   {
+    "qid": "Q2471",
+    "label": "Sanaa",
+    "coords": [
+     [
+      15.35,
+      44.2
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "right"
+  ]
+ },
+ "ZAF": {
+  "iso3": "ZAF",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "Afrikaans",
+   "English",
+   "Northern Sotho",
+   "Sesotho",
+   "South African Sign Language",
+   "Southern Ndebele",
+   "Swazi",
+   "Tsonga",
+   "Tswana",
+   "Venda",
+   "Xhosa",
+   "Zulu"
+  ],
+  "currencies": [
+   "rand"
+  ],
+  "qid": "Q258",
+  "label": "South Africa",
+  "enwiki_title": "South Africa",
+  "un_member_wikidata": false,
+  "landlocked_instance": false,
+  "island_instance": false,
+  "aliases": [
+   "R.S.A.",
+   "RSA",
+   "Republic of South Africa",
+   "SA",
+   "zaf"
+  ],
+  "capitals": [
+   {
+    "qid": "Q37701",
+    "label": "Bloemfontein",
+    "coords": [
+     [
+      -29.1,
+      26.2167
+     ]
+    ]
+   },
+   {
+    "qid": "Q3926",
+    "label": "Pretoria",
+    "coords": [
+     [
+      -25.7464,
+      28.1881
+     ]
+    ]
+   },
+   {
+    "qid": "Q5465",
+    "label": "Cape Town",
+    "coords": [
+     [
+      -33.9253,
+      18.4239
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "ZMB": {
+  "iso3": "ZMB",
+  "member_of": [
+   "Q7785"
+  ],
+  "official_languages": [
+   "English"
+  ],
+  "currencies": [
+   "Zambian Kwacha"
+  ],
+  "qid": "Q953",
+  "label": "Zambia",
+  "enwiki_title": "Zambia",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Zambia",
+   "Zed"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3881",
+    "label": "Lusaka",
+    "coords": [
+     [
+      -15.4167,
+      28.2833
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ },
+ "ZWE": {
+  "iso3": "ZWE",
+  "member_of": [],
+  "official_languages": [
+   "Barwe",
+   "Chewa",
+   "English",
+   "Kalanga",
+   "Khoisan",
+   "Nambya",
+   "Ndau",
+   "Northern Ndebele",
+   "Sesotho",
+   "Shona",
+   "Tonga",
+   "Tsonga",
+   "Tswana",
+   "Venda",
+   "Xhosa",
+   "Zimbabwe Sign Language"
+  ],
+  "currencies": [
+   "Australian dollar",
+   "Indian rupee",
+   "United States dollar",
+   "Zimbabwe ZiG",
+   "Zimbabwean dollar",
+   "euro",
+   "pound sterling",
+   "rand",
+   "renminbi",
+   "yen"
+  ],
+  "qid": "Q954",
+  "label": "Zimbabwe",
+  "enwiki_title": "Zimbabwe",
+  "un_member_wikidata": false,
+  "landlocked_instance": true,
+  "island_instance": false,
+  "aliases": [
+   "Republic of Zimbabwe",
+   "Rhodesia",
+   "Southern Rhodesia",
+   "Zimbabwe Rhodesia"
+  ],
+  "capitals": [
+   {
+    "qid": "Q3921",
+    "label": "Harare",
+    "coords": [
+     [
+      -17.8292,
+      31.0522
+     ]
+    ]
+   }
+  ],
+  "driving_side": [
+   "left"
+  ]
+ }
+}

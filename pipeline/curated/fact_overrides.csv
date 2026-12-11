@@ -1,0 +1,7 @@
+iso3,fact,value,source,reason
+ARG,drives_left,false,"Argentina switched from left- to right-hand traffic on 10 June 1945 (enwiki: Left- and right-hand traffic)","Wikidata P1622 lists both 'left' and 'right' without date qualifiers; the left value is historical."
+NLD,eu_member,true,"European Union member countries: https://european-union.europa.eu/principles-countries-history/eu-countries_en","Wikidata records EU membership on the 'Netherlands' item (Q55) while ISO code NLD sits on the Kingdom item (Q29999)."
+NLD,nato_member,true,"NATO member countries: https://www.nato.int/cps/en/natohq/topics_52044.htm","Wikidata records NATO membership on the Kingdom of the Netherlands differently from the ISO-coded item used here."
+DNK,nato_member,true,"NATO member countries: https://www.nato.int/cps/en/natohq/topics_52044.htm","Wikidata records NATO membership on the 'Kingdom of Denmark' item (Q756617), not on 'Denmark' (Q35)."
+GBR,commonwealth_member,true,"Commonwealth member countries: https://thecommonwealth.org/our-member-countries","The United Kingdom is a founding member; Wikidata's current membership statement is missing on the ISO-coded item."
+ZWE,uses_euro,false,"Euro area and other euro users: https://economy-finance.ec.europa.eu/euro/euro-area_en","Zimbabwe's multi-currency regime permits foreign currencies; the euro is not its currency in the sense of the euro area or a euro-using state."

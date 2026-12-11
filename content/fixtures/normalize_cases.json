@@ -1,0 +1,834 @@
+[
+ {
+  "input": "  The Gambia!",
+  "expected": "gambia"
+ },
+ {
+  "input": "Côte d'Ivoire",
+  "expected": "cote divoire"
+ },
+ {
+  "input": "São Tomé and Príncipe",
+  "expected": "sao tome and principe"
+ },
+ {
+  "input": "U.S.A.",
+  "expected": "usa"
+ },
+ {
+  "input": "Bosnia & Herzegovina",
+  "expected": "bosnia and herzegovina"
+ },
+ {
+  "input": "Guinea-Bissau",
+  "expected": "guinea bissau"
+ },
+ {
+  "input": "TÜRKIYE",
+  "expected": "turkiye"
+ },
+ {
+  "input": "the  netherlands ",
+  "expected": "netherlands"
+ },
+ {
+  "input": "Timor–Leste",
+  "expected": "timor leste"
+ },
+ {
+  "input": "St. Kitts",
+  "expected": "st kitts"
+ },
+ {
+  "input": "'Murica",
+  "expected": "murica"
+ },
+ {
+  "input": "",
+  "expected": ""
+ },
+ {
+  "input": "   ",
+  "expected": ""
+ },
+ {
+  "input": "Afghanistan",
+  "expected": "afghanistan"
+ },
+ {
+  "input": "Angola",
+  "expected": "angola"
+ },
+ {
+  "input": "Albania",
+  "expected": "albania"
+ },
+ {
+  "input": "Andorra",
+  "expected": "andorra"
+ },
+ {
+  "input": "United Arab Emirates",
+  "expected": "united arab emirates"
+ },
+ {
+  "input": "Argentina",
+  "expected": "argentina"
+ },
+ {
+  "input": "Armenia",
+  "expected": "armenia"
+ },
+ {
+  "input": "Antigua and Barbuda",
+  "expected": "antigua and barbuda"
+ },
+ {
+  "input": "Australia",
+  "expected": "australia"
+ },
+ {
+  "input": "Austria",
+  "expected": "austria"
+ },
+ {
+  "input": "Azerbaijan",
+  "expected": "azerbaijan"
+ },
+ {
+  "input": "Burundi",
+  "expected": "burundi"
+ },
+ {
+  "input": "Belgium",
+  "expected": "belgium"
+ },
+ {
+  "input": "Benin",
+  "expected": "benin"
+ },
+ {
+  "input": "Burkina Faso",
+  "expected": "burkina faso"
+ },
+ {
+  "input": "Bangladesh",
+  "expected": "bangladesh"
+ },
+ {
+  "input": "Bulgaria",
+  "expected": "bulgaria"
+ },
+ {
+  "input": "Bahrain",
+  "expected": "bahrain"
+ },
+ {
+  "input": "Bahamas",
+  "expected": "bahamas"
+ },
+ {
+  "input": "Bosnia and Herzegovina",
+  "expected": "bosnia and herzegovina"
+ },
+ {
+  "input": "Belarus",
+  "expected": "belarus"
+ },
+ {
+  "input": "Belize",
+  "expected": "belize"
+ },
+ {
+  "input": "Bolivia",
+  "expected": "bolivia"
+ },
+ {
+  "input": "Brazil",
+  "expected": "brazil"
+ },
+ {
+  "input": "Barbados",
+  "expected": "barbados"
+ },
+ {
+  "input": "Brunei",
+  "expected": "brunei"
+ },
+ {
+  "input": "Bhutan",
+  "expected": "bhutan"
+ },
+ {
+  "input": "Botswana",
+  "expected": "botswana"
+ },
+ {
+  "input": "Central African Republic",
+  "expected": "central african republic"
+ },
+ {
+  "input": "Canada",
+  "expected": "canada"
+ },
+ {
+  "input": "Switzerland",
+  "expected": "switzerland"
+ },
+ {
+  "input": "Chile",
+  "expected": "chile"
+ },
+ {
+  "input": "China",
+  "expected": "china"
+ },
+ {
+  "input": "Côte d'Ivoire",
+  "expected": "cote divoire"
+ },
+ {
+  "input": "Cameroon",
+  "expected": "cameroon"
+ },
+ {
+  "input": "DR Congo",
+  "expected": "dr congo"
+ },
+ {
+  "input": "Republic of the Congo",
+  "expected": "republic of the congo"
+ },
+ {
+  "input": "Colombia",
+  "expected": "colombia"
+ },
+ {
+  "input": "Comoros",
+  "expected": "comoros"
+ },
+ {
+  "input": "Cabo Verde",
+  "expected": "cabo verde"
+ },
+ {
+  "input": "Costa Rica",
+  "expected": "costa rica"
+ },
+ {
+  "input": "Cuba",
+  "expected": "cuba"
+ },
+ {
+  "input": "Cyprus",
+  "expected": "cyprus"
+ },
+ {
+  "input": "Czechia",
+  "expected": "czechia"
+ },
+ {
+  "input": "Germany",
+  "expected": "germany"
+ },
+ {
+  "input": "Djibouti",
+  "expected": "djibouti"
+ },
+ {
+  "input": "Dominica",
+  "expected": "dominica"
+ },
+ {
+  "input": "Denmark",
+  "expected": "denmark"
+ },
+ {
+  "input": "Dominican Republic",
+  "expected": "dominican republic"
+ },
+ {
+  "input": "Algeria",
+  "expected": "algeria"
+ },
+ {
+  "input": "Ecuador",
+  "expected": "ecuador"
+ },
+ {
+  "input": "Egypt",
+  "expected": "egypt"
+ },
+ {
+  "input": "Eritrea",
+  "expected": "eritrea"
+ },
+ {
+  "input": "Spain",
+  "expected": "spain"
+ },
+ {
+  "input": "Estonia",
+  "expected": "estonia"
+ },
+ {
+  "input": "Ethiopia",
+  "expected": "ethiopia"
+ },
+ {
+  "input": "Finland",
+  "expected": "finland"
+ },
+ {
+  "input": "Fiji",
+  "expected": "fiji"
+ },
+ {
+  "input": "France",
+  "expected": "france"
+ },
+ {
+  "input": "Micronesia",
+  "expected": "micronesia"
+ },
+ {
+  "input": "Gabon",
+  "expected": "gabon"
+ },
+ {
+  "input": "United Kingdom",
+  "expected": "united kingdom"
+ },
+ {
+  "input": "Georgia",
+  "expected": "georgia"
+ },
+ {
+  "input": "Ghana",
+  "expected": "ghana"
+ },
+ {
+  "input": "Guinea",
+  "expected": "guinea"
+ },
+ {
+  "input": "Gambia",
+  "expected": "gambia"
+ },
+ {
+  "input": "Guinea-Bissau",
+  "expected": "guinea bissau"
+ },
+ {
+  "input": "Equatorial Guinea",
+  "expected": "equatorial guinea"
+ },
+ {
+  "input": "Greece",
+  "expected": "greece"
+ },
+ {
+  "input": "Grenada",
+  "expected": "grenada"
+ },
+ {
+  "input": "Guatemala",
+  "expected": "guatemala"
+ },
+ {
+  "input": "Guyana",
+  "expected": "guyana"
+ },
+ {
+  "input": "Honduras",
+  "expected": "honduras"
+ },
+ {
+  "input": "Croatia",
+  "expected": "croatia"
+ },
+ {
+  "input": "Haiti",
+  "expected": "haiti"
+ },
+ {
+  "input": "Hungary",
+  "expected": "hungary"
+ },
+ {
+  "input": "Indonesia",
+  "expected": "indonesia"
+ },
+ {
+  "input": "India",
+  "expected": "india"
+ },
+ {
+  "input": "Ireland",
+  "expected": "ireland"
+ },
+ {
+  "input": "Iran",
+  "expected": "iran"
+ },
+ {
+  "input": "Iraq",
+  "expected": "iraq"
+ },
+ {
+  "input": "Iceland",
+  "expected": "iceland"
+ },
+ {
+  "input": "Israel",
+  "expected": "israel"
+ },
+ {
+  "input": "Italy",
+  "expected": "italy"
+ },
+ {
+  "input": "Jamaica",
+  "expected": "jamaica"
+ },
+ {
+  "input": "Jordan",
+  "expected": "jordan"
+ },
+ {
+  "input": "Japan",
+  "expected": "japan"
+ },
+ {
+  "input": "Kazakhstan",
+  "expected": "kazakhstan"
+ },
+ {
+  "input": "Kenya",
+  "expected": "kenya"
+ },
+ {
+  "input": "Kyrgyzstan",
+  "expected": "kyrgyzstan"
+ },
+ {
+  "input": "Cambodia",
+  "expected": "cambodia"
+ },
+ {
+  "input": "Kiribati",
+  "expected": "kiribati"
+ },
+ {
+  "input": "Saint Kitts and Nevis",
+  "expected": "saint kitts and nevis"
+ },
+ {
+  "input": "South Korea",
+  "expected": "south korea"
+ },
+ {
+  "input": "Kuwait",
+  "expected": "kuwait"
+ },
+ {
+  "input": "Laos",
+  "expected": "laos"
+ },
+ {
+  "input": "Lebanon",
+  "expected": "lebanon"
+ },
+ {
+  "input": "Liberia",
+  "expected": "liberia"
+ },
+ {
+  "input": "Libya",
+  "expected": "libya"
+ },
+ {
+  "input": "Saint Lucia",
+  "expected": "saint lucia"
+ },
+ {
+  "input": "Liechtenstein",
+  "expected": "liechtenstein"
+ },
+ {
+  "input": "Sri Lanka",
+  "expected": "sri lanka"
+ },
+ {
+  "input": "Lesotho",
+  "expected": "lesotho"
+ },
+ {
+  "input": "Lithuania",
+  "expected": "lithuania"
+ },
+ {
+  "input": "Luxembourg",
+  "expected": "luxembourg"
+ },
+ {
+  "input": "Latvia",
+  "expected": "latvia"
+ },
+ {
+  "input": "Morocco",
+  "expected": "morocco"
+ },
+ {
+  "input": "Monaco",
+  "expected": "monaco"
+ },
+ {
+  "input": "Moldova",
+  "expected": "moldova"
+ },
+ {
+  "input": "Madagascar",
+  "expected": "madagascar"
+ },
+ {
+  "input": "Maldives",
+  "expected": "maldives"
+ },
+ {
+  "input": "Mexico",
+  "expected": "mexico"
+ },
+ {
+  "input": "Marshall Islands",
+  "expected": "marshall islands"
+ },
+ {
+  "input": "North Macedonia",
+  "expected": "north macedonia"
+ },
+ {
+  "input": "Mali",
+  "expected": "mali"
+ },
+ {
+  "input": "Malta",
+  "expected": "malta"
+ },
+ {
+  "input": "Myanmar",
+  "expected": "myanmar"
+ },
+ {
+  "input": "Montenegro",
+  "expected": "montenegro"
+ },
+ {
+  "input": "Mongolia",
+  "expected": "mongolia"
+ },
+ {
+  "input": "Mozambique",
+  "expected": "mozambique"
+ },
+ {
+  "input": "Mauritania",
+  "expected": "mauritania"
+ },
+ {
+  "input": "Mauritius",
+  "expected": "mauritius"
+ },
+ {
+  "input": "Malawi",
+  "expected": "malawi"
+ },
+ {
+  "input": "Malaysia",
+  "expected": "malaysia"
+ },
+ {
+  "input": "Namibia",
+  "expected": "namibia"
+ },
+ {
+  "input": "Niger",
+  "expected": "niger"
+ },
+ {
+  "input": "Nigeria",
+  "expected": "nigeria"
+ },
+ {
+  "input": "Nicaragua",
+  "expected": "nicaragua"
+ },
+ {
+  "input": "Netherlands",
+  "expected": "netherlands"
+ },
+ {
+  "input": "Norway",
+  "expected": "norway"
+ },
+ {
+  "input": "Nepal",
+  "expected": "nepal"
+ },
+ {
+  "input": "Nauru",
+  "expected": "nauru"
+ },
+ {
+  "input": "New Zealand",
+  "expected": "new zealand"
+ },
+ {
+  "input": "Oman",
+  "expected": "oman"
+ },
+ {
+  "input": "Pakistan",
+  "expected": "pakistan"
+ },
+ {
+  "input": "Panama",
+  "expected": "panama"
+ },
+ {
+  "input": "Peru",
+  "expected": "peru"
+ },
+ {
+  "input": "Philippines",
+  "expected": "philippines"
+ },
+ {
+  "input": "Palau",
+  "expected": "palau"
+ },
+ {
+  "input": "Papua New Guinea",
+  "expected": "papua new guinea"
+ },
+ {
+  "input": "Poland",
+  "expected": "poland"
+ },
+ {
+  "input": "North Korea",
+  "expected": "north korea"
+ },
+ {
+  "input": "Portugal",
+  "expected": "portugal"
+ },
+ {
+  "input": "Paraguay",
+  "expected": "paraguay"
+ },
+ {
+  "input": "Qatar",
+  "expected": "qatar"
+ },
+ {
+  "input": "Romania",
+  "expected": "romania"
+ },
+ {
+  "input": "Russia",
+  "expected": "russia"
+ },
+ {
+  "input": "Rwanda",
+  "expected": "rwanda"
+ },
+ {
+  "input": "Saudi Arabia",
+  "expected": "saudi arabia"
+ },
+ {
+  "input": "Sudan",
+  "expected": "sudan"
+ },
+ {
+  "input": "Senegal",
+  "expected": "senegal"
+ },
+ {
+  "input": "Singapore",
+  "expected": "singapore"
+ },
+ {
+  "input": "Solomon Islands",
+  "expected": "solomon islands"
+ },
+ {
+  "input": "Sierra Leone",
+  "expected": "sierra leone"
+ },
+ {
+  "input": "El Salvador",
+  "expected": "el salvador"
+ },
+ {
+  "input": "San Marino",
+  "expected": "san marino"
+ },
+ {
+  "input": "Somalia",
+  "expected": "somalia"
+ },
+ {
+  "input": "Serbia",
+  "expected": "serbia"
+ },
+ {
+  "input": "South Sudan",
+  "expected": "south sudan"
+ },
+ {
+  "input": "São Tomé and Príncipe",
+  "expected": "sao tome and principe"
+ },
+ {
+  "input": "Suriname",
+  "expected": "suriname"
+ },
+ {
+  "input": "Slovakia",
+  "expected": "slovakia"
+ },
+ {
+  "input": "Slovenia",
+  "expected": "slovenia"
+ },
+ {
+  "input": "Sweden",
+  "expected": "sweden"
+ },
+ {
+  "input": "Eswatini",
+  "expected": "eswatini"
+ },
+ {
+  "input": "Seychelles",
+  "expected": "seychelles"
+ },
+ {
+  "input": "Syria",
+  "expected": "syria"
+ },
+ {
+  "input": "Chad",
+  "expected": "chad"
+ },
+ {
+  "input": "Togo",
+  "expected": "togo"
+ },
+ {
+  "input": "Thailand",
+  "expected": "thailand"
+ },
+ {
+  "input": "Tajikistan",
+  "expected": "tajikistan"
+ },
+ {
+  "input": "Turkmenistan",
+  "expected": "turkmenistan"
+ },
+ {
+  "input": "Timor-Leste",
+  "expected": "timor leste"
+ },
+ {
+  "input": "Tonga",
+  "expected": "tonga"
+ },
+ {
+  "input": "Trinidad and Tobago",
+  "expected": "trinidad and tobago"
+ },
+ {
+  "input": "Tunisia",
+  "expected": "tunisia"
+ },
+ {
+  "input": "Türkiye",
+  "expected": "turkiye"
+ },
+ {
+  "input": "Tuvalu",
+  "expected": "tuvalu"
+ },
+ {
+  "input": "Tanzania",
+  "expected": "tanzania"
+ },
+ {
+  "input": "Uganda",
+  "expected": "uganda"
+ },
+ {
+  "input": "Ukraine",
+  "expected": "ukraine"
+ },
+ {
+  "input": "Uruguay",
+  "expected": "uruguay"
+ },
+ {
+  "input": "United States",
+  "expected": "united states"
+ },
+ {
+  "input": "Uzbekistan",
+  "expected": "uzbekistan"
+ },
+ {
+  "input": "Saint Vincent and the Grenadines",
+  "expected": "saint vincent and the grenadines"
+ },
+ {
+  "input": "Venezuela",
+  "expected": "venezuela"
+ },
+ {
+  "input": "Vietnam",
+  "expected": "vietnam"
+ },
+ {
+  "input": "Vanuatu",
+  "expected": "vanuatu"
+ },
+ {
+  "input": "Samoa",
+  "expected": "samoa"
+ },
+ {
+  "input": "Yemen",
+  "expected": "yemen"
+ },
+ {
+  "input": "South Africa",
+  "expected": "south africa"
+ },
+ {
+  "input": "Zambia",
+  "expected": "zambia"
+ },
+ {
+  "input": "Zimbabwe",
+  "expected": "zimbabwe"
+ },
+ {
+  "input": "Vatican City",
+  "expected": "vatican city"
+ },
+ {
+  "input": "Palestine",
+  "expected": "palestine"
+ }
+]
