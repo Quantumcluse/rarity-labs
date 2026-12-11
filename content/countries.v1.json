@@ -7,7 +7,7 @@
   "size": 195,
   "definition": "The 193 UN member states plus the two UN non-member observer states (Holy See, State of Palestine)."
  },
- "snapshotSha256": "d5e2b1ffb224144f29b20b2f591deed7548c8bf01401f2059710b4cb77e2df3c",
+ "snapshotSha256": "6ee9e66f20383381b7d392c6df497cd5f2f08c3943ba0913374465ae78ee559d",
  "rarity": {
   "basis": "Estimated from the median daily English Wikipedia pageviews, 1 Dec 2025 - 30 Nov 2026, as a percentile within the pool. A familiarity proxy, not a measure of player recall.",
   "thresholds": {
@@ -8231,5 +8231,5 @@
    }
   }
  ],
- "hash": "76c8ce8edeceaf3156f25155be7ebbd7f8d9820c49b98cb1e42532fde076445c"
+ "hash": "67398b1a07eb5825cf497ea5ebb760c11ba7ac6cdd1f398fd85db2e4e11d6fef"
 }

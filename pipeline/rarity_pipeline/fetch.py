@@ -114,7 +114,7 @@ def snapshot_un_members(client: httpx.Client) -> dict:
         name = html.unescape(re.sub(r"<.*?>", "", h)).strip()
         if name and name != "Search the United Nations":
             names.append(name)
-    (SNAPSHOT / "un_member_states.txt").write_text("\n".join(names) + "\n", encoding="utf-8")
+    (SNAPSHOT / "un_member_states.txt").write_text("\n".join(names) + "\n", encoding="utf-8", newline="\n")
     return {"un_member_states": {"url": S.UN_MEMBER_STATES, "file": raw.name, "sha256": sha256_file(raw), "count": len(names)}}
 
 
@@ -312,14 +312,14 @@ def snapshot_wikidata(client: httpx.Client) -> dict:
             v[key] = sorted(set(v.get(key, [])))
 
     path = SNAPSHOT / "wikidata_countries.json"
-    path.write_text(json.dumps({k: out[k] for k in sorted(out)}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    path.write_text(json.dumps({k: out[k] for k in sorted(out)}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
 
     # UN membership as recorded by Wikidata (used only as a cross-check of curated/pool.csv)
     q_un = f"""SELECT DISTINCT ?iso3 WHERE {{ ?item p:P463 ?st . ?st ps:P463 wd:{S.WD_UN} .
       FILTER NOT EXISTS {{ ?st pq:P582 ?end }} ?item wdt:P298 ?iso3 . }}"""
     time.sleep(1)
     un = sorted({b["iso3"]["value"] for b in _sparql(client, q_un)})
-    (SNAPSHOT / "wikidata_un_members.json").write_text(json.dumps(un) + "\n", encoding="utf-8")
+    (SNAPSHOT / "wikidata_un_members.json").write_text(json.dumps(un) + "\n", encoding="utf-8", newline="\n")
     return {
         "wikidata": {
             "url": S.WIKIDATA_SPARQL,
@@ -390,7 +390,7 @@ def _write_csv(path, rows: list[dict]) -> None:
     w = csv.DictWriter(buf, fieldnames=list(rows[0]), lineterminator="\n")
     w.writeheader()
     w.writerows(rows)
-    path.write_text(buf.getvalue(), encoding="utf-8")
+    path.write_text(buf.getvalue(), encoding="utf-8", newline="\n")
 
 
 def fetch_all(steps: list[str] | None = None) -> None:
@@ -416,5 +416,5 @@ def fetch_all(steps: list[str] | None = None) -> None:
     manifest["snapshot_files"] = {
         p.name: sha256_file(p) for p in sorted(SNAPSHOT.iterdir()) if p.name != "MANIFEST.json"
     }
-    manifest_path.write_text(json.dumps(manifest, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    manifest_path.write_text(json.dumps(manifest, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     print("[fetch] snapshot manifest written", flush=True)

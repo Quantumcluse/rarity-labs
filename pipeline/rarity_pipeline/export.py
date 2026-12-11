@@ -96,7 +96,7 @@ def write_pack(kb, info, idx, chosen, cfg) -> dict:
         "challenges": challenges,
     }
     pack["hash"] = hashlib.sha256(_canon(pack).encode()).hexdigest()
-    (CONTENT / "countries.v1.json").write_text(json.dumps(pack, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (CONTENT / "countries.v1.json").write_text(json.dumps(pack, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     return pack
 
 
@@ -248,7 +248,7 @@ def write_fixtures(pack, kb, info, idx, chosen, cfg) -> None:
         ("resolver_cases.json", resolver_cases),
         ("example_rounds.json", pack_with_index_rounds),
     ):
-        (FIXTURES / name).write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        (FIXTURES / name).write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
 
 
 # --------------------------------------------------------------------------- documents
@@ -285,7 +285,7 @@ def write_docs(pack, kb, info, idx, chosen, passed, rejected, cfg, pool_report, 
             lines += ["", "VOID (not scored, no penalty):", ""]
             lines += [f"- {names[i]}: {why}" for i, why in sorted(c.voids.items(), key=lambda kv: names[kv[0]])]
         lines.append("")
-    (CONTENT / "REGION_REPORT.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (CONTENT / "REGION_REPORT.md").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
     # CHALLENGE_REVIEW.md ------------------------------------------------------
     from collections import Counter
@@ -358,7 +358,7 @@ def write_docs(pack, kb, info, idx, chosen, passed, rejected, cfg, pool_report, 
     lines += ["```", "", "## Review", "",
               "Reviewed during the build by the developer for correctness of reagent wording, region membership",
               "(spot-checked against REGION_REPORT.md) and VOID reasons. Owner sign-off: pending.", ""]
-    (DOCS / "CHALLENGE_REVIEW.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (DOCS / "CHALLENGE_REVIEW.md").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
     # PROVENANCE.md ------------------------------------------------------------
     manifest = json.loads((SNAPSHOT / "MANIFEST.json").read_text(encoding="utf-8"))
@@ -413,4 +413,4 @@ def write_docs(pack, kb, info, idx, chosen, passed, rejected, cfg, pool_report, 
               f"{len(idx.keys)} normalised keys. Ambiguous keys (the player chooses): "
               + ", ".join(f"'{k_}' → {'/'.join(v_)}" for k_, v_ in idx.keys.items() if len(v_) > 1) + ".",
               f" Dropped {len(idx.dropped)} raw aliases (too short, initialisms, digits, or another country's display name).", ""]
-    (CONTENT / "PROVENANCE.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (CONTENT / "PROVENANCE.md").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")

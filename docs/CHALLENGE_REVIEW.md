@@ -1,6 +1,6 @@
 # Challenge review: countries content pack v1
 
-Pack version 1.0.0 · sha256 `76c8ce8edeceaf3156f25155be7ebbd7f8d9820c49b98cb1e42532fde076445c`
+Pack version 1.0.0 · sha256 `67398b1a07eb5825cf497ea5ebb760c11ba7ac6cdd1f398fd85db2e4e11d6fef`
 
 ## Outcome
 
