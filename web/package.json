@@ -14,8 +14,7 @@
   },
   "dependencies": {
     "@fontsource/jetbrains-mono": "^5.3.1",
-    "@fontsource/space-grotesk": "^5.3.1",
-    "@fontsource/unbounded": "^5.3.1",
+    "@fontsource/outfit": "^5.3.1",
     "double-metaphone": "^2.0.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"

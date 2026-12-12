@@ -43,6 +43,7 @@ code plays every pool.
 | `scoring.ts`, `round.ts` | scoring rules, round state machine, timer penalties, Null claims |
 | `pack.ts` | `PACKS` registry, `ACTIVE_MIN = 50`, `coreChallenges`, `isActive`, cross-pack validation |
 | `session.ts` | `pickMixedSession` (global selector) and `pickSession` (single pool) |
+| `progress.ts` | best possible answers, star thresholds (from each challenge's simulated players), lab ranks, the daily experiment (FNV-1a hash of the date over the active core experiments), day streaks, answer streaks and share text. Pure functions; nothing here affects scoring |
 
 ### Adding a fifth pool
 
@@ -77,7 +78,11 @@ PLAY starts a five-experiment shift immediately; there is no category screen.
   including pools still in the lab and the Specialist collection; play one experiment or a pool shift)
   and Stats (rounds, explored experiments, best round and rarest find per pool).
 - `Play.tsx`, `Venn.tsx`, `screens.tsx`: intro, play, recap and shift report.
-- `storage.ts`: versioned save (`rarity-labs`, v1; new fields merge into old saves).
+- `storage.ts`: versioned save (`rarity-labs`, v1; new fields merge into old saves): best stars per
+  experiment, lifetime points, best answer streak and the daily record were added in M14 without a
+  version bump.
+- Typography: Outfit (self-hosted via `@fontsource/outfit`) for display and body text, JetBrains Mono for
+  numbers only (score, timer, counts). Answer tags use the proportional face so more of each name fits.
 - `hooks.ts`: `useVisualViewport` sets `--vvh` and a `kb-open` class when an on-screen keyboard (or a short
   landscape screen) leaves little height. The play screen then hides the log and secondary controls and
   scales the diagram to the visible height. The viewport meta uses `interactive-widget=resizes-content`.

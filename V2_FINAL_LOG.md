@@ -338,3 +338,42 @@ the search would replace many existing experiments, so this is left as an owner 
 web checks on the unchanged M12 web code: Vitest 37/37, typecheck clean, production build OK. Every
 `[constraints]` and `[selection]` value was left unchanged. The research builds ran in a scratch copy
 outside the repository.
+
+## 22. M14: simpler play, best answers, new type and five engagement features (12 December 2026)
+
+Requested by the owner: less distracting text, the best possible answers at the end of each round, a
+different font, and five improvements to make the game more compelling.
+
+**Simpler play screen**
+- One score pop-up beside the score instead of a stack of "+N" numbers over the diagram.
+- The log shows the last five answers with ✓ / ✗ marks instead of PLACED/OUTSIDE tags.
+- The "Specimen input" heading is hidden (it stays as the input's accessible label). The keyboard hints
+  moved off the buttons into tooltips and How to play.
+- Answer tags use a proportional typeface and tighter padding, so most names fit without being cut off.
+
+**End of round:** a *Best answers* panel (the eight highest-value answers that existed, ticked where
+found, with region and points). The VOID list and "Disagree with a call?" are collapsed by default.
+
+**Type:** Outfit (self-hosted, so the game still plays offline) replaces Unbounded and Space Grotesk.
+JetBrains Mono is kept for numbers only.
+
+**Five engagement features** (all local, no network, no change to scoring):
+1. Stars (1–3) per experiment against the simulated novice / regular / expert players' best strategy,
+   which every challenge already carries. They show on the recap, the shift report and the Archive.
+2. Answer streak: consecutive correct answers, with rising pitch and a chime every 5. Display only.
+3. Daily experiment: the same core experiment for everyone on a date, with a day streak (first attempt counts).
+4. Lab rank: eight ranks from lifetime points, with a progress bar on Home and on the shift report.
+5. Copy result: a spoiler-free summary (stars, regions filled, points) to the clipboard.
+
+**Code:** new `web/src/engine/progress.ts` (pure functions) and `progress.test.ts` (9 tests). Save data
+gains `stars`, `lifetimePoints`, `bestStreak` and `daily`, which merge into existing saves (schema
+still v1). Scoring, resolver and content are unchanged, so Python/TypeScript parity is untouched.
+
+**Tests:** Vitest **46/46** (37 before + 9 new), typecheck clean, production build OK (1.30 MB JS,
+222 kB gzip), pytest 46 passed (pipeline unchanged since M13). Edge QA (`scripts/qa.mjs`) **46/46**
+checks at 1440×900, 820×1180, 430×932, 360×640 and a 360×340 keyboard-open check, no console errors.
+Screenshots in `docs/screenshots/` were refreshed.
+
+**Limitations:** star thresholds come from simulated players, not real ones, and may need calibration
+after playtesting. The daily experiment is chosen on the device from the local date, so players in
+different time zones change over at different moments. There is no server-side leaderboard.

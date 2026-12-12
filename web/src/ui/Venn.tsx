@@ -173,7 +173,7 @@ export function Venn({ chips, counts, totals, certified, nullMode, claimable, cl
                     title={`${c.entity.name} · ${c.entity.tier} (est.)${c.points !== undefined ? ` · +${c.points}` : ''}${c.ghost ? ' · missed' : ''}`}
                   >
                     <span className="chip-dot" />
-                    <span className={`chip-name ${shortName(c.entity.name).length > 12 ? 'long' : ''}`}>{shortName(c.entity.name)}</span>
+                    <span className={`chip-name ${shortName(c.entity.name).length > 9 ? 'long' : ''}`}>{shortName(c.entity.name)}</span>
                     <span className="chip-code">{c.entity.id}</span>
                     {TIER_GLYPH[c.entity.tier] && <span className="chip-glyph">{TIER_GLYPH[c.entity.tier]}</span>}
                   </div>

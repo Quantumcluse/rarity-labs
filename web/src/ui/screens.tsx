@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { ChallengeView, factText } from '../engine/challenge';
 import type { RoundSummary } from '../engine/round';
 import type { ChallengeRef } from '../engine/pack';
+import { bestAnswers, rankFor, rankProgress, shareText, starThresholds, starsFor, starsText, streaks } from '../engine/progress';
 import { REGIONS, type Challenge, type ContentPack, type Entity, type Region, type Tier } from '../engine/types';
 import { sfx } from './audio';
 import type { Flag } from './storage';
@@ -75,11 +76,13 @@ interface RecapProps {
   total: number;
   patterns: boolean;
   flags: Flag[];
+  /** This experiment's best score before this round (0 if never played). */
+  previousBest: number;
   onFlag: (f: Flag) => void;
   onNext: () => void;
 }
 
-export function Recap({ pack, summary, index, total, patterns, flags, onFlag, onNext }: RecapProps) {
+export function Recap({ pack, summary, index, total, patterns, flags, previousBest, onFlag, onNext }: RecapProps) {
   const ch = pack.challenges.find((c) => c.id === summary.challengeId)!;
   const view = useMemo(() => new ChallengeView(pack, ch), [pack, ch]);
   const ents = useMemo(() => new Map(pack.entities.map((e) => [e.id, e])), [pack]);
@@ -87,6 +90,15 @@ export function Recap({ pack, summary, index, total, patterns, flags, onFlag, on
   const [flagFor, setFlagFor] = useState<string | null>(null);
   const [note, setNote] = useState('');
 
+  const stars = starsFor(ch, summary.score.points);
+  const thresholds = starThresholds(ch);
+  const best = useMemo(() => bestAnswers(pack, ch, 8), [pack, ch]);
+  const bestStreak = streaks(summary.log).best;
+  const newBest = previousBest > 0 && summary.score.points > previousBest;
+  useEffect(() => {
+    const timers = [0, 1, 2].filter((i) => i < stars).map((i) => window.setTimeout(() => sfx.star(i), 350 + i * 260));
+    return () => timers.forEach((t) => window.clearTimeout(t));
+  }, [stars]);
   useEffect(() => {
     if (summary.nullClaim) sfx.verdict(summary.nullClaim.verdict === 'confirmed' ? true : summary.nullClaim.verdict === 'refuted' ? false : null);
   }, [summary]);
@@ -130,6 +142,14 @@ export function Recap({ pack, summary, index, total, patterns, flags, onFlag, on
         <div className="recap-score">
           <span className="eyebrow">Round score</span>
           <strong className="mono">{Math.round(shown).toLocaleString('en-GB')}</strong>
+          <div className="stars" role="img" aria-label={`${stars} of 3 stars`} title={`Stars at ${thresholds.join(' / ')} points: beat a novice, a regular and an expert player`}>
+            {[0, 1, 2].map((i) => (
+              <span key={i} className={`star ${i < stars ? 'on' : ''}`} style={{ animationDelay: `${350 + i * 260}ms` }}>
+                ★
+              </span>
+            ))}
+          </div>
+          {newBest && <span className="new-best">New best</span>}
         </div>
       </header>
       <main className="recap-main">
@@ -159,6 +179,7 @@ export function Recap({ pack, summary, index, total, patterns, flags, onFlag, on
               />
             )}
             {summary.decoys > 0 && <Row label={`${summary.decoys} decoy${summary.decoys > 1 ? 's' : ''}`} value={`−${summary.score.time_penalty_seconds}s`} />}
+            {bestStreak >= 2 && <Row label="Best streak" value={`${bestStreak} in a row`} />}
             <Row label="Total" value={summary.score.points} strong />
             {rarest && (
               <p className="rarest">
@@ -172,9 +193,28 @@ export function Recap({ pack, summary, index, total, patterns, flags, onFlag, on
             {index + 1 < total ? 'Next experiment' : 'Shift report'} <kbd>Enter</kbd>
           </button>
 
+          <div className="panel best-answers">
+            <h3>Best answers</h3>
+            <p className="fine">The highest-scoring answers in this experiment.</p>
+            <ol>
+              {best.map((b) => (
+                <li key={b.entity.id} className={found.has(b.entity.id) ? 'got' : 'miss'}>
+                  <span className="ba-mark" aria-label={found.has(b.entity.id) ? 'found' : 'missed'}>
+                    {found.has(b.entity.id) ? '✓' : '○'}
+                  </span>
+                  <span className="ba-name">{b.entity.name}</span>
+                  <i className={`rg rg-${b.region}`}>{b.region}</i>
+                  <span className="ba-pts mono">+{b.points}</span>
+                </li>
+              ))}
+            </ol>
+          </div>
+
           {voidEntries.length > 0 && (
-            <div className="panel voids">
-              <h3>VOID in this experiment</h3>
+            <details className="panel voids">
+              <summary>
+                <h3>VOID in this experiment ({voidEntries.length})</h3>
+              </summary>
               <p className="fine">Not scored and never penalised: the data is too close to call.</p>
               <ul>
                 {voidEntries.map(({ e, reason }) => (
@@ -183,11 +223,13 @@ export function Recap({ pack, summary, index, total, patterns, flags, onFlag, on
                   </li>
                 ))}
               </ul>
-            </div>
+            </details>
           )}
 
-          <div className="panel flags">
-            <h3>Disagree with a call?</h3>
+          <details className="panel flags">
+            <summary>
+              <h3>Disagree with a call?</h3>
+            </summary>
             <p className="fine">Flag it. Flags are kept on this device to improve the data later.</p>
             <ul className="flag-list">
               {flaggable.slice(-10).map((l, i) => (
@@ -232,7 +274,7 @@ export function Recap({ pack, summary, index, total, patterns, flags, onFlag, on
               ))}
               {flaggable.length === 0 && <li className="fine">Nothing to flag.</li>}
             </ul>
-          </div>
+          </details>
         </aside>
       </main>
     </div>
@@ -255,13 +297,40 @@ interface ResultsProps {
   summaries: RoundSummary[];
   previousBest: number;
   flagsCount: number;
+  /** Lifetime points before and after this shift (lab rank). */
+  lifetimeBefore: number;
+  lifetimeAfter: number;
+  /** Set for the daily experiment: today's date and the day streak after it. */
+  daily?: { day: string; streak: number } | null;
   onAgain: () => void;
   onTitle: () => void;
   onExportFlags: () => void;
 }
 
-export function Results({ refs, summaries, previousBest, flagsCount, onAgain, onTitle, onExportFlags }: ResultsProps) {
+export function Results({ refs, summaries, previousBest, flagsCount, lifetimeBefore, lifetimeAfter, daily, onAgain, onTitle, onExportFlags }: ResultsProps) {
   const total = summaries.reduce((s, r) => s + r.score.points, 0);
+  const starOf = (s: RoundSummary) => starsFor(refs.find((x) => x.challenge.id === s.challengeId)!.challenge, s.score.points);
+  const starTotal = summaries.reduce((n, s) => n + starOf(s), 0);
+  const before = rankFor(lifetimeBefore);
+  const rank = rankFor(lifetimeAfter);
+  const rankUp = rank.level > before.level;
+  const [copied, setCopied] = useState(false);
+  const share = () => {
+    const rounds = summaries.map((s) => {
+      const ref = refs.find((x) => x.challenge.id === s.challengeId)!;
+      const fillable = (Object.entries(ref.challenge.regionCounts) as [Region, number][]).filter(([, n]) => n > 0).map(([r]) => r);
+      const filled = new Set(s.placed.map((p) => p.region));
+      return { points: s.score.points, stars: starOf(s), filled: fillable.filter((r) => filled.has(r)).length, fillable: fillable.length };
+    });
+    const title = daily ? `Daily ${daily.day}` : `Shift of ${summaries.length}`;
+    const text = shareText(title, rounds, total);
+    const done = () => {
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 2000);
+    };
+    if (navigator.clipboard?.writeText) navigator.clipboard.writeText(text).then(done, done);
+    else done();
+  };
   const shown = useTween(total, 1400);
   const record = total > previousBest;
   const all = summaries.flatMap((s) => s.placed.map((p) => ({ ...p, ch: s.challengeId })));
@@ -279,9 +348,25 @@ export function Results({ refs, summaries, previousBest, flagsCount, onAgain, on
   }, [onAgain]);
   return (
     <div className="screen results" data-testid="results">
-      <p className="eyebrow">Shift report</p>
+      <p className="eyebrow">{daily ? `Daily experiment · ${daily.day}` : 'Shift report'}</p>
       <h2 className={`final mono ${record ? 'record' : ''}`}>{Math.round(shown).toLocaleString('en-GB')}</h2>
-      {record ? <p className="record-badge">New personal best</p> : previousBest > 0 && <p className="fine">Personal best {previousBest.toLocaleString('en-GB')}</p>}
+      <p className="results-stars" aria-label={`${starTotal} of ${summaries.length * 3} stars`}>
+        <span className="star on">★</span> {starTotal}/{summaries.length * 3}
+      </p>
+      {daily && <p className="record-badge streak-badge">Day streak {daily.streak}</p>}
+      {!daily && (record ? <p className="record-badge">New personal best</p> : previousBest > 0 && <p className="fine">Personal best {previousBest.toLocaleString('en-GB')}</p>)}
+      <div className={`rank-card ${rankUp ? 'up' : ''}`}>
+        <div className="rank-line">
+          <span className="eyebrow">{rankUp ? 'Promoted' : 'Lab rank'}</span>
+          <strong>{rank.title}</strong>
+          <span className="fine mono">
+            {rank.to === null ? `${lifetimeAfter.toLocaleString('en-GB')} pts` : `${lifetimeAfter.toLocaleString('en-GB')} / ${rank.to.toLocaleString('en-GB')}`}
+          </span>
+        </div>
+        <div className="rank-bar">
+          <span style={{ width: `${Math.round(rankProgress(lifetimeAfter) * 100)}%` }} />
+        </div>
+      </div>
       <div className="results-grid">
         <div className="panel">
           <h3>Experiments</h3>
@@ -294,7 +379,9 @@ export function Results({ refs, summaries, previousBest, flagsCount, onAgain, on
                   <span className="exp-title">
                     <PoolBadge pack={r.pack} small /> {c.title}
                   </span>
-                  <span className="mono">{s.score.points}</span>
+                  <span className="mono">
+                    <span className="mini-stars">{starsText(starOf(s))}</span> {s.score.points}
+                  </span>
                   <span className="exp-tags">
                     {s.score.full_spectrum && <b className="t-spec">FULL SPECTRUM</b>}
                     {s.nullClaim && <b className={`t-null ${s.nullClaim.verdict}`}>NULL {s.nullClaim.verdict}</b>}
@@ -331,6 +418,9 @@ export function Results({ refs, summaries, previousBest, flagsCount, onAgain, on
       <div className="title-actions">
         <button className="btn primary big" onClick={onAgain} autoFocus>
           New shift <kbd>Enter</kbd>
+        </button>
+        <button className="btn ghost" onClick={share}>
+          {copied ? 'Copied' : 'Copy result'}
         </button>
         <button className="btn ghost" onClick={onTitle}>
           Title

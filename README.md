@@ -56,6 +56,17 @@ On this machine Node lives in `D:\tools\node`. If `node` is not found in a fresh
   A history-aware selector avoids experiments you played recently (see [architecture](docs/ARCHITECTURE.md)).
 - **Archive:** browse every pool, including pools still in the lab and the Geography Specialist
   collection; play a single experiment or a one-pool shift. **Stats** shows records per pool.
+- **End of each experiment:** a *Best answers* panel lists the highest-scoring answers that existed,
+  ticked where you found them. VOID details and answer flagging sit in collapsed sections.
+- **Stars:** 1–3 per experiment for beating the simulated novice, regular and expert players' best
+  strategy (the scores the pipeline already ships in every challenge). Your best stars show in the Archive.
+- **Streak:** consecutive correct answers build a streak with rising sound pitch. It is feedback only;
+  scoring is unchanged and still matches the Python reference exactly.
+- **Daily experiment:** the same core experiment for everyone on a given date (from the active pools),
+  with a day streak. Only the first attempt of a day is recorded.
+- **Lab rank:** lifetime points move you from Intern to Nobel Candidate (eight ranks), shown on Home and
+  on the shift report. **Copy result** puts a spoiler-free summary (stars, regions filled, points) on the
+  clipboard.
 
 ### Controls
 
@@ -64,7 +75,7 @@ On this machine Node lives in `D:\tools\node`. If `node` is not found in a fresh
 | `Enter` | Submit an answer / start / continue |
 | `Shift`+`Enter` | Null-claim mode; then `1`–`7` or click a region (`Esc` cancels) |
 | `1`, `2` | Choose between ambiguous matches |
-| `Ctrl`+`Enter` | End the experiment early |
+| `Ctrl`+`Enter` | End the experiment early (the on-screen buttons show these as tooltips) |
 | `M` (outside the input) or `Alt`+`M` | Mute or unmute |
 | `Esc` | Close settings (the timer pauses while settings are open); back to Home from Archive or Stats |
 

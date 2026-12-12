@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { ACTIVE_MIN, coreChallenges, isActive, poolTitle, type ChallengeRef } from '../engine/pack';
 import type { Challenge, ContentPack } from '../engine/types';
+import { dailyRef, dayKey, liveStreak, rankFor, rankProgress, starsText } from '../engine/progress';
 import type { SaveData } from './storage';
 import { TierBadge } from './screens';
 
@@ -23,13 +24,21 @@ interface HomeProps {
   packs: ContentPack[];
   save: SaveData;
   onPlay: () => void;
+  onDaily: () => void;
   onArchive: () => void;
   onStats: () => void;
   onSettings: () => void;
 }
 
-export function Home({ packs, save, onPlay, onArchive, onStats, onSettings }: HomeProps) {
+export function Home({ packs, save, onPlay, onDaily, onArchive, onStats, onSettings }: HomeProps) {
   const [howTo, setHowTo] = useState(false);
+  const today = dayKey();
+  const daily = useMemo(() => dailyRef(packs, today), [packs, today]);
+  const dailyScore = save.daily.scores[today];
+  const dayStreak = liveStreak(save.daily, today);
+  const rank = rankFor(save.records.lifetimePoints);
+  const starTotal = Object.values(save.records.stars).reduce((n, v) => n + v, 0);
+  const starMax = packs.reduce((n, p) => n + p.challenges.length * 3, 0);
   const active = packs.filter((p) => isActive(p));
   const lab = packs.filter((p) => !isActive(p));
   useEffect(() => {
@@ -60,6 +69,33 @@ export function Home({ packs, save, onPlay, onArchive, onStats, onSettings }: Ho
           <button className="btn primary big play-btn" onClick={onPlay} autoFocus>
             PLAY <kbd>Enter</kbd>
           </button>
+        </div>
+        {daily && (
+          <button className={`daily-card ${dailyScore !== undefined ? 'done' : ''}`} onClick={onDaily} aria-label="Daily experiment">
+            <span className="daily-icon" aria-hidden="true">
+              {dailyScore !== undefined ? '✓' : '◷'}
+            </span>
+            <span className="daily-text">
+              <strong>Daily experiment</strong>
+              <small>{dailyScore !== undefined ? `Done today: ${dailyScore} pts. Play again for fun.` : `${daily.challenge.title}. Same for everyone today.`}</small>
+            </span>
+            <span className="daily-streak" title="Days in a row">
+              <b className="mono">{dayStreak}</b>
+              <small>day streak</small>
+            </span>
+          </button>
+        )}
+        <div className="rank-card home-rank">
+          <div className="rank-line">
+            <span className="eyebrow">Lab rank {rank.level}</span>
+            <strong>{rank.title}</strong>
+            <span className="fine mono" title="Stars collected over every experiment">
+              ★ {starTotal}/{starMax}
+            </span>
+          </div>
+          <div className="rank-bar" title={rank.to === null ? 'Top rank' : `${save.records.lifetimePoints.toLocaleString('en-GB')} / ${rank.to.toLocaleString('en-GB')} points`}>
+            <span style={{ width: `${Math.round(rankProgress(save.records.lifetimePoints) * 100)}%` }} />
+          </div>
         </div>
         <ul className="pool-chips" aria-label="Pools in today's rotation">
           {active.map((p) => (
@@ -127,6 +163,14 @@ export function HowTo() {
         <li>
           <b>Null claim</b> (<kbd>Shift</kbd>+<kbd>Enter</kbd>, then <kbd>1</kbd>–<kbd>7</kbd>): bet that a region is empty. +60 if it is certified empty, −60 if
           not.
+        </li>
+        <li>
+          Beat the simulated novice, regular and expert players for <b>1–3 stars</b>. Answers in a row build a <b>streak</b> (just for fun: it does not change the
+          score). End early with <kbd>Ctrl</kbd>+<kbd>Enter</kbd>.
+        </li>
+        <li>
+          The <b>Daily experiment</b> is the same for everyone each day. Play it on consecutive days to grow your day streak. Every point you score raises your
+          lab rank.
         </li>
         <li>
           Only things that are definitely outside the pool (Texas for countries, a unicorn for animals) cost 3 seconds. Typos, unknowns, VOID (uncertain facts) and
@@ -220,12 +264,16 @@ export function Archive({ packs, save, onPlayOne, onPlayPool, onBack }: ArchiveP
       <ol className="archive-list">
         {list.map((c) => {
           const best = save.records.bestRound[c.id];
+          const stars = (save.records.stars[c.id] ?? 0) as 0 | 1 | 2 | 3;
           return (
             <li key={c.id}>
               <button className="archive-item" onClick={() => onPlayOne({ pack, challenge: c })} aria-label={`Play ${c.id}: ${c.title}`}>
                 <span className="mono exp-id">{c.id}</span>
                 <span className="exp-title">{c.title}</span>
                 <span className={`diff ${c.difficulty}`}>{c.difficulty}</span>
+                <span className={`arch-stars ${stars ? 'on' : ''}`} aria-label={`${stars} stars`}>
+                  {starsText(stars)}
+                </span>
                 <span className="mono best">{best !== undefined ? best : '—'}</span>
               </button>
             </li>

@@ -1,3 +1,4 @@
+import { emptyDaily, type DailyRecord } from '../engine/progress';
 import type { Tier } from '../engine/types';
 
 /** Versioned local persistence (R13). Everything stays in this browser. */
@@ -42,7 +43,14 @@ export interface SaveData {
     poolRounds: Record<string, number>;
     /** Rarest find per pool (packId). */
     rarestByPool: Record<string, RarestFind>;
+    /** Best star rating per experiment (0-3). */
+    stars: Record<string, number>;
+    /** Every point ever scored: drives the lab rank. */
+    lifetimePoints: number;
+    /** Longest run of correct answers in one experiment. */
+    bestStreak: number;
   };
+  daily: DailyRecord;
   recent: string[];
   flags: Flag[];
 }
@@ -56,7 +64,8 @@ export function defaultSave(): SaveData {
   return {
     v: 1,
     settings: { ...DEFAULT_SETTINGS },
-    records: { sessions: 0, bestSession: 0, bestRound: {}, rarest: null, poolRounds: {}, rarestByPool: {} },
+    records: { sessions: 0, bestSession: 0, bestRound: {}, rarest: null, poolRounds: {}, rarestByPool: {}, stars: {}, lifetimePoints: 0, bestStreak: 0 },
+    daily: emptyDaily(),
     recent: [],
     flags: [],
   };
@@ -87,6 +96,7 @@ export function loadSave(): SaveData {
       v: 1,
       settings: { ...d.settings, ...data.settings },
       records: { ...d.records, ...data.records },
+      daily: { ...d.daily, ...data.daily },
       recent: Array.isArray(data.recent) ? data.recent.slice(0, HISTORY_LENGTH) : [],
       flags: Array.isArray(data.flags) ? data.flags : [],
     };

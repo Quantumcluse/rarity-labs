@@ -53,12 +53,22 @@ class Sfx {
     osc.stop(t + dur + 0.02);
   }
 
-  place(tier: Tier, depth: number) {
-    const base = [523.25, 659.25, 783.99][depth - 1];
+  /** A placed answer. `streak` (consecutive correct answers) lifts the pitch a semitone per step, up to an octave. */
+  place(tier: Tier, depth: number, streak = 1) {
+    const base = [523.25, 659.25, 783.99][depth - 1] * Math.pow(2, Math.min(12, Math.max(0, streak - 1)) / 12);
     this.tone(base, 0.09, 'square', 0.35);
     this.tone(base * 1.5, 0.12, 'triangle', 0.3, undefined, 0.05);
     const extra = { common: 0, uncommon: 0, rare: 1, exotic: 2, anomaly: 3 }[tier];
     for (let i = 0; i < extra; i++) this.tone(base * 2 * (1 + i * 0.25), 0.1, 'triangle', 0.22, undefined, 0.1 + i * 0.06);
+  }
+  /** Streak milestone (every 5 in a row). */
+  streak(n: number) {
+    const base = 880 * Math.pow(2, Math.min(4, Math.floor(n / 5) - 1) / 12);
+    [0, 4, 7, 12].forEach((st, i) => this.tone(base * Math.pow(2, st / 12), 0.09, 'triangle', 0.25, undefined, i * 0.05));
+  }
+  /** A star earned on the recap. */
+  star(i: number) {
+    this.tone(1046.5 * Math.pow(2, (i * 4) / 12), 0.16, 'triangle', 0.3);
   }
   decoy() {
     this.tone(180, 0.32, 'sawtooth', 0.4, 70);

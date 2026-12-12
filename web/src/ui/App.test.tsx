@@ -57,7 +57,10 @@ describe('App flow', () => {
     const member = PACK.entities.find((e) => e.id === order[memberIdx])!;
 
     type(member.name.toLowerCase());
-    expect(screen.getByText(/^PLACED$/, { selector: '.fb-tag' })).toBeTruthy();
+    expect(screen.getByText('✓', { selector: '.fb-tag' })).toBeTruthy();
+    // one score pop beside the score, none on the diagram
+    expect(document.querySelectorAll('.gain-pop').length).toBe(1);
+    expect(document.querySelectorAll('.score-pop').length).toBe(0);
     expect(document.querySelectorAll('.chip').length).toBe(1);
 
     type('Texas');

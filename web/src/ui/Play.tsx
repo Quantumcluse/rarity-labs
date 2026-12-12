@@ -1,10 +1,10 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react';
 import { RoundEngine, type RoundSummary, type SubmitResult } from '../engine/round';
+import { streaks } from '../engine/progress';
 import type { Resolver } from '../engine/resolver';
 import { article, nounOf } from '../engine/pack';
 import { REGIONS, type ContentPack, type Entity, type Region, type Tier } from '../engine/types';
 import { sfx } from './audio';
-import { layout, pct } from './geometry';
 import { useTween } from './hooks';
 import { REGION_KEYS, Venn, type ChipData } from './Venn';
 import { PoolBadge } from './home';
@@ -21,25 +21,25 @@ interface Props {
   onDone: (summary: RoundSummary) => void;
 }
 
-interface Popup {
+interface Gain {
   id: number;
-  region: Region;
   points: number;
   tier: Tier;
   decayed: boolean;
 }
 
-const OUTCOME_TEXT: Record<string, string> = {
-  PLACED: 'PLACED',
-  OUTSIDE: 'OUTSIDE',
-  DECOY_VERIFIED: 'DECOY',
-  EXCLUDED_BY_POLICY: 'NOT IN POOL',
-  VOID: 'VOID',
-  AMBIGUOUS: 'WHICH?',
-  UNRESOLVED: 'NO MATCH',
-  DUPLICATE: 'DUPLICATE',
-  COOLDOWN: 'COOLDOWN',
-  CAP_REACHED: 'LIMIT',
+/** One glyph per outcome: the message beside it says the rest. */
+const OUTCOME_ICON: Record<string, string> = {
+  PLACED: '✓',
+  OUTSIDE: '✗',
+  DECOY_VERIFIED: '✗',
+  EXCLUDED_BY_POLICY: '–',
+  VOID: '?',
+  AMBIGUOUS: '?',
+  UNRESOLVED: '?',
+  DUPLICATE: '↺',
+  COOLDOWN: '…',
+  CAP_REACHED: '■',
 };
 
 export function Play({ pack, resolver, challengeId, index, total, sessionScore, paused, patterns, onDone }: Props) {
@@ -52,7 +52,8 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
   const [mode, setMode] = useState<'type' | 'null' | 'ambiguous'>('type');
   const [pending, setPending] = useState<{ input: string; choices: Entity[] } | null>(null);
   const [feedback, setFeedback] = useState<{ r: SubmitResult; key: number } | null>(null);
-  const [popups, setPopups] = useState<Popup[]>([]);
+  const [gain, setGain] = useState<Gain | null>(null);
+  const [streakPop, setStreakPop] = useState(0);
   const [pulse, setPulse] = useState<{ region: Region; key: number; tier: Tier } | null>(null);
   const [freshId, setFreshId] = useState<string | null>(null);
   const [shake, setShake] = useState(0);
@@ -120,11 +121,15 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
     switch (r.outcome) {
       case 'PLACED': {
         const id = counter.current;
-        sfx.place(r.entity!.tier, r.region!.length);
-        setPopups((p) => [...p.slice(-5), { id, region: r.region!, points: r.points, tier: r.entity!.tier, decayed: !!r.decayed }]);
+        const run = streaks(engine.log).current;
+        sfx.place(r.entity!.tier, r.region!.length, run);
+        if (run >= 5 && run % 5 === 0) {
+          sfx.streak(run);
+          setStreakPop(run);
+        }
+        setGain({ id, points: r.points, tier: r.entity!.tier, decayed: !!r.decayed });
         setPulse({ region: r.region!, key: id, tier: r.entity!.tier });
         setFreshId(r.entity!.id);
-        window.setTimeout(() => setPopups((p) => p.filter((x) => x.id !== id)), 1300);
         break;
       }
       case 'DECOY_VERIFIED':
@@ -242,8 +247,8 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
   const score = useTween(sessionScore + engine.runningPoints, 450);
   const secs = timeLeft / 1000;
   const frac = timeLeft / roundMs;
-  const L = layout();
-  const log = engine.log.slice(-9).reverse();
+  const log = engine.log.slice(-5).reverse();
+  const run = streaks(engine.log).current;
 
   return (
     <div className={`screen play ${shake ? `shake-${shake % 2}` : ''}`} data-testid="play">
@@ -260,6 +265,20 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
         <div className="hud-score" aria-live="off">
           <span className="eyebrow">Score</span>
           <strong className="mono">{Math.round(score).toLocaleString('en-GB')}</strong>
+          {gain && (
+            <span key={gain.id} className={`gain-pop tier-${gain.tier} ${gain.decayed ? 'decayed' : ''}`} aria-hidden="true">
+              +{gain.points}
+            </span>
+          )}
+          <span className={`streak ${run >= 2 ? 'on' : ''} ${run >= 10 ? 'hot' : ''}`} aria-live="off" title="Correct answers in a row (just for fun: it does not change the score)">
+            {run >= 2 ? (
+              <>
+                <b key={streakPop === run ? `m${run}` : run}>{run}</b> in a row
+              </>
+            ) : (
+              ' '
+            )}
+          </span>
         </div>
         <div className={`hud-timer ${secs <= 10 ? 'danger' : ''}`} role="timer" aria-label={`${Math.ceil(secs)} seconds left`}>
           <Beaker frac={frac} danger={secs <= 10} />
@@ -284,18 +303,12 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
             onRegion={mode === 'null' ? claim : undefined}
             patterns={patterns}
             labels={[ch.reagents[0].label, ch.reagents[1].label, ch.reagents[2].label]}
-          >
-            {popups.map((p) => (
-              <span key={p.id} className={`score-pop tier-${p.tier} ${p.decayed ? 'decayed' : ''}`} style={pct(L.anchor[p.region])} aria-hidden="true">
-                +{p.points}
-              </span>
-            ))}
-          </Venn>
+          />
         </section>
 
         <aside className="play-side">
           <div className="console">
-            <label htmlFor="cmd" className="eyebrow">
+            <label htmlFor="cmd" className="sr-only">
               Specimen input
             </label>
             <div className="mini-reagents" aria-hidden="true">
@@ -341,24 +354,23 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
             <div id="feedback" className={`feedback ${feedback ? `o-${feedback.r.outcome}` : ''}`} aria-live="polite">
               {feedback && (
                 <span key={feedback.key} className="fb-line">
-                  {feedback.r.input && <b className="fb-tag">{OUTCOME_TEXT[feedback.r.outcome]}</b>}
+                  {feedback.r.input && <b className="fb-tag">{OUTCOME_ICON[feedback.r.outcome]}</b>}
                   {feedback.r.message}
                   {feedback.r.stage === 'typo' || feedback.r.stage === 'phonetic' ? <em> (read “{feedback.r.input}” as {feedback.r.entity?.name})</em> : null}
                 </span>
               )}
             </div>
             <div className="actions">
-              <button className={`btn ghost null-btn ${mode === 'null' ? 'active' : ''}`} onClick={toggleNull} disabled={!!engine.nullClaim}>
-                ∅ Null claim{' '}
-                <span className="keys">
-                  <kbd>Shift</kbd>+<kbd>Enter</kbd>
-                </span>
+              <button
+                className={`btn ghost null-btn ${mode === 'null' ? 'active' : ''}`}
+                onClick={toggleNull}
+                disabled={!!engine.nullClaim}
+                title="Bet that a region is empty (Shift+Enter)"
+              >
+                ∅ Null claim
               </button>
-              <button className="btn ghost" onClick={finish}>
-                End experiment{' '}
-                <span className="keys">
-                  <kbd>Ctrl</kbd>+<kbd>Enter</kbd>
-                </span>
+              <button className="btn ghost" onClick={finish} title="End this experiment now (Ctrl+Enter)">
+                End experiment
               </button>
             </div>
           </div>
@@ -366,7 +378,9 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
           <ol className="log" aria-label="Specimen log">
             {log.map((l, i) => (
               <li key={engine.log.length - i} className={`log-row o-${l.outcome}`}>
-                <span className="log-tag">{OUTCOME_TEXT[l.outcome]}</span>
+                <span className="log-tag" aria-label={l.outcome.toLowerCase()}>
+                  {OUTCOME_ICON[l.outcome]}
+                </span>
                 <span className="log-name">{l.entity?.name ?? l.label ?? l.input}</span>
                 <span className="log-pts mono">
                   {l.outcome === 'PLACED' ? `+${l.points}` : l.penaltySeconds ? `−${l.penaltySeconds}s` : ''}
@@ -374,7 +388,7 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
                 </span>
               </li>
             ))}
-            {log.length === 0 && <li className="log-empty">Log is empty. Every circle is a condition; the overlaps are where the points are.</li>}
+            {log.length === 0 && <li className="log-empty">Name anything that fits a circle. Overlaps score more.</li>}
           </ol>
         </aside>
       </main>

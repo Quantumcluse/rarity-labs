@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { PACKS, findChallenge, validatePacks, type ChallengeRef } from '../engine/pack';
 import { Resolver } from '../engine/resolver';
 import type { RoundSummary } from '../engine/round';
+import { dailyRef, dayKey, liveStreak, recordDaily, starsFor, streaks } from '../engine/progress';
 import { pickMixedSession, pickSession } from '../engine/session';
 import type { ContentPack } from '../engine/types';
 import { sfx } from './audio';
@@ -25,7 +26,10 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [previousBest, setPreviousBest] = useState(0);
   const [toast, setToast] = useState<string | null>(null);
-  const [lastStart, setLastStart] = useState<'mixed' | ContentPack | ChallengeRef>('mixed');
+  const [lastStart, setLastStart] = useState<'mixed' | 'daily' | ContentPack | ChallengeRef>('mixed');
+  const [lifetimeBefore, setLifetimeBefore] = useState(0);
+  const [roundPrevBest, setRoundPrevBest] = useState(0);
+  const [dailyDay, setDailyDay] = useState<string | null>(null);
   const systemReduced = useSystemReducedMotion();
   useVisualViewport();
 
@@ -65,17 +69,19 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
   }, [toast]);
 
   const begin = useCallback(
-    (refs: ChallengeRef[], how: 'mixed' | ContentPack | ChallengeRef) => {
+    (refs: ChallengeRef[], how: 'mixed' | 'daily' | ContentPack | ChallengeRef) => {
       if (!refs.length) return;
       sfx.unlock();
       setLastStart(how);
+      setDailyDay(how === 'daily' ? dayKey() : null);
       setSession(refs);
       setIndex(0);
       setSummaries([]);
       setPreviousBest(save.records.bestSession);
+      setLifetimeBefore(save.records.lifetimePoints);
       setScreen('intro');
     },
-    [save.records.bestSession],
+    [save.records.bestSession, save.records.lifetimePoints],
   );
   const newSeed = useCallback(() => seed ?? (Date.now() & 0x7fffffff), [seed]);
   /** PLAY: five experiments across every active pool, chosen by the history-aware selector. */
@@ -85,8 +91,13 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
     [begin, newSeed, save.recent],
   );
   const playOne = useCallback((ref: ChallengeRef) => begin([ref], ref), [begin]);
+  /** The daily experiment: the same one for everyone today. */
+  const startDaily = useCallback(() => {
+    const ref = dailyRef(packs, dayKey());
+    if (ref) begin([ref], 'daily');
+  }, [begin, packs]);
   const again = useCallback(() => {
-    if (lastStart === 'mixed') start();
+    if (lastStart === 'mixed' || lastStart === 'daily') start();
     else if ('challenge' in lastStart) playOne(lastStart);
     else playPool(lastStart);
   }, [lastStart, start, playOne, playPool]);
@@ -96,6 +107,10 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
   const roundDone = useCallback(
     (summary: RoundSummary) => {
       setSummaries((prev) => [...prev, summary]);
+      setRoundPrevBest(save.records.bestRound[summary.challengeId] ?? 0);
+      const ref = session.find((r) => r.challenge.id === summary.challengeId);
+      const stars = ref ? starsFor(ref.challenge, summary.score.points) : 0;
+      const run = streaks(summary.log).best;
       update((s) => {
         const best = Math.max(s.records.bestRound[summary.challengeId] ?? 0, summary.score.points);
         const rarest = [...summary.placed].sort((a, b) => a.entity.pct - b.entity.pct)[0];
@@ -114,12 +129,16 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
             rarest: keep || !find ? s.records.rarest : find,
             poolRounds: { ...s.records.poolRounds, [poolId]: (s.records.poolRounds[poolId] ?? 0) + 1 },
             rarestByPool: find && (!poolBest || find.pct < poolBest.pct) ? { ...s.records.rarestByPool, [poolId]: find } : s.records.rarestByPool,
+            stars: { ...s.records.stars, [summary.challengeId]: Math.max(s.records.stars[summary.challengeId] ?? 0, stars) },
+            lifetimePoints: s.records.lifetimePoints + Math.max(0, summary.score.points),
+            bestStreak: Math.max(s.records.bestStreak, run),
           },
+          daily: dailyDay ? recordDaily(s.daily, dailyDay, summary.score.points) : s.daily,
         };
       });
       setScreen('recap');
     },
-    [update],
+    [update, save.records.bestRound, session, dailyDay],
   );
 
   const next = useCallback(() => {
@@ -191,6 +210,7 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
             packs={packs}
             save={save}
             onPlay={start}
+            onDaily={startDaily}
             onArchive={() => setScreen('archive')}
             onStats={() => setScreen('stats')}
             onSettings={() => setSettingsOpen(true)}
@@ -220,6 +240,7 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
             total={session.length}
             patterns={save.settings.patterns}
             flags={save.flags}
+            previousBest={roundPrevBest}
             onFlag={addFlag}
             onNext={next}
           />
@@ -230,6 +251,9 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
             summaries={summaries}
             previousBest={previousBest}
             flagsCount={save.flags.length}
+            lifetimeBefore={lifetimeBefore}
+            lifetimeAfter={save.records.lifetimePoints}
+            daily={dailyDay ? { day: dailyDay, streak: liveStreak(save.daily, dailyDay) } : null}
             onAgain={again}
             onTitle={() => setScreen('title')}
             onExportFlags={exportFlags}
