@@ -183,7 +183,7 @@ TypeScript tests replay them. The two must agree exactly or the tests fail.
   viewports. Difficulty labels come from a simulated player model, not from players.
 - **Estimated rarity only.** Observed rarity needs play data and a backend, which are out of scope.
 - **Solo and local only.** No accounts, daily mode, sharing or multiplayer. Flags stay on the device until
-  exported. Nothing is deployed; Vercel remains a future option.
+  exported. The game is hosted on GitHub Pages: https://quantumcluse.github.io/rarity-labs/
 - **Curated pools are hand-curated.** Animals, Food and Objects facts follow stated definitions with
   uncertain cases VOID, but they have had one curator. Owner sign-off is pending for all new experiments.
 - **Some Geography fact families are unusable** at every tested threshold (fertility, life expectancy,

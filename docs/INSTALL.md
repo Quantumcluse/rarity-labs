@@ -14,9 +14,9 @@ npm run build
 npm run preview      # http://localhost:4173
 ```
 
-The build output in `web/dist/` is a static site (HTML, JS, CSS). Any static host can serve it; Vercel is a
-possible future deployment target (framework preset Vite, root `web`, output `dist`). Nothing has been
-deployed.
+The build output in `web/dist/` is a static site (HTML, JS, CSS). It is hosted on GitHub Pages at
+https://quantumcluse.github.io/rarity-labs/: `.github/workflows/pages.yml` tests, builds (with
+`--base /rarity-labs/`) and deploys it on every push to `main`.
 
 On the development machine Node lives in `D:\tools\node`. If `node` is not found in a fresh shell:
 `$env:Path = "D:\tools\node;$env:Path"`.
