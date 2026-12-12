@@ -374,18 +374,47 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
           </strong>
           <PoolBadge pack={pack} small />
         </div>
-        <div className="hud-score" aria-live="off">
-          <strong className="mono">{Math.round(score).toLocaleString('en-GB')}</strong>
-          {gain && (
-            <span key={gain.id} className={`gain-pop tier-${gain.tier} ${gain.decayed ? 'decayed' : ''}`} aria-hidden="true">
-              +{gain.points}
-            </span>
-          )}
-          {run >= 2 && (
-            <span className={`streak on ${run >= 10 ? 'hot' : ''}`} title="Correct answers in a row">
-              🔥<b key={streakPop === run ? `m${run}` : run}>{run}</b>
-            </span>
-          )}
+        <div className="hud-center">
+          <div className="hud-score" aria-live="off">
+            <strong className="mono">{Math.round(score).toLocaleString('en-GB')}</strong>
+            {gain && (
+              <span key={gain.id} className={`gain-pop tier-${gain.tier} ${gain.decayed ? 'decayed' : ''}`} aria-hidden="true">
+                +{gain.points}
+              </span>
+            )}
+            {run >= 2 && (
+              <span className={`streak on ${run >= 10 ? 'hot' : ''}`} title="Correct answers in a row">
+                🔥<b key={streakPop === run ? `m${run}` : run}>{run}</b>
+              </span>
+            )}
+          </div>
+          <div className="goal-bar">
+            <div className="stars-meter" aria-label={`Round points ${roundPts}. Stars at ${goals.join(', ')}`}>
+              <div className="sm-fill" style={{ width: `${Math.min(100, (roundPts / goalTop) * 100)}%` }} />
+              {goals.map((g) => (
+                <span key={g} className={`sm-star ${roundPts >= g ? 'got' : ''}`} style={{ left: `${(g / goalTop) * 100}%` }}>
+                  <b>★</b>
+                  <small className="mono">{g}</small>
+                </span>
+              ))}
+              {starPop && (
+                <span key={starPop.key} className="star-pop" aria-live="polite">
+                  {'★'.repeat(starPop.n)}
+                </span>
+              )}
+            </div>
+            <div
+              className={`spectrum-pips ${lit === allRegions && allRegions > 0 ? 'full' : ''}`}
+              title={`Answer in all ${allRegions} regions for +${pack.scoring.full_spectrum_bonus}`}
+            >
+              {engine.view.scoringRegions.map((r) => (
+                <i key={r} className={`pip d${r.length} ${counts[r] > 0 ? 'on' : ''}`} />
+              ))}
+              <small>
+                {lit}/{allRegions} <b>+{pack.scoring.full_spectrum_bonus}</b>
+              </small>
+            </div>
+          </div>
         </div>
         <div className={`hud-timer ${secs <= 10 ? 'danger' : ''}`} role="timer" aria-label={`${Math.ceil(secs)} seconds left`}>
           <Beaker frac={frac} danger={secs <= 10} />
@@ -407,34 +436,6 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
         ))}
       </div>
 
-      <div className="goal-bar">
-        <div className="stars-meter" aria-label={`Round points ${roundPts}. Stars at ${goals.join(', ')}`}>
-          <div className="sm-fill" style={{ width: `${Math.min(100, (roundPts / goalTop) * 100)}%` }} />
-          {goals.map((g) => (
-            <span key={g} className={`sm-star ${roundPts >= g ? 'got' : ''}`} style={{ left: `${(g / goalTop) * 100}%` }}>
-              <b>★</b>
-              <small className="mono">{g}</small>
-            </span>
-          ))}
-          {starPop && (
-            <span key={starPop.key} className="star-pop" aria-live="polite">
-              {'★'.repeat(starPop.n)}
-            </span>
-          )}
-        </div>
-        <div
-          className={`spectrum-pips ${lit === allRegions && allRegions > 0 ? 'full' : ''}`}
-          title={`Answer in all ${allRegions} regions for +${pack.scoring.full_spectrum_bonus}`}
-        >
-          {engine.view.scoringRegions.map((r) => (
-            <i key={r} className={`pip d${r.length} ${counts[r] > 0 ? 'on' : ''}`} />
-          ))}
-          <small>
-            {lit}/{allRegions} <b>+{pack.scoring.full_spectrum_bonus}</b>
-          </small>
-        </div>
-      </div>
-
       <section className="arena-board play-venn">
         <Venn
           chips={chips}
@@ -447,7 +448,15 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
           patterns={patterns}
           labels={[ch.reagents[0].label, ch.reagents[1].label, ch.reagents[2].label]}
           bare
-        />
+        >
+          {/* wide screens: each condition is a nameplate attached to its own circle */}
+          {ch.reagents.map((r, i) => (
+            <div key={r.id} className={`clue-tab ${'abc'[i]}`} title={r.detail}>
+              <i>{'ABC'[i]}</i>
+              <span>{r.label}</span>
+            </div>
+          ))}
+        </Venn>
         {createPortal(
           <>
             {callout && (
@@ -536,8 +545,9 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
               placeholder={mode === 'null' ? 'Press 1–7 or tap a region' : `Type ${article(nounOf(pack))}…`}
               aria-describedby="feedback"
             />
-            <button className="cmd-go" onClick={submit} aria-label="Submit" tabIndex={-1}>
-              ⏎
+            <button className="cmd-go" onClick={submit} aria-label="Submit answer" tabIndex={-1}>
+              <span className="go-label">Enter</span>
+              <span aria-hidden="true">⏎</span>
             </button>
           </div>
           <div className="arena-tools">

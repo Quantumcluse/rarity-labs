@@ -9,8 +9,18 @@ export const CIRCLES = {
   C: { cx: 500, cy: 570 },
 } as const;
 export const CHIP = { w: 150, h: 36 };
-/** Where each circle's letter sits on its rim (outer side, clear of the overlaps). */
-export const RIM = { A: { x: 128, y: 88 }, B: { x: 872, y: 88 }, C: { x: 500, y: 874 } } as const;
+/**
+ * Where each circle meets its condition: the outermost point of A (left), B (right) and C (bottom).
+ * The circle letters sit here, and on wide screens each condition's nameplate is attached here.
+ */
+export const RIM = { A: { x: 60, y: 310 }, B: { x: 940, y: 310 }, C: { x: 500, y: 860 } } as const;
+
+/** Tag-free zones (viewBox units) around the attachment points, so no answer tag hides under a nameplate. */
+const RESERVED = [
+  { x0: 0, x1: 110, y0: 250, y1: 370 },
+  { x0: 890, x1: 1000, y0: 250, y1: 370 },
+  { x0: 300, x1: 700, y0: 800, y1: 880 },
+];
 
 export function maskAt(x: number, y: number): number {
   let m = 0;
@@ -57,7 +67,9 @@ function computeLayout(): Layout {
     const a = { x: p.reduce((s, q) => s + q.x, 0) / p.length, y: p.reduce((s, q) => s + q.y, 0) / p.length };
     anchor[r] = a;
     const mask = REGION_TO_MASK[r];
-    const fits = p.filter((q) => rectInside(q.x, q.y, mask, CHIP.w, CHIP.h));
+    const clear = (q: Pt) =>
+      RESERVED.every((z) => q.x + CHIP.w / 2 < z.x0 || q.x - CHIP.w / 2 > z.x1 || q.y + CHIP.h / 2 < z.y0 || q.y - CHIP.h / 2 > z.y1);
+    const fits = p.filter((q) => rectInside(q.x, q.y, mask, CHIP.w, CHIP.h) && clear(q));
     const sorted = [...fits].sort((u, v) => (u.x - a.x) ** 2 + (u.y - a.y) ** 2 - ((v.x - a.x) ** 2 + (v.y - a.y) ** 2));
     const chosen: Pt[] = [];
     for (const q of sorted) {
