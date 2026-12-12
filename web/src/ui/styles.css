@@ -3917,8 +3917,26 @@ body {
     padding-top: 5px;
     padding-bottom: 5px;
   }
+  .phone-landscape .screen.play.arena {
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 52%);
+  }
   .phone-landscape .arena-hud {
-    min-height: 30px;
+    min-height: 28px;
+  }
+  .phone-landscape .app.playing .topbar {
+    padding-top: 4px;
+  }
+  .phone-landscape .app.playing .icon-btn {
+    width: 28px;
+    height: 28px;
+  }
+  .phone-landscape .arena .hud-score strong,
+  .phone-landscape .arena .hud-timer strong {
+    font-size: 1.25rem;
+  }
+  .phone-landscape .tool {
+    height: 30px;
+    min-width: 36px;
   }
   .phone-landscape .arena .goal-bar,
   .phone-landscape .arena-msg {
@@ -3931,15 +3949,28 @@ body {
     gap: 3px;
   }
   .phone-landscape .arena .clue {
-    padding: 2px 8px;
+    padding: 1px 8px;
     font-size: 0.76rem;
+    line-height: 1.15;
     border-width: 1.5px;
   }
+  .phone-landscape .arena .clue i {
+    width: 15px;
+    height: 15px;
+    font-size: 0.62rem;
+  }
   .phone-landscape .arena .cmd {
-    min-height: 44px;
+    min-height: 0;
+    height: 42px;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+  .phone-landscape .arena .cmd input {
+    height: 100%;
+    font-size: 0.95rem;
   }
   .phone-landscape .cmd-go {
-    height: 34px;
+    height: 30px;
   }
 }
 /* very narrow phones: a slightly smaller score and streak so the HUD row never collides */

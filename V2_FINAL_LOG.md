@@ -506,3 +506,37 @@ box saying "Your answers land here". The round screen is rebuilt as one full-hei
 
 **Tests:** Vitest 53/53. Edge QA 237/237 on 1440x900, 820x1180, 430x932, 360x640, 1366x768, 1280x720 and a
 keyboard-open 360x340 phone (new checks: no tray, tags or tallies on the board, the page never scrolls).
+
+## 28. M20: gameplay layout redesign (13 December 2026)
+
+The arena's clue cards were unbalanced on laptops (two conditions on the left, one on the right) and
+the HUD, clues, diagram and controls did not read as one composition. Mechanics, scoring and content are
+unchanged.
+
+- **Conditions attached to their circles** (wide screens, at least 1000 px and 13:10): each condition is a
+  nameplate on its own circle's outermost point, A on A's left edge, B on B's right edge and C centred under
+  C, so the three plates mirror the diagram's triangle. They are children of the diagram, placed in its
+  coordinates, so they scale with it; a registered `--gut` length caps their width at the space beside the
+  diagram. The clue row is dropped there and the diagram takes its height. Tags keep clear of the
+  attachment points (`RESERVED` zones in `geometry.ts`).
+- **One central column:** score, then the star goals and region lights under it, then the diagram, then the
+  answer bar. On short laptops (up to 820 px tall) the goals sit beside the score so 1280x720 keeps tags.
+- **Controls:** the answer bar has a labelled **Enter** button as the clear primary action; Hint, Null and
+  End form one segmented tool group, with End showing danger on hover. Keyboard play is unchanged (type,
+  Enter, Tab for Null, Escape).
+- **Tablets and phones in portrait:** two-row HUD (round, score, timer; then the goals across), the
+  colour-matched clue row, rim letters A/B/C, tallies below 540 px of diagram. The keyboard-open layout
+  tightens so the clues, diagram and answer bar stay above the keyboard.
+- **Phones held sideways:** the board fills the left at full height; a side column holds the HUD, the
+  three conditions stacked, and the console. `useVisualViewport` sets `phone-landscape` from the tallest
+  height seen at that width, so a portrait phone whose keyboard shrinks the viewport is not mistaken for a
+  sideways one. With the keyboard up sideways, the goals and message line give way to the answer bar.
+- The play styles are one grid-based block in `styles.css` (the M19 layers are gone).
+- Removed `web/scripts/_shots.mjs`, a local screenshot helper committed by mistake in M19.
+
+**Tests:** Vitest 54/54 (new: nameplates match the clue row, HUD centre column, labelled Enter). Edge QA
+477/477: full rounds at 1440x900 (3 sessions), 1920x1080, 1024x768, 820x1180, 430x932, 360x640, 1366x768 and
+1280x720; a 360x640 phone whose keyboard leaves 360x340; sideways phones 844x390 and 740x360, each also with
+the keyboard up (844x200, 740x180). New checks: no horizontal scroll, answer bar and tools fully on screen,
+three nameplates on screen, apart and on the correct sides, sideways layout with the board beside the
+console. Also inspected by screenshot: 1280x800, 1536x864, 1280x1024, 2560x1440, 390x844 and 390x450.

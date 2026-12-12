@@ -52,6 +52,12 @@ async function typeAnswer(page, text) {
   await page.waitForTimeout(80);
 }
 
+async function fullyInView(page, selector) {
+  const box = await page.locator(selector).first().boundingBox();
+  const vp = page.viewportSize();
+  return !!box && box.x >= 0 && box.y >= 0 && box.x + box.width <= vp.width + 0.5 && box.y + box.height <= vp.height + 0.5;
+}
+
 async function inViewport(page, selector) {
   const box = await page.locator(selector).first().boundingBox();
   const vp = page.viewportSize();
@@ -91,6 +97,20 @@ async function playRound(page, name, shots) {
   check(`${name}: no answer tray`, (await page.locator('.tray').count()) === 0);
   check(`${name}: ${vennW >= 540 ? 'answer tags' : 'tallies'} on the board (venn ${Math.round(vennW)}px)`, placed > 0, `${placed}`);
   check(`${name}: page does not scroll while playing`, (await page.evaluate(() => document.documentElement.scrollHeight - window.innerHeight)) <= 1);
+  check(`${name}: no horizontal scrolling`, (await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)) <= 1);
+  check(`${name}: answer bar and tools on screen`, await fullyInView(page, '.arena .cmd') && await fullyInView(page, '.arena-tools'));
+  // wide screens: the conditions are nameplates on their circles, on screen and apart
+  const plates = await page.$$eval('.clue-tab', (n) => n.map((x) => x.getBoundingClientRect()).filter((r) => r.width > 0).map((r) => ({ l: r.left, r: r.right, t: r.top, b: r.bottom })));
+  if (plates.length) {
+    const vb = await page.$eval('.arena-board .venn-stage', (n) => { const r = n.getBoundingClientRect(); return { l: r.left, r: r.right, t: r.top, b: r.bottom, w: r.width }; });
+    const vp = page.viewportSize();
+    const apart = plates.every((p, i) => plates.every((q, j) => i === j || p.r <= q.l || q.r <= p.l || p.b <= q.t || q.b <= p.t));
+    const [a, b, c] = plates;
+    const placed = a.r < vb.l + vb.w * 0.2 && b.l > vb.r - vb.w * 0.2 && c.t > vb.t + (vb.b - vb.t) * 0.8;
+    check(`${name}: three nameplates on screen, apart, A left / B right / C below`, plates.length === 3 && apart && placed && plates.every((p) => p.l >= 0 && p.r <= vp.width && p.t >= 0 && p.b <= vp.height));
+  } else {
+    check(`${name}: clue row visible (no nameplates)`, await inViewport(page, '.clue-bar'));
+  }
   await page.press('#cmd', 'Control+Enter');
   await page.waitForSelector('[data-testid=recap]');
   await page.waitForTimeout(900);
@@ -145,15 +165,22 @@ async function run(name, viewport, { sessions = 1, rounds = 5, extras = true } =
   await page.close();
 }
 
-/** Small phone with the on-screen keyboard open: the visible area is about 360x340. */
+/**
+ * Small phone with the on-screen keyboard open. The page opens at the phone's full height
+ * (360x640) and the viewport then shrinks to 360x340, as it does on Android with
+ * interactive-widget=resizes-content: the layout must stay in portrait, not turn sideways.
+ */
 async function keyboardFit() {
-  const page = await browser.newPage({ viewport: { width: 360, height: 340 } });
+  const page = await browser.newPage({ viewport: { width: 360, height: 640 } });
   page.on('pageerror', (e) => errors.push(`keyboard: ${e.message}`));
   await page.goto(url);
   await page.click('.play-btn');
   await page.waitForSelector('[data-testid=play]');
+  await page.setViewportSize({ width: 360, height: 340 });
   await page.focus('#cmd');
   await page.waitForTimeout(300);
+  check('keyboard-open phone: stays in the portrait layout', (await page.evaluate(() => document.documentElement.classList.contains('phone-landscape'))) === false);
+  check('keyboard-open phone: answer bar fully on screen', await fullyInView(page, '.arena .cmd'));
   await page.screenshot({ path: `${out}keyboard-360x340-play.png` });
   check('keyboard-open phone: input visible', await inViewport(page, '#cmd'));
   check('keyboard-open phone: the three conditions visible', await inViewport(page, '.clue-bar'));
@@ -161,13 +188,44 @@ async function keyboardFit() {
   await page.close();
 }
 
+/** Phones held sideways: board beside a side column; then the keyboard takes most of the height. */
+async function landscapeFit() {
+  for (const [w, h, kb] of [[844, 390, 200], [740, 360, 180]]) {
+    const tag = `landscape-${w}x${h}`;
+    const page = await browser.newPage({ viewport: { width: w, height: h } });
+    page.on('pageerror', (e) => errors.push(`${tag}: ${e.message}`));
+    await page.goto(url);
+    await page.click('.play-btn');
+    await page.waitForSelector('[data-testid=play]');
+    await page.waitForTimeout(300);
+    for (const word of ['india', 'china', 'dog', 'cat', 'eagle']) await typeAnswer(page, word);
+    await page.screenshot({ path: `${out}${tag}-play.png` });
+    check(`${tag}: sideways layout`, await page.evaluate(() => document.documentElement.classList.contains('phone-landscape')));
+    const board = await page.$eval('.arena-board .venn', (n) => n.getBoundingClientRect());
+    const cmd = await page.$eval('.arena .cmd', (n) => n.getBoundingClientRect());
+    check(`${tag}: board beside the console`, board.right <= cmd.left + 1, `${Math.round(board.right)} / ${Math.round(cmd.left)}`);
+    check(`${tag}: diagram at least 70% of the height`, board.height >= h * 0.7, `${Math.round(board.height)}px`);
+    for (const sel of ['.clue-bar', '.arena-hud', '.arena .cmd', '.arena-tools']) check(`${tag}: ${sel} fully on screen`, await fullyInView(page, sel));
+    check(`${tag}: no scrolling`, (await page.evaluate(() => Math.max(document.documentElement.scrollHeight - innerHeight, document.documentElement.scrollWidth - innerWidth))) <= 1);
+    await page.setViewportSize({ width: w, height: kb });
+    await page.focus('#cmd');
+    await page.waitForTimeout(300);
+    await page.screenshot({ path: `${out}${tag}-keyboard.png` });
+    for (const sel of ['.clue-bar', '.arena .hud-score', '.arena .cmd']) check(`${tag} + keyboard: ${sel} fully on screen`, await fullyInView(page, sel));
+    await page.close();
+  }
+}
+
 await run('desktop-1440x900', { width: 1440, height: 900 }, { sessions: 3 });
+await run('desktop-1920x1080', { width: 1920, height: 1080 }, { sessions: 1, rounds: 5, extras: false });
+await run('desktop-1024x768', { width: 1024, height: 768 }, { sessions: 1, rounds: 5, extras: false });
 await run('tablet-820x1180', { width: 820, height: 1180 }, { sessions: 1, rounds: 5 });
 await run('large-phone-430x932', { width: 430, height: 932 }, { sessions: 1, rounds: 5 });
 await run('small-phone-360x640', { width: 360, height: 640 }, { sessions: 1, rounds: 5 });
 await run('laptop-1366x768', { width: 1366, height: 768 }, { sessions: 1, rounds: 5, extras: false });
 await run('laptop-1280x720', { width: 1280, height: 720 }, { sessions: 1, rounds: 5, extras: false });
 await keyboardFit();
+await landscapeFit();
 await browser.close();
 const failed = checks.filter((c) => !c.ok);
 console.log(JSON.stringify({ poolsPlayed: [...poolsPlayed], report, checks: { total: checks.length, failed }, errors }, null, 1));

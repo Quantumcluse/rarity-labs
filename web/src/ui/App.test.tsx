@@ -213,3 +213,20 @@ describe('M18: goals, hints and callouts in the Venn round', () => {
     expect(document.querySelectorAll('.pip.on').length).toBeGreaterThan(before);
   });
 });
+
+describe('M20: conditions attached to their circles', () => {
+  it('renders a nameplate per condition inside the diagram, matching the clue row, with no answer tray', () => {
+    render(<App seed={1} packs={[PACK]} />);
+    fireEvent.click(screen.getByRole('button', { name: /^play/i }));
+    const play = screen.getByTestId('play');
+    const row = [...play.querySelectorAll('.clue-bar .clue')].map((n) => n.textContent);
+    const plates = [...play.querySelectorAll('.venn-overlay .clue-tab')];
+    expect(plates.map((n) => n.className)).toEqual(['clue-tab a', 'clue-tab b', 'clue-tab c']);
+    expect(plates.map((n) => n.textContent)).toEqual(row);
+    // score and goals share the HUD centre; the answer bar has a labelled primary button
+    expect(play.querySelector('.hud-center .hud-score')).toBeTruthy();
+    expect(play.querySelector('.hud-center .goal-bar')).toBeTruthy();
+    expect(screen.getByRole('button', { name: /submit answer/i }).textContent).toContain('Enter');
+    expect(play.querySelector('.tray')).toBeNull();
+  });
+});
