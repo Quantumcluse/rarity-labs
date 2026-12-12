@@ -1,0 +1,374 @@
+id,article,qid,sitelinks,days,median_daily_views
+chair,Chair,Q15026,148,365,324
+table,Table (furniture),Q14748,132,365,154
+bed,Bed,Q42177,124,365,182
+sofa,Couch,Q131514,75,365,158
+stool,Stool (seat),Q33163,50,365,90
+bench,Bench (furniture),Q204776,70,365,39
+desk,Desk,Q1064858,48,365,63
+wardrobe,Wardrobe,Q106106,67,365,90
+bookcase,Bookcase,Q215857,35,365,47
+cupboard,Cupboard,Q5662058,33,365,77
+chest of drawers,Chest of drawers,Q14169227,14,365,68
+shelf,Shelf (storage),Q45242859,22,365,30
+coffee table,Coffee table,Q2407432,17,365,34
+rocking chair,Rocking chair,Q14963,33,365,67
+deckchair,Deckchair,Q1824203,23,365,24
+hammock,Hammock,Q193823,52,365,144
+cot,Infant bed,Q412770,53,365,48
+bunk bed,Bunk bed,Q594918,28,365,77
+mattress,Mattress,Q171495,77,365,127
+pillow,Pillow,Q99895,109,365,158
+duvet,Duvet,Q2021327,31,365,288
+blanket,Blanket,Q5852,87,365,114
+alarm clock,Alarm clock,Q212758,57,365,592
+clock,Clock,Q376,156,365,599
+lamp,Light fixture,Q815738,39,365,72
+light bulb,Electric light,Q1326621,64,365,213
+candle,Candle,Q12888135,113,365,240
+torch,Flashlight,Q235783,53,365,304
+lantern,Lantern,Q862454,67,365,150
+mirror,Mirror,Q35197,137,365,429
+rug,Carpet,Q163446,91,365,183
+curtain,Curtain,Q49005,82,365,76
+vase,Vase,Q191851,60,365,61
+picture frame,Picture frame,Q860792,35,365,43
+television,Television,Q289,212,365,1343
+remote control,Remote control,Q185091,68,365,278
+radio,Radio receiver,Q159391,69,365,125
+speaker,Loudspeaker,Q570,89,365,303
+fan,Fan (machine),Q6498398,83,365,178
+heater,Space heater,Q12069731,5,365,39
+air conditioner,Air conditioning,Q173725,80,365,631
+telephone,Telephone,Q11035,189,365,681
+mobile phone,Mobile phone,Q17517,159,365,1237
+laptop,Laptop,Q3962,107,365,512
+computer,Desktop computer,Q56155,62,365,457
+tablet,Tablet computer,Q155972,96,365,420
+keyboard,Computer keyboard,Q250,130,365,473
+computer mouse,Computer mouse,Q7987,138,365,546
+printer,Printer (computing),Q82,111,365,175
+camera,Camera,Q15328,110,365,993
+headphones,Headphones,Q186819,66,365,305
+watch,Watch,Q178794,56,365,432
+calculator,Calculator,Q31087,124,365,1129
+games console,Video game console,Q8076,81,365,631
+game controller,Game controller,Q865422,35,365,121
+kettle,Kettle,Q107444,77,365,125
+toaster,Toaster,Q14890,57,365,194
+microwave,Microwave oven,Q127956,87,365,733
+oven,Oven,Q36539,91,365,165
+fridge,Refrigerator,Q37828,138,365,609
+dishwasher,Dishwasher,Q186263,66,365,180
+washing machine,Washing machine,Q124441,100,365,351
+tumble dryer,Clothes dryer,Q496334,44,365,91
+blender,Blender (appliance),Q501862,52,92,60.0
+food processor,Food processor,Q1126251,34,365,59
+coffee maker,Coffeemaker,Q211841,51,365,96
+frying pan,Frying pan,Q127666,91,365,97
+saucepan,Saucepan,Q7724780,25,365,50
+wok,Wok,Q208364,59,365,192
+baking tray,Sheet pan,Q502335,22,365,39
+teapot,Teapot,Q245005,54,365,76
+cup,Cup,Q81727,79,365,128
+mug,Mug,Q386215,52,365,96
+glass,Tumbler (glass),Q16180001,14,365,137
+plate,Plate (dishware),Q57216,110,365,52
+bowl,Bowl,Q153988,81,365,60
+jug,Jug,Q2413314,55,365,53
+bottle,Bottle,Q80228,109,365,119
+jar,Jar,Q1207302,34,365,57
+spoon,Spoon,Q81895,139,365,195
+fork,Fork,Q81881,104,365,258
+knife,Knife,Q32489,155,365,326
+chopsticks,Chopsticks,Q81980,81,365,355
+ladle,Ladle (spoon),Q193358,75,365,69
+spatula,Spatula,Q15148,31,365,112
+whisk,Whisk,Q263057,41,365,73
+rolling pin,Rolling pin,Q207763,55,365,34
+grater,Grater,Q192848,65,365,46
+peeler,Peeler,Q14894,31,365,38
+colander,Colander,Q1057060,45,365,91
+tongs,Tongs,Q3276479,29,365,57
+can opener,Can opener,Q12714,40,365,85
+corkscrew,Corkscrew,Q12337,47,365,58
+bottle opener,Bottle opener,Q12360,31,365,35
+chopping board,Cutting board,Q617239,46,365,48
+pizza cutter,Pizza cutter,Q1546715,30,365,20
+measuring jug,Measuring cup,Q907099,18,365,33
+oven glove,Oven glove,Q732054,19,365,17
+apron,Apron,Q273831,68,365,91
+tea towel,Dishcloth,Q1370169,16,365,17
+thermos,Vacuum flask,Q23664,56,365,171
+lunchbox,Lunchbox,Q694311,24,365,47
+tray,Tray,Q613972,41,365,26
+toothbrush,Toothbrush,Q134205,89,365,158
+toothpaste,Toothpaste,Q35855,80,365,225
+hairbrush,Hairbrush,Q1642980,29,365,41
+comb,Comb,Q23834,105,365,83
+razor,Razor,Q13422881,45,365,148
+towel,Towel,Q131696,84,365,84
+soap,Soap,Q34396,149,365,605
+sponge,Sponge,Q18960,104,365,824
+shampoo,Shampoo,Q180204,74,365,216
+bathtub,Bathtub,Q152095,73,365,121
+shower,Shower,Q7863,60,365,249
+toilet,Toilet,Q7857,108,365,421
+sink,Sink,Q140565,60,365,81
+hair dryer,Hair dryer,Q15004,55,365,94
+toilet paper,Toilet paper,Q5840,69,365,322
+cotton bud,Cotton swab,Q12201,35,365,156
+tweezers,Tweezers,Q192504,53,365,71
+nail clippers,Nail clipper,Q270380,49,365,82
+scales,Weighing scale,Q134566,97,365,231
+plaster,Adhesive bandage,Q216054,46,365,115
+tissue,Facial tissue,Q4795516,15,365,40
+broom,Broom,Q172833,115,365,120
+mop,Mop,Q828361,39,365,87
+bucket,Bucket,Q47107,111,365,68
+vacuum cleaner,Vacuum cleaner,Q101674,92,365,282
+dustpan,Dustpan,Q1128099,55,365,23
+iron,Clothes iron,Q483634,95,365,125
+ironing board,Ironing,Q1650142,19,365,51
+washing line,Clothes line,Q1432810,28,365,68
+clothes peg,Clothespin,Q267290,41,365,77
+coat hanger,Clothes hanger,Q815240,43,365,56
+laundry basket,Laundry basket,Q1576384,11,365,10
+bin,Waste container,Q216530,63,365,102
+hammer,Hammer,Q25294,132,365,229
+screwdriver,Screwdriver,Q161071,94,365,175
+spanner,Wrench,Q154411,62,365,200
+pliers,Pliers,Q13049940,70,365,114
+saw,Saw,Q125356,107,365,224
+drill,Drill,Q58964,76,365,160
+axe,Axe,Q39397,149,365,310
+tape measure,Tape measure,Q214649,45,365,193
+spirit level,Spirit level,Q207988,56,365,183
+ladder,Ladder,Q168639,83,365,81
+spade,Spade,Q216642,52,365,115
+shovel,Shovel,Q7220961,96,365,97
+rake,Rake (tool),Q200822,81,365,56
+trowel,Trowel,Q747382,27,365,108
+hoe,Hoe (tool),Q131154,102,365,231
+watering can,Watering can,Q50643,56,365,41
+hose,Garden hose,Q2480927,9,365,33
+wheelbarrow,Wheelbarrow,Q175334,76,365,141
+lawnmower,Lawn mower,Q260521,53,365,146
+secateurs,Pruning shears,Q144764,33,365,73
+padlock,Padlock,Q40607,45,365,101
+key,Lock and key,Q228039,81,365,181
+pen,Pen,Q165447,108,365,242
+pencil,Pencil,Q14674,138,365,545
+crayon,Crayon,Q69158,32,365,210
+paintbrush,Paintbrush,Q193897,58,365,42
+marker,Marker pen,Q493615,49,365,120
+eraser,Eraser,Q171888,79,365,119
+ruler,Ruler,Q104555,81,365,155
+pencil sharpener,Pencil sharpener,Q193811,73,365,75
+stapler,Stapler,Q489157,65,365,98
+paper clip,Paper clip,Q8353,50,365,161
+scissors,Scissors,Q40847,125,365,255
+notebook,Notebook,Q43013,63,365,130
+envelope,Envelope,Q170124,67,365,86
+sticky tape,Pressure-sensitive tape,Q3177789,5,365,42
+glue,Adhesive,Q131790,80,365,187
+calendar,Calendar,Q12132,194,365,486
+book,Book,Q571,225,365,945
+newspaper,Newspaper,Q11032,172,365,669
+map,Map,Q4006,139,365,489
+globe,Globe,Q133792,88,365,277
+compass,Compass,Q34735,124,365,787
+magnifying glass,Magnifying glass,Q166849,80,365,190
+binoculars,Binoculars,Q102626,87,365,172
+telescope,Telescope,Q4213,135,365,304
+glasses,Glasses,Q37501,125,365,479
+sunglasses,Sunglasses,Q217541,52,365,252
+umbrella,Umbrella,Q41607,115,365,308
+wallet,Wallet,Q131740,67,365,111
+handbag,Handbag,Q467505,53,365,110
+backpack,Backpack,Q5843,61,365,175
+suitcase,Suitcase,Q200814,59,365,107
+lighter,Lighter,Q20459,71,365,231
+match,Match,Q37507,115,365,319
+coin,Coin,Q41207,118,365,355
+ring,Ring (jewellery),Q46847,115,365,93
+necklace,Necklace,Q189299,68,365,99
+earrings,Earring,Q168456,86,365,263
+bracelet,Bracelet,Q201664,67,365,101
+hat,Hat,Q80151,133,365,227
+scarf,Scarf,Q191022,70,365,94
+gloves,Glove,Q169031,92,365,127
+socks,Sock,Q43663,111,365,187
+shoes,Shoe,Q22676,140,365,273
+boots,Boot,Q190868,74,365,133
+slippers,Slipper,Q876824,74,365,75
+trousers,Trousers,Q39908,119,365,378
+jeans,Jeans,Q83363,83,365,532
+shorts,Shorts,Q223269,55,365,195
+shirt,Shirt,Q76768,106,365,169
+t-shirt,T-shirt,Q131151,84,365,333
+jumper,Sweater,Q232191,62,365,170
+coat,Coat,Q152574,53,365,86
+dress,Dress,Q200539,67,365,198
+skirt,Skirt,Q2160801,103,365,200
+pyjamas,Pajamas,Q193204,61,365,237
+belt,Belt (clothing),Q134560,95,365,104
+tie,Necktie,Q44416,110,365,329
+ball,Ball,Q18545,114,365,286
+doll,Doll,Q168658,87,365,221
+teddy bear,Teddy bear,Q213477,58,365,576
+kite,Kite,Q42861,110,365,259
+dice,Dice,Q45089,86,365,639
+playing cards,Playing card,Q47883,87,365,837
+jigsaw puzzle,Jigsaw puzzle,Q181008,62,365,264
+chess set,Chess,Q718,203,365,3102
+yo-yo,Yo-yo,Q183621,60,365,346
+skateboard,Skateboard,Q15783,70,365,171
+bicycle,Bicycle,Q11442,190,365,568
+scooter,Kick scooter,Q502057,50,365,96
+skipping rope,Skipping rope,Q244158,48,365,97
+tennis racket,Racket (sports equipment),Q240502,49,365,83
+frisbee,Frisbee,Q131689,56,365,225
+trampoline,Trampoline,Q327911,47,365,115
+piano,Piano,Q5994,152,365,1253
+guitar,Guitar,Q6607,178,365,906
+violin,Violin,Q8355,149,365,606
+drum,Drum,Q11404,137,365,271
+recorder,Recorder (musical instrument),Q187851,53,365,421
+harmonica,Harmonica,Q51290,87,365,394
+flute,Western concert flute,Q209554,21,365,139
+trumpet,Trumpet,Q8338,129,365,514
+tambourine,Tambourine,Q193666,68,365,221
+xylophone,Xylophone,Q165666,83,365,334
+ukulele,Ukulele,Q61285,69,365,645
+electric toothbrush,Electric toothbrush,Q979744,20,365,86
+hair straighteners,Hair iron,Q1424150,22,365,53
+smoke alarm,Smoke detector,Q565858,42,365,148
+doorbell,Doorbell,Q384459,27,365,46
+fairy lights,Christmas lights,Q1653073,27,365,53
+night light,Nightlight,Q762277,19,365,39
+sewing machine,Sewing machine,Q49013,105,365,315
+e-reader,E-reader,Q726235,49,365,132
+usb stick,USB flash drive,Q1647694,85,365,422
+charger,Battery charger,Q352917,53,365,87
+extension lead,Extension cord,Q1894990,26,365,51
+needle,Sewing needle,Q142690,102,365,92
+safety pin,Safety pin,Q840333,53,365,106
+drawing pin,Drawing pin,Q406839,43,365,59
+nail,Nail (fastener),Q37077,117,365,120
+screw,Screw,Q11022,122,365,232
+paint roller,Paint roller,Q1396432,16,365,18
+sandpaper,Sandpaper,Q142274,56,365,139
+toolbox,Toolbox,Q1501161,24,365,28
+salt shaker,Salt and pepper shakers,Q1501968,15,365,44
+pepper mill,Burr mill,Q96966430,2,365,31
+toothpick,Toothpick,Q41331,58,365,68
+straw,Drinking straw,Q189211,53,365,103
+napkin,Napkin,Q848532,48,365,72
+cling film,Plastic wrap,Q356700,26,365,108
+kitchen roll,Paper towel,Q1151042,25,365,72
+egg cup,Egg cup,Q979617,26,365,22
+cake tin,Springform pan,Q887602,7,365,27
+toilet brush,Toilet brush,Q1064762,26,365,21
+plunger,Plunger,Q906997,27,365,74
+bath mat,Mat,Q1136834,49,365,52
+nail file,Nail file,Q1042266,21,365,40
+perfume,Perfume,Q131746,101,365,419
+lipstick,Lipstick,Q184191,75,365,140
+hairpin,Hairpin,Q1566584,31,365,50
+sleeping bag,Sleeping bag,Q214638,40,365,48
+hot water bottle,Hot water bottle,Q1334994,33,365,69
+rubber duck,Rubber duck,Q851478,33,365,167
+marbles,Marble (toy),Q200199,68,365,225
+balloon,Balloon,Q9706,57,365,220
+whistle,Whistle,Q204917,53,365,116
+toy car,Model car,Q1335161,19,365,45
+roller skates,Roller skates,Q1031639,35,365,103
+ice skates,Ice skate,Q108640,49,365,72
+skis,Ski,Q172226,70,365,76
+goggles,Goggles,Q72797,35,365,103
+boxing gloves,Boxing glove,Q895679,28,365,58
+baseball bat,Baseball bat,Q809910,35,365,204
+golf club,Golf club,Q1054671,26,365,130
+board game,Board game,Q131436,79,365,477
+rubik's cube,Rubik's Cube,Q47043,98,365,1281
+snow globe,Snow globe,Q262046,30,365,88
+spinning top,Spinning top,Q23856,85,365,178
+sandals,Sandal,Q131704,77,365,140
+trainers,Sneakers,Q1929383,39,365,305
+flip-flops,Flip-flops,Q380339,53,365,178
+tights,Tights,Q3651083,22,365,165
+hoodie,Hoodie,Q920929,34,365,231
+swimsuit,Swimsuit,Q212989,56,365,268
+headband,Headband,Q934849,21,365,87
+sticky note,Post-it note,Q181331,37,365,205
+rubber band,Rubber band,Q256817,38,365,91
+folder,File folder,Q2429918,25,365,65
+hole punch,Hole punch,Q183413,43,365,58
+whiteboard,Whiteboard,Q16354,35,365,137
+chalk,Sidewalk chalk,Q115654445,3,365,36
+protractor,Goniometer,Q1126161,35,365,83
+hand mixer,Mixer (appliance),Q954087,42,365,53
+hand blender,Immersion blender,Q1934490,18,365,34
+leaf blower,Leaf blower,Q1450186,25,365,44
+hedge trimmer,Hedge trimmer,Q1593024,16,365,20
+chainsaw,Chainsaw,Q208040,68,365,464
+glue gun,Hot-melt adhesive,Q1340237,19,365,90
+soldering iron,Soldering iron,Q623402,44,365,104
+hair clippers,Hair clipper,Q925577,31,365,84
+megaphone,Megaphone,Q216217,40,365,106
+walkie-talkie,Walkie-talkie,Q938319,38,365,295
+remote-control car,Radio-controlled car,Q1419833,21,365,96
+drone,Quadcopter,Q43965,37,365,147
+record player,Phonograph,Q116434,74,365,715
+head torch,Headlamp (outdoor),Q2060538,15,365,14
+hearing aid,Hearing aid,Q323808,53,365,113
+penknife,Pocketknife,Q390383,42,365,141
+handkerchief,Handkerchief,Q192411,74,365,174
+paper cup,Paper cup,Q1131992,20,365,50
+paper plate,Disposable tableware,Q10863986,8,365,9
+plastic bag,Plastic bag,Q498439,48,365,68
+rubber gloves,Rubber glove,Q1039512,11,365,31
+nappy,Diaper,Q187359,71,365,245
+face mask,Surgical mask,Q10282403,59,365,64
+wet wipe,Wet wipe,Q2916237,27,365,72
+pushchair,Baby transport,Q55304203,6,365,90
+wheelchair,Wheelchair,Q191931,64,365,179
+high chair,High chair,Q1622390,14,365,17
+tent,Tent,Q170544,88,365,114
+clothes airer,Clothes horse,Q1755179,17,365,54
+bell,Bell,Q101401,100,365,207
+wind chime,Wind chime,Q1621499,31,365,94
+music box,Music box,Q1365218,37,365,157
+thermometer,Thermometer,Q646,108,365,264
+sparkler,Sparkler,Q1149078,37,365,69
+glow stick,Glow stick,Q691533,24,365,157
+skewer,Skewer,Q1323569,31,365,75
+knitting needles,Knitting needle,Q1440357,33,365,28
+darts,Darts,Q131471,73,365,423
+cleaver,Cleaver,Q938509,39,365,184
+bread knife,Bread knife,Q8352359,18,365,16
+cheese slicer,Cheese knife,Q2295077,19,365,34
+mandoline,Mandoline,Q1501252,21,365,69
+garlic press,Garlic press,Q14906,29,365,17
+salad spinner,Salad spinner,Q382753,9,365,21
+slow cooker,Slow cooker,Q642345,25,365,161
+rice cooker,Rice cooker,Q1137500,34,365,102
+air fryer,Convection oven,Q951722,17,365,182
+waffle iron,Waffle iron,Q1139975,35,365,55
+sandwich toaster,Pie iron,Q717314,18,365,54
+electric fan heater,Fan heater,Q1419050,11,365,15
+bath toy boat,Toy,Q11422,140,365,273
+water pistol,Water gun,Q842870,29,365,65
+paddling pool,Swimming pool,Q1501,81,365,709
+sledge,Sled,Q181388,75,365,90
+swing,Swing (seat),Q188688,73,365,64
+seesaw,Seesaw,Q19793,42,365,164
+rocking horse,Rocking horse,Q647794,23,365,20
+bean bag,Bean bag chair,Q55698,24,365,50
+futon,Futon,Q837593,31,365,281
+garden hose reel,Hose reel,Q16938665,1,365,4
+barbecue,Barbecue grill,Q853185,36,365,57
+camping stove,Portable stove,Q616204,25,365,50
+cool box,Cooler,Q1976332,18,365,39
+flask,Hip flask,Q23680,17,365,83

@@ -1,0 +1,5 @@
+label,reason,keys
+Buildings and rooms,"Buildings, rooms and fixtures are not in this pool (no penalty).",house;room;kitchen;bathroom;bedroom;garage;wall;floor;ceiling;roof;window;door;stairs;staircase;fireplace;garden;shed
+Vehicles,"Vehicles are not in this pool (no penalty).",car;bus;lorry;truck;van;motorbike;motorcycle;train;boat;aeroplane;plane;tractor
+Too general,"Name a specific object rather than a whole group (no penalty).",thing;things;object;objects;furniture;tool;tools;toy;toys;clothes;clothing;appliance;device;gadget;container;utensil;cutlery;crockery;stationery;electronics;jewellery;jewelry;instrument;box
+Materials,"Materials are not objects in this pool (no penalty).",wood;metal;plastic;cardboard;fabric;cloth;leather;wool;cotton;steel;gold;silver

@@ -1,0 +1,374 @@
+# id|name|enwiki|aliases(;)|tags  (tag = true, ?tag = uncertain/VOID, absent = false)
+chair|Chair|Chair||fur ?mwood seat legs
+table|Table|Table (furniture)|dining table;kitchen table|fur mwood ?heavy legs
+bed|Bed|Bed||fur rbd heavy seat legs
+sofa|Sofa|Couch|couch;settee|fur mfab heavy seat legs
+stool|Stool|Stool (seat)|bar stool|fur mwood seat legs
+bench|Bench|Bench (furniture)||fur rg mwood seat legs outdoor
+desk|Desk|Desk||fur mwood ?heavy legs
+wardrobe|Wardrobe|Wardrobe|closet;armoire|fur rbd mwood heavy
+bookcase|Bookcase|Bookcase|bookshelf|fur mwood
+cupboard|Cupboard|Cupboard|cabinet|fur mwood lid
+chest of drawers|Chest of drawers|Chest of drawers|dresser;drawers|fur rbd mwood ?heavy
+shelf|Shelf|Shelf (storage)|shelves|fur mwood
+coffee table|Coffee table|Coffee table||fur mwood legs
+rocking chair|Rocking chair|Rocking chair||fur mwood seat ?legs
+deckchair|Deckchair|Deckchair|deck chair;sun lounger|fur rg mfab fold seat legs outdoor
+hammock|Hammock|Hammock||fur rg mfab seat outdoor
+cot|Cot|Infant bed|crib|fur rbd mwood seat legs
+bunk bed|Bunk bed|Bunk bed|bunk beds;bunks|fur rbd mwood heavy seat legs
+mattress|Mattress|Mattress||rbd mfab seat
+pillow|Pillow|Pillow|cushion|rbd mfab
+duvet|Duvet|Duvet|quilt;comforter|rbd mfab
+blanket|Blanket|Blanket||rbd mfab fold
+alarm clock|Alarm clock|Alarm clock||rbd batt btn sound elec numbers
+clock|Clock|Clock|wall clock|batt elec numbers
+lamp|Lamp|Light fixture|table lamp;desk lamp;floor lamp|mains light heat elec
+light bulb|Light bulb|Electric light|bulb;lightbulb|mglass light heat elec
+candle|Candle|Candle|candles|light heat disp
+torch|Torch|Flashlight|flashlight|batt light btn handle elec
+lantern|Lantern|Lantern||light rg handle outdoor
+mirror|Mirror|Mirror||rb mglass
+rug|Rug|Carpet|carpet;mat|mfab
+curtain|Curtain|Curtain|curtains;drapes|mfab ?pair
+vase|Vase|Vase||mglass liq
+picture frame|Picture frame|Picture frame|frame;photo frame|mwood
+television|Television|Television|tv;telly;television set|mains screen ?mplast elec
+remote control|Remote control|Remote control|remote;tv remote;clicker|batt btn mplast elec numbers
+radio|Radio|Radio receiver|radio set|btn ?batt ?mains sound elec
+speaker|Speaker|Loudspeaker|loudspeaker;speakers;bluetooth speaker|mplast sound elec
+fan|Fan|Mechanical fan|electric fan;desk fan|mains motor mplast btn elec
+heater|Heater|Space heater|space heater;electric heater;radiator|mains heat elec
+air conditioner|Air conditioner|Air conditioning|air conditioning;air con;ac unit|mains motor heavy elec
+telephone|Telephone|Telephone|landline;phone|btn mplast sound elec numbers
+mobile phone|Mobile phone|Mobile phone|cell phone;cellphone;smartphone;mobile;iphone|batt screen lens pocket sound elec numbers
+laptop|Laptop|Laptop|notebook computer|batt screen btn lid fold elec
+computer|Computer|Desktop computer|desktop computer;pc;desktop|mains screen elec
+tablet|Tablet|Tablet computer|tablet computer;ipad|batt screen lens elec
+keyboard|Keyboard|Computer keyboard|computer keyboard|btn mplast elec numbers
+computer mouse|Computer mouse|Computer mouse|mouse|btn mplast elec
+printer|Printer|Printer (computing)||mains btn mplast motor lid elec
+camera|Camera|Camera|digital camera|batt lens btn screen elec
+headphones|Headphones|Headphones|earphones;earbuds;headset|pair wear ?batt sound elec
+watch|Watch|Watch|wristwatch|wear batt mmet elec numbers
+calculator|Calculator|Calculator||stat batt btn mplast pocket elec numbers
+games console|Games console|Video game console|console;playstation;xbox;nintendo|toy mains btn mplast elec
+game controller|Game controller|Game controller|controller;gamepad;joystick|toy batt btn mplast elec
+kettle|Kettle|Kettle|electric kettle|kit rk mains heat liq lid handle elec
+toaster|Toaster|Toaster||kit rk mains heat ?mmet elec
+microwave|Microwave|Microwave oven|microwave oven|kit rk mains heat btn lid mmet elec numbers
+oven|Oven|Oven|cooker;stove|kit rk mains heat mmet heavy lid elec numbers
+fridge|Fridge|Refrigerator|refrigerator;freezer|rk mains mmet heavy motor elec
+dishwasher|Dishwasher|Dishwasher||rk mains mmet heavy motor clean btn elec
+washing machine|Washing machine|Washing machine|washer|mains mmet heavy motor clean btn elec
+tumble dryer|Tumble dryer|Clothes dryer|dryer;clothes dryer|mains mmet ?heavy motor heat elec
+blender|Blender|Blender (appliance)|liquidiser;liquidizer|kit rk mains motor blade cut lid liq elec
+food processor|Food processor|Food processor||kit rk mains motor blade cut lid elec
+coffee maker|Coffee maker|Coffeemaker|coffee machine;espresso machine|kit rk mains heat liq handle elec
+frying pan|Frying pan|Frying pan|skillet;fry pan;pan|kit rk mmet heat handle
+saucepan|Saucepan|Saucepan|pot|kit rk mmet heat lid liq handle
+wok|Wok|Wok||kit rk mmet heat handle
+baking tray|Baking tray|Sheet pan|baking sheet;oven tray|kit rk mmet heat
+teapot|Teapot|Teapot||kit rk mcer liq lid handle
+cup|Cup|Cup|teacup|kit rk mcer liq handle
+mug|Mug|Mug||kit rk mcer liq handle
+glass|Glass|Tumbler (glass)|drinking glass;tumbler;wine glass|kit rk mglass liq
+plate|Plate|Plate (dishware)|dinner plate|kit rk mcer
+bowl|Bowl|Bowl||kit rk mcer liq
+jug|Jug|Jug|pitcher|kit rk liq handle
+bottle|Bottle|Bottle|water bottle|liq lid ?mplast ?mglass
+jar|Jar|Jar||kit rk mglass lid
+spoon|Spoon|Spoon|teaspoon;tablespoon|kit rk mmet handle
+fork|Fork|Fork||kit rk mmet handle point
+knife|Knife|Knife|table knife;kitchen knife|kit rk mmet blade cut handle point
+chopsticks|Chopsticks|Chopsticks|chopstick|kit rk mwood pair
+ladle|Ladle|Ladle (spoon)||kit rk mmet handle
+spatula|Spatula|Spatula|fish slice|kit rk handle
+whisk|Whisk|Whisk||kit rk mmet handle
+rolling pin|Rolling pin|Rolling pin||kit rk mwood
+grater|Grater|Grater|cheese grater|kit rk mmet cut handle
+peeler|Peeler|Peeler|potato peeler;vegetable peeler|kit rk mmet blade cut handle
+colander|Colander|Colander|strainer;sieve|kit rk mmet
+tongs|Tongs|Tongs||kit rk mmet pair handle
+can opener|Can opener|Can opener|tin opener|kit rk mmet blade cut handle
+corkscrew|Corkscrew|Corkscrew||kit rk mmet handle point
+bottle opener|Bottle opener|Bottle opener||kit rk mmet
+chopping board|Chopping board|Cutting board|cutting board|kit rk mwood
+pizza cutter|Pizza cutter|Pizza cutter||kit rk mmet blade cut wheel handle
+measuring jug|Measuring jug|Measuring cup|measuring cup|kit rk liq mplast handle numbers
+oven glove|Oven glove|Oven glove|oven mitt;oven gloves|kit rk mfab ?wear
+apron|Apron|Apron|pinny|rk mfab wear
+tea towel|Tea towel|Tea towel|dish towel;dishcloth|rk mfab clean
+thermos|Thermos|Vacuum flask|flask;vacuum flask|liq lid mmet handle
+lunchbox|Lunchbox|Lunchbox|lunch box|lid mplast
+tray|Tray|Tray||kit rk
+toothbrush|Toothbrush|Toothbrush||rb brist clean mplast handle
+toothpaste|Toothpaste|Toothpaste||rb clean disp
+hairbrush|Hairbrush|Hairbrush|brush|rb brist handle
+comb|Comb|Comb||rb teeth mplast pocket
+razor|Razor|Razor|shaver|rb blade cut handle
+towel|Towel|Towel|bath towel|rb mfab
+soap|Soap|Soap|bar of soap|rb clean disp
+sponge|Sponge|Sponge||rb clean
+shampoo|Shampoo|Shampoo||rb clean disp liq
+bathtub|Bathtub|Bathtub|bath|rb liq heavy ?legs
+shower|Shower|Shower||rb clean
+toilet|Toilet|Toilet|loo;lavatory|rb mcer lid heavy seat
+sink|Sink|Sink|basin;washbasin|rb rk mcer liq
+hair dryer|Hair dryer|Hair dryer|hairdryer|rb mains heat motor mplast btn handle elec
+toilet paper|Toilet paper|Toilet paper|loo roll;toilet roll|rb mpaper disp
+cotton bud|Cotton bud|Cotton swab|cotton swab;q-tip;cotton buds|rb disp
+tweezers|Tweezers|Tweezers||rb mmet pair
+nail clippers|Nail clippers|Nail clipper|nail clipper;clippers|rb mmet blade cut ?pair
+scales|Scales|Weighing scale|bathroom scales;scale;kitchen scales|rb btn batt elec numbers
+plaster|Plaster|Adhesive bandage|band-aid;bandage;sticking plaster|rb disp
+tissue|Tissue|Facial tissue|tissues;kleenex|mpaper disp pocket
+broom|Broom|Broom|sweeping brush|clean brist mwood handle
+mop|Mop|Mop||clean handle
+bucket|Bucket|Bucket|pail|liq mplast handle
+vacuum cleaner|Vacuum cleaner|Vacuum cleaner|hoover;vacuum|clean mains motor mplast wheel handle elec
+dustpan|Dustpan|Dustpan|dustpan and brush|clean mplast handle
+iron|Iron|Clothes iron|clothes iron;steam iron|mains heat liq handle elec
+ironing board|Ironing board|Ironing board||mmet fold legs
+washing line|Washing line|Clothes line|clothes line;clothesline|rg outdoor
+clothes peg|Clothes peg|Clothespin|peg;clothespin;pegs|mwood
+coat hanger|Coat hanger|Clothes hanger|hanger;clothes hanger|rbd
+laundry basket|Laundry basket|Laundry basket|linen basket|lid handle
+bin|Bin|Waste container|rubbish bin;trash can;dustbin;wastebasket|lid mplast
+hammer|Hammer|Hammer||tool rg mmet handle
+screwdriver|Screwdriver|Screwdriver||tool rg mmet handle
+spanner|Spanner|Wrench|wrench|tool rg mmet handle
+pliers|Pliers|Pliers||tool rg mmet pair handle
+saw|Saw|Saw|handsaw|tool rg mmet blade cut teeth handle
+drill|Drill|Drill|power drill;electric drill|tool rg motor btn ?batt ?mains handle elec
+axe|Axe|Axe|ax;hatchet|tool rg blade cut handle outdoor
+tape measure|Tape measure|Tape measure|measuring tape|tool rg mmet ?pocket numbers
+spirit level|Spirit level|Spirit level|level|tool rg
+ladder|Ladder|Ladder|stepladder|rg ?mmet ?fold
+spade|Spade|Spade||tool rg mmet handle outdoor
+shovel|Shovel|Shovel||tool rg mmet handle outdoor
+rake|Rake|Rake (tool)||tool rg teeth handle outdoor
+trowel|Trowel|Trowel||tool rg mmet handle outdoor
+hoe|Hoe|Hoe (tool)||tool rg mmet blade handle outdoor
+watering can|Watering can|Watering can||rg liq handle outdoor
+hose|Hose|Garden hose|garden hose;hosepipe|rg mplast outdoor
+wheelbarrow|Wheelbarrow|Wheelbarrow|barrow|rg wheel mmet handle outdoor
+lawnmower|Lawnmower|Lawn mower|lawn mower;mower|tool rg motor blade cut wheel handle outdoor
+secateurs|Secateurs|Pruning shears|pruning shears;pruners|tool rg mmet blade cut pair handle outdoor
+padlock|Padlock|Padlock|lock|mmet
+key|Key|Key (lock)|keys|mmet teeth pocket
+pen|Pen|Pen|biro;ballpoint pen;ballpoint|stat write mplast point
+pencil|Pencil|Pencil||stat write mwood point
+crayon|Crayon|Crayon|crayons|stat write toy disp
+paintbrush|Paintbrush|Paintbrush|paint brush|stat write brist handle
+marker|Marker|Marker pen|marker pen;felt-tip pen;felt tip;highlighter|stat write mplast
+eraser|Eraser|Eraser|rubber|stat mrub
+ruler|Ruler|Ruler||stat mplast numbers
+pencil sharpener|Pencil sharpener|Pencil sharpener|sharpener|stat blade cut
+stapler|Stapler|Stapler||stat mmet
+paper clip|Paper clip|Paper clip|paperclip|stat mmet
+scissors|Scissors|Scissors||stat mmet blade cut pair handle point
+notebook|Notebook|Notebook|notepad;exercise book|stat mpaper
+envelope|Envelope|Envelope||stat mpaper disp
+sticky tape|Sticky tape|Pressure-sensitive tape|sellotape;scotch tape;tape|stat disp
+glue|Glue|Adhesive|glue stick|stat disp
+calendar|Calendar|Calendar||stat mpaper numbers
+book|Book|Book||mpaper ?numbers
+newspaper|Newspaper|Newspaper|paper|mpaper disp fold
+map|Map|Map||mpaper fold
+globe|Globe|Globe|world globe|stat
+compass|Compass|Compass||pocket numbers outdoor
+magnifying glass|Magnifying glass|Magnifying glass|magnifier|lens mglass handle
+binoculars|Binoculars|Binoculars|field glasses|lens pair outdoor
+telescope|Telescope|Telescope||lens outdoor
+glasses|Glasses|Glasses|spectacles;specs;eyeglasses|wear lens pair fold
+sunglasses|Sunglasses|Sunglasses|shades|wear lens pair fold outdoor
+umbrella|Umbrella|Umbrella|brolly|fold mfab handle outdoor
+wallet|Wallet|Wallet|purse|pocket fold mfab
+handbag|Handbag|Handbag|bag|zip mfab handle
+backpack|Backpack|Backpack|rucksack;schoolbag;school bag|zip mfab
+suitcase|Suitcase|Suitcase|luggage|zip wheel lid handle
+lighter|Lighter|Lighter|cigarette lighter|heat pocket mplast
+match|Match|Match|matches;matchstick|heat disp mwood
+coin|Coin|Coin|coins|mmet pocket numbers
+ring|Ring|Ring (jewellery)|wedding ring|wear mmet
+necklace|Necklace|Necklace|chain;pendant|wear mmet
+earrings|Earrings|Earring|earring|wear mmet pair
+bracelet|Bracelet|Bracelet||wear
+hat|Hat|Hat|cap|wear mfab
+scarf|Scarf|Scarf||wear mfab ?outdoor
+gloves|Gloves|Glove|glove;mittens;mitten|wear mfab pair outdoor
+socks|Socks|Sock|sock|wear mfab pair rbd
+shoes|Shoes|Shoe|shoe|wear pair
+boots|Boots|Boot|boot;wellies;wellington boots|wear pair outdoor ?mrub
+slippers|Slippers|Slipper|slipper|wear mfab pair rbd
+trousers|Trousers|Trousers|pants;slacks|wear mfab pair rbd
+jeans|Jeans|Jeans||wear mfab pair zip rbd
+shorts|Shorts|Shorts||wear mfab pair rbd
+shirt|Shirt|Shirt||wear mfab rbd
+t-shirt|T-shirt|T-shirt|tee;tshirt;tee shirt|wear mfab rbd
+jumper|Jumper|Sweater|sweater;pullover;jersey|wear mfab rbd
+coat|Coat|Coat|jacket;overcoat|wear mfab zip outdoor
+dress|Dress|Dress||wear mfab rbd
+skirt|Skirt|Skirt||wear mfab rbd
+pyjamas|Pyjamas|Pajamas|pajamas;pjs|wear mfab pair rbd
+belt|Belt|Belt (clothing)||wear
+tie|Tie|Necktie|necktie|wear mfab
+ball|Ball|Ball|football;beach ball|toy ?outdoor
+doll|Doll|Doll||toy
+teddy bear|Teddy bear|Teddy bear|teddy;soft toy|toy mfab rbd
+kite|Kite|Kite||toy rg strings outdoor
+dice|Dice|Dice|die|toy mplast pocket ?numbers
+playing cards|Playing cards|Playing card|cards;deck of cards;pack of cards|toy mpaper pocket numbers
+jigsaw puzzle|Jigsaw puzzle|Jigsaw puzzle|jigsaw;puzzle|toy mpaper
+chess set|Chess set|Chess|chess;chessboard|toy mwood
+yo-yo|Yo-yo|Yo-yo|yoyo|toy pocket strings
+skateboard|Skateboard|Skateboard||toy wheel mwood outdoor
+bicycle|Bicycle|Bicycle|bike;cycle|rg wheel mmet seat outdoor
+scooter|Scooter|Kick scooter|kick scooter|toy rg wheel mmet fold ?seat outdoor
+skipping rope|Skipping rope|Jump rope|jump rope|toy handle
+tennis racket|Tennis racket|Racket (sports equipment)|racket;racquet|toy handle strings
+frisbee|Frisbee|Frisbee|flying disc|toy mplast rg outdoor
+trampoline|Trampoline|Trampoline||toy rg heavy legs outdoor
+piano|Piano|Piano||mus heavy lid mwood btn sound legs strings
+guitar|Guitar|Guitar||mus mwood sound strings
+violin|Violin|Violin|fiddle|mus mwood sound strings
+drum|Drum|Drum|drums;drum kit|mus sound
+recorder|Recorder|Recorder (musical instrument)||mus mplast sound
+harmonica|Harmonica|Harmonica|mouth organ|mus mmet pocket sound
+flute|Flute|Western concert flute|flute|mus mmet sound
+trumpet|Trumpet|Trumpet||mus mmet btn sound
+tambourine|Tambourine|Tambourine||mus sound
+xylophone|Xylophone|Xylophone||mus mwood sound
+ukulele|Ukulele|Ukulele|uke|mus mwood sound strings
+electric toothbrush|Electric toothbrush|Electric toothbrush||rb brist clean batt motor handle btn mplast elec
+hair straighteners|Hair straighteners|Hair iron|straighteners;flat iron;hair straightener|rb mains heat pair btn elec
+smoke alarm|Smoke alarm|Smoke detector|smoke detector;fire alarm|batt sound btn mplast elec
+doorbell|Doorbell|Doorbell|door bell|btn sound ?batt elec
+fairy lights|Fairy lights|Christmas lights|christmas lights;string lights|light mains elec
+night light|Night light|Nightlight|nightlight|rbd light mains elec
+sewing machine|Sewing machine|Sewing machine||mains motor btn mmet elec ?numbers
+e-reader|E-reader|E-reader|kindle;ebook reader|batt screen btn elec
+usb stick|USB stick|USB flash drive|flash drive;memory stick;usb drive;thumb drive|pocket mplast elec
+charger|Charger|Battery charger|phone charger|mains mplast elec
+extension lead|Extension lead|Extension cord|extension cord;power strip|mains mplast elec
+needle|Needle|Sewing needle|sewing needle|mmet point
+safety pin|Safety pin|Safety pin||mmet point
+drawing pin|Drawing pin|Thumbtack|thumbtack;push pin|stat mmet point
+nail|Nail|Nail (fastener)|nails|tool mmet point
+screw|Screw|Screw|screws|tool mmet point
+paint roller|Paint roller|Paint roller||tool handle
+sandpaper|Sandpaper|Sandpaper|glasspaper|tool mpaper disp
+toolbox|Toolbox|Toolbox|tool box|rg handle lid mmet
+salt shaker|Salt shaker|Salt shaker|salt cellar|kit rk
+pepper mill|Pepper mill|Pepper mill|pepper grinder|kit rk mwood
+toothpick|Toothpick|Toothpick|cocktail stick|kit disp mwood point
+straw|Straw|Drinking straw|drinking straw|kit disp mplast
+napkin|Napkin|Napkin|serviette|kit mpaper disp
+cling film|Cling film|Plastic wrap|plastic wrap;saran wrap|kit rk disp mplast
+kitchen roll|Kitchen roll|Paper towel|paper towel;paper towels|rk mpaper disp clean
+egg cup|Egg cup|Egg cup||kit rk mcer
+cake tin|Cake tin|Springform pan|baking tin;cake pan|kit rk mmet heat
+toilet brush|Toilet brush|Toilet brush||rb brist clean mplast handle
+plunger|Plunger|Plunger||rb handle mrub
+bath mat|Bath mat|Bath mat||rb mfab
+nail file|Nail file|Nail file|emery board|rb
+perfume|Perfume|Perfume|scent;cologne;fragrance|rb mglass liq
+lipstick|Lipstick|Lipstick|lip balm|?wear pocket lid
+hairpin|Hairpin|Hair pin|hair pin;hair clip;hair grip;bobby pin|wear mmet
+sleeping bag|Sleeping bag|Sleeping bag||mfab zip fold outdoor
+hot water bottle|Hot water bottle|Hot water bottle||rbd liq mrub
+rubber duck|Rubber duck|Rubber duck||rb toy mplast mrub
+marbles|Marbles|Marble (toy)|marble|toy mglass pocket
+balloon|Balloon|Balloon|balloons|toy disp mrub
+whistle|Whistle|Whistle||sound pocket mplast ?outdoor
+toy car|Toy car|Model car|model car|toy wheel mmet pocket
+roller skates|Roller skates|Roller skates|rollerskates;inline skates;rollerblades|toy wear wheel pair outdoor
+ice skates|Ice skates|Ice skate|ice skate;skates|toy wear blade pair outdoor
+skis|Skis|Ski|ski|toy pair outdoor
+goggles|Goggles|Goggles|swimming goggles;ski goggles|toy wear lens pair
+boxing gloves|Boxing gloves|Boxing glove|boxing glove|toy wear mfab pair
+baseball bat|Baseball bat|Baseball bat|bat;cricket bat|toy mwood handle outdoor
+golf club|Golf club|Golf club||toy mmet handle outdoor
+board game|Board game|Board game|boardgame|toy mpaper fold
+rubik's cube|Rubik's cube|Rubik's Cube|rubiks cube;magic cube|toy mplast
+snow globe|Snow globe|Snow globe||mglass liq
+spinning top|Spinning top|Spinning top|top|toy mwood pocket
+sandals|Sandals|Sandal|sandal|wear pair
+trainers|Trainers|Sneakers|sneakers;running shoes;sneaker;trainer|wear pair mfab
+flip-flops|Flip-flops|Flip-flops|flip flops;thongs|wear pair ?mplast ?mrub
+tights|Tights|Tights|pantyhose;stockings|wear mfab pair rbd
+hoodie|Hoodie|Hoodie||wear mfab zip rbd
+swimsuit|Swimsuit|Swimsuit|swimming costume;bathing suit;bikini;swimming trunks|wear mfab rbd
+headband|Headband|Headband||wear
+sticky note|Sticky note|Post-it Note|post-it;post-it note;sticky notes|stat mpaper disp
+rubber band|Rubber band|Rubber band|elastic band|stat mrub
+folder|Folder|File folder|file folder;ring binder|stat mpaper ?fold
+hole punch|Hole punch|Hole punch||stat mmet
+whiteboard|Whiteboard|Whiteboard||stat ?write
+chalk|Chalk|Sidewalk chalk|chalks|stat write disp
+protractor|Protractor|Protractor||stat mplast numbers
+hand mixer|Hand mixer|Mixer (appliance)|electric whisk;mixer|kit rk mains elec motor handle btn
+hand blender|Hand blender|Immersion blender|stick blender;immersion blender|kit rk mains elec motor blade cut handle btn
+leaf blower|Leaf blower|Leaf blower||tool rg outdoor motor elec handle
+hedge trimmer|Hedge trimmer|Hedge trimmer|hedge cutter|tool rg outdoor motor elec blade cut handle
+chainsaw|Chainsaw|Chainsaw|chain saw|tool rg outdoor motor blade cut handle teeth
+glue gun|Glue gun|Hot-melt adhesive|hot glue gun|tool heat mains elec handle
+soldering iron|Soldering iron|Soldering iron||tool heat mains elec handle
+hair clippers|Hair clippers|Hair clipper|clippers;hair clipper|rb blade cut motor elec handle
+megaphone|Megaphone|Megaphone|loudhailer;bullhorn|sound batt elec handle btn
+walkie-talkie|Walkie-talkie|Walkie-talkie|walkie talkie;two-way radio|toy batt elec btn sound
+remote-control car|Remote-control car|Radio-controlled car|rc car;radio-controlled car|toy batt elec motor wheel
+drone|Drone|Quadcopter|quadcopter|toy batt elec motor lens outdoor
+record player|Record player|Phonograph|turntable;gramophone|sound mains elec motor lid
+head torch|Head torch|Headlamp (outdoor)|headlamp|wear light batt elec outdoor
+hearing aid|Hearing aid|Hearing aid||wear batt elec sound
+penknife|Penknife|Pocketknife|pocket knife;swiss army knife|tool blade cut fold pocket mmet point
+handkerchief|Handkerchief|Handkerchief|hanky;hankie|mfab pocket
+paper cup|Paper cup|Paper cup||kit liq disp mpaper
+paper plate|Paper plate|Paper plate||kit disp mpaper
+plastic bag|Plastic bag|Plastic bag|carrier bag|disp mplast
+rubber gloves|Rubber gloves|Rubber glove|washing-up gloves;marigolds|rk clean wear mrub pair
+nappy|Nappy|Diaper|diaper;nappies|wear disp
+face mask|Face mask|Surgical mask|surgical mask;mask|wear disp
+wet wipe|Wet wipe|Wet wipe|wet wipes;baby wipes|clean disp
+pushchair|Pushchair|Baby transport|pram;buggy;stroller;pushchair|wheel fold seat handle
+wheelchair|Wheelchair|Wheelchair||wheel fold seat
+high chair|High chair|High chair|highchair|fur seat legs rk
+tent|Tent|Tent||outdoor fold mfab zip
+clothes airer|Clothes airer|Clothes horse|clothes horse;drying rack|fold
+bell|Bell|Bell|hand bell;handbell|sound mmet handle
+wind chime|Wind chime|Wind chime|wind chimes|outdoor sound
+music box|Music box|Music box|musical box|sound lid
+thermometer|Thermometer|Thermometer||numbers batt elec
+sparkler|Sparkler|Sparkler|sparklers|light heat disp outdoor
+glow stick|Glow stick|Glow stick|glowstick|light disp toy
+skewer|Skewer|Skewer|kebab skewer|kit rk mmet point
+knitting needles|Knitting needles|Knitting needle|knitting needle|point pair
+darts|Darts|Darts|dart;dartboard|toy point numbers
+cleaver|Cleaver|Cleaver|meat cleaver;chopper|kit rk mmet blade cut handle
+bread knife|Bread knife|Bread knife||kit rk mmet blade cut handle teeth
+cheese slicer|Cheese slicer|Cheese slicer||kit rk mmet blade cut handle
+mandoline|Mandoline|Mandoline|mandoline slicer|kit rk blade cut
+garlic press|Garlic press|Garlic press||kit rk mmet handle
+salad spinner|Salad spinner|Salad spinner||kit rk mplast lid
+slow cooker|Slow cooker|Slow cooker|crock-pot;crockpot|kit rk mains elec heat lid mcer
+rice cooker|Rice cooker|Rice cooker||kit rk mains elec heat lid btn
+air fryer|Air fryer|Air fryer||kit rk mains elec heat btn mplast
+waffle iron|Waffle iron|Waffle iron|waffle maker|kit rk mains elec heat lid
+sandwich toaster|Sandwich toaster|Sandwich toaster|toastie maker;panini press|kit rk mains elec heat lid
+electric fan heater|Fan heater|Fan heater|fan heater|mains elec heat motor
+bath toy boat|Toy boat|Toy boat|toy boat;model boat|toy mplast
+water pistol|Water pistol|Water gun|water gun;squirt gun|toy mplast liq outdoor
+paddling pool|Paddling pool|Paddling pool|wading pool;kiddie pool|toy rg outdoor liq mplast
+sledge|Sledge|Sled|sled;toboggan;sleigh|toy outdoor mwood seat
+swing|Swing|Swing (seat)|garden swing;swing set|toy rg outdoor seat
+seesaw|Seesaw|Seesaw|see-saw;teeter-totter|toy outdoor seat
+rocking horse|Rocking horse|Rocking horse||toy mwood seat
+bean bag|Bean bag|Bean bag chair|beanbag;bean bag chair|fur seat mfab
+futon|Futon|Futon||fur seat mfab fold
+garden hose reel|Hose reel|Hose reel||rg outdoor wheel
+barbecue|Barbecue|Barbecue grill|bbq;barbecue grill;grill|rg outdoor heat mmet legs lid
+camping stove|Camping stove|Portable stove|portable stove;camp stove|outdoor heat mmet
+cool box|Cool box|Cooler|cooler;coolbox;cool bag|outdoor lid mplast handle
+flask|Hip flask|Hip flask|hip flask|liq mmet pocket lid

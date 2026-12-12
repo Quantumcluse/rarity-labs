@@ -9089,5 +9089,7118 @@
    "kind": "policy",
    "label": "Too general"
   }
+ ],
+ "objects": [
+  {
+   "input": "Air conditioner",
+   "kind": "entity",
+   "id": "air conditioner"
+  },
+  {
+   "input": "ac unit",
+   "kind": "entity",
+   "id": "air conditioner"
+  },
+  {
+   "input": "air con",
+   "kind": "entity",
+   "id": "air conditioner"
+  },
+  {
+   "input": "air conditioners",
+   "kind": "entity",
+   "id": "air conditioner"
+  },
+  {
+   "input": "aicronditioner",
+   "kind": "entity",
+   "id": "air conditioner"
+  },
+  {
+   "input": "Air fryer",
+   "kind": "entity",
+   "id": "air fryer"
+  },
+  {
+   "input": "air fryers",
+   "kind": "entity",
+   "id": "air fryer"
+  },
+  {
+   "input": "aifrryer",
+   "kind": "entity",
+   "id": "air fryer"
+  },
+  {
+   "input": "Alarm clock",
+   "kind": "entity",
+   "id": "alarm clock"
+  },
+  {
+   "input": "alarm clocks",
+   "kind": "entity",
+   "id": "alarm clock"
+  },
+  {
+   "input": "alramclock",
+   "kind": "entity",
+   "id": "alarm clock"
+  },
+  {
+   "input": "Apron",
+   "kind": "entity",
+   "id": "apron"
+  },
+  {
+   "input": "aprons",
+   "kind": "entity",
+   "id": "apron"
+  },
+  {
+   "input": "pinny",
+   "kind": "entity",
+   "id": "apron"
+  },
+  {
+   "input": "Axe",
+   "kind": "entity",
+   "id": "axe"
+  },
+  {
+   "input": "ax",
+   "kind": "entity",
+   "id": "axe"
+  },
+  {
+   "input": "axes",
+   "kind": "entity",
+   "id": "axe"
+  },
+  {
+   "input": "hatchet",
+   "kind": "entity",
+   "id": "axe"
+  },
+  {
+   "input": "Backpack",
+   "kind": "entity",
+   "id": "backpack"
+  },
+  {
+   "input": "backpacks",
+   "kind": "entity",
+   "id": "backpack"
+  },
+  {
+   "input": "rucksack",
+   "kind": "entity",
+   "id": "backpack"
+  },
+  {
+   "input": "school bag",
+   "kind": "entity",
+   "id": "backpack"
+  },
+  {
+   "input": "bakcpack",
+   "kind": "entity",
+   "id": "backpack"
+  },
+  {
+   "input": "Baking tray",
+   "kind": "entity",
+   "id": "baking tray"
+  },
+  {
+   "input": "baking sheet",
+   "kind": "entity",
+   "id": "baking tray"
+  },
+  {
+   "input": "baking trays",
+   "kind": "entity",
+   "id": "baking tray"
+  },
+  {
+   "input": "oven tray",
+   "kind": "entity",
+   "id": "baking tray"
+  },
+  {
+   "input": "baikngtray",
+   "kind": "entity",
+   "id": "baking tray"
+  },
+  {
+   "input": "Ball",
+   "kind": "entity",
+   "id": "ball"
+  },
+  {
+   "input": "balls",
+   "kind": "entity",
+   "id": "ball"
+  },
+  {
+   "input": "beach ball",
+   "kind": "entity",
+   "id": "ball"
+  },
+  {
+   "input": "football",
+   "kind": "entity",
+   "id": "ball"
+  },
+  {
+   "input": "Balloon",
+   "kind": "entity",
+   "id": "balloon"
+  },
+  {
+   "input": "balloons",
+   "kind": "entity",
+   "id": "balloon"
+  },
+  {
+   "input": "balloon",
+   "kind": "entity",
+   "id": "balloon"
+  },
+  {
+   "input": "Barbecue",
+   "kind": "entity",
+   "id": "barbecue"
+  },
+  {
+   "input": "barbecue grill",
+   "kind": "entity",
+   "id": "barbecue"
+  },
+  {
+   "input": "barbecues",
+   "kind": "entity",
+   "id": "barbecue"
+  },
+  {
+   "input": "bbq",
+   "kind": "entity",
+   "id": "barbecue"
+  },
+  {
+   "input": "babrecue",
+   "kind": "entity",
+   "id": "barbecue"
+  },
+  {
+   "input": "Baseball bat",
+   "kind": "entity",
+   "id": "baseball bat"
+  },
+  {
+   "input": "baseball bats",
+   "kind": "entity",
+   "id": "baseball bat"
+  },
+  {
+   "input": "bat",
+   "kind": "entity",
+   "id": "baseball bat"
+  },
+  {
+   "input": "cricket bat",
+   "kind": "entity",
+   "id": "baseball bat"
+  },
+  {
+   "input": "baesballbat",
+   "kind": "entity",
+   "id": "baseball bat"
+  },
+  {
+   "input": "Bath mat",
+   "kind": "entity",
+   "id": "bath mat"
+  },
+  {
+   "input": "bath mats",
+   "kind": "entity",
+   "id": "bath mat"
+  },
+  {
+   "input": "bahtmat",
+   "kind": "entity",
+   "id": "bath mat"
+  },
+  {
+   "input": "Bathtub",
+   "kind": "entity",
+   "id": "bathtub"
+  },
+  {
+   "input": "bath",
+   "kind": "entity",
+   "id": "bathtub"
+  },
+  {
+   "input": "bathtubs",
+   "kind": "entity",
+   "id": "bathtub"
+  },
+  {
+   "input": "bahttub",
+   "kind": "entity",
+   "id": "bathtub"
+  },
+  {
+   "input": "Bean bag",
+   "kind": "entity",
+   "id": "bean bag"
+  },
+  {
+   "input": "bean bag chair",
+   "kind": "entity",
+   "id": "bean bag"
+  },
+  {
+   "input": "bean bags",
+   "kind": "entity",
+   "id": "bean bag"
+  },
+  {
+   "input": "beanbag",
+   "kind": "entity",
+   "id": "bean bag"
+  },
+  {
+   "input": "benabag",
+   "kind": "entity",
+   "id": "bean bag"
+  },
+  {
+   "input": "Bed",
+   "kind": "entity",
+   "id": "bed"
+  },
+  {
+   "input": "beds",
+   "kind": "entity",
+   "id": "bed"
+  },
+  {
+   "input": "Bell",
+   "kind": "entity",
+   "id": "bell"
+  },
+  {
+   "input": "bells",
+   "kind": "entity",
+   "id": "bell"
+  },
+  {
+   "input": "hand bell",
+   "kind": "entity",
+   "id": "bell"
+  },
+  {
+   "input": "handbell",
+   "kind": "entity",
+   "id": "bell"
+  },
+  {
+   "input": "Belt",
+   "kind": "entity",
+   "id": "belt"
+  },
+  {
+   "input": "belts",
+   "kind": "entity",
+   "id": "belt"
+  },
+  {
+   "input": "Bench",
+   "kind": "entity",
+   "id": "bench"
+  },
+  {
+   "input": "benches",
+   "kind": "entity",
+   "id": "bench"
+  },
+  {
+   "input": "Bicycle",
+   "kind": "entity",
+   "id": "bicycle"
+  },
+  {
+   "input": "bicycles",
+   "kind": "entity",
+   "id": "bicycle"
+  },
+  {
+   "input": "bike",
+   "kind": "entity",
+   "id": "bicycle"
+  },
+  {
+   "input": "cycle",
+   "kind": "entity",
+   "id": "bicycle"
+  },
+  {
+   "input": "biyccle",
+   "kind": "entity",
+   "id": "bicycle"
+  },
+  {
+   "input": "Bin",
+   "kind": "entity",
+   "id": "bin"
+  },
+  {
+   "input": "bins",
+   "kind": "entity",
+   "id": "bin"
+  },
+  {
+   "input": "dustbin",
+   "kind": "entity",
+   "id": "bin"
+  },
+  {
+   "input": "rubbish bin",
+   "kind": "entity",
+   "id": "bin"
+  },
+  {
+   "input": "Binoculars",
+   "kind": "entity",
+   "id": "binoculars"
+  },
+  {
+   "input": "binocularses",
+   "kind": "entity",
+   "id": "binoculars"
+  },
+  {
+   "input": "field glasses",
+   "kind": "entity",
+   "id": "binoculars"
+  },
+  {
+   "input": "bionculars",
+   "kind": "entity",
+   "id": "binoculars"
+  },
+  {
+   "input": "Blanket",
+   "kind": "entity",
+   "id": "blanket"
+  },
+  {
+   "input": "blankets",
+   "kind": "entity",
+   "id": "blanket"
+  },
+  {
+   "input": "blnaket",
+   "kind": "entity",
+   "id": "blanket"
+  },
+  {
+   "input": "Blender",
+   "kind": "entity",
+   "id": "blender"
+  },
+  {
+   "input": "blenders",
+   "kind": "entity",
+   "id": "blender"
+  },
+  {
+   "input": "liquidiser",
+   "kind": "entity",
+   "id": "blender"
+  },
+  {
+   "input": "liquidizer",
+   "kind": "entity",
+   "id": "blender"
+  },
+  {
+   "input": "blneder",
+   "kind": "entity",
+   "id": "blender"
+  },
+  {
+   "input": "Board game",
+   "kind": "entity",
+   "id": "board game"
+  },
+  {
+   "input": "board games",
+   "kind": "entity",
+   "id": "board game"
+  },
+  {
+   "input": "boardgame",
+   "kind": "entity",
+   "id": "board game"
+  },
+  {
+   "input": "boradgame",
+   "kind": "entity",
+   "id": "board game"
+  },
+  {
+   "input": "Book",
+   "kind": "entity",
+   "id": "book"
+  },
+  {
+   "input": "books",
+   "kind": "entity",
+   "id": "book"
+  },
+  {
+   "input": "Bookcase",
+   "kind": "entity",
+   "id": "bookcase"
+  },
+  {
+   "input": "bookcases",
+   "kind": "entity",
+   "id": "bookcase"
+  },
+  {
+   "input": "bookshelf",
+   "kind": "entity",
+   "id": "bookcase"
+  },
+  {
+   "input": "bokocase",
+   "kind": "entity",
+   "id": "bookcase"
+  },
+  {
+   "input": "Boots",
+   "kind": "entity",
+   "id": "boots"
+  },
+  {
+   "input": "boot",
+   "kind": "entity",
+   "id": "boots"
+  },
+  {
+   "input": "bootses",
+   "kind": "entity",
+   "id": "boots"
+  },
+  {
+   "input": "wellies",
+   "kind": "entity",
+   "id": "boots"
+  },
+  {
+   "input": "Bottle",
+   "kind": "entity",
+   "id": "bottle"
+  },
+  {
+   "input": "bottles",
+   "kind": "entity",
+   "id": "bottle"
+  },
+  {
+   "input": "water bottle",
+   "kind": "entity",
+   "id": "bottle"
+  },
+  {
+   "input": "bottle",
+   "kind": "entity",
+   "id": "bottle"
+  },
+  {
+   "input": "Bottle opener",
+   "kind": "entity",
+   "id": "bottle opener"
+  },
+  {
+   "input": "bottle openers",
+   "kind": "entity",
+   "id": "bottle opener"
+  },
+  {
+   "input": "bottleopener",
+   "kind": "entity",
+   "id": "bottle opener"
+  },
+  {
+   "input": "Bowl",
+   "kind": "entity",
+   "id": "bowl"
+  },
+  {
+   "input": "bowls",
+   "kind": "entity",
+   "id": "bowl"
+  },
+  {
+   "input": "Boxing gloves",
+   "kind": "entity",
+   "id": "boxing gloves"
+  },
+  {
+   "input": "boxing glove",
+   "kind": "entity",
+   "id": "boxing gloves"
+  },
+  {
+   "input": "boxing gloveses",
+   "kind": "entity",
+   "id": "boxing gloves"
+  },
+  {
+   "input": "boixnggloves",
+   "kind": "entity",
+   "id": "boxing gloves"
+  },
+  {
+   "input": "Bracelet",
+   "kind": "entity",
+   "id": "bracelet"
+  },
+  {
+   "input": "bracelets",
+   "kind": "entity",
+   "id": "bracelet"
+  },
+  {
+   "input": "brcaelet",
+   "kind": "entity",
+   "id": "bracelet"
+  },
+  {
+   "input": "Bread knife",
+   "kind": "entity",
+   "id": "bread knife"
+  },
+  {
+   "input": "bread knifes",
+   "kind": "entity",
+   "id": "bread knife"
+  },
+  {
+   "input": "bread knives",
+   "kind": "entity",
+   "id": "bread knife"
+  },
+  {
+   "input": "braedknife",
+   "kind": "entity",
+   "id": "bread knife"
+  },
+  {
+   "input": "Broom",
+   "kind": "entity",
+   "id": "broom"
+  },
+  {
+   "input": "brooms",
+   "kind": "entity",
+   "id": "broom"
+  },
+  {
+   "input": "sweeping brush",
+   "kind": "entity",
+   "id": "broom"
+  },
+  {
+   "input": "Bucket",
+   "kind": "entity",
+   "id": "bucket"
+  },
+  {
+   "input": "buckets",
+   "kind": "entity",
+   "id": "bucket"
+  },
+  {
+   "input": "pail",
+   "kind": "entity",
+   "id": "bucket"
+  },
+  {
+   "input": "bukcet",
+   "kind": "entity",
+   "id": "bucket"
+  },
+  {
+   "input": "Bunk bed",
+   "kind": "entity",
+   "id": "bunk bed"
+  },
+  {
+   "input": "bunk beds",
+   "kind": "entity",
+   "id": "bunk bed"
+  },
+  {
+   "input": "bunks",
+   "kind": "entity",
+   "id": "bunk bed"
+  },
+  {
+   "input": "buknbed",
+   "kind": "entity",
+   "id": "bunk bed"
+  },
+  {
+   "input": "Cake tin",
+   "kind": "entity",
+   "id": "cake tin"
+  },
+  {
+   "input": "baking tin",
+   "kind": "entity",
+   "id": "cake tin"
+  },
+  {
+   "input": "cake pan",
+   "kind": "entity",
+   "id": "cake tin"
+  },
+  {
+   "input": "cake tins",
+   "kind": "entity",
+   "id": "cake tin"
+  },
+  {
+   "input": "caektin",
+   "kind": "entity",
+   "id": "cake tin"
+  },
+  {
+   "input": "Calculator",
+   "kind": "entity",
+   "id": "calculator"
+  },
+  {
+   "input": "calculators",
+   "kind": "entity",
+   "id": "calculator"
+  },
+  {
+   "input": "caclulator",
+   "kind": "entity",
+   "id": "calculator"
+  },
+  {
+   "input": "Calendar",
+   "kind": "entity",
+   "id": "calendar"
+  },
+  {
+   "input": "calendars",
+   "kind": "entity",
+   "id": "calendar"
+  },
+  {
+   "input": "caelndar",
+   "kind": "entity",
+   "id": "calendar"
+  },
+  {
+   "input": "Camera",
+   "kind": "entity",
+   "id": "camera"
+  },
+  {
+   "input": "cameras",
+   "kind": "entity",
+   "id": "camera"
+  },
+  {
+   "input": "digital camera",
+   "kind": "entity",
+   "id": "camera"
+  },
+  {
+   "input": "caemra",
+   "kind": "entity",
+   "id": "camera"
+  },
+  {
+   "input": "Camping stove",
+   "kind": "entity",
+   "id": "camping stove"
+  },
+  {
+   "input": "camp stove",
+   "kind": "entity",
+   "id": "camping stove"
+  },
+  {
+   "input": "camping stoves",
+   "kind": "entity",
+   "id": "camping stove"
+  },
+  {
+   "input": "portable stove",
+   "kind": "entity",
+   "id": "camping stove"
+  },
+  {
+   "input": "capmingstove",
+   "kind": "entity",
+   "id": "camping stove"
+  },
+  {
+   "input": "Can opener",
+   "kind": "entity",
+   "id": "can opener"
+  },
+  {
+   "input": "can openers",
+   "kind": "entity",
+   "id": "can opener"
+  },
+  {
+   "input": "tin opener",
+   "kind": "entity",
+   "id": "can opener"
+  },
+  {
+   "input": "caonpener",
+   "kind": "entity",
+   "id": "can opener"
+  },
+  {
+   "input": "Candle",
+   "kind": "entity",
+   "id": "candle"
+  },
+  {
+   "input": "candles",
+   "kind": "entity",
+   "id": "candle"
+  },
+  {
+   "input": "cadnle",
+   "kind": "entity",
+   "id": "candle"
+  },
+  {
+   "input": "Chainsaw",
+   "kind": "entity",
+   "id": "chainsaw"
+  },
+  {
+   "input": "chain saw",
+   "kind": "entity",
+   "id": "chainsaw"
+  },
+  {
+   "input": "chainsaws",
+   "kind": "entity",
+   "id": "chainsaw"
+  },
+  {
+   "input": "chiansaw",
+   "kind": "entity",
+   "id": "chainsaw"
+  },
+  {
+   "input": "Chair",
+   "kind": "entity",
+   "id": "chair"
+  },
+  {
+   "input": "chairs",
+   "kind": "entity",
+   "id": "chair"
+  },
+  {
+   "input": "Chalk",
+   "kind": "entity",
+   "id": "chalk"
+  },
+  {
+   "input": "chalks",
+   "kind": "entity",
+   "id": "chalk"
+  },
+  {
+   "input": "Charger",
+   "kind": "entity",
+   "id": "charger"
+  },
+  {
+   "input": "chargers",
+   "kind": "entity",
+   "id": "charger"
+  },
+  {
+   "input": "phone charger",
+   "kind": "entity",
+   "id": "charger"
+  },
+  {
+   "input": "chrager",
+   "kind": "entity",
+   "id": "charger"
+  },
+  {
+   "input": "Cheese slicer",
+   "kind": "entity",
+   "id": "cheese slicer"
+  },
+  {
+   "input": "cheese slicers",
+   "kind": "entity",
+   "id": "cheese slicer"
+  },
+  {
+   "input": "cheeseslicer",
+   "kind": "entity",
+   "id": "cheese slicer"
+  },
+  {
+   "input": "Chess set",
+   "kind": "entity",
+   "id": "chess set"
+  },
+  {
+   "input": "chess",
+   "kind": "entity",
+   "id": "chess set"
+  },
+  {
+   "input": "chess sets",
+   "kind": "entity",
+   "id": "chess set"
+  },
+  {
+   "input": "chessboard",
+   "kind": "entity",
+   "id": "chess set"
+  },
+  {
+   "input": "chsesset",
+   "kind": "entity",
+   "id": "chess set"
+  },
+  {
+   "input": "Chest of drawers",
+   "kind": "entity",
+   "id": "chest of drawers"
+  },
+  {
+   "input": "chest of drawerses",
+   "kind": "entity",
+   "id": "chest of drawers"
+  },
+  {
+   "input": "drawers",
+   "kind": "entity",
+   "id": "chest of drawers"
+  },
+  {
+   "input": "dresser",
+   "kind": "entity",
+   "id": "chest of drawers"
+  },
+  {
+   "input": "chsetofdrawers",
+   "kind": "entity",
+   "id": "chest of drawers"
+  },
+  {
+   "input": "Chopping board",
+   "kind": "entity",
+   "id": "chopping board"
+  },
+  {
+   "input": "chopping boards",
+   "kind": "entity",
+   "id": "chopping board"
+  },
+  {
+   "input": "cutting board",
+   "kind": "entity",
+   "id": "chopping board"
+  },
+  {
+   "input": "chpopingboard",
+   "kind": "entity",
+   "id": "chopping board"
+  },
+  {
+   "input": "Chopsticks",
+   "kind": "entity",
+   "id": "chopsticks"
+  },
+  {
+   "input": "chopstick",
+   "kind": "entity",
+   "id": "chopsticks"
+  },
+  {
+   "input": "chopstickses",
+   "kind": "entity",
+   "id": "chopsticks"
+  },
+  {
+   "input": "chposticks",
+   "kind": "entity",
+   "id": "chopsticks"
+  },
+  {
+   "input": "Cleaver",
+   "kind": "entity",
+   "id": "cleaver"
+  },
+  {
+   "input": "chopper",
+   "kind": "entity",
+   "id": "cleaver"
+  },
+  {
+   "input": "cleavers",
+   "kind": "entity",
+   "id": "cleaver"
+  },
+  {
+   "input": "meat cleaver",
+   "kind": "entity",
+   "id": "cleaver"
+  },
+  {
+   "input": "claever",
+   "kind": "entity",
+   "id": "cleaver"
+  },
+  {
+   "input": "Cling film",
+   "kind": "entity",
+   "id": "cling film"
+  },
+  {
+   "input": "cling films",
+   "kind": "entity",
+   "id": "cling film"
+  },
+  {
+   "input": "plastic wrap",
+   "kind": "entity",
+   "id": "cling film"
+  },
+  {
+   "input": "saran wrap",
+   "kind": "entity",
+   "id": "cling film"
+  },
+  {
+   "input": "clnigfilm",
+   "kind": "entity",
+   "id": "cling film"
+  },
+  {
+   "input": "Clock",
+   "kind": "entity",
+   "id": "clock"
+  },
+  {
+   "input": "clocks",
+   "kind": "entity",
+   "id": "clock"
+  },
+  {
+   "input": "wall clock",
+   "kind": "entity",
+   "id": "clock"
+  },
+  {
+   "input": "Clothes airer",
+   "kind": "entity",
+   "id": "clothes airer"
+  },
+  {
+   "input": "clothes airers",
+   "kind": "entity",
+   "id": "clothes airer"
+  },
+  {
+   "input": "clothes horse",
+   "kind": "entity",
+   "id": "clothes airer"
+  },
+  {
+   "input": "drying rack",
+   "kind": "entity",
+   "id": "clothes airer"
+  },
+  {
+   "input": "cltohesairer",
+   "kind": "entity",
+   "id": "clothes airer"
+  },
+  {
+   "input": "Clothes peg",
+   "kind": "entity",
+   "id": "clothes peg"
+  },
+  {
+   "input": "clothes pegs",
+   "kind": "entity",
+   "id": "clothes peg"
+  },
+  {
+   "input": "clothespin",
+   "kind": "entity",
+   "id": "clothes peg"
+  },
+  {
+   "input": "peg",
+   "kind": "entity",
+   "id": "clothes peg"
+  },
+  {
+   "input": "cltohespeg",
+   "kind": "entity",
+   "id": "clothes peg"
+  },
+  {
+   "input": "Coat",
+   "kind": "entity",
+   "id": "coat"
+  },
+  {
+   "input": "coats",
+   "kind": "entity",
+   "id": "coat"
+  },
+  {
+   "input": "jacket",
+   "kind": "entity",
+   "id": "coat"
+  },
+  {
+   "input": "overcoat",
+   "kind": "entity",
+   "id": "coat"
+  },
+  {
+   "input": "Coat hanger",
+   "kind": "entity",
+   "id": "coat hanger"
+  },
+  {
+   "input": "clothes hanger",
+   "kind": "entity",
+   "id": "coat hanger"
+  },
+  {
+   "input": "coat hangers",
+   "kind": "entity",
+   "id": "coat hanger"
+  },
+  {
+   "input": "hanger",
+   "kind": "entity",
+   "id": "coat hanger"
+  },
+  {
+   "input": "cotahanger",
+   "kind": "entity",
+   "id": "coat hanger"
+  },
+  {
+   "input": "Coffee maker",
+   "kind": "entity",
+   "id": "coffee maker"
+  },
+  {
+   "input": "coffee machine",
+   "kind": "entity",
+   "id": "coffee maker"
+  },
+  {
+   "input": "coffee makers",
+   "kind": "entity",
+   "id": "coffee maker"
+  },
+  {
+   "input": "espresso machine",
+   "kind": "entity",
+   "id": "coffee maker"
+  },
+  {
+   "input": "coffeemaker",
+   "kind": "entity",
+   "id": "coffee maker"
+  },
+  {
+   "input": "Coffee table",
+   "kind": "entity",
+   "id": "coffee table"
+  },
+  {
+   "input": "coffee tables",
+   "kind": "entity",
+   "id": "coffee table"
+  },
+  {
+   "input": "coffeetable",
+   "kind": "entity",
+   "id": "coffee table"
+  },
+  {
+   "input": "Coin",
+   "kind": "entity",
+   "id": "coin"
+  },
+  {
+   "input": "coins",
+   "kind": "entity",
+   "id": "coin"
+  },
+  {
+   "input": "Colander",
+   "kind": "entity",
+   "id": "colander"
+  },
+  {
+   "input": "colanders",
+   "kind": "entity",
+   "id": "colander"
+  },
+  {
+   "input": "sieve",
+   "kind": "entity",
+   "id": "colander"
+  },
+  {
+   "input": "strainer",
+   "kind": "entity",
+   "id": "colander"
+  },
+  {
+   "input": "coalnder",
+   "kind": "entity",
+   "id": "colander"
+  },
+  {
+   "input": "Comb",
+   "kind": "entity",
+   "id": "comb"
+  },
+  {
+   "input": "combs",
+   "kind": "entity",
+   "id": "comb"
+  },
+  {
+   "input": "Compass",
+   "kind": "entity",
+   "id": "compass"
+  },
+  {
+   "input": "compasses",
+   "kind": "entity",
+   "id": "compass"
+  },
+  {
+   "input": "copmass",
+   "kind": "entity",
+   "id": "compass"
+  },
+  {
+   "input": "Computer",
+   "kind": "entity",
+   "id": "computer"
+  },
+  {
+   "input": "computers",
+   "kind": "entity",
+   "id": "computer"
+  },
+  {
+   "input": "desktop",
+   "kind": "entity",
+   "id": "computer"
+  },
+  {
+   "input": "desktop computer",
+   "kind": "entity",
+   "id": "computer"
+  },
+  {
+   "input": "copmuter",
+   "kind": "entity",
+   "id": "computer"
+  },
+  {
+   "input": "Computer mouse",
+   "kind": "entity",
+   "id": "computer mouse"
+  },
+  {
+   "input": "computer mice",
+   "kind": "entity",
+   "id": "computer mouse"
+  },
+  {
+   "input": "computer mouses",
+   "kind": "entity",
+   "id": "computer mouse"
+  },
+  {
+   "input": "mouse",
+   "kind": "entity",
+   "id": "computer mouse"
+  },
+  {
+   "input": "copmutermouse",
+   "kind": "entity",
+   "id": "computer mouse"
+  },
+  {
+   "input": "Cool box",
+   "kind": "entity",
+   "id": "cool box"
+  },
+  {
+   "input": "cool bag",
+   "kind": "entity",
+   "id": "cool box"
+  },
+  {
+   "input": "cool boxes",
+   "kind": "entity",
+   "id": "cool box"
+  },
+  {
+   "input": "coolbox",
+   "kind": "entity",
+   "id": "cool box"
+  },
+  {
+   "input": "colobox",
+   "kind": "entity",
+   "id": "cool box"
+  },
+  {
+   "input": "Corkscrew",
+   "kind": "entity",
+   "id": "corkscrew"
+  },
+  {
+   "input": "corkscrews",
+   "kind": "entity",
+   "id": "corkscrew"
+  },
+  {
+   "input": "cokrscrew",
+   "kind": "entity",
+   "id": "corkscrew"
+  },
+  {
+   "input": "Cot",
+   "kind": "entity",
+   "id": "cot"
+  },
+  {
+   "input": "cots",
+   "kind": "entity",
+   "id": "cot"
+  },
+  {
+   "input": "crib",
+   "kind": "entity",
+   "id": "cot"
+  },
+  {
+   "input": "Cotton bud",
+   "kind": "entity",
+   "id": "cotton bud"
+  },
+  {
+   "input": "cotton buds",
+   "kind": "entity",
+   "id": "cotton bud"
+  },
+  {
+   "input": "cotton swab",
+   "kind": "entity",
+   "id": "cotton bud"
+  },
+  {
+   "input": "q tip",
+   "kind": "entity",
+   "id": "cotton bud"
+  },
+  {
+   "input": "cottonbud",
+   "kind": "entity",
+   "id": "cotton bud"
+  },
+  {
+   "input": "Crayon",
+   "kind": "entity",
+   "id": "crayon"
+  },
+  {
+   "input": "crayons",
+   "kind": "entity",
+   "id": "crayon"
+  },
+  {
+   "input": "cryaon",
+   "kind": "entity",
+   "id": "crayon"
+  },
+  {
+   "input": "Cup",
+   "kind": "entity",
+   "id": "cup"
+  },
+  {
+   "input": "cups",
+   "kind": "entity",
+   "id": "cup"
+  },
+  {
+   "input": "teacup",
+   "kind": "entity",
+   "id": "cup"
+  },
+  {
+   "input": "Cupboard",
+   "kind": "entity",
+   "id": "cupboard"
+  },
+  {
+   "input": "cabinet",
+   "kind": "entity",
+   "id": "cupboard"
+  },
+  {
+   "input": "cupboards",
+   "kind": "entity",
+   "id": "cupboard"
+  },
+  {
+   "input": "cubpoard",
+   "kind": "entity",
+   "id": "cupboard"
+  },
+  {
+   "input": "Curtain",
+   "kind": "entity",
+   "id": "curtain"
+  },
+  {
+   "input": "curtains",
+   "kind": "entity",
+   "id": "curtain"
+  },
+  {
+   "input": "drapes",
+   "kind": "entity",
+   "id": "curtain"
+  },
+  {
+   "input": "cutrain",
+   "kind": "entity",
+   "id": "curtain"
+  },
+  {
+   "input": "Darts",
+   "kind": "entity",
+   "id": "darts"
+  },
+  {
+   "input": "dart",
+   "kind": "entity",
+   "id": "darts"
+  },
+  {
+   "input": "dartboard",
+   "kind": "entity",
+   "id": "darts"
+  },
+  {
+   "input": "dartses",
+   "kind": "entity",
+   "id": "darts"
+  },
+  {
+   "input": "Deckchair",
+   "kind": "entity",
+   "id": "deckchair"
+  },
+  {
+   "input": "deck chair",
+   "kind": "entity",
+   "id": "deckchair"
+  },
+  {
+   "input": "deckchairs",
+   "kind": "entity",
+   "id": "deckchair"
+  },
+  {
+   "input": "sun lounger",
+   "kind": "entity",
+   "id": "deckchair"
+  },
+  {
+   "input": "dekcchair",
+   "kind": "entity",
+   "id": "deckchair"
+  },
+  {
+   "input": "Desk",
+   "kind": "entity",
+   "id": "desk"
+  },
+  {
+   "input": "desks",
+   "kind": "entity",
+   "id": "desk"
+  },
+  {
+   "input": "Dice",
+   "kind": "entity",
+   "id": "dice"
+  },
+  {
+   "input": "dices",
+   "kind": "entity",
+   "id": "dice"
+  },
+  {
+   "input": "die",
+   "kind": "entity",
+   "id": "dice"
+  },
+  {
+   "input": "Dishwasher",
+   "kind": "entity",
+   "id": "dishwasher"
+  },
+  {
+   "input": "dishwashers",
+   "kind": "entity",
+   "id": "dishwasher"
+  },
+  {
+   "input": "dihswasher",
+   "kind": "entity",
+   "id": "dishwasher"
+  },
+  {
+   "input": "Doll",
+   "kind": "entity",
+   "id": "doll"
+  },
+  {
+   "input": "dolls",
+   "kind": "entity",
+   "id": "doll"
+  },
+  {
+   "input": "Doorbell",
+   "kind": "entity",
+   "id": "doorbell"
+  },
+  {
+   "input": "door bell",
+   "kind": "entity",
+   "id": "doorbell"
+  },
+  {
+   "input": "doorbells",
+   "kind": "entity",
+   "id": "doorbell"
+  },
+  {
+   "input": "dorobell",
+   "kind": "entity",
+   "id": "doorbell"
+  },
+  {
+   "input": "Drawing pin",
+   "kind": "entity",
+   "id": "drawing pin"
+  },
+  {
+   "input": "drawing pins",
+   "kind": "entity",
+   "id": "drawing pin"
+  },
+  {
+   "input": "push pin",
+   "kind": "entity",
+   "id": "drawing pin"
+  },
+  {
+   "input": "thumbtack",
+   "kind": "entity",
+   "id": "drawing pin"
+  },
+  {
+   "input": "drwaingpin",
+   "kind": "entity",
+   "id": "drawing pin"
+  },
+  {
+   "input": "Dress",
+   "kind": "entity",
+   "id": "dress"
+  },
+  {
+   "input": "dresses",
+   "kind": "entity",
+   "id": "dress"
+  },
+  {
+   "input": "Drill",
+   "kind": "entity",
+   "id": "drill"
+  },
+  {
+   "input": "drills",
+   "kind": "entity",
+   "id": "drill"
+  },
+  {
+   "input": "electric drill",
+   "kind": "entity",
+   "id": "drill"
+  },
+  {
+   "input": "power drill",
+   "kind": "entity",
+   "id": "drill"
+  },
+  {
+   "input": "Drone",
+   "kind": "entity",
+   "id": "drone"
+  },
+  {
+   "input": "drones",
+   "kind": "entity",
+   "id": "drone"
+  },
+  {
+   "input": "quadcopter",
+   "kind": "entity",
+   "id": "drone"
+  },
+  {
+   "input": "Drum",
+   "kind": "entity",
+   "id": "drum"
+  },
+  {
+   "input": "drum kit",
+   "kind": "entity",
+   "id": "drum"
+  },
+  {
+   "input": "drums",
+   "kind": "entity",
+   "id": "drum"
+  },
+  {
+   "input": "Dustpan",
+   "kind": "entity",
+   "id": "dustpan"
+  },
+  {
+   "input": "dustpan and brush",
+   "kind": "entity",
+   "id": "dustpan"
+  },
+  {
+   "input": "dustpans",
+   "kind": "entity",
+   "id": "dustpan"
+  },
+  {
+   "input": "dutspan",
+   "kind": "entity",
+   "id": "dustpan"
+  },
+  {
+   "input": "Duvet",
+   "kind": "entity",
+   "id": "duvet"
+  },
+  {
+   "input": "comforter",
+   "kind": "entity",
+   "id": "duvet"
+  },
+  {
+   "input": "duvets",
+   "kind": "entity",
+   "id": "duvet"
+  },
+  {
+   "input": "quilt",
+   "kind": "entity",
+   "id": "duvet"
+  },
+  {
+   "input": "E-reader",
+   "kind": "entity",
+   "id": "e-reader"
+  },
+  {
+   "input": "e readers",
+   "kind": "entity",
+   "id": "e-reader"
+  },
+  {
+   "input": "ebook reader",
+   "kind": "entity",
+   "id": "e-reader"
+  },
+  {
+   "input": "kindle",
+   "kind": "entity",
+   "id": "e-reader"
+  },
+  {
+   "input": "eraeder",
+   "kind": "entity",
+   "id": "e-reader"
+  },
+  {
+   "input": "Earrings",
+   "kind": "entity",
+   "id": "earrings"
+  },
+  {
+   "input": "earring",
+   "kind": "entity",
+   "id": "earrings"
+  },
+  {
+   "input": "earringses",
+   "kind": "entity",
+   "id": "earrings"
+  },
+  {
+   "input": "earrings",
+   "kind": "entity",
+   "id": "earrings"
+  },
+  {
+   "input": "Egg cup",
+   "kind": "entity",
+   "id": "egg cup"
+  },
+  {
+   "input": "egg cups",
+   "kind": "entity",
+   "id": "egg cup"
+  },
+  {
+   "input": "egcgup",
+   "kind": "entity",
+   "id": "egg cup"
+  },
+  {
+   "input": "Electric toothbrush",
+   "kind": "entity",
+   "id": "electric toothbrush"
+  },
+  {
+   "input": "electric toothbrushes",
+   "kind": "entity",
+   "id": "electric toothbrush"
+  },
+  {
+   "input": "elcetrictoothbrush",
+   "kind": "entity",
+   "id": "electric toothbrush"
+  },
+  {
+   "input": "Envelope",
+   "kind": "entity",
+   "id": "envelope"
+  },
+  {
+   "input": "envelopes",
+   "kind": "entity",
+   "id": "envelope"
+  },
+  {
+   "input": "enevlope",
+   "kind": "entity",
+   "id": "envelope"
+  },
+  {
+   "input": "Eraser",
+   "kind": "entity",
+   "id": "eraser"
+  },
+  {
+   "input": "erasers",
+   "kind": "entity",
+   "id": "eraser"
+  },
+  {
+   "input": "rubber",
+   "kind": "entity",
+   "id": "eraser"
+  },
+  {
+   "input": "ersaer",
+   "kind": "entity",
+   "id": "eraser"
+  },
+  {
+   "input": "Extension lead",
+   "kind": "entity",
+   "id": "extension lead"
+  },
+  {
+   "input": "extension cord",
+   "kind": "entity",
+   "id": "extension lead"
+  },
+  {
+   "input": "extension leads",
+   "kind": "entity",
+   "id": "extension lead"
+  },
+  {
+   "input": "power strip",
+   "kind": "entity",
+   "id": "extension lead"
+  },
+  {
+   "input": "exetnsionlead",
+   "kind": "entity",
+   "id": "extension lead"
+  },
+  {
+   "input": "Face mask",
+   "kind": "entity",
+   "id": "face mask"
+  },
+  {
+   "input": "face masks",
+   "kind": "entity",
+   "id": "face mask"
+  },
+  {
+   "input": "mask",
+   "kind": "entity",
+   "id": "face mask"
+  },
+  {
+   "input": "surgical mask",
+   "kind": "entity",
+   "id": "face mask"
+  },
+  {
+   "input": "faecmask",
+   "kind": "entity",
+   "id": "face mask"
+  },
+  {
+   "input": "Fairy lights",
+   "kind": "entity",
+   "id": "fairy lights"
+  },
+  {
+   "input": "christmas lights",
+   "kind": "entity",
+   "id": "fairy lights"
+  },
+  {
+   "input": "fairy lightses",
+   "kind": "entity",
+   "id": "fairy lights"
+  },
+  {
+   "input": "string lights",
+   "kind": "entity",
+   "id": "fairy lights"
+  },
+  {
+   "input": "fariylights",
+   "kind": "entity",
+   "id": "fairy lights"
+  },
+  {
+   "input": "Fan",
+   "kind": "entity",
+   "id": "fan"
+  },
+  {
+   "input": "desk fan",
+   "kind": "entity",
+   "id": "fan"
+  },
+  {
+   "input": "electric fan",
+   "kind": "entity",
+   "id": "fan"
+  },
+  {
+   "input": "fans",
+   "kind": "entity",
+   "id": "fan"
+  },
+  {
+   "input": "Fan heater",
+   "kind": "entity",
+   "id": "electric fan heater"
+  },
+  {
+   "input": "fan heaters",
+   "kind": "entity",
+   "id": "electric fan heater"
+  },
+  {
+   "input": "fahneater",
+   "kind": "entity",
+   "id": "electric fan heater"
+  },
+  {
+   "input": "Flip-flops",
+   "kind": "entity",
+   "id": "flip-flops"
+  },
+  {
+   "input": "flip flopses",
+   "kind": "entity",
+   "id": "flip-flops"
+  },
+  {
+   "input": "thongs",
+   "kind": "entity",
+   "id": "flip-flops"
+  },
+  {
+   "input": "flpiflops",
+   "kind": "entity",
+   "id": "flip-flops"
+  },
+  {
+   "input": "Flute",
+   "kind": "entity",
+   "id": "flute"
+  },
+  {
+   "input": "flutes",
+   "kind": "entity",
+   "id": "flute"
+  },
+  {
+   "input": "Folder",
+   "kind": "entity",
+   "id": "folder"
+  },
+  {
+   "input": "file folder",
+   "kind": "entity",
+   "id": "folder"
+  },
+  {
+   "input": "folders",
+   "kind": "entity",
+   "id": "folder"
+  },
+  {
+   "input": "ring binder",
+   "kind": "entity",
+   "id": "folder"
+  },
+  {
+   "input": "fodler",
+   "kind": "entity",
+   "id": "folder"
+  },
+  {
+   "input": "Food processor",
+   "kind": "entity",
+   "id": "food processor"
+  },
+  {
+   "input": "food processors",
+   "kind": "entity",
+   "id": "food processor"
+  },
+  {
+   "input": "fodoprocessor",
+   "kind": "entity",
+   "id": "food processor"
+  },
+  {
+   "input": "Fork",
+   "kind": "entity",
+   "id": "fork"
+  },
+  {
+   "input": "forks",
+   "kind": "entity",
+   "id": "fork"
+  },
+  {
+   "input": "Fridge",
+   "kind": "entity",
+   "id": "fridge"
+  },
+  {
+   "input": "freezer",
+   "kind": "entity",
+   "id": "fridge"
+  },
+  {
+   "input": "fridges",
+   "kind": "entity",
+   "id": "fridge"
+  },
+  {
+   "input": "refrigerator",
+   "kind": "entity",
+   "id": "fridge"
+  },
+  {
+   "input": "frdige",
+   "kind": "entity",
+   "id": "fridge"
+  },
+  {
+   "input": "Frisbee",
+   "kind": "entity",
+   "id": "frisbee"
+  },
+  {
+   "input": "flying disc",
+   "kind": "entity",
+   "id": "frisbee"
+  },
+  {
+   "input": "frisbees",
+   "kind": "entity",
+   "id": "frisbee"
+  },
+  {
+   "input": "frsibee",
+   "kind": "entity",
+   "id": "frisbee"
+  },
+  {
+   "input": "Frying pan",
+   "kind": "entity",
+   "id": "frying pan"
+  },
+  {
+   "input": "fry pan",
+   "kind": "entity",
+   "id": "frying pan"
+  },
+  {
+   "input": "frying pans",
+   "kind": "entity",
+   "id": "frying pan"
+  },
+  {
+   "input": "pan",
+   "kind": "entity",
+   "id": "frying pan"
+  },
+  {
+   "input": "friyngpan",
+   "kind": "entity",
+   "id": "frying pan"
+  },
+  {
+   "input": "Futon",
+   "kind": "entity",
+   "id": "futon"
+  },
+  {
+   "input": "futons",
+   "kind": "entity",
+   "id": "futon"
+  },
+  {
+   "input": "Game controller",
+   "kind": "entity",
+   "id": "game controller"
+  },
+  {
+   "input": "controller",
+   "kind": "entity",
+   "id": "game controller"
+  },
+  {
+   "input": "game controllers",
+   "kind": "entity",
+   "id": "game controller"
+  },
+  {
+   "input": "gamepad",
+   "kind": "entity",
+   "id": "game controller"
+  },
+  {
+   "input": "gaemcontroller",
+   "kind": "entity",
+   "id": "game controller"
+  },
+  {
+   "input": "Games console",
+   "kind": "entity",
+   "id": "games console"
+  },
+  {
+   "input": "console",
+   "kind": "entity",
+   "id": "games console"
+  },
+  {
+   "input": "games consoles",
+   "kind": "entity",
+   "id": "games console"
+  },
+  {
+   "input": "nintendo",
+   "kind": "entity",
+   "id": "games console"
+  },
+  {
+   "input": "gaemsconsole",
+   "kind": "entity",
+   "id": "games console"
+  },
+  {
+   "input": "Garlic press",
+   "kind": "entity",
+   "id": "garlic press"
+  },
+  {
+   "input": "garlic presses",
+   "kind": "entity",
+   "id": "garlic press"
+  },
+  {
+   "input": "galricpress",
+   "kind": "entity",
+   "id": "garlic press"
+  },
+  {
+   "input": "Glass",
+   "kind": "entity",
+   "id": "glass"
+  },
+  {
+   "input": "drinking glass",
+   "kind": "entity",
+   "id": "glass"
+  },
+  {
+   "input": "tumbler",
+   "kind": "entity",
+   "id": "glass"
+  },
+  {
+   "input": "wine glass",
+   "kind": "entity",
+   "id": "glass"
+  },
+  {
+   "input": "Glasses",
+   "kind": "entity",
+   "id": "glasses"
+  },
+  {
+   "input": "eyeglasses",
+   "kind": "entity",
+   "id": "glasses"
+  },
+  {
+   "input": "glasseses",
+   "kind": "entity",
+   "id": "glasses"
+  },
+  {
+   "input": "specs",
+   "kind": "entity",
+   "id": "glasses"
+  },
+  {
+   "input": "glsases",
+   "kind": "entity",
+   "id": "glasses"
+  },
+  {
+   "input": "Globe",
+   "kind": "entity",
+   "id": "globe"
+  },
+  {
+   "input": "globes",
+   "kind": "entity",
+   "id": "globe"
+  },
+  {
+   "input": "world globe",
+   "kind": "entity",
+   "id": "globe"
+  },
+  {
+   "input": "Gloves",
+   "kind": "entity",
+   "id": "gloves"
+  },
+  {
+   "input": "glove",
+   "kind": "entity",
+   "id": "gloves"
+  },
+  {
+   "input": "gloveses",
+   "kind": "entity",
+   "id": "gloves"
+  },
+  {
+   "input": "mitten",
+   "kind": "entity",
+   "id": "gloves"
+  },
+  {
+   "input": "glvoes",
+   "kind": "entity",
+   "id": "gloves"
+  },
+  {
+   "input": "Glow stick",
+   "kind": "entity",
+   "id": "glow stick"
+  },
+  {
+   "input": "glow sticks",
+   "kind": "entity",
+   "id": "glow stick"
+  },
+  {
+   "input": "glowstick",
+   "kind": "entity",
+   "id": "glow stick"
+  },
+  {
+   "input": "glwostick",
+   "kind": "entity",
+   "id": "glow stick"
+  },
+  {
+   "input": "Glue",
+   "kind": "entity",
+   "id": "glue"
+  },
+  {
+   "input": "glue stick",
+   "kind": "entity",
+   "id": "glue"
+  },
+  {
+   "input": "glues",
+   "kind": "entity",
+   "id": "glue"
+  },
+  {
+   "input": "Glue gun",
+   "kind": "entity",
+   "id": "glue gun"
+  },
+  {
+   "input": "glue guns",
+   "kind": "entity",
+   "id": "glue gun"
+  },
+  {
+   "input": "hot glue gun",
+   "kind": "entity",
+   "id": "glue gun"
+  },
+  {
+   "input": "gleugun",
+   "kind": "entity",
+   "id": "glue gun"
+  },
+  {
+   "input": "Goggles",
+   "kind": "entity",
+   "id": "goggles"
+  },
+  {
+   "input": "goggleses",
+   "kind": "entity",
+   "id": "goggles"
+  },
+  {
+   "input": "ski goggles",
+   "kind": "entity",
+   "id": "goggles"
+  },
+  {
+   "input": "swimming goggles",
+   "kind": "entity",
+   "id": "goggles"
+  },
+  {
+   "input": "goggles",
+   "kind": "entity",
+   "id": "goggles"
+  },
+  {
+   "input": "Golf club",
+   "kind": "entity",
+   "id": "golf club"
+  },
+  {
+   "input": "golf clubs",
+   "kind": "entity",
+   "id": "golf club"
+  },
+  {
+   "input": "goflclub",
+   "kind": "entity",
+   "id": "golf club"
+  },
+  {
+   "input": "Grater",
+   "kind": "entity",
+   "id": "grater"
+  },
+  {
+   "input": "cheese grater",
+   "kind": "entity",
+   "id": "grater"
+  },
+  {
+   "input": "graters",
+   "kind": "entity",
+   "id": "grater"
+  },
+  {
+   "input": "grtaer",
+   "kind": "entity",
+   "id": "grater"
+  },
+  {
+   "input": "Guitar",
+   "kind": "entity",
+   "id": "guitar"
+  },
+  {
+   "input": "guitars",
+   "kind": "entity",
+   "id": "guitar"
+  },
+  {
+   "input": "gutiar",
+   "kind": "entity",
+   "id": "guitar"
+  },
+  {
+   "input": "Hair clippers",
+   "kind": "entity",
+   "id": "hair clippers"
+  },
+  {
+   "input": "clippers",
+   "kind": "ambiguous",
+   "ids": [
+    "hair clippers",
+    "nail clippers"
+   ]
+  },
+  {
+   "input": "hair clipper",
+   "kind": "entity",
+   "id": "hair clippers"
+  },
+  {
+   "input": "hair clipperses",
+   "kind": "entity",
+   "id": "hair clippers"
+  },
+  {
+   "input": "hariclippers",
+   "kind": "entity",
+   "id": "hair clippers"
+  },
+  {
+   "input": "Hair dryer",
+   "kind": "entity",
+   "id": "hair dryer"
+  },
+  {
+   "input": "hair dryers",
+   "kind": "entity",
+   "id": "hair dryer"
+  },
+  {
+   "input": "hairdryer",
+   "kind": "entity",
+   "id": "hair dryer"
+  },
+  {
+   "input": "haridryer",
+   "kind": "entity",
+   "id": "hair dryer"
+  },
+  {
+   "input": "Hair straighteners",
+   "kind": "entity",
+   "id": "hair straighteners"
+  },
+  {
+   "input": "flat iron",
+   "kind": "entity",
+   "id": "hair straighteners"
+  },
+  {
+   "input": "hair straightener",
+   "kind": "entity",
+   "id": "hair straighteners"
+  },
+  {
+   "input": "hair straightenerses",
+   "kind": "entity",
+   "id": "hair straighteners"
+  },
+  {
+   "input": "haristraighteners",
+   "kind": "entity",
+   "id": "hair straighteners"
+  },
+  {
+   "input": "Hairbrush",
+   "kind": "entity",
+   "id": "hairbrush"
+  },
+  {
+   "input": "brush",
+   "kind": "entity",
+   "id": "hairbrush"
+  },
+  {
+   "input": "hairbrushes",
+   "kind": "entity",
+   "id": "hairbrush"
+  },
+  {
+   "input": "haribrush",
+   "kind": "entity",
+   "id": "hairbrush"
+  },
+  {
+   "input": "Hairpin",
+   "kind": "entity",
+   "id": "hairpin"
+  },
+  {
+   "input": "bobby pin",
+   "kind": "entity",
+   "id": "hairpin"
+  },
+  {
+   "input": "hair clip",
+   "kind": "entity",
+   "id": "hairpin"
+  },
+  {
+   "input": "hair grip",
+   "kind": "entity",
+   "id": "hairpin"
+  },
+  {
+   "input": "haripin",
+   "kind": "entity",
+   "id": "hairpin"
+  },
+  {
+   "input": "Hammer",
+   "kind": "entity",
+   "id": "hammer"
+  },
+  {
+   "input": "hammers",
+   "kind": "entity",
+   "id": "hammer"
+  },
+  {
+   "input": "hammer",
+   "kind": "entity",
+   "id": "hammer"
+  },
+  {
+   "input": "Hammock",
+   "kind": "entity",
+   "id": "hammock"
+  },
+  {
+   "input": "hammocks",
+   "kind": "entity",
+   "id": "hammock"
+  },
+  {
+   "input": "hammock",
+   "kind": "entity",
+   "id": "hammock"
+  },
+  {
+   "input": "Hand blender",
+   "kind": "entity",
+   "id": "hand blender"
+  },
+  {
+   "input": "hand blenders",
+   "kind": "entity",
+   "id": "hand blender"
+  },
+  {
+   "input": "immersion blender",
+   "kind": "entity",
+   "id": "hand blender"
+  },
+  {
+   "input": "stick blender",
+   "kind": "entity",
+   "id": "hand blender"
+  },
+  {
+   "input": "hadnblender",
+   "kind": "entity",
+   "id": "hand blender"
+  },
+  {
+   "input": "Hand mixer",
+   "kind": "entity",
+   "id": "hand mixer"
+  },
+  {
+   "input": "electric whisk",
+   "kind": "entity",
+   "id": "hand mixer"
+  },
+  {
+   "input": "hand mixers",
+   "kind": "entity",
+   "id": "hand mixer"
+  },
+  {
+   "input": "mixer",
+   "kind": "entity",
+   "id": "hand mixer"
+  },
+  {
+   "input": "hadnmixer",
+   "kind": "entity",
+   "id": "hand mixer"
+  },
+  {
+   "input": "Handbag",
+   "kind": "entity",
+   "id": "handbag"
+  },
+  {
+   "input": "bag",
+   "kind": "entity",
+   "id": "handbag"
+  },
+  {
+   "input": "handbags",
+   "kind": "entity",
+   "id": "handbag"
+  },
+  {
+   "input": "hadnbag",
+   "kind": "entity",
+   "id": "handbag"
+  },
+  {
+   "input": "Handkerchief",
+   "kind": "entity",
+   "id": "handkerchief"
+  },
+  {
+   "input": "handkerchiefs",
+   "kind": "entity",
+   "id": "handkerchief"
+  },
+  {
+   "input": "handkerchieves",
+   "kind": "entity",
+   "id": "handkerchief"
+  },
+  {
+   "input": "hankie",
+   "kind": "entity",
+   "id": "handkerchief"
+  },
+  {
+   "input": "hadnkerchief",
+   "kind": "entity",
+   "id": "handkerchief"
+  },
+  {
+   "input": "Harmonica",
+   "kind": "entity",
+   "id": "harmonica"
+  },
+  {
+   "input": "harmonicas",
+   "kind": "entity",
+   "id": "harmonica"
+  },
+  {
+   "input": "mouth organ",
+   "kind": "entity",
+   "id": "harmonica"
+  },
+  {
+   "input": "hamronica",
+   "kind": "entity",
+   "id": "harmonica"
+  },
+  {
+   "input": "Hat",
+   "kind": "entity",
+   "id": "hat"
+  },
+  {
+   "input": "cap",
+   "kind": "entity",
+   "id": "hat"
+  },
+  {
+   "input": "hats",
+   "kind": "entity",
+   "id": "hat"
+  },
+  {
+   "input": "Head torch",
+   "kind": "entity",
+   "id": "head torch"
+  },
+  {
+   "input": "head torches",
+   "kind": "entity",
+   "id": "head torch"
+  },
+  {
+   "input": "headlamp",
+   "kind": "entity",
+   "id": "head torch"
+  },
+  {
+   "input": "hedatorch",
+   "kind": "entity",
+   "id": "head torch"
+  },
+  {
+   "input": "Headband",
+   "kind": "entity",
+   "id": "headband"
+  },
+  {
+   "input": "headbands",
+   "kind": "entity",
+   "id": "headband"
+  },
+  {
+   "input": "hedaband",
+   "kind": "entity",
+   "id": "headband"
+  },
+  {
+   "input": "Headphones",
+   "kind": "entity",
+   "id": "headphones"
+  },
+  {
+   "input": "earbuds",
+   "kind": "entity",
+   "id": "headphones"
+  },
+  {
+   "input": "earphones",
+   "kind": "entity",
+   "id": "headphones"
+  },
+  {
+   "input": "headphoneses",
+   "kind": "entity",
+   "id": "headphones"
+  },
+  {
+   "input": "hedaphones",
+   "kind": "entity",
+   "id": "headphones"
+  },
+  {
+   "input": "Hearing aid",
+   "kind": "entity",
+   "id": "hearing aid"
+  },
+  {
+   "input": "hearing aids",
+   "kind": "entity",
+   "id": "hearing aid"
+  },
+  {
+   "input": "heraingaid",
+   "kind": "entity",
+   "id": "hearing aid"
+  },
+  {
+   "input": "Heater",
+   "kind": "entity",
+   "id": "heater"
+  },
+  {
+   "input": "electric heater",
+   "kind": "entity",
+   "id": "heater"
+  },
+  {
+   "input": "heaters",
+   "kind": "entity",
+   "id": "heater"
+  },
+  {
+   "input": "radiator",
+   "kind": "entity",
+   "id": "heater"
+  },
+  {
+   "input": "hetaer",
+   "kind": "entity",
+   "id": "heater"
+  },
+  {
+   "input": "Hedge trimmer",
+   "kind": "entity",
+   "id": "hedge trimmer"
+  },
+  {
+   "input": "hedge cutter",
+   "kind": "entity",
+   "id": "hedge trimmer"
+  },
+  {
+   "input": "hedge trimmers",
+   "kind": "entity",
+   "id": "hedge trimmer"
+  },
+  {
+   "input": "hegdetrimmer",
+   "kind": "entity",
+   "id": "hedge trimmer"
+  },
+  {
+   "input": "High chair",
+   "kind": "entity",
+   "id": "high chair"
+  },
+  {
+   "input": "high chairs",
+   "kind": "entity",
+   "id": "high chair"
+  },
+  {
+   "input": "highchair",
+   "kind": "entity",
+   "id": "high chair"
+  },
+  {
+   "input": "hihgchair",
+   "kind": "entity",
+   "id": "high chair"
+  },
+  {
+   "input": "Hip flask",
+   "kind": "entity",
+   "id": "flask"
+  },
+  {
+   "input": "hip flasks",
+   "kind": "entity",
+   "id": "flask"
+  },
+  {
+   "input": "hifplask",
+   "kind": "entity",
+   "id": "flask"
+  },
+  {
+   "input": "Hoe",
+   "kind": "entity",
+   "id": "hoe"
+  },
+  {
+   "input": "hoes",
+   "kind": "entity",
+   "id": "hoe"
+  },
+  {
+   "input": "Hole punch",
+   "kind": "entity",
+   "id": "hole punch"
+  },
+  {
+   "input": "hole punches",
+   "kind": "entity",
+   "id": "hole punch"
+  },
+  {
+   "input": "hoelpunch",
+   "kind": "entity",
+   "id": "hole punch"
+  },
+  {
+   "input": "Hoodie",
+   "kind": "entity",
+   "id": "hoodie"
+  },
+  {
+   "input": "hoodies",
+   "kind": "entity",
+   "id": "hoodie"
+  },
+  {
+   "input": "hodoie",
+   "kind": "entity",
+   "id": "hoodie"
+  },
+  {
+   "input": "Hose",
+   "kind": "entity",
+   "id": "hose"
+  },
+  {
+   "input": "garden hose",
+   "kind": "entity",
+   "id": "hose"
+  },
+  {
+   "input": "hosepipe",
+   "kind": "entity",
+   "id": "hose"
+  },
+  {
+   "input": "hoses",
+   "kind": "entity",
+   "id": "hose"
+  },
+  {
+   "input": "Hose reel",
+   "kind": "entity",
+   "id": "garden hose reel"
+  },
+  {
+   "input": "hose reels",
+   "kind": "entity",
+   "id": "garden hose reel"
+  },
+  {
+   "input": "hoesreel",
+   "kind": "entity",
+   "id": "garden hose reel"
+  },
+  {
+   "input": "Hot water bottle",
+   "kind": "entity",
+   "id": "hot water bottle"
+  },
+  {
+   "input": "hot water bottles",
+   "kind": "entity",
+   "id": "hot water bottle"
+  },
+  {
+   "input": "howtaterbottle",
+   "kind": "entity",
+   "id": "hot water bottle"
+  },
+  {
+   "input": "Ice skates",
+   "kind": "entity",
+   "id": "ice skates"
+  },
+  {
+   "input": "ice skate",
+   "kind": "entity",
+   "id": "ice skates"
+  },
+  {
+   "input": "ice skateses",
+   "kind": "entity",
+   "id": "ice skates"
+  },
+  {
+   "input": "skates",
+   "kind": "entity",
+   "id": "ice skates"
+  },
+  {
+   "input": "icsekates",
+   "kind": "entity",
+   "id": "ice skates"
+  },
+  {
+   "input": "Iron",
+   "kind": "entity",
+   "id": "iron"
+  },
+  {
+   "input": "clothes iron",
+   "kind": "entity",
+   "id": "iron"
+  },
+  {
+   "input": "irons",
+   "kind": "entity",
+   "id": "iron"
+  },
+  {
+   "input": "steam iron",
+   "kind": "entity",
+   "id": "iron"
+  },
+  {
+   "input": "Ironing board",
+   "kind": "entity",
+   "id": "ironing board"
+  },
+  {
+   "input": "ironing boards",
+   "kind": "entity",
+   "id": "ironing board"
+  },
+  {
+   "input": "irnoingboard",
+   "kind": "entity",
+   "id": "ironing board"
+  },
+  {
+   "input": "Jar",
+   "kind": "entity",
+   "id": "jar"
+  },
+  {
+   "input": "jars",
+   "kind": "entity",
+   "id": "jar"
+  },
+  {
+   "input": "Jeans",
+   "kind": "entity",
+   "id": "jeans"
+  },
+  {
+   "input": "jeanses",
+   "kind": "entity",
+   "id": "jeans"
+  },
+  {
+   "input": "Jigsaw puzzle",
+   "kind": "entity",
+   "id": "jigsaw puzzle"
+  },
+  {
+   "input": "jigsaw",
+   "kind": "entity",
+   "id": "jigsaw puzzle"
+  },
+  {
+   "input": "jigsaw puzzles",
+   "kind": "entity",
+   "id": "jigsaw puzzle"
+  },
+  {
+   "input": "puzzle",
+   "kind": "entity",
+   "id": "jigsaw puzzle"
+  },
+  {
+   "input": "jisgawpuzzle",
+   "kind": "entity",
+   "id": "jigsaw puzzle"
+  },
+  {
+   "input": "Jug",
+   "kind": "entity",
+   "id": "jug"
+  },
+  {
+   "input": "jugs",
+   "kind": "entity",
+   "id": "jug"
+  },
+  {
+   "input": "pitcher",
+   "kind": "entity",
+   "id": "jug"
+  },
+  {
+   "input": "Jumper",
+   "kind": "entity",
+   "id": "jumper"
+  },
+  {
+   "input": "jersey",
+   "kind": "entity",
+   "id": "jumper"
+  },
+  {
+   "input": "jumpers",
+   "kind": "entity",
+   "id": "jumper"
+  },
+  {
+   "input": "pullover",
+   "kind": "entity",
+   "id": "jumper"
+  },
+  {
+   "input": "jupmer",
+   "kind": "entity",
+   "id": "jumper"
+  },
+  {
+   "input": "Kettle",
+   "kind": "entity",
+   "id": "kettle"
+  },
+  {
+   "input": "electric kettle",
+   "kind": "entity",
+   "id": "kettle"
+  },
+  {
+   "input": "kettles",
+   "kind": "entity",
+   "id": "kettle"
+  },
+  {
+   "input": "kettle",
+   "kind": "entity",
+   "id": "kettle"
+  },
+  {
+   "input": "Key",
+   "kind": "entity",
+   "id": "key"
+  },
+  {
+   "input": "keys",
+   "kind": "entity",
+   "id": "key"
+  },
+  {
+   "input": "Keyboard",
+   "kind": "entity",
+   "id": "keyboard"
+  },
+  {
+   "input": "computer keyboard",
+   "kind": "entity",
+   "id": "keyboard"
+  },
+  {
+   "input": "keyboards",
+   "kind": "entity",
+   "id": "keyboard"
+  },
+  {
+   "input": "kebyoard",
+   "kind": "entity",
+   "id": "keyboard"
+  },
+  {
+   "input": "Kitchen roll",
+   "kind": "entity",
+   "id": "kitchen roll"
+  },
+  {
+   "input": "kitchen rolls",
+   "kind": "entity",
+   "id": "kitchen roll"
+  },
+  {
+   "input": "paper towel",
+   "kind": "entity",
+   "id": "kitchen roll"
+  },
+  {
+   "input": "paper towels",
+   "kind": "entity",
+   "id": "kitchen roll"
+  },
+  {
+   "input": "kicthenroll",
+   "kind": "entity",
+   "id": "kitchen roll"
+  },
+  {
+   "input": "Kite",
+   "kind": "entity",
+   "id": "kite"
+  },
+  {
+   "input": "kites",
+   "kind": "entity",
+   "id": "kite"
+  },
+  {
+   "input": "Knife",
+   "kind": "entity",
+   "id": "knife"
+  },
+  {
+   "input": "kitchen knife",
+   "kind": "entity",
+   "id": "knife"
+  },
+  {
+   "input": "knifes",
+   "kind": "entity",
+   "id": "knife"
+  },
+  {
+   "input": "knives",
+   "kind": "entity",
+   "id": "knife"
+  },
+  {
+   "input": "Knitting needles",
+   "kind": "entity",
+   "id": "knitting needles"
+  },
+  {
+   "input": "knitting needle",
+   "kind": "entity",
+   "id": "knitting needles"
+  },
+  {
+   "input": "knitting needleses",
+   "kind": "entity",
+   "id": "knitting needles"
+  },
+  {
+   "input": "kntitingneedles",
+   "kind": "entity",
+   "id": "knitting needles"
+  },
+  {
+   "input": "Ladder",
+   "kind": "entity",
+   "id": "ladder"
+  },
+  {
+   "input": "ladders",
+   "kind": "entity",
+   "id": "ladder"
+  },
+  {
+   "input": "stepladder",
+   "kind": "entity",
+   "id": "ladder"
+  },
+  {
+   "input": "ladder",
+   "kind": "entity",
+   "id": "ladder"
+  },
+  {
+   "input": "Ladle",
+   "kind": "entity",
+   "id": "ladle"
+  },
+  {
+   "input": "ladles",
+   "kind": "entity",
+   "id": "ladle"
+  },
+  {
+   "input": "Lamp",
+   "kind": "entity",
+   "id": "lamp"
+  },
+  {
+   "input": "desk lamp",
+   "kind": "entity",
+   "id": "lamp"
+  },
+  {
+   "input": "floor lamp",
+   "kind": "entity",
+   "id": "lamp"
+  },
+  {
+   "input": "lamps",
+   "kind": "entity",
+   "id": "lamp"
+  },
+  {
+   "input": "Lantern",
+   "kind": "entity",
+   "id": "lantern"
+  },
+  {
+   "input": "lanterns",
+   "kind": "entity",
+   "id": "lantern"
+  },
+  {
+   "input": "latnern",
+   "kind": "entity",
+   "id": "lantern"
+  },
+  {
+   "input": "Laptop",
+   "kind": "entity",
+   "id": "laptop"
+  },
+  {
+   "input": "laptops",
+   "kind": "entity",
+   "id": "laptop"
+  },
+  {
+   "input": "notebook computer",
+   "kind": "entity",
+   "id": "laptop"
+  },
+  {
+   "input": "latpop",
+   "kind": "entity",
+   "id": "laptop"
+  },
+  {
+   "input": "Laundry basket",
+   "kind": "entity",
+   "id": "laundry basket"
+  },
+  {
+   "input": "laundry baskets",
+   "kind": "entity",
+   "id": "laundry basket"
+  },
+  {
+   "input": "linen basket",
+   "kind": "entity",
+   "id": "laundry basket"
+  },
+  {
+   "input": "lanudrybasket",
+   "kind": "entity",
+   "id": "laundry basket"
+  },
+  {
+   "input": "Lawnmower",
+   "kind": "entity",
+   "id": "lawnmower"
+  },
+  {
+   "input": "lawn mower",
+   "kind": "entity",
+   "id": "lawnmower"
+  },
+  {
+   "input": "lawnmowers",
+   "kind": "entity",
+   "id": "lawnmower"
+  },
+  {
+   "input": "mower",
+   "kind": "entity",
+   "id": "lawnmower"
+  },
+  {
+   "input": "lanwmower",
+   "kind": "entity",
+   "id": "lawnmower"
+  },
+  {
+   "input": "Leaf blower",
+   "kind": "entity",
+   "id": "leaf blower"
+  },
+  {
+   "input": "leaf blowers",
+   "kind": "entity",
+   "id": "leaf blower"
+  },
+  {
+   "input": "lefablower",
+   "kind": "entity",
+   "id": "leaf blower"
+  },
+  {
+   "input": "Light bulb",
+   "kind": "entity",
+   "id": "light bulb"
+  },
+  {
+   "input": "bulb",
+   "kind": "entity",
+   "id": "light bulb"
+  },
+  {
+   "input": "light bulbs",
+   "kind": "entity",
+   "id": "light bulb"
+  },
+  {
+   "input": "lightbulb",
+   "kind": "entity",
+   "id": "light bulb"
+  },
+  {
+   "input": "lihgtbulb",
+   "kind": "entity",
+   "id": "light bulb"
+  },
+  {
+   "input": "Lighter",
+   "kind": "entity",
+   "id": "lighter"
+  },
+  {
+   "input": "cigarette lighter",
+   "kind": "entity",
+   "id": "lighter"
+  },
+  {
+   "input": "lighters",
+   "kind": "entity",
+   "id": "lighter"
+  },
+  {
+   "input": "lihgter",
+   "kind": "entity",
+   "id": "lighter"
+  },
+  {
+   "input": "Lipstick",
+   "kind": "entity",
+   "id": "lipstick"
+  },
+  {
+   "input": "lip balm",
+   "kind": "entity",
+   "id": "lipstick"
+  },
+  {
+   "input": "lipsticks",
+   "kind": "entity",
+   "id": "lipstick"
+  },
+  {
+   "input": "lisptick",
+   "kind": "entity",
+   "id": "lipstick"
+  },
+  {
+   "input": "Lunchbox",
+   "kind": "entity",
+   "id": "lunchbox"
+  },
+  {
+   "input": "lunch box",
+   "kind": "entity",
+   "id": "lunchbox"
+  },
+  {
+   "input": "lunchboxes",
+   "kind": "entity",
+   "id": "lunchbox"
+  },
+  {
+   "input": "lucnhbox",
+   "kind": "entity",
+   "id": "lunchbox"
+  },
+  {
+   "input": "Magnifying glass",
+   "kind": "entity",
+   "id": "magnifying glass"
+  },
+  {
+   "input": "magnifier",
+   "kind": "entity",
+   "id": "magnifying glass"
+  },
+  {
+   "input": "magnifying glasses",
+   "kind": "entity",
+   "id": "magnifying glass"
+  },
+  {
+   "input": "mangifyingglass",
+   "kind": "entity",
+   "id": "magnifying glass"
+  },
+  {
+   "input": "Mandoline",
+   "kind": "entity",
+   "id": "mandoline"
+  },
+  {
+   "input": "mandoline slicer",
+   "kind": "entity",
+   "id": "mandoline"
+  },
+  {
+   "input": "mandolines",
+   "kind": "entity",
+   "id": "mandoline"
+  },
+  {
+   "input": "madnoline",
+   "kind": "entity",
+   "id": "mandoline"
+  },
+  {
+   "input": "Map",
+   "kind": "entity",
+   "id": "map"
+  },
+  {
+   "input": "maps",
+   "kind": "entity",
+   "id": "map"
+  },
+  {
+   "input": "Marbles",
+   "kind": "entity",
+   "id": "marbles"
+  },
+  {
+   "input": "marble",
+   "kind": "entity",
+   "id": "marbles"
+  },
+  {
+   "input": "marbleses",
+   "kind": "entity",
+   "id": "marbles"
+  },
+  {
+   "input": "mabrles",
+   "kind": "entity",
+   "id": "marbles"
+  },
+  {
+   "input": "Marker",
+   "kind": "entity",
+   "id": "marker"
+  },
+  {
+   "input": "felt tip",
+   "kind": "entity",
+   "id": "marker"
+  },
+  {
+   "input": "felt tip pen",
+   "kind": "entity",
+   "id": "marker"
+  },
+  {
+   "input": "highlighter",
+   "kind": "entity",
+   "id": "marker"
+  },
+  {
+   "input": "makrer",
+   "kind": "entity",
+   "id": "marker"
+  },
+  {
+   "input": "Match",
+   "kind": "entity",
+   "id": "match"
+  },
+  {
+   "input": "matches",
+   "kind": "entity",
+   "id": "match"
+  },
+  {
+   "input": "matchstick",
+   "kind": "entity",
+   "id": "match"
+  },
+  {
+   "input": "Mattress",
+   "kind": "entity",
+   "id": "mattress"
+  },
+  {
+   "input": "mattresses",
+   "kind": "entity",
+   "id": "mattress"
+  },
+  {
+   "input": "mattress",
+   "kind": "entity",
+   "id": "mattress"
+  },
+  {
+   "input": "Measuring jug",
+   "kind": "entity",
+   "id": "measuring jug"
+  },
+  {
+   "input": "measuring cup",
+   "kind": "entity",
+   "id": "measuring jug"
+  },
+  {
+   "input": "measuring jugs",
+   "kind": "entity",
+   "id": "measuring jug"
+  },
+  {
+   "input": "mesauringjug",
+   "kind": "entity",
+   "id": "measuring jug"
+  },
+  {
+   "input": "Megaphone",
+   "kind": "entity",
+   "id": "megaphone"
+  },
+  {
+   "input": "bullhorn",
+   "kind": "entity",
+   "id": "megaphone"
+  },
+  {
+   "input": "loudhailer",
+   "kind": "entity",
+   "id": "megaphone"
+  },
+  {
+   "input": "megaphones",
+   "kind": "entity",
+   "id": "megaphone"
+  },
+  {
+   "input": "meagphone",
+   "kind": "entity",
+   "id": "megaphone"
+  },
+  {
+   "input": "Microwave",
+   "kind": "entity",
+   "id": "microwave"
+  },
+  {
+   "input": "microwave oven",
+   "kind": "entity",
+   "id": "microwave"
+  },
+  {
+   "input": "microwaves",
+   "kind": "entity",
+   "id": "microwave"
+  },
+  {
+   "input": "mircowave",
+   "kind": "entity",
+   "id": "microwave"
+  },
+  {
+   "input": "Mirror",
+   "kind": "entity",
+   "id": "mirror"
+  },
+  {
+   "input": "mirrors",
+   "kind": "entity",
+   "id": "mirror"
+  },
+  {
+   "input": "mirror",
+   "kind": "entity",
+   "id": "mirror"
+  },
+  {
+   "input": "Mobile phone",
+   "kind": "entity",
+   "id": "mobile phone"
+  },
+  {
+   "input": "cell phone",
+   "kind": "entity",
+   "id": "mobile phone"
+  },
+  {
+   "input": "cellphone",
+   "kind": "entity",
+   "id": "mobile phone"
+  },
+  {
+   "input": "iphone",
+   "kind": "entity",
+   "id": "mobile phone"
+  },
+  {
+   "input": "moiblephone",
+   "kind": "entity",
+   "id": "mobile phone"
+  },
+  {
+   "input": "Mop",
+   "kind": "entity",
+   "id": "mop"
+  },
+  {
+   "input": "mops",
+   "kind": "entity",
+   "id": "mop"
+  },
+  {
+   "input": "Mug",
+   "kind": "entity",
+   "id": "mug"
+  },
+  {
+   "input": "mugs",
+   "kind": "entity",
+   "id": "mug"
+  },
+  {
+   "input": "Music box",
+   "kind": "entity",
+   "id": "music box"
+  },
+  {
+   "input": "music boxes",
+   "kind": "entity",
+   "id": "music box"
+  },
+  {
+   "input": "musical box",
+   "kind": "entity",
+   "id": "music box"
+  },
+  {
+   "input": "muiscbox",
+   "kind": "entity",
+   "id": "music box"
+  },
+  {
+   "input": "Nail",
+   "kind": "entity",
+   "id": "nail"
+  },
+  {
+   "input": "nails",
+   "kind": "entity",
+   "id": "nail"
+  },
+  {
+   "input": "Nail clippers",
+   "kind": "entity",
+   "id": "nail clippers"
+  },
+  {
+   "input": "clippers",
+   "kind": "ambiguous",
+   "ids": [
+    "hair clippers",
+    "nail clippers"
+   ]
+  },
+  {
+   "input": "nail clipper",
+   "kind": "entity",
+   "id": "nail clippers"
+  },
+  {
+   "input": "nail clipperses",
+   "kind": "entity",
+   "id": "nail clippers"
+  },
+  {
+   "input": "naliclippers",
+   "kind": "entity",
+   "id": "nail clippers"
+  },
+  {
+   "input": "Nail file",
+   "kind": "entity",
+   "id": "nail file"
+  },
+  {
+   "input": "emery board",
+   "kind": "entity",
+   "id": "nail file"
+  },
+  {
+   "input": "nail files",
+   "kind": "entity",
+   "id": "nail file"
+  },
+  {
+   "input": "nalifile",
+   "kind": "entity",
+   "id": "nail file"
+  },
+  {
+   "input": "Napkin",
+   "kind": "entity",
+   "id": "napkin"
+  },
+  {
+   "input": "napkins",
+   "kind": "entity",
+   "id": "napkin"
+  },
+  {
+   "input": "serviette",
+   "kind": "entity",
+   "id": "napkin"
+  },
+  {
+   "input": "nakpin",
+   "kind": "entity",
+   "id": "napkin"
+  },
+  {
+   "input": "Nappy",
+   "kind": "entity",
+   "id": "nappy"
+  },
+  {
+   "input": "diaper",
+   "kind": "entity",
+   "id": "nappy"
+  },
+  {
+   "input": "nappies",
+   "kind": "entity",
+   "id": "nappy"
+  },
+  {
+   "input": "Necklace",
+   "kind": "entity",
+   "id": "necklace"
+  },
+  {
+   "input": "chain",
+   "kind": "entity",
+   "id": "necklace"
+  },
+  {
+   "input": "necklaces",
+   "kind": "entity",
+   "id": "necklace"
+  },
+  {
+   "input": "pendant",
+   "kind": "entity",
+   "id": "necklace"
+  },
+  {
+   "input": "nekclace",
+   "kind": "entity",
+   "id": "necklace"
+  },
+  {
+   "input": "Needle",
+   "kind": "entity",
+   "id": "needle"
+  },
+  {
+   "input": "needles",
+   "kind": "entity",
+   "id": "needle"
+  },
+  {
+   "input": "sewing needle",
+   "kind": "entity",
+   "id": "needle"
+  },
+  {
+   "input": "nedele",
+   "kind": "entity",
+   "id": "needle"
+  },
+  {
+   "input": "Newspaper",
+   "kind": "entity",
+   "id": "newspaper"
+  },
+  {
+   "input": "newspapers",
+   "kind": "entity",
+   "id": "newspaper"
+  },
+  {
+   "input": "paper",
+   "kind": "entity",
+   "id": "newspaper"
+  },
+  {
+   "input": "neswpaper",
+   "kind": "entity",
+   "id": "newspaper"
+  },
+  {
+   "input": "Night light",
+   "kind": "entity",
+   "id": "night light"
+  },
+  {
+   "input": "night lights",
+   "kind": "entity",
+   "id": "night light"
+  },
+  {
+   "input": "nightlight",
+   "kind": "entity",
+   "id": "night light"
+  },
+  {
+   "input": "nihgtlight",
+   "kind": "entity",
+   "id": "night light"
+  },
+  {
+   "input": "Notebook",
+   "kind": "entity",
+   "id": "notebook"
+  },
+  {
+   "input": "exercise book",
+   "kind": "entity",
+   "id": "notebook"
+  },
+  {
+   "input": "notebooks",
+   "kind": "entity",
+   "id": "notebook"
+  },
+  {
+   "input": "notepad",
+   "kind": "entity",
+   "id": "notebook"
+  },
+  {
+   "input": "noetbook",
+   "kind": "entity",
+   "id": "notebook"
+  },
+  {
+   "input": "Oven",
+   "kind": "entity",
+   "id": "oven"
+  },
+  {
+   "input": "cooker",
+   "kind": "entity",
+   "id": "oven"
+  },
+  {
+   "input": "ovens",
+   "kind": "entity",
+   "id": "oven"
+  },
+  {
+   "input": "stove",
+   "kind": "entity",
+   "id": "oven"
+  },
+  {
+   "input": "Oven glove",
+   "kind": "entity",
+   "id": "oven glove"
+  },
+  {
+   "input": "oven gloves",
+   "kind": "entity",
+   "id": "oven glove"
+  },
+  {
+   "input": "oven mitt",
+   "kind": "entity",
+   "id": "oven glove"
+  },
+  {
+   "input": "ovneglove",
+   "kind": "entity",
+   "id": "oven glove"
+  },
+  {
+   "input": "Paddling pool",
+   "kind": "entity",
+   "id": "paddling pool"
+  },
+  {
+   "input": "kiddie pool",
+   "kind": "entity",
+   "id": "paddling pool"
+  },
+  {
+   "input": "paddling pools",
+   "kind": "entity",
+   "id": "paddling pool"
+  },
+  {
+   "input": "wading pool",
+   "kind": "entity",
+   "id": "paddling pool"
+  },
+  {
+   "input": "paddlingpool",
+   "kind": "entity",
+   "id": "paddling pool"
+  },
+  {
+   "input": "Padlock",
+   "kind": "entity",
+   "id": "padlock"
+  },
+  {
+   "input": "lock",
+   "kind": "entity",
+   "id": "padlock"
+  },
+  {
+   "input": "padlocks",
+   "kind": "entity",
+   "id": "padlock"
+  },
+  {
+   "input": "paldock",
+   "kind": "entity",
+   "id": "padlock"
+  },
+  {
+   "input": "Paint roller",
+   "kind": "entity",
+   "id": "paint roller"
+  },
+  {
+   "input": "paint rollers",
+   "kind": "entity",
+   "id": "paint roller"
+  },
+  {
+   "input": "panitroller",
+   "kind": "entity",
+   "id": "paint roller"
+  },
+  {
+   "input": "Paintbrush",
+   "kind": "entity",
+   "id": "paintbrush"
+  },
+  {
+   "input": "paint brush",
+   "kind": "entity",
+   "id": "paintbrush"
+  },
+  {
+   "input": "paintbrushes",
+   "kind": "entity",
+   "id": "paintbrush"
+  },
+  {
+   "input": "panitbrush",
+   "kind": "entity",
+   "id": "paintbrush"
+  },
+  {
+   "input": "Paper clip",
+   "kind": "entity",
+   "id": "paper clip"
+  },
+  {
+   "input": "paper clips",
+   "kind": "entity",
+   "id": "paper clip"
+  },
+  {
+   "input": "paperclip",
+   "kind": "entity",
+   "id": "paper clip"
+  },
+  {
+   "input": "paeprclip",
+   "kind": "entity",
+   "id": "paper clip"
+  },
+  {
+   "input": "Paper cup",
+   "kind": "entity",
+   "id": "paper cup"
+  },
+  {
+   "input": "paper cups",
+   "kind": "entity",
+   "id": "paper cup"
+  },
+  {
+   "input": "paeprcup",
+   "kind": "entity",
+   "id": "paper cup"
+  },
+  {
+   "input": "Paper plate",
+   "kind": "entity",
+   "id": "paper plate"
+  },
+  {
+   "input": "paper plates",
+   "kind": "entity",
+   "id": "paper plate"
+  },
+  {
+   "input": "paeprplate",
+   "kind": "entity",
+   "id": "paper plate"
+  },
+  {
+   "input": "Peeler",
+   "kind": "entity",
+   "id": "peeler"
+  },
+  {
+   "input": "peelers",
+   "kind": "entity",
+   "id": "peeler"
+  },
+  {
+   "input": "potato peeler",
+   "kind": "entity",
+   "id": "peeler"
+  },
+  {
+   "input": "vegetable peeler",
+   "kind": "entity",
+   "id": "peeler"
+  },
+  {
+   "input": "peleer",
+   "kind": "entity",
+   "id": "peeler"
+  },
+  {
+   "input": "Pen",
+   "kind": "entity",
+   "id": "pen"
+  },
+  {
+   "input": "ballpoint",
+   "kind": "entity",
+   "id": "pen"
+  },
+  {
+   "input": "ballpoint pen",
+   "kind": "entity",
+   "id": "pen"
+  },
+  {
+   "input": "biro",
+   "kind": "entity",
+   "id": "pen"
+  },
+  {
+   "input": "Pencil",
+   "kind": "entity",
+   "id": "pencil"
+  },
+  {
+   "input": "pencils",
+   "kind": "entity",
+   "id": "pencil"
+  },
+  {
+   "input": "pecnil",
+   "kind": "entity",
+   "id": "pencil"
+  },
+  {
+   "input": "Pencil sharpener",
+   "kind": "entity",
+   "id": "pencil sharpener"
+  },
+  {
+   "input": "pencil sharpeners",
+   "kind": "entity",
+   "id": "pencil sharpener"
+  },
+  {
+   "input": "sharpener",
+   "kind": "entity",
+   "id": "pencil sharpener"
+  },
+  {
+   "input": "pecnilsharpener",
+   "kind": "entity",
+   "id": "pencil sharpener"
+  },
+  {
+   "input": "Penknife",
+   "kind": "entity",
+   "id": "penknife"
+  },
+  {
+   "input": "penknifes",
+   "kind": "entity",
+   "id": "penknife"
+  },
+  {
+   "input": "penknives",
+   "kind": "entity",
+   "id": "penknife"
+  },
+  {
+   "input": "pocket knife",
+   "kind": "entity",
+   "id": "penknife"
+  },
+  {
+   "input": "peknnife",
+   "kind": "entity",
+   "id": "penknife"
+  },
+  {
+   "input": "Pepper mill",
+   "kind": "entity",
+   "id": "pepper mill"
+  },
+  {
+   "input": "pepper grinder",
+   "kind": "entity",
+   "id": "pepper mill"
+  },
+  {
+   "input": "pepper mills",
+   "kind": "entity",
+   "id": "pepper mill"
+  },
+  {
+   "input": "peppermill",
+   "kind": "entity",
+   "id": "pepper mill"
+  },
+  {
+   "input": "Perfume",
+   "kind": "entity",
+   "id": "perfume"
+  },
+  {
+   "input": "cologne",
+   "kind": "entity",
+   "id": "perfume"
+  },
+  {
+   "input": "fragrance",
+   "kind": "entity",
+   "id": "perfume"
+  },
+  {
+   "input": "perfumes",
+   "kind": "entity",
+   "id": "perfume"
+  },
+  {
+   "input": "pefrume",
+   "kind": "entity",
+   "id": "perfume"
+  },
+  {
+   "input": "Piano",
+   "kind": "entity",
+   "id": "piano"
+  },
+  {
+   "input": "pianoes",
+   "kind": "entity",
+   "id": "piano"
+  },
+  {
+   "input": "pianos",
+   "kind": "entity",
+   "id": "piano"
+  },
+  {
+   "input": "Picture frame",
+   "kind": "entity",
+   "id": "picture frame"
+  },
+  {
+   "input": "frame",
+   "kind": "entity",
+   "id": "picture frame"
+  },
+  {
+   "input": "photo frame",
+   "kind": "entity",
+   "id": "picture frame"
+  },
+  {
+   "input": "picture frames",
+   "kind": "entity",
+   "id": "picture frame"
+  },
+  {
+   "input": "pitcureframe",
+   "kind": "entity",
+   "id": "picture frame"
+  },
+  {
+   "input": "Pillow",
+   "kind": "entity",
+   "id": "pillow"
+  },
+  {
+   "input": "cushion",
+   "kind": "entity",
+   "id": "pillow"
+  },
+  {
+   "input": "pillows",
+   "kind": "entity",
+   "id": "pillow"
+  },
+  {
+   "input": "pillow",
+   "kind": "entity",
+   "id": "pillow"
+  },
+  {
+   "input": "Pizza cutter",
+   "kind": "entity",
+   "id": "pizza cutter"
+  },
+  {
+   "input": "pizza cutters",
+   "kind": "entity",
+   "id": "pizza cutter"
+  },
+  {
+   "input": "pizzacutter",
+   "kind": "entity",
+   "id": "pizza cutter"
+  },
+  {
+   "input": "Plaster",
+   "kind": "entity",
+   "id": "plaster"
+  },
+  {
+   "input": "band aid",
+   "kind": "entity",
+   "id": "plaster"
+  },
+  {
+   "input": "bandage",
+   "kind": "entity",
+   "id": "plaster"
+  },
+  {
+   "input": "plasters",
+   "kind": "entity",
+   "id": "plaster"
+  },
+  {
+   "input": "plsater",
+   "kind": "entity",
+   "id": "plaster"
+  },
+  {
+   "input": "Plastic bag",
+   "kind": "entity",
+   "id": "plastic bag"
+  },
+  {
+   "input": "carrier bag",
+   "kind": "entity",
+   "id": "plastic bag"
+  },
+  {
+   "input": "plastic bags",
+   "kind": "entity",
+   "id": "plastic bag"
+  },
+  {
+   "input": "plsaticbag",
+   "kind": "entity",
+   "id": "plastic bag"
+  },
+  {
+   "input": "Plate",
+   "kind": "entity",
+   "id": "plate"
+  },
+  {
+   "input": "dinner plate",
+   "kind": "entity",
+   "id": "plate"
+  },
+  {
+   "input": "plates",
+   "kind": "entity",
+   "id": "plate"
+  },
+  {
+   "input": "Playing cards",
+   "kind": "entity",
+   "id": "playing cards"
+  },
+  {
+   "input": "cards",
+   "kind": "entity",
+   "id": "playing cards"
+  },
+  {
+   "input": "deck of cards",
+   "kind": "entity",
+   "id": "playing cards"
+  },
+  {
+   "input": "pack of cards",
+   "kind": "entity",
+   "id": "playing cards"
+  },
+  {
+   "input": "plyaingcards",
+   "kind": "entity",
+   "id": "playing cards"
+  },
+  {
+   "input": "Pliers",
+   "kind": "entity",
+   "id": "pliers"
+  },
+  {
+   "input": "plierses",
+   "kind": "entity",
+   "id": "pliers"
+  },
+  {
+   "input": "pleirs",
+   "kind": "entity",
+   "id": "pliers"
+  },
+  {
+   "input": "Plunger",
+   "kind": "entity",
+   "id": "plunger"
+  },
+  {
+   "input": "plungers",
+   "kind": "entity",
+   "id": "plunger"
+  },
+  {
+   "input": "plnuger",
+   "kind": "entity",
+   "id": "plunger"
+  },
+  {
+   "input": "Printer",
+   "kind": "entity",
+   "id": "printer"
+  },
+  {
+   "input": "printers",
+   "kind": "entity",
+   "id": "printer"
+  },
+  {
+   "input": "prniter",
+   "kind": "entity",
+   "id": "printer"
+  },
+  {
+   "input": "Protractor",
+   "kind": "entity",
+   "id": "protractor"
+  },
+  {
+   "input": "protractors",
+   "kind": "entity",
+   "id": "protractor"
+  },
+  {
+   "input": "prtoractor",
+   "kind": "entity",
+   "id": "protractor"
+  },
+  {
+   "input": "Pushchair",
+   "kind": "entity",
+   "id": "pushchair"
+  },
+  {
+   "input": "buggy",
+   "kind": "entity",
+   "id": "pushchair"
+  },
+  {
+   "input": "pram",
+   "kind": "entity",
+   "id": "pushchair"
+  },
+  {
+   "input": "pushchairs",
+   "kind": "entity",
+   "id": "pushchair"
+  },
+  {
+   "input": "puhschair",
+   "kind": "entity",
+   "id": "pushchair"
+  },
+  {
+   "input": "Pyjamas",
+   "kind": "entity",
+   "id": "pyjamas"
+  },
+  {
+   "input": "pajamas",
+   "kind": "entity",
+   "id": "pyjamas"
+  },
+  {
+   "input": "pjs",
+   "kind": "entity",
+   "id": "pyjamas"
+  },
+  {
+   "input": "pyjamases",
+   "kind": "entity",
+   "id": "pyjamas"
+  },
+  {
+   "input": "pyajmas",
+   "kind": "entity",
+   "id": "pyjamas"
+  },
+  {
+   "input": "Radio",
+   "kind": "entity",
+   "id": "radio"
+  },
+  {
+   "input": "radio set",
+   "kind": "entity",
+   "id": "radio"
+  },
+  {
+   "input": "radioes",
+   "kind": "entity",
+   "id": "radio"
+  },
+  {
+   "input": "radios",
+   "kind": "entity",
+   "id": "radio"
+  },
+  {
+   "input": "Rake",
+   "kind": "entity",
+   "id": "rake"
+  },
+  {
+   "input": "rakes",
+   "kind": "entity",
+   "id": "rake"
+  },
+  {
+   "input": "Razor",
+   "kind": "entity",
+   "id": "razor"
+  },
+  {
+   "input": "razors",
+   "kind": "entity",
+   "id": "razor"
+  },
+  {
+   "input": "shaver",
+   "kind": "entity",
+   "id": "razor"
+  },
+  {
+   "input": "Record player",
+   "kind": "entity",
+   "id": "record player"
+  },
+  {
+   "input": "gramophone",
+   "kind": "entity",
+   "id": "record player"
+  },
+  {
+   "input": "record players",
+   "kind": "entity",
+   "id": "record player"
+  },
+  {
+   "input": "turntable",
+   "kind": "entity",
+   "id": "record player"
+  },
+  {
+   "input": "reocrdplayer",
+   "kind": "entity",
+   "id": "record player"
+  },
+  {
+   "input": "Recorder",
+   "kind": "entity",
+   "id": "recorder"
+  },
+  {
+   "input": "recorders",
+   "kind": "entity",
+   "id": "recorder"
+  },
+  {
+   "input": "reocrder",
+   "kind": "entity",
+   "id": "recorder"
+  },
+  {
+   "input": "Remote control",
+   "kind": "entity",
+   "id": "remote control"
+  },
+  {
+   "input": "clicker",
+   "kind": "entity",
+   "id": "remote control"
+  },
+  {
+   "input": "remote",
+   "kind": "entity",
+   "id": "remote control"
+  },
+  {
+   "input": "remote controls",
+   "kind": "entity",
+   "id": "remote control"
+  },
+  {
+   "input": "reomtecontrol",
+   "kind": "entity",
+   "id": "remote control"
+  },
+  {
+   "input": "Remote-control car",
+   "kind": "entity",
+   "id": "remote-control car"
+  },
+  {
+   "input": "radio controlled car",
+   "kind": "entity",
+   "id": "remote-control car"
+  },
+  {
+   "input": "rc car",
+   "kind": "entity",
+   "id": "remote-control car"
+  },
+  {
+   "input": "remote control cars",
+   "kind": "entity",
+   "id": "remote-control car"
+  },
+  {
+   "input": "reomtecontrolcar",
+   "kind": "entity",
+   "id": "remote-control car"
+  },
+  {
+   "input": "Rice cooker",
+   "kind": "entity",
+   "id": "rice cooker"
+  },
+  {
+   "input": "rice cookers",
+   "kind": "entity",
+   "id": "rice cooker"
+  },
+  {
+   "input": "rieccooker",
+   "kind": "entity",
+   "id": "rice cooker"
+  },
+  {
+   "input": "Ring",
+   "kind": "entity",
+   "id": "ring"
+  },
+  {
+   "input": "rings",
+   "kind": "entity",
+   "id": "ring"
+  },
+  {
+   "input": "wedding ring",
+   "kind": "entity",
+   "id": "ring"
+  },
+  {
+   "input": "Rocking chair",
+   "kind": "entity",
+   "id": "rocking chair"
+  },
+  {
+   "input": "rocking chairs",
+   "kind": "entity",
+   "id": "rocking chair"
+  },
+  {
+   "input": "rokcingchair",
+   "kind": "entity",
+   "id": "rocking chair"
+  },
+  {
+   "input": "Rocking horse",
+   "kind": "entity",
+   "id": "rocking horse"
+  },
+  {
+   "input": "rocking horses",
+   "kind": "entity",
+   "id": "rocking horse"
+  },
+  {
+   "input": "rokcinghorse",
+   "kind": "entity",
+   "id": "rocking horse"
+  },
+  {
+   "input": "Roller skates",
+   "kind": "entity",
+   "id": "roller skates"
+  },
+  {
+   "input": "inline skates",
+   "kind": "entity",
+   "id": "roller skates"
+  },
+  {
+   "input": "roller skateses",
+   "kind": "entity",
+   "id": "roller skates"
+  },
+  {
+   "input": "rollerblades",
+   "kind": "entity",
+   "id": "roller skates"
+  },
+  {
+   "input": "rollerskates",
+   "kind": "entity",
+   "id": "roller skates"
+  },
+  {
+   "input": "Rolling pin",
+   "kind": "entity",
+   "id": "rolling pin"
+  },
+  {
+   "input": "rolling pins",
+   "kind": "entity",
+   "id": "rolling pin"
+  },
+  {
+   "input": "rollingpin",
+   "kind": "entity",
+   "id": "rolling pin"
+  },
+  {
+   "input": "Rubber band",
+   "kind": "entity",
+   "id": "rubber band"
+  },
+  {
+   "input": "elastic band",
+   "kind": "entity",
+   "id": "rubber band"
+  },
+  {
+   "input": "rubber bands",
+   "kind": "entity",
+   "id": "rubber band"
+  },
+  {
+   "input": "rubberband",
+   "kind": "entity",
+   "id": "rubber band"
+  },
+  {
+   "input": "Rubber duck",
+   "kind": "entity",
+   "id": "rubber duck"
+  },
+  {
+   "input": "rubber ducks",
+   "kind": "entity",
+   "id": "rubber duck"
+  },
+  {
+   "input": "rubberduck",
+   "kind": "entity",
+   "id": "rubber duck"
+  },
+  {
+   "input": "Rubber gloves",
+   "kind": "entity",
+   "id": "rubber gloves"
+  },
+  {
+   "input": "marigolds",
+   "kind": "entity",
+   "id": "rubber gloves"
+  },
+  {
+   "input": "rubber gloveses",
+   "kind": "entity",
+   "id": "rubber gloves"
+  },
+  {
+   "input": "washing up gloves",
+   "kind": "entity",
+   "id": "rubber gloves"
+  },
+  {
+   "input": "rubbergloves",
+   "kind": "entity",
+   "id": "rubber gloves"
+  },
+  {
+   "input": "Rubik's cube",
+   "kind": "entity",
+   "id": "rubik's cube"
+  },
+  {
+   "input": "magic cube",
+   "kind": "entity",
+   "id": "rubik's cube"
+  },
+  {
+   "input": "rubiks cubes",
+   "kind": "entity",
+   "id": "rubik's cube"
+  },
+  {
+   "input": "ruibkscube",
+   "kind": "entity",
+   "id": "rubik's cube"
+  },
+  {
+   "input": "Rug",
+   "kind": "entity",
+   "id": "rug"
+  },
+  {
+   "input": "carpet",
+   "kind": "entity",
+   "id": "rug"
+  },
+  {
+   "input": "mat",
+   "kind": "entity",
+   "id": "rug"
+  },
+  {
+   "input": "rugs",
+   "kind": "entity",
+   "id": "rug"
+  },
+  {
+   "input": "Ruler",
+   "kind": "entity",
+   "id": "ruler"
+  },
+  {
+   "input": "rulers",
+   "kind": "entity",
+   "id": "ruler"
+  },
+  {
+   "input": "Safety pin",
+   "kind": "entity",
+   "id": "safety pin"
+  },
+  {
+   "input": "safety pins",
+   "kind": "entity",
+   "id": "safety pin"
+  },
+  {
+   "input": "saeftypin",
+   "kind": "entity",
+   "id": "safety pin"
+  },
+  {
+   "input": "Salad spinner",
+   "kind": "entity",
+   "id": "salad spinner"
+  },
+  {
+   "input": "salad spinners",
+   "kind": "entity",
+   "id": "salad spinner"
+  },
+  {
+   "input": "saaldspinner",
+   "kind": "entity",
+   "id": "salad spinner"
+  },
+  {
+   "input": "Salt shaker",
+   "kind": "entity",
+   "id": "salt shaker"
+  },
+  {
+   "input": "salt cellar",
+   "kind": "entity",
+   "id": "salt shaker"
+  },
+  {
+   "input": "salt shakers",
+   "kind": "entity",
+   "id": "salt shaker"
+  },
+  {
+   "input": "satlshaker",
+   "kind": "entity",
+   "id": "salt shaker"
+  },
+  {
+   "input": "Sandals",
+   "kind": "entity",
+   "id": "sandals"
+  },
+  {
+   "input": "sandal",
+   "kind": "entity",
+   "id": "sandals"
+  },
+  {
+   "input": "sandalses",
+   "kind": "entity",
+   "id": "sandals"
+  },
+  {
+   "input": "sadnals",
+   "kind": "entity",
+   "id": "sandals"
+  },
+  {
+   "input": "Sandpaper",
+   "kind": "entity",
+   "id": "sandpaper"
+  },
+  {
+   "input": "glasspaper",
+   "kind": "entity",
+   "id": "sandpaper"
+  },
+  {
+   "input": "sandpapers",
+   "kind": "entity",
+   "id": "sandpaper"
+  },
+  {
+   "input": "sadnpaper",
+   "kind": "entity",
+   "id": "sandpaper"
+  },
+  {
+   "input": "Sandwich toaster",
+   "kind": "entity",
+   "id": "sandwich toaster"
+  },
+  {
+   "input": "panini press",
+   "kind": "entity",
+   "id": "sandwich toaster"
+  },
+  {
+   "input": "sandwich toasters",
+   "kind": "entity",
+   "id": "sandwich toaster"
+  },
+  {
+   "input": "toastie maker",
+   "kind": "entity",
+   "id": "sandwich toaster"
+  },
+  {
+   "input": "sadnwichtoaster",
+   "kind": "entity",
+   "id": "sandwich toaster"
+  },
+  {
+   "input": "Saucepan",
+   "kind": "entity",
+   "id": "saucepan"
+  },
+  {
+   "input": "pot",
+   "kind": "entity",
+   "id": "saucepan"
+  },
+  {
+   "input": "saucepans",
+   "kind": "entity",
+   "id": "saucepan"
+  },
+  {
+   "input": "sacuepan",
+   "kind": "entity",
+   "id": "saucepan"
+  },
+  {
+   "input": "Saw",
+   "kind": "entity",
+   "id": "saw"
+  },
+  {
+   "input": "handsaw",
+   "kind": "entity",
+   "id": "saw"
+  },
+  {
+   "input": "saws",
+   "kind": "entity",
+   "id": "saw"
+  },
+  {
+   "input": "Scales",
+   "kind": "entity",
+   "id": "scales"
+  },
+  {
+   "input": "bathroom scales",
+   "kind": "entity",
+   "id": "scales"
+  },
+  {
+   "input": "kitchen scales",
+   "kind": "entity",
+   "id": "scales"
+  },
+  {
+   "input": "scale",
+   "kind": "entity",
+   "id": "scales"
+  },
+  {
+   "input": "sclaes",
+   "kind": "entity",
+   "id": "scales"
+  },
+  {
+   "input": "Scarf",
+   "kind": "entity",
+   "id": "scarf"
+  },
+  {
+   "input": "scarfs",
+   "kind": "entity",
+   "id": "scarf"
+  },
+  {
+   "input": "scarves",
+   "kind": "entity",
+   "id": "scarf"
+  },
+  {
+   "input": "Scissors",
+   "kind": "entity",
+   "id": "scissors"
+  },
+  {
+   "input": "scissorses",
+   "kind": "entity",
+   "id": "scissors"
+  },
+  {
+   "input": "scsisors",
+   "kind": "entity",
+   "id": "scissors"
+  },
+  {
+   "input": "Scooter",
+   "kind": "entity",
+   "id": "scooter"
+  },
+  {
+   "input": "kick scooter",
+   "kind": "entity",
+   "id": "scooter"
+  },
+  {
+   "input": "scooters",
+   "kind": "entity",
+   "id": "scooter"
+  },
+  {
+   "input": "scooter",
+   "kind": "entity",
+   "id": "scooter"
+  },
+  {
+   "input": "Screw",
+   "kind": "entity",
+   "id": "screw"
+  },
+  {
+   "input": "screws",
+   "kind": "entity",
+   "id": "screw"
+  },
+  {
+   "input": "Screwdriver",
+   "kind": "entity",
+   "id": "screwdriver"
+  },
+  {
+   "input": "screwdrivers",
+   "kind": "entity",
+   "id": "screwdriver"
+  },
+  {
+   "input": "scerwdriver",
+   "kind": "entity",
+   "id": "screwdriver"
+  },
+  {
+   "input": "Secateurs",
+   "kind": "entity",
+   "id": "secateurs"
+  },
+  {
+   "input": "pruners",
+   "kind": "entity",
+   "id": "secateurs"
+  },
+  {
+   "input": "pruning shears",
+   "kind": "entity",
+   "id": "secateurs"
+  },
+  {
+   "input": "secateurses",
+   "kind": "entity",
+   "id": "secateurs"
+  },
+  {
+   "input": "seacteurs",
+   "kind": "entity",
+   "id": "secateurs"
+  },
+  {
+   "input": "Seesaw",
+   "kind": "entity",
+   "id": "seesaw"
+  },
+  {
+   "input": "see saw",
+   "kind": "entity",
+   "id": "seesaw"
+  },
+  {
+   "input": "seesaws",
+   "kind": "entity",
+   "id": "seesaw"
+  },
+  {
+   "input": "teeter totter",
+   "kind": "entity",
+   "id": "seesaw"
+  },
+  {
+   "input": "seseaw",
+   "kind": "entity",
+   "id": "seesaw"
+  },
+  {
+   "input": "Sewing machine",
+   "kind": "entity",
+   "id": "sewing machine"
+  },
+  {
+   "input": "sewing machines",
+   "kind": "entity",
+   "id": "sewing machine"
+  },
+  {
+   "input": "seiwngmachine",
+   "kind": "entity",
+   "id": "sewing machine"
+  },
+  {
+   "input": "Shampoo",
+   "kind": "entity",
+   "id": "shampoo"
+  },
+  {
+   "input": "shampooes",
+   "kind": "entity",
+   "id": "shampoo"
+  },
+  {
+   "input": "shampoos",
+   "kind": "entity",
+   "id": "shampoo"
+  },
+  {
+   "input": "shmapoo",
+   "kind": "entity",
+   "id": "shampoo"
+  },
+  {
+   "input": "Shelf",
+   "kind": "entity",
+   "id": "shelf"
+  },
+  {
+   "input": "shelfs",
+   "kind": "entity",
+   "id": "shelf"
+  },
+  {
+   "input": "shelves",
+   "kind": "entity",
+   "id": "shelf"
+  },
+  {
+   "input": "Shirt",
+   "kind": "entity",
+   "id": "shirt"
+  },
+  {
+   "input": "shirts",
+   "kind": "entity",
+   "id": "shirt"
+  },
+  {
+   "input": "Shoes",
+   "kind": "entity",
+   "id": "shoes"
+  },
+  {
+   "input": "shoe",
+   "kind": "entity",
+   "id": "shoes"
+  },
+  {
+   "input": "shoeses",
+   "kind": "entity",
+   "id": "shoes"
+  },
+  {
+   "input": "Shorts",
+   "kind": "entity",
+   "id": "shorts"
+  },
+  {
+   "input": "shortses",
+   "kind": "entity",
+   "id": "shorts"
+  },
+  {
+   "input": "shrots",
+   "kind": "entity",
+   "id": "shorts"
+  },
+  {
+   "input": "Shovel",
+   "kind": "entity",
+   "id": "shovel"
+  },
+  {
+   "input": "shovels",
+   "kind": "entity",
+   "id": "shovel"
+  },
+  {
+   "input": "shvoel",
+   "kind": "entity",
+   "id": "shovel"
+  },
+  {
+   "input": "Shower",
+   "kind": "entity",
+   "id": "shower"
+  },
+  {
+   "input": "showers",
+   "kind": "entity",
+   "id": "shower"
+  },
+  {
+   "input": "shwoer",
+   "kind": "entity",
+   "id": "shower"
+  },
+  {
+   "input": "Sink",
+   "kind": "entity",
+   "id": "sink"
+  },
+  {
+   "input": "basin",
+   "kind": "entity",
+   "id": "sink"
+  },
+  {
+   "input": "sinks",
+   "kind": "entity",
+   "id": "sink"
+  },
+  {
+   "input": "washbasin",
+   "kind": "entity",
+   "id": "sink"
+  },
+  {
+   "input": "Skateboard",
+   "kind": "entity",
+   "id": "skateboard"
+  },
+  {
+   "input": "skateboards",
+   "kind": "entity",
+   "id": "skateboard"
+  },
+  {
+   "input": "sktaeboard",
+   "kind": "entity",
+   "id": "skateboard"
+  },
+  {
+   "input": "Skewer",
+   "kind": "entity",
+   "id": "skewer"
+  },
+  {
+   "input": "kebab skewer",
+   "kind": "entity",
+   "id": "skewer"
+  },
+  {
+   "input": "skewers",
+   "kind": "entity",
+   "id": "skewer"
+  },
+  {
+   "input": "skweer",
+   "kind": "entity",
+   "id": "skewer"
+  },
+  {
+   "input": "Skipping rope",
+   "kind": "entity",
+   "id": "skipping rope"
+  },
+  {
+   "input": "jump rope",
+   "kind": "entity",
+   "id": "skipping rope"
+  },
+  {
+   "input": "skipping ropes",
+   "kind": "entity",
+   "id": "skipping rope"
+  },
+  {
+   "input": "skpipingrope",
+   "kind": "entity",
+   "id": "skipping rope"
+  },
+  {
+   "input": "Skirt",
+   "kind": "entity",
+   "id": "skirt"
+  },
+  {
+   "input": "skirts",
+   "kind": "entity",
+   "id": "skirt"
+  },
+  {
+   "input": "Skis",
+   "kind": "entity",
+   "id": "skis"
+  },
+  {
+   "input": "ski",
+   "kind": "entity",
+   "id": "skis"
+  },
+  {
+   "input": "skises",
+   "kind": "entity",
+   "id": "skis"
+  },
+  {
+   "input": "Sledge",
+   "kind": "entity",
+   "id": "sledge"
+  },
+  {
+   "input": "sled",
+   "kind": "entity",
+   "id": "sledge"
+  },
+  {
+   "input": "sledges",
+   "kind": "entity",
+   "id": "sledge"
+  },
+  {
+   "input": "sleigh",
+   "kind": "entity",
+   "id": "sledge"
+  },
+  {
+   "input": "sldege",
+   "kind": "entity",
+   "id": "sledge"
+  },
+  {
+   "input": "Sleeping bag",
+   "kind": "entity",
+   "id": "sleeping bag"
+  },
+  {
+   "input": "sleeping bags",
+   "kind": "entity",
+   "id": "sleeping bag"
+  },
+  {
+   "input": "sleepingbag",
+   "kind": "entity",
+   "id": "sleeping bag"
+  },
+  {
+   "input": "Slippers",
+   "kind": "entity",
+   "id": "slippers"
+  },
+  {
+   "input": "slipper",
+   "kind": "entity",
+   "id": "slippers"
+  },
+  {
+   "input": "slipperses",
+   "kind": "entity",
+   "id": "slippers"
+  },
+  {
+   "input": "slpipers",
+   "kind": "entity",
+   "id": "slippers"
+  },
+  {
+   "input": "Slow cooker",
+   "kind": "entity",
+   "id": "slow cooker"
+  },
+  {
+   "input": "crock pot",
+   "kind": "entity",
+   "id": "slow cooker"
+  },
+  {
+   "input": "crockpot",
+   "kind": "entity",
+   "id": "slow cooker"
+  },
+  {
+   "input": "slow cookers",
+   "kind": "entity",
+   "id": "slow cooker"
+  },
+  {
+   "input": "slwocooker",
+   "kind": "entity",
+   "id": "slow cooker"
+  },
+  {
+   "input": "Smoke alarm",
+   "kind": "entity",
+   "id": "smoke alarm"
+  },
+  {
+   "input": "fire alarm",
+   "kind": "entity",
+   "id": "smoke alarm"
+  },
+  {
+   "input": "smoke alarms",
+   "kind": "entity",
+   "id": "smoke alarm"
+  },
+  {
+   "input": "smoke detector",
+   "kind": "entity",
+   "id": "smoke alarm"
+  },
+  {
+   "input": "smkoealarm",
+   "kind": "entity",
+   "id": "smoke alarm"
+  },
+  {
+   "input": "Snow globe",
+   "kind": "entity",
+   "id": "snow globe"
+  },
+  {
+   "input": "snow globes",
+   "kind": "entity",
+   "id": "snow globe"
+  },
+  {
+   "input": "snwoglobe",
+   "kind": "entity",
+   "id": "snow globe"
+  },
+  {
+   "input": "Soap",
+   "kind": "entity",
+   "id": "soap"
+  },
+  {
+   "input": "bar of soap",
+   "kind": "entity",
+   "id": "soap"
+  },
+  {
+   "input": "soaps",
+   "kind": "entity",
+   "id": "soap"
+  },
+  {
+   "input": "Socks",
+   "kind": "entity",
+   "id": "socks"
+  },
+  {
+   "input": "sock",
+   "kind": "entity",
+   "id": "socks"
+  },
+  {
+   "input": "sockses",
+   "kind": "entity",
+   "id": "socks"
+  },
+  {
+   "input": "Sofa",
+   "kind": "entity",
+   "id": "sofa"
+  },
+  {
+   "input": "couch",
+   "kind": "entity",
+   "id": "sofa"
+  },
+  {
+   "input": "settee",
+   "kind": "entity",
+   "id": "sofa"
+  },
+  {
+   "input": "sofas",
+   "kind": "entity",
+   "id": "sofa"
+  },
+  {
+   "input": "Soldering iron",
+   "kind": "entity",
+   "id": "soldering iron"
+  },
+  {
+   "input": "soldering irons",
+   "kind": "entity",
+   "id": "soldering iron"
+  },
+  {
+   "input": "sodleringiron",
+   "kind": "entity",
+   "id": "soldering iron"
+  },
+  {
+   "input": "Spade",
+   "kind": "entity",
+   "id": "spade"
+  },
+  {
+   "input": "spades",
+   "kind": "entity",
+   "id": "spade"
+  },
+  {
+   "input": "Spanner",
+   "kind": "entity",
+   "id": "spanner"
+  },
+  {
+   "input": "spanners",
+   "kind": "entity",
+   "id": "spanner"
+  },
+  {
+   "input": "wrench",
+   "kind": "entity",
+   "id": "spanner"
+  },
+  {
+   "input": "spnaner",
+   "kind": "entity",
+   "id": "spanner"
+  },
+  {
+   "input": "Sparkler",
+   "kind": "entity",
+   "id": "sparkler"
+  },
+  {
+   "input": "sparklers",
+   "kind": "entity",
+   "id": "sparkler"
+  },
+  {
+   "input": "sprakler",
+   "kind": "entity",
+   "id": "sparkler"
+  },
+  {
+   "input": "Spatula",
+   "kind": "entity",
+   "id": "spatula"
+  },
+  {
+   "input": "fish slice",
+   "kind": "entity",
+   "id": "spatula"
+  },
+  {
+   "input": "spatulas",
+   "kind": "entity",
+   "id": "spatula"
+  },
+  {
+   "input": "sptaula",
+   "kind": "entity",
+   "id": "spatula"
+  },
+  {
+   "input": "Speaker",
+   "kind": "entity",
+   "id": "speaker"
+  },
+  {
+   "input": "bluetooth speaker",
+   "kind": "entity",
+   "id": "speaker"
+  },
+  {
+   "input": "loudspeaker",
+   "kind": "entity",
+   "id": "speaker"
+  },
+  {
+   "input": "speakers",
+   "kind": "entity",
+   "id": "speaker"
+  },
+  {
+   "input": "spaeker",
+   "kind": "entity",
+   "id": "speaker"
+  },
+  {
+   "input": "Spinning top",
+   "kind": "entity",
+   "id": "spinning top"
+  },
+  {
+   "input": "spinning tops",
+   "kind": "entity",
+   "id": "spinning top"
+  },
+  {
+   "input": "top",
+   "kind": "entity",
+   "id": "spinning top"
+  },
+  {
+   "input": "spniningtop",
+   "kind": "entity",
+   "id": "spinning top"
+  },
+  {
+   "input": "Spirit level",
+   "kind": "entity",
+   "id": "spirit level"
+  },
+  {
+   "input": "level",
+   "kind": "entity",
+   "id": "spirit level"
+  },
+  {
+   "input": "spirit levels",
+   "kind": "entity",
+   "id": "spirit level"
+  },
+  {
+   "input": "spriitlevel",
+   "kind": "entity",
+   "id": "spirit level"
+  },
+  {
+   "input": "Sponge",
+   "kind": "entity",
+   "id": "sponge"
+  },
+  {
+   "input": "sponges",
+   "kind": "entity",
+   "id": "sponge"
+  },
+  {
+   "input": "spnoge",
+   "kind": "entity",
+   "id": "sponge"
+  },
+  {
+   "input": "Spoon",
+   "kind": "entity",
+   "id": "spoon"
+  },
+  {
+   "input": "spoons",
+   "kind": "entity",
+   "id": "spoon"
+  },
+  {
+   "input": "tablespoon",
+   "kind": "entity",
+   "id": "spoon"
+  },
+  {
+   "input": "teaspoon",
+   "kind": "entity",
+   "id": "spoon"
+  },
+  {
+   "input": "Stapler",
+   "kind": "entity",
+   "id": "stapler"
+  },
+  {
+   "input": "staplers",
+   "kind": "entity",
+   "id": "stapler"
+  },
+  {
+   "input": "stpaler",
+   "kind": "entity",
+   "id": "stapler"
+  },
+  {
+   "input": "Sticky note",
+   "kind": "entity",
+   "id": "sticky note"
+  },
+  {
+   "input": "post it",
+   "kind": "entity",
+   "id": "sticky note"
+  },
+  {
+   "input": "post it note",
+   "kind": "entity",
+   "id": "sticky note"
+  },
+  {
+   "input": "sticky notes",
+   "kind": "entity",
+   "id": "sticky note"
+  },
+  {
+   "input": "stcikynote",
+   "kind": "entity",
+   "id": "sticky note"
+  },
+  {
+   "input": "Sticky tape",
+   "kind": "entity",
+   "id": "sticky tape"
+  },
+  {
+   "input": "scotch tape",
+   "kind": "entity",
+   "id": "sticky tape"
+  },
+  {
+   "input": "sellotape",
+   "kind": "entity",
+   "id": "sticky tape"
+  },
+  {
+   "input": "sticky tapes",
+   "kind": "entity",
+   "id": "sticky tape"
+  },
+  {
+   "input": "stcikytape",
+   "kind": "entity",
+   "id": "sticky tape"
+  },
+  {
+   "input": "Stool",
+   "kind": "entity",
+   "id": "stool"
+  },
+  {
+   "input": "bar stool",
+   "kind": "entity",
+   "id": "stool"
+  },
+  {
+   "input": "stools",
+   "kind": "entity",
+   "id": "stool"
+  },
+  {
+   "input": "Straw",
+   "kind": "entity",
+   "id": "straw"
+  },
+  {
+   "input": "drinking straw",
+   "kind": "entity",
+   "id": "straw"
+  },
+  {
+   "input": "straws",
+   "kind": "entity",
+   "id": "straw"
+  },
+  {
+   "input": "Suitcase",
+   "kind": "entity",
+   "id": "suitcase"
+  },
+  {
+   "input": "luggage",
+   "kind": "entity",
+   "id": "suitcase"
+  },
+  {
+   "input": "suitcases",
+   "kind": "entity",
+   "id": "suitcase"
+  },
+  {
+   "input": "suticase",
+   "kind": "entity",
+   "id": "suitcase"
+  },
+  {
+   "input": "Sunglasses",
+   "kind": "entity",
+   "id": "sunglasses"
+  },
+  {
+   "input": "shades",
+   "kind": "entity",
+   "id": "sunglasses"
+  },
+  {
+   "input": "sunglasseses",
+   "kind": "entity",
+   "id": "sunglasses"
+  },
+  {
+   "input": "sugnlasses",
+   "kind": "entity",
+   "id": "sunglasses"
+  },
+  {
+   "input": "Swimsuit",
+   "kind": "entity",
+   "id": "swimsuit"
+  },
+  {
+   "input": "bathing suit",
+   "kind": "entity",
+   "id": "swimsuit"
+  },
+  {
+   "input": "bikini",
+   "kind": "entity",
+   "id": "swimsuit"
+  },
+  {
+   "input": "swimming costume",
+   "kind": "entity",
+   "id": "swimsuit"
+  },
+  {
+   "input": "swmisuit",
+   "kind": "entity",
+   "id": "swimsuit"
+  },
+  {
+   "input": "Swing",
+   "kind": "entity",
+   "id": "swing"
+  },
+  {
+   "input": "garden swing",
+   "kind": "entity",
+   "id": "swing"
+  },
+  {
+   "input": "swing set",
+   "kind": "entity",
+   "id": "swing"
+  },
+  {
+   "input": "swings",
+   "kind": "entity",
+   "id": "swing"
+  },
+  {
+   "input": "T-shirt",
+   "kind": "entity",
+   "id": "t-shirt"
+  },
+  {
+   "input": "t shirts",
+   "kind": "entity",
+   "id": "t-shirt"
+  },
+  {
+   "input": "tee",
+   "kind": "entity",
+   "id": "t-shirt"
+  },
+  {
+   "input": "tee shirt",
+   "kind": "entity",
+   "id": "t-shirt"
+  },
+  {
+   "input": "tsihrt",
+   "kind": "entity",
+   "id": "t-shirt"
+  },
+  {
+   "input": "Table",
+   "kind": "entity",
+   "id": "table"
+  },
+  {
+   "input": "dining table",
+   "kind": "entity",
+   "id": "table"
+  },
+  {
+   "input": "kitchen table",
+   "kind": "entity",
+   "id": "table"
+  },
+  {
+   "input": "tables",
+   "kind": "entity",
+   "id": "table"
+  },
+  {
+   "input": "Tablet",
+   "kind": "entity",
+   "id": "tablet"
+  },
+  {
+   "input": "ipad",
+   "kind": "entity",
+   "id": "tablet"
+  },
+  {
+   "input": "tablet computer",
+   "kind": "entity",
+   "id": "tablet"
+  },
+  {
+   "input": "tablets",
+   "kind": "entity",
+   "id": "tablet"
+  },
+  {
+   "input": "talbet",
+   "kind": "entity",
+   "id": "tablet"
+  },
+  {
+   "input": "Tambourine",
+   "kind": "entity",
+   "id": "tambourine"
+  },
+  {
+   "input": "tambourines",
+   "kind": "entity",
+   "id": "tambourine"
+  },
+  {
+   "input": "tabmourine",
+   "kind": "entity",
+   "id": "tambourine"
+  },
+  {
+   "input": "Tape measure",
+   "kind": "entity",
+   "id": "tape measure"
+  },
+  {
+   "input": "measuring tape",
+   "kind": "entity",
+   "id": "tape measure"
+  },
+  {
+   "input": "tape measures",
+   "kind": "entity",
+   "id": "tape measure"
+  },
+  {
+   "input": "taepmeasure",
+   "kind": "entity",
+   "id": "tape measure"
+  },
+  {
+   "input": "Tea towel",
+   "kind": "entity",
+   "id": "tea towel"
+  },
+  {
+   "input": "dish towel",
+   "kind": "entity",
+   "id": "tea towel"
+  },
+  {
+   "input": "dishcloth",
+   "kind": "entity",
+   "id": "tea towel"
+  },
+  {
+   "input": "tea towels",
+   "kind": "entity",
+   "id": "tea towel"
+  },
+  {
+   "input": "tetaowel",
+   "kind": "entity",
+   "id": "tea towel"
+  },
+  {
+   "input": "Teapot",
+   "kind": "entity",
+   "id": "teapot"
+  },
+  {
+   "input": "teapots",
+   "kind": "entity",
+   "id": "teapot"
+  },
+  {
+   "input": "tepaot",
+   "kind": "entity",
+   "id": "teapot"
+  },
+  {
+   "input": "Teddy bear",
+   "kind": "entity",
+   "id": "teddy bear"
+  },
+  {
+   "input": "soft toy",
+   "kind": "entity",
+   "id": "teddy bear"
+  },
+  {
+   "input": "teddy",
+   "kind": "entity",
+   "id": "teddy bear"
+  },
+  {
+   "input": "teddy bears",
+   "kind": "entity",
+   "id": "teddy bear"
+  },
+  {
+   "input": "teddybear",
+   "kind": "entity",
+   "id": "teddy bear"
+  },
+  {
+   "input": "Telephone",
+   "kind": "entity",
+   "id": "telephone"
+  },
+  {
+   "input": "landline",
+   "kind": "entity",
+   "id": "telephone"
+  },
+  {
+   "input": "phone",
+   "kind": "entity",
+   "id": "telephone"
+  },
+  {
+   "input": "telephones",
+   "kind": "entity",
+   "id": "telephone"
+  },
+  {
+   "input": "teelphone",
+   "kind": "entity",
+   "id": "telephone"
+  },
+  {
+   "input": "Telescope",
+   "kind": "entity",
+   "id": "telescope"
+  },
+  {
+   "input": "telescopes",
+   "kind": "entity",
+   "id": "telescope"
+  },
+  {
+   "input": "teelscope",
+   "kind": "entity",
+   "id": "telescope"
+  },
+  {
+   "input": "Television",
+   "kind": "entity",
+   "id": "television"
+  },
+  {
+   "input": "television set",
+   "kind": "entity",
+   "id": "television"
+  },
+  {
+   "input": "televisions",
+   "kind": "entity",
+   "id": "television"
+  },
+  {
+   "input": "telly",
+   "kind": "entity",
+   "id": "television"
+  },
+  {
+   "input": "teelvision",
+   "kind": "entity",
+   "id": "television"
+  },
+  {
+   "input": "Tennis racket",
+   "kind": "entity",
+   "id": "tennis racket"
+  },
+  {
+   "input": "racket",
+   "kind": "entity",
+   "id": "tennis racket"
+  },
+  {
+   "input": "racquet",
+   "kind": "entity",
+   "id": "tennis racket"
+  },
+  {
+   "input": "tennis rackets",
+   "kind": "entity",
+   "id": "tennis racket"
+  },
+  {
+   "input": "tennisracket",
+   "kind": "entity",
+   "id": "tennis racket"
+  },
+  {
+   "input": "Tent",
+   "kind": "entity",
+   "id": "tent"
+  },
+  {
+   "input": "tents",
+   "kind": "entity",
+   "id": "tent"
+  },
+  {
+   "input": "Thermometer",
+   "kind": "entity",
+   "id": "thermometer"
+  },
+  {
+   "input": "thermometers",
+   "kind": "entity",
+   "id": "thermometer"
+  },
+  {
+   "input": "thremometer",
+   "kind": "entity",
+   "id": "thermometer"
+  },
+  {
+   "input": "Thermos",
+   "kind": "entity",
+   "id": "thermos"
+  },
+  {
+   "input": "flask",
+   "kind": "entity",
+   "id": "thermos"
+  },
+  {
+   "input": "thermoses",
+   "kind": "entity",
+   "id": "thermos"
+  },
+  {
+   "input": "vacuum flask",
+   "kind": "entity",
+   "id": "thermos"
+  },
+  {
+   "input": "thremos",
+   "kind": "entity",
+   "id": "thermos"
+  },
+  {
+   "input": "Tie",
+   "kind": "entity",
+   "id": "tie"
+  },
+  {
+   "input": "necktie",
+   "kind": "entity",
+   "id": "tie"
+  },
+  {
+   "input": "ties",
+   "kind": "entity",
+   "id": "tie"
+  },
+  {
+   "input": "Tights",
+   "kind": "entity",
+   "id": "tights"
+  },
+  {
+   "input": "pantyhose",
+   "kind": "entity",
+   "id": "tights"
+  },
+  {
+   "input": "stockings",
+   "kind": "entity",
+   "id": "tights"
+  },
+  {
+   "input": "tightses",
+   "kind": "entity",
+   "id": "tights"
+  },
+  {
+   "input": "tihgts",
+   "kind": "entity",
+   "id": "tights"
+  },
+  {
+   "input": "Tissue",
+   "kind": "entity",
+   "id": "tissue"
+  },
+  {
+   "input": "kleenex",
+   "kind": "entity",
+   "id": "tissue"
+  },
+  {
+   "input": "tissues",
+   "kind": "entity",
+   "id": "tissue"
+  },
+  {
+   "input": "tissue",
+   "kind": "entity",
+   "id": "tissue"
+  },
+  {
+   "input": "Toaster",
+   "kind": "entity",
+   "id": "toaster"
+  },
+  {
+   "input": "toasters",
+   "kind": "entity",
+   "id": "toaster"
+  },
+  {
+   "input": "tosater",
+   "kind": "entity",
+   "id": "toaster"
+  },
+  {
+   "input": "Toilet",
+   "kind": "entity",
+   "id": "toilet"
+  },
+  {
+   "input": "lavatory",
+   "kind": "entity",
+   "id": "toilet"
+  },
+  {
+   "input": "loo",
+   "kind": "entity",
+   "id": "toilet"
+  },
+  {
+   "input": "toilets",
+   "kind": "entity",
+   "id": "toilet"
+  },
+  {
+   "input": "toliet",
+   "kind": "entity",
+   "id": "toilet"
+  },
+  {
+   "input": "Toilet brush",
+   "kind": "entity",
+   "id": "toilet brush"
+  },
+  {
+   "input": "toilet brushes",
+   "kind": "entity",
+   "id": "toilet brush"
+  },
+  {
+   "input": "tolietbrush",
+   "kind": "entity",
+   "id": "toilet brush"
+  },
+  {
+   "input": "Toilet paper",
+   "kind": "entity",
+   "id": "toilet paper"
+  },
+  {
+   "input": "loo roll",
+   "kind": "entity",
+   "id": "toilet paper"
+  },
+  {
+   "input": "toilet papers",
+   "kind": "entity",
+   "id": "toilet paper"
+  },
+  {
+   "input": "toilet roll",
+   "kind": "entity",
+   "id": "toilet paper"
+  },
+  {
+   "input": "tolietpaper",
+   "kind": "entity",
+   "id": "toilet paper"
+  },
+  {
+   "input": "Tongs",
+   "kind": "entity",
+   "id": "tongs"
+  },
+  {
+   "input": "tongses",
+   "kind": "entity",
+   "id": "tongs"
+  },
+  {
+   "input": "Toolbox",
+   "kind": "entity",
+   "id": "toolbox"
+  },
+  {
+   "input": "tool box",
+   "kind": "entity",
+   "id": "toolbox"
+  },
+  {
+   "input": "toolboxes",
+   "kind": "entity",
+   "id": "toolbox"
+  },
+  {
+   "input": "tolobox",
+   "kind": "entity",
+   "id": "toolbox"
+  },
+  {
+   "input": "Toothbrush",
+   "kind": "entity",
+   "id": "toothbrush"
+  },
+  {
+   "input": "toothbrushes",
+   "kind": "entity",
+   "id": "toothbrush"
+  },
+  {
+   "input": "totohbrush",
+   "kind": "entity",
+   "id": "toothbrush"
+  },
+  {
+   "input": "Toothpaste",
+   "kind": "entity",
+   "id": "toothpaste"
+  },
+  {
+   "input": "toothpastes",
+   "kind": "entity",
+   "id": "toothpaste"
+  },
+  {
+   "input": "totohpaste",
+   "kind": "entity",
+   "id": "toothpaste"
+  },
+  {
+   "input": "Toothpick",
+   "kind": "entity",
+   "id": "toothpick"
+  },
+  {
+   "input": "cocktail stick",
+   "kind": "entity",
+   "id": "toothpick"
+  },
+  {
+   "input": "toothpicks",
+   "kind": "entity",
+   "id": "toothpick"
+  },
+  {
+   "input": "totohpick",
+   "kind": "entity",
+   "id": "toothpick"
+  },
+  {
+   "input": "Torch",
+   "kind": "entity",
+   "id": "torch"
+  },
+  {
+   "input": "flashlight",
+   "kind": "entity",
+   "id": "torch"
+  },
+  {
+   "input": "torches",
+   "kind": "entity",
+   "id": "torch"
+  },
+  {
+   "input": "Towel",
+   "kind": "entity",
+   "id": "towel"
+  },
+  {
+   "input": "bath towel",
+   "kind": "entity",
+   "id": "towel"
+  },
+  {
+   "input": "towels",
+   "kind": "entity",
+   "id": "towel"
+  },
+  {
+   "input": "Toy boat",
+   "kind": "entity",
+   "id": "bath toy boat"
+  },
+  {
+   "input": "model boat",
+   "kind": "entity",
+   "id": "bath toy boat"
+  },
+  {
+   "input": "toy boats",
+   "kind": "entity",
+   "id": "bath toy boat"
+  },
+  {
+   "input": "tobyoat",
+   "kind": "entity",
+   "id": "bath toy boat"
+  },
+  {
+   "input": "Toy car",
+   "kind": "entity",
+   "id": "toy car"
+  },
+  {
+   "input": "model car",
+   "kind": "entity",
+   "id": "toy car"
+  },
+  {
+   "input": "toy cars",
+   "kind": "entity",
+   "id": "toy car"
+  },
+  {
+   "input": "tocyar",
+   "kind": "entity",
+   "id": "toy car"
+  },
+  {
+   "input": "Trainers",
+   "kind": "entity",
+   "id": "trainers"
+  },
+  {
+   "input": "running shoes",
+   "kind": "entity",
+   "id": "trainers"
+  },
+  {
+   "input": "sneaker",
+   "kind": "entity",
+   "id": "trainers"
+  },
+  {
+   "input": "sneakers",
+   "kind": "entity",
+   "id": "trainers"
+  },
+  {
+   "input": "trianers",
+   "kind": "entity",
+   "id": "trainers"
+  },
+  {
+   "input": "Trampoline",
+   "kind": "entity",
+   "id": "trampoline"
+  },
+  {
+   "input": "trampolines",
+   "kind": "entity",
+   "id": "trampoline"
+  },
+  {
+   "input": "trmapoline",
+   "kind": "entity",
+   "id": "trampoline"
+  },
+  {
+   "input": "Tray",
+   "kind": "entity",
+   "id": "tray"
+  },
+  {
+   "input": "trays",
+   "kind": "entity",
+   "id": "tray"
+  },
+  {
+   "input": "Trousers",
+   "kind": "entity",
+   "id": "trousers"
+  },
+  {
+   "input": "pants",
+   "kind": "entity",
+   "id": "trousers"
+  },
+  {
+   "input": "slacks",
+   "kind": "entity",
+   "id": "trousers"
+  },
+  {
+   "input": "trouserses",
+   "kind": "entity",
+   "id": "trousers"
+  },
+  {
+   "input": "truosers",
+   "kind": "entity",
+   "id": "trousers"
+  },
+  {
+   "input": "Trowel",
+   "kind": "entity",
+   "id": "trowel"
+  },
+  {
+   "input": "trowels",
+   "kind": "entity",
+   "id": "trowel"
+  },
+  {
+   "input": "trwoel",
+   "kind": "entity",
+   "id": "trowel"
+  },
+  {
+   "input": "Trumpet",
+   "kind": "entity",
+   "id": "trumpet"
+  },
+  {
+   "input": "trumpets",
+   "kind": "entity",
+   "id": "trumpet"
+  },
+  {
+   "input": "trmupet",
+   "kind": "entity",
+   "id": "trumpet"
+  },
+  {
+   "input": "Tumble dryer",
+   "kind": "entity",
+   "id": "tumble dryer"
+  },
+  {
+   "input": "clothes dryer",
+   "kind": "entity",
+   "id": "tumble dryer"
+  },
+  {
+   "input": "dryer",
+   "kind": "entity",
+   "id": "tumble dryer"
+  },
+  {
+   "input": "tumble dryers",
+   "kind": "entity",
+   "id": "tumble dryer"
+  },
+  {
+   "input": "tubmledryer",
+   "kind": "entity",
+   "id": "tumble dryer"
+  },
+  {
+   "input": "Tweezers",
+   "kind": "entity",
+   "id": "tweezers"
+  },
+  {
+   "input": "tweezerses",
+   "kind": "entity",
+   "id": "tweezers"
+  },
+  {
+   "input": "tweezers",
+   "kind": "entity",
+   "id": "tweezers"
+  },
+  {
+   "input": "Ukulele",
+   "kind": "entity",
+   "id": "ukulele"
+  },
+  {
+   "input": "uke",
+   "kind": "entity",
+   "id": "ukulele"
+  },
+  {
+   "input": "ukuleles",
+   "kind": "entity",
+   "id": "ukulele"
+  },
+  {
+   "input": "ukluele",
+   "kind": "entity",
+   "id": "ukulele"
+  },
+  {
+   "input": "Umbrella",
+   "kind": "entity",
+   "id": "umbrella"
+  },
+  {
+   "input": "brolly",
+   "kind": "entity",
+   "id": "umbrella"
+  },
+  {
+   "input": "umbrellas",
+   "kind": "entity",
+   "id": "umbrella"
+  },
+  {
+   "input": "umrbella",
+   "kind": "entity",
+   "id": "umbrella"
+  },
+  {
+   "input": "USB stick",
+   "kind": "entity",
+   "id": "usb stick"
+  },
+  {
+   "input": "flash drive",
+   "kind": "entity",
+   "id": "usb stick"
+  },
+  {
+   "input": "memory stick",
+   "kind": "entity",
+   "id": "usb stick"
+  },
+  {
+   "input": "thumb drive",
+   "kind": "entity",
+   "id": "usb stick"
+  },
+  {
+   "input": "ussbtick",
+   "kind": "entity",
+   "id": "usb stick"
+  },
+  {
+   "input": "Vacuum cleaner",
+   "kind": "entity",
+   "id": "vacuum cleaner"
+  },
+  {
+   "input": "hoover",
+   "kind": "entity",
+   "id": "vacuum cleaner"
+  },
+  {
+   "input": "vacuum",
+   "kind": "entity",
+   "id": "vacuum cleaner"
+  },
+  {
+   "input": "vacuum cleaners",
+   "kind": "entity",
+   "id": "vacuum cleaner"
+  },
+  {
+   "input": "vaucumcleaner",
+   "kind": "entity",
+   "id": "vacuum cleaner"
+  },
+  {
+   "input": "Vase",
+   "kind": "entity",
+   "id": "vase"
+  },
+  {
+   "input": "vases",
+   "kind": "entity",
+   "id": "vase"
+  },
+  {
+   "input": "Violin",
+   "kind": "entity",
+   "id": "violin"
+  },
+  {
+   "input": "fiddle",
+   "kind": "entity",
+   "id": "violin"
+  },
+  {
+   "input": "violins",
+   "kind": "entity",
+   "id": "violin"
+  },
+  {
+   "input": "viloin",
+   "kind": "entity",
+   "id": "violin"
+  },
+  {
+   "input": "Waffle iron",
+   "kind": "entity",
+   "id": "waffle iron"
+  },
+  {
+   "input": "waffle irons",
+   "kind": "entity",
+   "id": "waffle iron"
+  },
+  {
+   "input": "waffle maker",
+   "kind": "entity",
+   "id": "waffle iron"
+  },
+  {
+   "input": "waffleiron",
+   "kind": "entity",
+   "id": "waffle iron"
+  },
+  {
+   "input": "Walkie-talkie",
+   "kind": "entity",
+   "id": "walkie-talkie"
+  },
+  {
+   "input": "two way radio",
+   "kind": "entity",
+   "id": "walkie-talkie"
+  },
+  {
+   "input": "walkie talkies",
+   "kind": "entity",
+   "id": "walkie-talkie"
+  },
+  {
+   "input": "waklietalkie",
+   "kind": "entity",
+   "id": "walkie-talkie"
+  },
+  {
+   "input": "Wallet",
+   "kind": "entity",
+   "id": "wallet"
+  },
+  {
+   "input": "purse",
+   "kind": "entity",
+   "id": "wallet"
+  },
+  {
+   "input": "wallets",
+   "kind": "entity",
+   "id": "wallet"
+  },
+  {
+   "input": "wallet",
+   "kind": "entity",
+   "id": "wallet"
+  },
+  {
+   "input": "Wardrobe",
+   "kind": "entity",
+   "id": "wardrobe"
+  },
+  {
+   "input": "armoire",
+   "kind": "entity",
+   "id": "wardrobe"
+  },
+  {
+   "input": "closet",
+   "kind": "entity",
+   "id": "wardrobe"
+  },
+  {
+   "input": "wardrobes",
+   "kind": "entity",
+   "id": "wardrobe"
+  },
+  {
+   "input": "wadrrobe",
+   "kind": "entity",
+   "id": "wardrobe"
+  },
+  {
+   "input": "Washing line",
+   "kind": "entity",
+   "id": "washing line"
+  },
+  {
+   "input": "clothes line",
+   "kind": "entity",
+   "id": "washing line"
+  },
+  {
+   "input": "clothesline",
+   "kind": "entity",
+   "id": "washing line"
+  },
+  {
+   "input": "washing lines",
+   "kind": "entity",
+   "id": "washing line"
+  },
+  {
+   "input": "wahsingline",
+   "kind": "entity",
+   "id": "washing line"
+  },
+  {
+   "input": "Washing machine",
+   "kind": "entity",
+   "id": "washing machine"
+  },
+  {
+   "input": "washer",
+   "kind": "entity",
+   "id": "washing machine"
+  },
+  {
+   "input": "washing machines",
+   "kind": "entity",
+   "id": "washing machine"
+  },
+  {
+   "input": "wahsingmachine",
+   "kind": "entity",
+   "id": "washing machine"
+  },
+  {
+   "input": "Watch",
+   "kind": "entity",
+   "id": "watch"
+  },
+  {
+   "input": "watches",
+   "kind": "entity",
+   "id": "watch"
+  },
+  {
+   "input": "wristwatch",
+   "kind": "entity",
+   "id": "watch"
+  },
+  {
+   "input": "Water pistol",
+   "kind": "entity",
+   "id": "water pistol"
+  },
+  {
+   "input": "squirt gun",
+   "kind": "entity",
+   "id": "water pistol"
+  },
+  {
+   "input": "water gun",
+   "kind": "entity",
+   "id": "water pistol"
+  },
+  {
+   "input": "water pistols",
+   "kind": "entity",
+   "id": "water pistol"
+  },
+  {
+   "input": "waetrpistol",
+   "kind": "entity",
+   "id": "water pistol"
+  },
+  {
+   "input": "Watering can",
+   "kind": "entity",
+   "id": "watering can"
+  },
+  {
+   "input": "watering cans",
+   "kind": "entity",
+   "id": "watering can"
+  },
+  {
+   "input": "waetringcan",
+   "kind": "entity",
+   "id": "watering can"
+  },
+  {
+   "input": "Wet wipe",
+   "kind": "entity",
+   "id": "wet wipe"
+  },
+  {
+   "input": "baby wipes",
+   "kind": "entity",
+   "id": "wet wipe"
+  },
+  {
+   "input": "wet wipes",
+   "kind": "entity",
+   "id": "wet wipe"
+  },
+  {
+   "input": "wewtipe",
+   "kind": "entity",
+   "id": "wet wipe"
+  },
+  {
+   "input": "Wheelbarrow",
+   "kind": "entity",
+   "id": "wheelbarrow"
+  },
+  {
+   "input": "barrow",
+   "kind": "entity",
+   "id": "wheelbarrow"
+  },
+  {
+   "input": "wheelbarrows",
+   "kind": "entity",
+   "id": "wheelbarrow"
+  },
+  {
+   "input": "wheelbarrow",
+   "kind": "entity",
+   "id": "wheelbarrow"
+  },
+  {
+   "input": "Wheelchair",
+   "kind": "entity",
+   "id": "wheelchair"
+  },
+  {
+   "input": "wheelchairs",
+   "kind": "entity",
+   "id": "wheelchair"
+  },
+  {
+   "input": "wheelchair",
+   "kind": "entity",
+   "id": "wheelchair"
+  },
+  {
+   "input": "Whisk",
+   "kind": "entity",
+   "id": "whisk"
+  },
+  {
+   "input": "whisks",
+   "kind": "entity",
+   "id": "whisk"
+  },
+  {
+   "input": "Whistle",
+   "kind": "entity",
+   "id": "whistle"
+  },
+  {
+   "input": "whistles",
+   "kind": "entity",
+   "id": "whistle"
+  },
+  {
+   "input": "whsitle",
+   "kind": "entity",
+   "id": "whistle"
+  },
+  {
+   "input": "Whiteboard",
+   "kind": "entity",
+   "id": "whiteboard"
+  },
+  {
+   "input": "whiteboards",
+   "kind": "entity",
+   "id": "whiteboard"
+  },
+  {
+   "input": "whtieboard",
+   "kind": "entity",
+   "id": "whiteboard"
+  },
+  {
+   "input": "Wind chime",
+   "kind": "entity",
+   "id": "wind chime"
+  },
+  {
+   "input": "wind chimes",
+   "kind": "entity",
+   "id": "wind chime"
+  },
+  {
+   "input": "widnchime",
+   "kind": "entity",
+   "id": "wind chime"
+  },
+  {
+   "input": "Wok",
+   "kind": "entity",
+   "id": "wok"
+  },
+  {
+   "input": "woks",
+   "kind": "entity",
+   "id": "wok"
+  },
+  {
+   "input": "Xylophone",
+   "kind": "entity",
+   "id": "xylophone"
+  },
+  {
+   "input": "xylophones",
+   "kind": "entity",
+   "id": "xylophone"
+  },
+  {
+   "input": "xyolphone",
+   "kind": "entity",
+   "id": "xylophone"
+  },
+  {
+   "input": "Yo-yo",
+   "kind": "entity",
+   "id": "yo-yo"
+  },
+  {
+   "input": "yo yoes",
+   "kind": "entity",
+   "id": "yo-yo"
+  },
+  {
+   "input": "yo yos",
+   "kind": "entity",
+   "id": "yo-yo"
+  },
+  {
+   "input": "yoyo",
+   "kind": "entity",
+   "id": "yo-yo"
+  },
+  {
+   "input": "dog",
+   "kind": "decoy",
+   "label": "Dog"
+  },
+  {
+   "input": "dogs",
+   "kind": "decoy",
+   "label": "Dog"
+  },
+  {
+   "input": "elephant",
+   "kind": "decoy",
+   "label": "Elephant"
+  },
+  {
+   "input": "elephants",
+   "kind": "decoy",
+   "label": "Elephant"
+  },
+  {
+   "input": "banana",
+   "kind": "decoy",
+   "label": "Banana"
+  },
+  {
+   "input": "bananas",
+   "kind": "decoy",
+   "label": "Banana"
+  },
+  {
+   "input": "mountain",
+   "kind": "decoy",
+   "label": "Mountain"
+  },
+  {
+   "input": "mountains",
+   "kind": "decoy",
+   "label": "Mountain"
+  },
+  {
+   "input": "rainbow",
+   "kind": "decoy",
+   "label": "Rainbow"
+  },
+  {
+   "input": "rainbows",
+   "kind": "decoy",
+   "label": "Rainbow"
+  },
+  {
+   "input": "water",
+   "kind": "decoy",
+   "label": "Water"
+  },
+  {
+   "input": "bathroom",
+   "kind": "policy",
+   "label": "Buildings and rooms"
+  },
+  {
+   "input": "bedroom",
+   "kind": "policy",
+   "label": "Buildings and rooms"
+  },
+  {
+   "input": "aeroplane",
+   "kind": "policy",
+   "label": "Vehicles"
+  },
+  {
+   "input": "boat",
+   "kind": "policy",
+   "label": "Vehicles"
+  },
+  {
+   "input": "appliance",
+   "kind": "policy",
+   "label": "Too general"
+  },
+  {
+   "input": "box",
+   "kind": "policy",
+   "label": "Too general"
+  },
+  {
+   "input": "cardboard",
+   "kind": "policy",
+   "label": "Materials"
+  },
+  {
+   "input": "cloth",
+   "kind": "policy",
+   "label": "Materials"
+  }
  ]
 }

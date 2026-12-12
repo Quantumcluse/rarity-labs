@@ -1,0 +1,16 @@
+[pool]
+id = "objects"
+name = "Everyday Objects"
+noun = "object"
+noun_plural = "objects"
+id_prefix = "OBJ"
+definition = "Everyday objects and household items, curated: furniture, kitchenware, tools, clothing and accessories, stationery, toys and appliances, as people usually name them. Where an object varies (materials, rooms), the clue describes its most common form, a curated judgement, and genuinely variable cases are VOID."
+accent = "#c38bff"
+
+# Pool-specific overrides of generator.toml (the validation framework is shared).
+[selection]
+target = 60
+max_reagent_uses = 8
+max_family_uses = 22
+max_answer_overlap = 0.5
+family_caps = { name = 8 }

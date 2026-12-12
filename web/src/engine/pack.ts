@@ -1,13 +1,14 @@
 import animalsRaw from '@content/animals.v1.json';
 import countriesRaw from '@content/countries.v1.json';
 import foodRaw from '@content/food.v1.json';
+import objectsRaw from '@content/objects.v1.json';
 import type { Challenge, ContentPack } from './types';
 
 /** The Geography (countries) pack. Kept as a named export for tests and single-pool tools. */
 export const PACK = countriesRaw as unknown as ContentPack;
 
 /** Every bundled knowledge pool. Adding a pool = one import here plus its content pack. */
-export const PACKS: ContentPack[] = [PACK, animalsRaw as unknown as ContentPack, foodRaw as unknown as ContentPack];
+export const PACKS: ContentPack[] = [PACK, animalsRaw as unknown as ContentPack, foodRaw as unknown as ContentPack, objectsRaw as unknown as ContentPack];
 
 /** A pool joins normal PLAY rotation only with at least this many validated core experiments. */
 export const ACTIVE_MIN = 50;

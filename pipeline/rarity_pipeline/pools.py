@@ -281,6 +281,7 @@ def fetch_familiarity(pid: str) -> None:
     api = "https://en.wikipedia.org/w/api.php"
     titles = {r["id"]: r["article"] for r in pool.rows}
     canonical: dict[str, tuple[str, str]] = {}
+    problems: list[str] = []
     items = list(titles.items())
     for i in range(0, len(items), 50):
         batch = items[i:i + 50]
@@ -296,11 +297,19 @@ def fetch_familiarity(pid: str) -> None:
             t3 = redir.get(t2, t2)
             p = pages.get(t3, {})
             if "missing" in p or not p:
-                raise PoolError(f"{pid}: article '{t}' for '{eid}' does not exist")
+                problems.append(f"article '{t}' for '{eid}' does not exist")
+                continue
             if "disambiguation" in p.get("pageprops", {}):
-                raise PoolError(f"{pid}: article '{t}' for '{eid}' is a disambiguation page")
+                problems.append(f"article '{t}' for '{eid}' is a disambiguation page")
+                continue
             canonical[eid] = (t3, p.get("pageprops", {}).get("wikibase_item", ""))
         time.sleep(0.2)
+    by_article: dict[str, list[str]] = {}
+    for eid, (art, _) in canonical.items():
+        by_article.setdefault(art, []).append(eid)
+    problems += [f"entities {ids} all resolve to the article '{a}'" for a, ids in by_article.items() if len(ids) > 1]
+    if problems:
+        raise PoolError(f"{pid}: " + "; ".join(problems))
     qids = sorted({q for _, q in canonical.values() if q})
     sitelinks: dict[str, int] = {}
     for i in range(0, len(qids), 50):
