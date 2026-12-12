@@ -1,4 +1,4 @@
-# Data policy: Countries pool (content pack v1)
+# Data policy: Geography (countries) pool, content pack 2.0
 
 This file records every policy decision behind the Countries knowledge base. Generated evidence
 (counts, hashes, cross-check results) is in `content/PROVENANCE.md` and `docs/CHALLENGE_REVIEW.md`.
@@ -52,7 +52,13 @@ M49 subregions (e.g. *Western Africa*, *Caribbean*) are also available as reagen
 | Uses the euro | Wikidata P38 (current) + override (Zimbabwe) | Total must equal 26. |
 | Drives on the left | Wikidata P1622 + override (Argentina, right since 1945) | |
 | Capital south of the Equator | Wikidata P36 + P625 | VOID within 1° of the Equator or if official capitals straddle it. Not used in v1 (too many VOIDs). |
-| Official languages | — | **Not used:** Wikidata's values were unreliable (e.g. Spanish for Antigua and Barbuda and the USA). |
+| Official languages (pack 2.0) | `curated/geography_v2.csv` (source per row); Wikidata P37 only as a cross-check | De jure national official status only. Wikidata's values were unreliable (e.g. Spanish for Antigua and Barbuda and the USA; Uruguay missing), so they are overridden by the curated list. Mali, Burkina Faso, Niger and Mauritania: French is not official (no). Unsettled cases (Eritrea for English; Mauritius and the Holy See for French) are VOID. |
+| Seas and lines of latitude (pack 2.0) | `curated/geography_v2.csv`; Wikidata P206 cross-check (omissions only, no contradictions) | A coast on the sea itself or its arms. Disputed access (Israel and Jordan on the Red Sea) is VOID. A line counts if it crosses the territory, islands included; near misses (Chad, Tonga) are VOID. |
+| Name facts (pack 2.0) | Derived from `curated/pool.csv` | Facts about the displayed English short name. |
+
+Specialist families (income group, OECD, OIC, Arab League, demographics) stay in the knowledge base but are kept
+out of ordinary play: only the approved experiments that use them ship, in the Archive-only Specialist collection.
+The curated pools (Animals, Food, Everyday Objects) follow the rules in [CONTENT.md](CONTENT.md).
 
 ## Estimated rarity (R5)
 
@@ -60,7 +66,7 @@ Rarity is **estimated** from the median daily English Wikipedia pageviews (human
 30 Nov 2026), converted to a percentile within the pool: p = 100·(rank−1)/(N−1), rank 1 = fewest views,
 ties share the average rank. Tiers: Anomaly p<5 · Exotic 5–15 · Rare 15–35 · Uncommon 35–60 · Common ≥60.
 Pageviews measure article popularity, **not** how many players would recall an answer, and the game labels
-every tier "est.". Observed discovery frequency needs player data and a backend; v0.1 has neither.
+every tier "est.". Observed discovery frequency needs player data and a backend; V2 has neither.
 
 ## Aliases, decoys and typos
 

@@ -1,14 +1,22 @@
-# RARITY LABS v0.1
+# RARITY LABS V2
 
 A fast solo arcade knowledge game. Each experiment loads three conditions (one per glowing circle of a
-Venn diagram). You have 60 seconds to type countries; each lands in the region where it belongs. The
-overlaps are worth more, and estimated-rare answers are worth more again.
+Venn diagram). You have 60 seconds to type answers (countries, animals, foods…); each lands in the region
+where it belongs. The overlaps are worth more, and estimated-rare answers are worth more again.
+
+Press **PLAY** and a five-experiment shift starts at once, mixed across pools and difficulties.
 
 ![Play screen](docs/screenshots/play.png)
 
 | | |
 |---|---|
-| ![Title](docs/screenshots/title.png) | ![Recap](docs/screenshots/recap.png) |
+| ![Home](docs/screenshots/home.png) | ![Recap](docs/screenshots/recap.png) |
+| ![Archive](docs/screenshots/archive.png) | ![Small phone, keyboard open](docs/screenshots/phone-keyboard.png) |
+
+**Documentation:** [architecture](docs/ARCHITECTURE.md) · [content](docs/CONTENT.md) ·
+[install](docs/INSTALL.md) · [provenance](content/PROVENANCE.md) · [Geography challenge review](docs/CHALLENGE_REVIEW.md) ·
+pool reviews ([animals](docs/pools/animals.md), [food](docs/pools/food.md), [objects](docs/pools/objects.md)) ·
+[V2 log](V2_FINAL_LOG.md)
 
 ## Quick start: play
 
@@ -40,12 +48,14 @@ On this machine Node lives in `D:\tools\node`. If `node` is not found in a fresh
 - **Full Spectrum:** +100 when every region that has members has at least one of your answers.
 - **Null claim:** once per experiment, bet that a region is empty. +60 if the region is *certified*
   empty, −60 if it has members, 0 if it could not be certified either way.
-- **Penalties:** only verified decoys (things that are definitely not countries, such as Texas or
-  Paris) cost 3 seconds. Typos, unknown words, duplicates, ambiguous names (*Congo*, *Korea*: you pick),
+- **Penalties:** only verified decoys (things that are definitely outside the pool, such as Texas for
+  countries or a unicorn for animals) cost 3 seconds. Typos, unknown words, duplicates, ambiguous names (*Congo*, *Korea*: you pick),
   VOID answers (data too close to call) and excluded places (*Kosovo*, *Scotland*) cost nothing.
   After 6 unmatched inputs a 0.4 s cooldown applies; there are at most 80 submissions per experiment.
-- **Shift:** five experiments ordered easy → hard; the next shift prefers experiments you have not
-  played recently.
+- **Shift:** five experiments from at least three pools (at most two per pool), ordered easy → hard.
+  A history-aware selector avoids experiments you played recently (see [architecture](docs/ARCHITECTURE.md)).
+- **Archive:** browse every pool, including pools still in the lab and the Geography Specialist
+  collection; play a single experiment or a one-pool shift. **Stats** shows records per pool.
 
 ### Controls
 
@@ -56,32 +66,33 @@ On this machine Node lives in `D:\tools\node`. If `node` is not found in a fresh
 | `1`, `2` | Choose between ambiguous matches |
 | `Ctrl`+`Enter` | End the experiment early |
 | `M` (outside the input) or `Alt`+`M` | Mute or unmute |
-| `Esc` | Close settings (the timer pauses while settings are open) |
+| `Esc` | Close settings (the timer pauses while settings are open); back to Home from Archive or Stats |
 
 Settings include sound, volume, motion (follow system, reduced or full) and a pattern mode that adds
 hatching to the circles so that they are not distinguished by colour alone. Records, settings, recent
-experiments and flagged answers are stored in this browser's `localStorage` (key `rarity-labs`, schema
-version 1). Use **Export flags** on the shift report to save flags as JSON.
+experiments (the last 150, for the selector's cooldowns), per-pool records and flagged answers are
+stored in this browser's `localStorage` (key `rarity-labs`, schema version 1; older saves merge in). Use **Export flags** on the shift report to save flags as JSON.
 
 ## Content: what ships
 
-- **Pool:** the 193 UN member states plus the Holy See and Palestine (195 countries).
-- **Challenges:** **20** validated experiments (content pack 1.1.0). 7,033 candidate triples were
-  evaluated and 885 passed every validation check. The variety rules and the approved centre size
-  (2–8 answers, or certified empty, with Null-centre designs capped at 40%) are unchanged from pack 1.0.
-  The 11 pack 1.0 experiments (EXP-01 to EXP-11) ship unchanged. The 9 new ones (EXP-12 to EXP-20) come
-  from fact families added in pack 1.1: World Bank income group, surface area, monarchy, OECD and OIC
-  membership. See [docs/CHALLENGE_REVIEW.md](docs/CHALLENGE_REVIEW.md).
-- **Region membership** for every experiment, generated from the data:
-  [content/REGION_REPORT.md](content/REGION_REPORT.md).
-- **Sources and policies:** [content/PROVENANCE.md](content/PROVENANCE.md) and
-  [docs/DATA_POLICY.md](docs/DATA_POLICY.md). These cover UN WPP 2024 population (2023 estimate), the
-  census-based reliability rule (Eritrea is VOID near population thresholds), Caspian-only coasts
-  counting as landlocked, UN M49 continents, Wikidata facts with documented overrides, World Bank income
-  groups and FAO surface area (CC BY 4.0), curated OECD, Arab League, OIC and monarchy lists cross-checked
-  against Wikidata, and pageview-based rarity.
-- **Rarity is estimated** from English Wikipedia pageviews (1 Dec 2025 – 30 Nov 2026) and labelled
+| Pool | Answers | Validated experiments | In PLAY |
+|---|---|---|---|
+| Geography | 195 countries (193 UN members, Holy See, Palestine) | 57: **50 core** + 7 Specialist | yes |
+| Animals | 316 | **53** | yes |
+| Food | 196 | **50** | yes |
+| Everyday Objects | 373 | **45** | not yet: needs 50 (Archive only) |
+
+- A pool joins PLAY at **50 validated core experiments**. Validation rules are identical for every pool and
+  unchanged from pack 1.0; nothing was relaxed to reach a count. Why Objects stops at 45:
+  [docs/CONTENT.md](docs/CONTENT.md#everyday-objects-not-yet-in-play).
+- **Geography 2.0.0** keeps all 20 approved experiments unchanged and adds 37 built on accessible clues:
+  seas, lines of latitude, official languages and name facts. Income, OECD, OIC and demographic clues form
+  the optional Specialist collection, which never appears in PLAY.
+- **Rarity is estimated** from Wikipedia pageviews (and, for curated pools, language editions), labelled
   "est." everywhere. It is a familiarity proxy, not a measure of how often players recall an answer.
+  No percentages are invented.
+- Sources and policies: [content/PROVENANCE.md](content/PROVENANCE.md), [docs/DATA_POLICY.md](docs/DATA_POLICY.md)
+  and the "Sources and uncertainty" section of each pool review.
 
 ## Development
 
@@ -94,9 +105,10 @@ py -3.12 -m venv .venv
 .venv\Scripts\python -m pip install -r pipeline\requirements.txt
 .venv\Scripts\python -m pip install -e pipeline --no-deps
 cd pipeline
-..\.venv\Scripts\python -m pytest -q                 # 30 tests
+..\.venv\Scripts\python -m pytest -q                 # full suite, 46 tests (about 21 minutes: several deterministic Geography builds)
 ..\.venv\Scripts\python -m rarity_pipeline build      # rebuild content/ from committed snapshots (no network)
 ..\.venv\Scripts\python -m rarity_pipeline simulate   # strategy simulation report for the shipped pack
+..\.venv\Scripts\python -m rarity_pipeline build-pools  # curated pools: animals, food, objects (no network)
 ```
 
 `build` is deterministic: the same snapshots and `pipeline/generator.toml` produce byte-identical
@@ -114,7 +126,7 @@ cd web
 npm test             # Vitest: engine golden tests (shared with Python) and UI tests
 npm run typecheck
 npm run build
-npm run qa           # scripted playthrough and screenshots in headless Edge (needs `npm run preview` running)
+npm run qa           # scripted cross-pool shifts at 4 viewports in headless Edge (needs `npm run preview` running)
 ```
 
 ### Everything at once
@@ -130,18 +142,19 @@ The script runs pytest, Vitest, the typecheck and the production build, and stop
 ```
 pipeline/                Python 3.12 offline pipeline
   rarity_pipeline/       fetch, knowledge base, reagents, generator, simulation, export
-  curated/               hand-curated, sourced lists (pool, landlocked, islands, aliases, decoys, policy, overrides)
+  curated/               hand-curated, sourced lists (pool, landlocked, islands, geography_v2, aliases, decoys, policy, overrides)
+  pools/<id>/            curated pools: pool.toml, properties.csv, entities.psv, decoys, policy, familiarity cache
   data/snapshot/         committed source snapshots + MANIFEST.json (sha256)
   generator.toml         every generator threshold
   tests/                 pytest
 content/
-  countries.v1.json      the content pack the game loads (hashed, versioned)
+  countries.v1.json      Geography pack (hashed, versioned); animals/food/objects.v1.json for curated pools
   fixtures/              golden cases generated by Python and replayed by TypeScript
 web/
-  src/engine/            normalise, resolver, challenge decoding, scoring, round and session logic
-  src/ui/                React screens, SVG Venn, audio, storage, styles
+  src/engine/            pool-independent engine: pack registry, global selector, resolver, scoring, rounds
+  src/ui/                Home, Archive, Stats, Play, recap, SVG Venn, audio, storage, styles
   scripts/qa.mjs         Edge-driven playthrough
-docs/                    data policy, challenge review, discovery proposal, screenshots
+docs/                    architecture, content, install, data policy, challenge reviews, screenshots
 scripts/check.ps1        all automated checks
 ```
 
@@ -151,23 +164,22 @@ Python is the reference implementation. The build writes golden fixtures (normal
 distance, scoring cases, resolver cases, and full scripted rounds on real shipped challenges) and the
 TypeScript tests replay them. The two must agree exactly or the tests fail.
 
-## Known limitations (v0.1)
+## Known limitations (V2)
 
-- **Some candidate fact families are unusable.** Fertility, life expectancy, sex ratio and forest cover
-  were evaluated and kept in the knowledge base. At every tested threshold they put too many countries
-  within the uncertainty margin, so the existing usability rule (at most 4 VOID countries) excludes them.
-- **Estimated rarity only.** Observed rarity (how often real players find an answer) needs play data
-  and a backend, which are out of scope for v0.1.
-- **Solo and local only.** No accounts, daily mode, sharing or multiplayer (R14). Flags stay on the
-  device until exported.
-- **Countries pool only.** The Elements pool is out of scope.
-- **Sound-alike matching** (Double Metaphone) is a TypeScript-only last resort after exact and typo
-  matching. It is covered by curated resolver cases, but Python does not mirror it.
-- **Desktop-first keyboard play.** Touch devices work (tap regions for Null claims, tap choices), but
-  the on-screen keyboard covers part of the Venn on small phones; a compact reagent strip stays above
-  the input.
-- **Data currency.** Facts reflect the snapshot dates in `PROVENANCE.md` (for example NATO has 32 members, and 26 pool countries use the euro:
-  21 euro-area members including Bulgaria plus 5 other users). World Bank income groups are revised every 1 July.
-  Rebuilding with fresh snapshots may change challenges. The approved list in `generator.toml` makes the build fail
-  rather than silently drop an approved experiment.
-- **Owner sign-off pending** for the challenge set, including the 9 new experiments (see the review document).
+- **Everyday Objects is not in PLAY** (45 of 50 validated experiments); see [docs/CONTENT.md](docs/CONTENT.md).
+- **No human playtesting yet.** QA is automated: unit and UI tests plus scripted Edge playthroughs at four
+  viewports. Difficulty labels come from a simulated player model, not from players.
+- **Estimated rarity only.** Observed rarity needs play data and a backend, which are out of scope.
+- **Solo and local only.** No accounts, daily mode, sharing or multiplayer. Flags stay on the device until
+  exported. Nothing is deployed; Vercel remains a future option.
+- **Curated pools are hand-curated.** Animals, Food and Objects facts follow stated definitions with
+  uncertain cases VOID, but they have had one curator. Owner sign-off is pending for all new experiments.
+- **Some Geography fact families are unusable** at every tested threshold (fertility, life expectancy,
+  sex ratio, forest cover), because too many countries sit within the uncertainty margin.
+- **Sound-alike matching** (Double Metaphone) is TypeScript-only and not mirrored in Python.
+- **On-screen keyboards.** The play screen compacts itself when a keyboard is open (log and secondary
+  controls hide, the diagram scales), checked in Edge with a 360×340 viewport. Real-device behaviour varies
+  by browser.
+- **Data currency.** Facts reflect the snapshot dates in `PROVENANCE.md`; World Bank income groups change
+  every 1 July. The approved list in `generator.toml` makes a rebuild fail rather than silently drop an
+  approved experiment.

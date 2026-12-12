@@ -1,0 +1,313 @@
+# RARITY LABS V2: final development log
+
+Autonomous session, 12 December 2026. Everything below was produced and checked on this machine. Where a
+requirement is not fully met, it says so.
+
+## Summary
+
+| Requirement | Status |
+|---|---|
+| Instant PLAY, no category screen | **Done.** PLAY starts a mixed five-experiment shift at once |
+| Smart global selector (mixed pools and difficulty, no duplicates, history-aware cooldowns, weighted randomisation) | **Done** |
+| Geography ≥ 50 (keep the 20 existing) | **Done.** 57 validated: 50 core + 7 Specialist; EXP-01..20 unchanged |
+| Animals ≥ 50 | **Done.** 53 validated |
+| Food ≥ 50 (botany and culinary kept separate) | **Done.** 50 validated |
+| Everyday Objects ≥ 50 | **Not met: 45 validated.** Kept out of PLAY automatically; playable from the Archive. Blocker documented in §18 |
+| 200+ validated experiments overall | **205** across the four pools (153 core experiments in the three active pools) |
+| Pool-independent engine | **Done.** A fifth pool is a data folder plus one line in `pack.ts` |
+| Home, Archive, Stats by pool, Settings, personal bests | **Done** |
+| Small-phone keyboard fix | **Done**, verified in Edge with a 360×340 viewport (no real device available) |
+| QA at small phone, large phone, tablet, desktop | **Done** (scripted Edge runs; no human playtesting) |
+| No LLM, GPU, paid service; offline after content preparation | **Done** |
+| Milestone commits with the Quantumcluse identity, no co-author trailers, no push or deploy | **Done** |
+
+## 1. Starting Git commit
+
+`dfdb63c` "M5: new fact families and content pack 1.1 with 20 challenges" (the last commit before V2 work).
+
+## 2. Final Git commit
+
+See §16. The final commit is the M12 documentation commit that contains this file. Its hash is printed in
+the session's final status (a commit cannot contain its own hash).
+
+## 3. Milestones completed
+
+| Milestone | Commit | Content |
+|---|---|---|
+| M6 architecture | `a9f2dc0` | Multi-pack registry, activation rule (`ACTIVE_MIN = 50`), global selector, generic fact explanations, curated-pool pipeline (`pools.py`), schema 2 packs |
+| M7 Animals | `492b47c` | 316 animals, 60 clues, 53 validated experiments |
+| M8 Food | `8bf36ca` | 196 foods, 41 clues, 50 validated experiments |
+| M9 Everyday Objects | `aa8827d` | 373 objects, 51 clues, 45 validated experiments (below activation) |
+| M10 Geography and selector | see §16 | Pack 2.0.0: accessible clue families, Specialist collection, 57 validated (50 core) |
+| M11 UI | see §16 | Home with PLAY, Archive, Stats, pool badges, keyboard-aware layout, per-pool records, 150-entry history, Edge QA at 4 viewports |
+| M12 regression and docs | see §16 | Full regression, decoy wording fix, README, architecture, content, install, provenance, challenge review, this log |
+
+## 4. Files and major components changed
+
+- **Engine** (`web/src/engine/`): `pack.ts` (registry, activation, cross-pack validation), `session.ts`
+  (`pickMixedSession`), `types.ts` (pool noun, accent, `collection`, reagent `yes`/`no`), `challenge.ts`
+  (generic fact text), `round.ts` (pool-aware decoy message).
+- **UI** (`web/src/ui/`): new `home.tsx` (Home, Archive, Stats, PoolBadge, HowTo); `App.tsx` (screens, PLAY,
+  pool shifts, single-experiment play, per-pool records); `hooks.ts` (`useVisualViewport`); `storage.ts`
+  (per-pool rounds and rarest finds, history 150); `screens.tsx`, `Play.tsx` (pool badges, pool nouns);
+  `styles.css` (new screens, keyboard-open layout); `index.html` (`interactive-widget=resizes-content`).
+- **Pipeline** (`pipeline/rarity_pipeline/`): new `pools.py` (curated pools), `kb.py` (geography v2 facts,
+  name facts), `conditions.py` (new reagents, `SPECIALIST_FAMILIES`), `generator.py` (family caps, answer
+  overlap limit), `build.py` (`ship()`: Specialist filter, difficulty scale), `export.py` (pack 2.0.0,
+  `collection`, provenance and review sections), `cli.py` (`fetch-pool`, `build-pools`).
+- **Data**: `pipeline/pools/{animals,food,objects}/`, `pipeline/curated/geography_v2.csv`,
+  `pipeline/generator.toml` (Geography target 60 and proportional caps).
+- **Content**: `content/{countries,animals,food,objects}.v1.json`, fixtures, `PROVENANCE.md`, `REGION_REPORT.md`.
+- **Tests**: `pipeline/tests/test_pools.py` (new), `test_pack_v11.py` (pack 2.0 checks),
+  `web/src/engine/engine.test.ts` (multi-pool and selector), `web/src/ui/App.test.tsx` (Home, Archive, Stats),
+  `web/scripts/qa.mjs` (cross-pool Edge QA).
+- **Docs**: `README.md`, `docs/ARCHITECTURE.md`, `docs/CONTENT.md`, `docs/INSTALL.md` (new),
+  `docs/CHALLENGE_REVIEW.md`, `docs/pools/*.md`, `content/PROVENANCE.md`, screenshots.
+
+## 5. New content pools
+
+- **Animals:** familiar living animals as people name them (species or well-known groups). "Can fly" means
+  powered flight; gliders (flying squirrel, sugar glider, flying fish) are "no". "Has wings" is separate.
+- **Food:** plant foods (fruits, vegetables, nuts, grains, pulses, herbs and spices) as cooks and shoppers name them; dishes, animal products and fungi are out of scope. The culinary family ("Used as a vegetable in the kitchen") and the
+  botany family ("Botanically a fruit", "Botanically a berry") are separate clues.
+- **Everyday Objects:** household and personal objects. Curated categories are labelled "Curated category"
+  in each definition, with a stated rule and edge-case examples.
+- **Geography** (existing) gained accessible clues: five seas, three lines of latitude, four official
+  languages (de jure), and name facts. Specialist families moved out of PLAY.
+
+## 6. Validated experiments per pool
+
+| Pool | Validated | Core (PLAY-eligible) | Specialist | Difficulty of core (easy / medium / hard) | Null-centre designs | In PLAY |
+|---|---|---|---|---|---|---|
+| Geography | **57** | 50 | 7 (EXP-12, 13, 14, 15, 18, 19, 20) | 10 / 18 / 22 | 20 of 57 | yes |
+| Animals | **53** | 53 | 0 | 18 / 18 / 17 | 20 of 53 | yes |
+| Food | **50** | 50 | 0 | 17 / 17 / 16 | 19 of 50 | yes |
+| Everyday Objects | **45** | 45 | 0 | 15 / 15 / 15 | 18 of 45 | **no** (needs 50) |
+
+Every one passed the same validation (centre 2–8 or certified empty; region bounds; ≥ 35 valid answers;
+≤ 3 VOID; ≤ 2 empty regions; evenness ≥ 0.55; ≥ 4 Rare+ answers; clue correlation ≤ 0.30 bits; farming
+< 80%; usable clues only). Variety: two experiments share at most one clue, and high-value answer overlap
+between any two is ≤ 0.50, so weak permutations are not counted as distinct experiments.
+
+## 7. Total
+
+**205 validated experiments** (57 + 53 + 50 + 45). **153** core experiments are in PLAY rotation
+(Geography 50, Animals 53, Food 50).
+
+## 8. Entities and properties per pool
+
+| Pool | Entities | Clues (properties) | Clue families | Facts marked uncertain (VOID) | Decoys | Exclusions |
+|---|---|---|---|---|---|---|
+| Geography | 195 | 98 reagents | 26 | numeric margins near thresholds, plus 7 uncertain rows in `geography_v2.csv` | 66 | 26 |
+| Animals | 316 | 60 | 32 | 78 | 9 | 8 |
+| Food | 196 | 41 | 13 | 19 | 9 | 5 |
+| Everyday Objects | 373 | 51 | 30 | 36 | 6 | 4 |
+
+## 9. Sources and licences
+
+- **Geography:** UN WPP 2024 (CC BY 3.0 IGO), World Bank API (CC BY 4.0), Wikidata (CC0), UN member-state
+  and census pages (names and dates), Wikimedia pageviews (aggregate counts), curated lists with a source
+  column per row (`pipeline/curated/*.csv`, including the new `geography_v2.csv`). Full table with
+  retrieval dates and hashes: `content/PROVENANCE.md`.
+- **Curated pools:** facts curated by hand against each entity's English Wikipedia article (CC BY-SA, used
+  for facts only, no text copied); estimated familiarity from Wikimedia pageviews (1 Dec 2025 – 30 Nov 2026)
+  and Wikidata sitelinks (CC0), cached in `familiarity.csv` with `familiarity.meta.json`. Each pool review
+  (`docs/pools/*.md`) ends with "Sources and uncertainty".
+
+## 10. AI, NLP and knowledge-representation implementation
+
+No LLM, embedding model, GPU or paid API is used at build time or at runtime. All "intelligence" is
+classical and deterministic:
+
+- **Knowledge representation:** each pool is a closed-world fact base with three-valued logic. A fact is
+  true, false or *unknown*; unknown makes the entity VOID for that clue, never a guess. Countries use
+  numeric facts with uncertainty margins (±10%, ±50% without a recent census) that turn near-threshold
+  values into unknowns. Curated pools use tags (`tag`, `?tag`, absent).
+- **Reasoning:** every candidate triple of clues is evaluated over the whole pool to produce the seven Venn
+  regions. Empty regions are *certified* only if no VOID entity could belong there (the Null claim relies on
+  this). Validation includes information-theoretic clue correlation (mutual information), region evenness
+  (normalised entropy) and strategy simulation (spam, farming, hunting player models).
+- **NLP for answers:** Unicode normalisation and alias tables; conservative Damerau-Levenshtein typo
+  matching scaled by word length; Double Metaphone sound-alike fallback; ambiguity resolution ("Congo",
+  "Korea"); duplicate detection; decoy and policy lists, with a build check that no decoy sits within typo
+  distance of a real answer. Python is the reference; TypeScript replays golden fixtures from every pool.
+- **Rarity:** estimated familiarity, then estimated rarity tier. Countries use pageview percentiles. Curated
+  pools average two within-pool percentiles (pageviews and language editions), so a common vegetable is not
+  ranked against famous countries and pageviews alone are not treated as universal. Observed player
+  frequency is not collected and never claimed. No percentages are shown as player data.
+
+## 11. Smart selection algorithm
+
+`pickMixedSession` in `web/src/engine/session.ts` (details in `docs/ARCHITECTURE.md`):
+
+1. **Eligible:** pools with ≥ 50 core experiments (now Geography, Animals, Food). Specialist experiments
+   are never drawn. If no pool qualified, pools with ≥ 5 would be used, so a development build still plays.
+2. **Plan:** weighted choice of difficulty plans: E-M-M-H-H (55%), E-E-M-H-H (20%), E-M-M-M-H (25%).
+3. **Weights:** an experiment played within the last 20 plays of its own pool (capped at 60% of the pool) is
+   excluded while alternatives exist; up to 60 plays back, recency lowers its weight; unplayed experiments
+   get 1.6×.
+4. **Constraints:** five distinct experiments, at most 2 per pool, at least 3 pools.
+5. **Randomisation:** 48 seeded attempts, scored for spread, difficulty fit and freshness; the best is
+   played, ordered easy → hard. The seed comes from the clock, so there is no fixed rotation.
+6. **History:** the last 150 played ids persist in `localStorage`.
+
+A Vitest case checks 30 consecutive shifts with the shipped packs. Each shift has three pools, at most two
+experiments per pool, no Objects and no Specialist experiments, and no repeats inside the per-pool cooldown.
+The 150 plays cover at least 130 different experiments.
+
+## 12. Visual and UX improvements
+
+- **Home:** PLAY is the dominant control (Enter also starts). Chips show the active pools and the pools still
+  in the lab with their progress (for example "in the lab · 45/50"). Archive, Stats, How to play and Settings
+  are secondary.
+- **Archive:** a tab per pool with the pool definition and rarity basis; core and Specialist collections;
+  play any single experiment or a one-pool shift; personal best per experiment.
+- **Stats:** shifts, best shift, rarest find, then per pool: rounds, explored experiments, best round,
+  rarest find.
+- **Pool identity:** an accent-coloured pool badge on the intro, HUD (wider screens) and shift report; the
+  input placeholder and messages use the pool noun ("Type a food").
+- **Small phones:** `useVisualViewport` detects an on-screen keyboard or short screen. The play screen then
+  hides the top bar, log and secondary buttons, compacts the HUD and scales the diagram to the visible
+  height, so the input, clues and diagram stay visible together.
+- Existing arcade identity, animations, reduced-motion handling, pattern mode and contrast are preserved.
+  New controls have visible focus outlines and 44px touch targets.
+- **Copy fix:** curated-pool decoy messages now read "Foxglove is a poisonous plant, not a food."
+
+## 13. Test results
+
+Final regression, run on the committed M11 code with `powershell -ExecutionPolicy Bypass -File scripts\check.ps1`
+(the script stops at the first failure):
+
+```
+=== pytest (pipeline) ===
+..............................................                           [100%]
+46 passed in 1264.76s (0:21:04)
+
+=== vitest (web) ===
+ Test Files  2 passed (2)
+      Tests  37 passed (37)
+
+=== typecheck (web) ===          (no errors)
+
+=== build (web) ===
+✓ 45 modules transformed.
+dist/assets/index-BEZ1x2Pc.js   1,293.47 kB │ gzip: 219.11 kB
+✓ built in 416ms
+
+All checks passed.
+check_exit=0
+```
+
+Along the way:
+
+- The first full pytest run after the Geography rebuild had **2 failures out of 46**:
+  - `test_target_reached_without_relaxing` still expected the shipped count to reach the target (57 < 60);
+  - `test_determinism` still called the pre-V2 selection, without the Specialist filter or the difficulty scale.
+
+  Both were test updates, not content changes: the target is now an upper bound with ≥ 50 core required, and
+  the determinism test calls `build.ship()`, the build's own path. The rerun passed: 23 passed in 0:23:02,
+  then 46/46 in the final regression above.
+- New tests:
+  - **pytest:** pack 2.0 core and Specialist split, EXP-12..20 difficulty unchanged, curated geography facts,
+    caps proportional to the pack 1.0 share, no Specialist family in a new experiment;
+  - **Vitest:** selector with the shipped packs over 30 shifts; Home, PLAY, Archive (Specialist, single
+    experiment) and Stats.
+
+## 14. Browser QA results
+
+`node scripts/qa.mjs` against `npm run preview` in headless Microsoft Edge (playwright-core). These are scripted
+playthroughs, not human playtests.
+
+| Viewport | Rounds played | Pools played | Answers on the board |
+|---|---|---|---|
+| Desktop 1440×900 (3 PLAY shifts + 1 Archive round) | 16 | Geography 6, Food 5, Animals 4, Objects 1 | 303 |
+| Tablet 820×1180 (1 shift + Archive) | 6 | Food 2, Geography 2, Animals 1, Objects 1 | 114 |
+| Large phone 430×932 (1 shift + Archive) | 6 | Food 2, Animals 2, Geography 1, Objects 1 | 120 |
+| Small phone 360×640 (1 shift + Archive) | 6 | Animals 2, Geography 2, Food 1, Objects 1 | 120 |
+| Keyboard open, 360×340 | input and top of the diagram visible | | |
+
+- **34 rounds**, all four pools, **46 of 46 checks passed**, **0 console errors**.
+- Every PLAY shift had five experiments from three pools. PLAY was visible without scrolling at every viewport.
+- Records persisted per pool (for example desktop `poolRounds` Geography 6, Food 5, Animals 4, Objects 1;
+  history 16 entries).
+- In each round the script typed rare answers per region, a pool decoy (3-second penalty), a Null claim and
+  ended early.
+- The first run found one problem: the keyboard-open layout did not trigger, because there was no
+  layout-viewport difference to detect. Detection was reworked (tallest height at this width, plus short
+  screens), and the check now passes.
+- Screenshots were reviewed by eye (Home, play, Archive, small phone, keyboard open). The review led to two
+  fixes: a smaller Home orb on phones, and the decoy wording ("is a poisonous plant").
+
+## 15. Build verification
+
+- `npm run build` (Vite 8): 45 modules, JS 1,293 kB minified (219 kB gzip), CSS 69 kB. The only warning is
+  the 500 kB chunk-size advisory, caused by the four bundled content packs.
+- `npm run typecheck`: no errors.
+- Geography build: `[build] pool 195 | candidates 23190 | passed 2775 | shipped 57 | pack 2.0.0 sha256 a75c8bad5427`.
+  The pack hash was identical across rebuilds, and the determinism test passes.
+- Curated pools (`build-pools`): animals 30,860 candidates → 893 passed → 53 shipped; food 7,480 → 602 → 50;
+  objects 17,889 → 838 → 45.
+- The game runs offline from `dist/`; no network request is needed at runtime.
+
+## 16. Git history and identities
+
+| Commit | Author / committer | Message |
+|---|---|---|
+| `dfdb63c` | Quantumcluse | M5 (start point) |
+| `a9f2dc0` | Quantumcluse | M6: pool-independent architecture, global session selector and curated-pool pipeline |
+| `492b47c` | Quantumcluse | M7: Animals pool with 53 validated experiments |
+| `8bf36ca` | Quantumcluse | M8: Food pool with 50 validated experiments |
+| `aa8827d` | Quantumcluse | M9: Everyday Objects pool, 45 validated experiments (below activation) |
+| `5c089ad` | Quantumcluse | M10: Geography pack 2.0 with 50 core experiments and a Specialist collection |
+| `0b83c66` | Quantumcluse | M11: Home with instant PLAY, Archive, Stats by pool and a keyboard-aware phone layout |
+| (final) | Quantumcluse | M12: regression, documentation and V2 final log (this file) |
+
+- Every commit has author and committer `Quantumcluse <154213656+Quantumcluse@users.noreply.github.com>`,
+  set per command with `git -c user.name=… -c user.email=…`. The global Git configuration was not changed.
+- No `Co-Authored-By` or other trailers.
+- History was not rewritten or reset. Nothing was pushed, no repository was created and nothing was deployed.
+
+## 17. How to launch
+
+```powershell
+cd D:\antigravity\Rarity-Labs\web
+$env:Path = "D:\tools\node;$env:Path"
+npm run build
+npm run preview        # open http://localhost:4173 and press PLAY (or Enter)
+```
+
+`npm run dev` (port 5173) also works. No network is needed. Full instructions: `docs/INSTALL.md`.
+
+## 18. Remaining limitations
+
+- **Everyday Objects: 45 of 50.** Validation was not relaxed. Most object triples leave regions empty
+  (10,078 rejections) or fail evenness (7,519). Adding objects to fill intersections pushes common classes
+  past the region caps (60 for single regions, 15 for two-circle regions). Only 97 of 838 validated candidates
+  have a populated centre, and Null designs are capped at 40%. The pool needs a few more independent,
+  objectively decidable clue families and an independent review.
+- **No human playtesting.** Difficulty labels come from simulated player models, and QA is scripted.
+- **On-screen keyboard behaviour** was verified by viewport simulation in Edge, not on physical phones.
+- **One curator** for Animals, Food and Objects facts. Owner sign-off is pending for all new experiments
+  (Geography EXP-21..57 and every curated-pool experiment).
+- Estimated rarity only; no observed player frequency.
+- The production bundle is about 1.3 MB of JavaScript (minified, before gzip), because the four packs are bundled (Vite warns at
+  500 kB). It loads once and plays offline.
+
+## 19. Features deliberately postponed
+
+- Multiplayer (two to five private players): the selector is seedable and packs are static, so a shared seed
+  can drive identical shifts later.
+- Daily mode, accounts, sharing, an observed-rarity backend.
+- Deployment (Vercel is a future option). Nothing was pushed or deployed.
+- Lazy loading of packs (code splitting), postponed until there are more pools.
+
+## 20. Recommended next milestone
+
+**M13: Objects activation and real-player validation.**
+
+1. Add three to five objectively decidable Objects clue families (for example a sourced standard such as
+   IEC appliance classes), have a second person review the curated classifications, and rebuild. The pool
+   activates automatically at 50.
+2. Run a small human playtest (5–10 players, all four viewports, real phones) to calibrate difficulty labels
+   and check the keyboard layout on iOS Safari and Android Chrome.
+3. Owner review of the new experiments using `docs/CHALLENGE_REVIEW.md` and `docs/pools/*.md`.
