@@ -79,9 +79,13 @@ filters them out). Core PLAY therefore has 50 Geography experiments.
   - Adding more objects to fill the intersections pushes common classes such as "Found in the kitchen"
     or "Made mainly of metal" past the region caps (60 for single regions, 15 for two-circle regions).
   - Only 97 of 838 validated candidates have a populated centre, and Null designs are capped at 40%.
-  - Five more experiments need about five more independent, objectively decidable clue families (for
-    example a sourced standard such as IEC appliance classes) and an independent review of the curated
-    classifications.
+  - Five more experiments need about five more independent, objectively decidable clue families and an
+    independent review of the curated classifications.
+- **M13 research (12 December 2026): still 45.** Nine standards were evaluated. The four with full
+  classifications (WIPO Nice class 11, the EU energy label, UK hand-luggage rules and the EU single-use
+  plastics ban) add no experiment alongside the existing 45. The best combination with Nice classes
+  7, 8 and 21 reaches 48. The pack was not changed. Sources, edge cases and results:
+  [M13_OBJECTS_RESEARCH.md](M13_OBJECTS_RESEARCH.md).
 - The engine keeps the pool out of PLAY automatically until `coreChallenges(objects) ≥ 50`.
 
 ## Curated pool file format (`pipeline/pools/<id>/`)

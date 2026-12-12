@@ -12,7 +12,7 @@ requirement is not fully met, it says so.
 | Geography ≥ 50 (keep the 20 existing) | **Done.** 57 validated: 50 core + 7 Specialist; EXP-01..20 unchanged |
 | Animals ≥ 50 | **Done.** 53 validated |
 | Food ≥ 50 (botany and culinary kept separate) | **Done.** 50 validated |
-| Everyday Objects ≥ 50 | **Not met: 45 validated.** Kept out of PLAY automatically; playable from the Archive. Blocker documented in §18 |
+| Everyday Objects ≥ 50 | **Not met: 45 validated.** Kept out of PLAY automatically; playable from the Archive. Blocker documented in §18; M13 standards research (§21) did not close it |
 | 200+ validated experiments overall | **205** across the four pools (153 core experiments in the three active pools) |
 | Pool-independent engine | **Done.** A fifth pool is a data folder plus one line in `pack.ts` |
 | Home, Archive, Stats by pool, Settings, personal bests | **Done** |
@@ -284,7 +284,8 @@ npm run preview        # open http://localhost:4173 and press PLAY (or Enter)
   (10,078 rejections) or fail evenness (7,519). Adding objects to fill intersections pushes common classes
   past the region caps (60 for single regions, 15 for two-circle regions). Only 97 of 838 validated candidates
   have a populated centre, and Null designs are capped at 40%. The pool needs a few more independent,
-  objectively decidable clue families and an independent review.
+  objectively decidable clue families and an independent review. The M13 standards research (§21) found
+  none that add five experiments.
 - **No human playtesting.** Difficulty labels come from simulated player models, and QA is scripted.
 - **On-screen keyboard behaviour** was verified by viewport simulation in Edge, not on physical phones.
 - **One curator** for Animals, Food and Objects facts. Owner sign-off is pending for all new experiments
@@ -303,7 +304,8 @@ npm run preview        # open http://localhost:4173 and press PLAY (or Enter)
 
 ## 20. Recommended next milestone
 
-**M13: Objects activation and real-player validation.**
+**M13: Objects activation and real-player validation.** (Step 1 was attempted on 12 December 2026 and fell
+short; see §21.)
 
 1. Add three to five objectively decidable Objects clue families (for example a sourced standard such as
    IEC appliance classes), have a second person review the curated classifications, and rebuild. The pool
@@ -311,3 +313,28 @@ npm run preview        # open http://localhost:4173 and press PLAY (or Enter)
 2. Run a small human playtest (5–10 players, all four viewports, real phones) to calibrate difficulty labels
    and check the keyboard layout on iOS Safari and Android Chrome.
 3. Owner review of the new experiments using `docs/CHALLENGE_REVIEW.md` and `docs/pools/*.md`.
+
+## 21. M13: Everyday Objects clue-family research (12 December 2026)
+
+**Result: shortfall. No content change; Everyday Objects stays at 45 and out of PLAY.** Full report with
+sources, classifications, edge cases and decisions: [docs/M13_OBJECTS_RESEARCH.md](docs/M13_OBJECTS_RESEARCH.md).
+
+| Candidate family (authoritative source) | Objects true / VOID | Shipped with the existing 45 pinned | Decision |
+|---|---|---|---|
+| WIPO Nice Classification class 11, NCL 13-2026 | 31 / 3 | 45 (+0) | rejected: unpinned it reaches 50, but only by replacing 25 experiments, and only 4 of the 50 use it |
+| EU energy label (Reg. 2017/1369 and delegated acts) | 10 / 1 | 45 (+0), no new validated candidates | rejected: too few objects |
+| Banned from UK hand luggage (GOV.UK; EU 2015/1998 Att. 4-C) | 24 / 4 | 45 (+0), no new validated candidates | rejected: duplicates tool and blade |
+| EU single-use plastics ban (Dir. 2019/904 Annex B) | 8 / 2 | 45 (+0) | rejected: too few objects |
+| Nice classes 7, 8, 21 (with 11) | 15, 29, 54 | 48 (+3, all class 7) | rejected: class 7 duplicates "Has a motor" |
+
+IEC 61140 protection classes, IEC 60529 IP codes, WCO HS chapters, WEEE categories and the Toy Safety
+Directive were rejected without a build (classification varies by model or material, or repeats an existing family).
+
+**Finding for the owner.** The unpinned class 11 build shipped 46 experiments that use only existing clues,
+all valid before M13. The seeded greedy search, not validation, is what holds the current data at 45. Changing
+the search would replace many existing experiments, so this is left as an owner decision.
+
+**Tests** (`scripts/check.ps1`): pytest **46 passed** (30 min 30 s, content and pipeline unchanged). The
+web checks on the unchanged M12 web code: Vitest 37/37, typecheck clean, production build OK. Every
+`[constraints]` and `[selection]` value was left unchanged. The research builds ran in a scratch copy
+outside the repository.

@@ -167,6 +167,7 @@ TypeScript tests replay them. The two must agree exactly or the tests fail.
 ## Known limitations (V2)
 
 - **Everyday Objects is not in PLAY** (45 of 50 validated experiments); see [docs/CONTENT.md](docs/CONTENT.md).
+  The M13 standards research did not close the gap: [docs/M13_OBJECTS_RESEARCH.md](docs/M13_OBJECTS_RESEARCH.md).
 - **No human playtesting yet.** QA is automated: unit and UI tests plus scripted Edge playthroughs at four
   viewports. Difficulty labels come from a simulated player model, not from players.
 - **Estimated rarity only.** Observed rarity needs play data and a backend, which are out of scope.
