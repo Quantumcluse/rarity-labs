@@ -46,6 +46,9 @@ export function useSystemReducedMotion(): boolean {
  * keyboard has taken a large share of the tallest height seen at this width (works whether the
  * browser resizes the layout viewport or only the visual one), or the screen itself is short
  * (landscape phones). The play screen then fits the input and the diagram into what is visible.
+ * Also toggles `phone-landscape` for a short screen held sideways: wider than the tallest height seen
+ * at this width. Media orientation cannot tell this apart from a portrait phone whose keyboard has
+ * shrunk the layout viewport (interactive-widget=resizes-content), but the tallest height can.
  */
 export function useVisualViewport(): void {
   useEffect(() => {
@@ -65,6 +68,7 @@ export function useVisualViewport(): void {
       const keyboard = tallest - vv.height > 140;
       const open = window.innerWidth <= 980 && (keyboard || vv.height <= 520);
       root.classList.toggle('kb-open', open);
+      root.classList.toggle('phone-landscape', window.innerWidth > tallest && tallest <= 520);
       if (open && keyboard && window.scrollY > 0 && vv.offsetTop === 0) window.scrollTo(0, 0);
     };
     update();
@@ -76,6 +80,7 @@ export function useVisualViewport(): void {
       vv.removeEventListener('scroll', update);
       window.removeEventListener('resize', update);
       root.classList.remove('kb-open');
+      root.classList.remove('phone-landscape');
     };
   }, []);
 }

@@ -3761,3 +3761,200 @@ body {
     min-height: 56px;
   }
 }
+
+/* ==========================================================================
+   Responsive refinements
+   ========================================================================== */
+/* Narrow and tall screens (tablets in portrait, phones): the HUD takes two rows,
+   round | score | timer, then the goals across the full width. */
+@media (max-width: 999px), (max-aspect-ratio: 13/10) {
+  .arena-hud {
+    grid-template-areas: 'exp score timer' 'goal goal goal';
+    row-gap: 8px;
+  }
+  .hud-center {
+    display: contents;
+  }
+  .arena .hud-score {
+    grid-area: score;
+  }
+  .arena .goal-bar {
+    grid-area: goal;
+    width: calc(100% + 100px); /* full width, also under the sound/settings buttons */
+  }
+  .arena .stars-meter {
+    margin-bottom: 14px;
+  }
+}
+
+/* Keyboard open on a phone or tablet in portrait: the HUD, clues and console tighten so
+   the clues, the diagram and the answer bar all stay in view above the keyboard. */
+.kb-open .screen.play.arena {
+  gap: 6px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+.kb-open .arena-hud {
+  row-gap: 5px;
+}
+.kb-open .arena .hud-score strong,
+.kb-open .arena .hud-timer strong {
+  font-size: 1.45rem;
+}
+.kb-open .arena .hud-exp strong {
+  font-size: 1.1rem;
+}
+.kb-open .arena .hud-timer .beaker {
+  width: 14px;
+  height: 24px;
+}
+.kb-open .arena .stars-meter {
+  margin-bottom: 0;
+}
+.kb-open .arena .sm-star small,
+.kb-open .arena .spectrum-pips small {
+  display: none;
+}
+.kb-open .arena .clue {
+  min-height: 34px;
+  padding: 3px 6px;
+  font-size: 0.78rem;
+}
+.kb-open .arena-msg {
+  min-height: 30px;
+}
+.kb-open .arena .cmd {
+  min-height: 48px;
+}
+.kb-open .cmd-go {
+  height: 38px;
+}
+.kb-open .arena .rim-letter {
+  display: none;
+}
+
+/* Phones held sideways (and short, wide windows): the board on the left at full height, a side
+   column with the HUD, the three conditions stacked, and the console at its foot. The class comes
+   from useVisualViewport, which tells a sideways phone from a portrait one with its keyboard up. */
+.phone-landscape .screen.play.arena {
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 42%);
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+  grid-template-areas: 'board hud' 'board clues' 'board .' 'board console';
+  gap: 8px 16px;
+  padding: 8px max(var(--pad), env(safe-area-inset-right)) max(8px, env(safe-area-inset-bottom)) max(var(--pad), env(safe-area-inset-left));
+}
+.phone-landscape .app.playing .topbar {
+  display: flex;
+  padding: 8px max(12px, env(safe-area-inset-right)) 0 0;
+}
+.phone-landscape .app.playing .icon-btn {
+  width: 34px;
+  height: 34px;
+}
+.phone-landscape .arena-hud {
+  padding-right: 84px;
+}
+.phone-landscape .arena .goal-bar {
+  width: calc(100% + 84px);
+}
+.phone-landscape .arena .hud-exp .pool-badge {
+  display: none;
+}
+.phone-landscape .arena .clue-bar {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 5px;
+}
+.phone-landscape .arena .clue {
+  min-height: 0;
+  justify-content: flex-start;
+  text-align: left;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  border-radius: 10px;
+}
+.phone-landscape .arena .clue i {
+  display: inline-grid;
+  font-size: 0.72rem;
+}
+.phone-landscape .arena .rim-letter {
+  display: grid;
+}
+.phone-landscape .arena-console {
+  width: 100%;
+  grid-template-areas: 'msg tools' 'cmd cmd';
+  align-items: center;
+  column-gap: 8px;
+}
+.phone-landscape .arena-msg {
+  justify-content: flex-start;
+  min-height: 30px;
+}
+.phone-landscape .arena .feedback {
+  text-align: left;
+  font-size: 0.82rem;
+}
+.phone-landscape .arena .hint-line {
+  font-size: 0.8rem;
+}
+.phone-landscape .cmd-go .go-label,
+.phone-landscape .tool span {
+  display: none;
+}
+.phone-landscape .tool {
+  min-width: 40px;
+  height: 32px;
+  padding: 4px 6px;
+}
+.phone-landscape .arena-tools {
+  border-radius: 10px;
+}
+/* sideways with the keyboard up: keep score, time, the conditions and the answer bar; the
+   tools join the answer bar and the message line goes (answers still fly onto the board) */
+@media (max-height: 300px) {
+  .phone-landscape .screen.play.arena {
+    grid-template-rows: auto auto minmax(0, 1fr) auto;
+    gap: 5px 14px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+  }
+  .phone-landscape .arena-hud {
+    min-height: 30px;
+  }
+  .phone-landscape .arena .goal-bar,
+  .phone-landscape .arena-msg {
+    display: none;
+  }
+  .phone-landscape .arena-console {
+    grid-template-areas: 'cmd tools';
+  }
+  .phone-landscape .arena .clue-bar {
+    gap: 3px;
+  }
+  .phone-landscape .arena .clue {
+    padding: 2px 8px;
+    font-size: 0.76rem;
+    border-width: 1.5px;
+  }
+  .phone-landscape .arena .cmd {
+    min-height: 44px;
+  }
+  .phone-landscape .cmd-go {
+    height: 34px;
+  }
+}
+/* very narrow phones: a slightly smaller score and streak so the HUD row never collides */
+@media (max-width: 400px) {
+  .arena .hud-score strong {
+    font-size: 1.75rem;
+  }
+  .arena .streak {
+    padding: 1px 6px;
+    font-size: 0.72rem;
+  }
+  .arena .streak b {
+    font-size: 0.85rem;
+  }
+  .arena .hud-timer strong {
+    font-size: 1.6rem;
+  }
+}
