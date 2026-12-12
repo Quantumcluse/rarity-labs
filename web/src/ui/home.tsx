@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { ACTIVE_MIN, coreChallenges, isActive, poolTitle, type ChallengeRef } from '../engine/pack';
 import type { Challenge, ContentPack } from '../engine/types';
-import { dayKey, liveStreak, rankFor, rankProgress, starsText } from '../engine/progress';
+import { dailyRef, dayKey, liveStreak, rankFor, rankProgress, starsText } from '../engine/progress';
 import type { SaveData } from './storage';
 import { TierBadge } from './screens';
 
@@ -24,21 +24,22 @@ interface HomeProps {
   packs: ContentPack[];
   save: SaveData;
   onPlay: () => void;
-  onClassic: () => void;
   onDaily: () => void;
   onArchive: () => void;
   onStats: () => void;
   onSettings: () => void;
 }
 
-export function Home({ packs, save, onPlay, onClassic, onDaily, onArchive, onStats, onSettings }: HomeProps) {
+export function Home({ packs, save, onPlay, onDaily, onArchive, onStats, onSettings }: HomeProps) {
   const [howTo, setHowTo] = useState(false);
   const today = dayKey();
+  const daily = useMemo(() => dailyRef(packs, today), [packs, today]);
   const dailyScore = save.daily.scores[today];
   const dayStreak = liveStreak(save.daily, today);
   const rank = rankFor(save.records.lifetimePoints);
   const starTotal = Object.values(save.records.stars).reduce((n, v) => n + v, 0);
   const starMax = packs.reduce((n, p) => n + p.challenges.length * 3, 0);
+  const active = packs.filter((p) => isActive(p));
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Enter' && !(e.target instanceof HTMLButtonElement) && !(e.target instanceof HTMLInputElement)) onPlay();
@@ -57,20 +58,20 @@ export function Home({ packs, save, onPlay, onClassic, onDaily, onArchive, onSta
         <h1 className="logo">
           RARITY<span>LABS</span>
         </h1>
-        <p className="tagline">Seven quick prompts. Thirty seconds each. Rare answers win.</p>
+        <p className="tagline">Three conditions. Sixty seconds. Name what fits.</p>
         <div className="title-actions">
           <button className="btn primary big play-btn" onClick={onPlay} autoFocus>
             PLAY <kbd>Enter</kbd>
           </button>
         </div>
-        {(
-          <button className={`daily-card ${dailyScore !== undefined ? 'done' : ''}`} onClick={onDaily} aria-label="Daily challenge">
+        {daily && (
+          <button className={`daily-card ${dailyScore !== undefined ? 'done' : ''}`} onClick={onDaily} aria-label="Daily experiment">
             <span className="daily-icon" aria-hidden="true">
               {dailyScore !== undefined ? '✓' : '◷'}
             </span>
             <span className="daily-text">
-              <strong>Daily challenge</strong>
-              <small>{dailyScore !== undefined ? `Done today: ${dailyScore} pts. Play again for fun.` : 'Seven prompts, the same for everyone today.'}</small>
+              <strong>Daily experiment</strong>
+              <small>{dailyScore !== undefined ? `Done today: ${dailyScore} pts. Play again for fun.` : `${daily.challenge.title}. Same for everyone today.`}</small>
             </span>
             <span className="daily-streak" title="Days in a row">
               <b className="mono">{dayStreak}</b>
@@ -91,16 +92,13 @@ export function Home({ packs, save, onPlay, onClassic, onDaily, onArchive, onSta
           </div>
         </div>
         <ul className="pool-chips" aria-label="Pools in today's rotation">
-          {packs.map((p) => (
+          {active.map((p) => (
             <li key={p.packId}>
               <PoolBadge pack={p} />
             </li>
           ))}
         </ul>
         <nav className="home-nav" aria-label="More">
-          <button className="btn ghost classic-btn" onClick={onClassic}>
-            Classic
-          </button>
           <button className="btn ghost" onClick={onArchive}>
             Archive
           </button>
@@ -143,13 +141,14 @@ export function HowTo() {
     <div className="howto panel">
       <ol>
         <li>
-          <b>Quickfire</b> (PLAY): seven prompts such as <em>Name foods: Often green + Originally from Asia</em>. You get thirty seconds for each. Type as many
-          answers as you can, pressing <kbd>Enter</kbd> after each.
+          Three <b className="ca">conditions</b>, one per <b className="cb">circle</b>. Type anything that fits and press <kbd>Enter</kbd>: it flies to the{' '}
+          <b className="cc">region</b> it belongs to.
         </li>
-        <li>Rare answers win: common 10, uncommon 20, rare 40, exotic 70, legendary 100. At the end you see the rare ones you missed.</li>
-        <li>Wrong answers are free. Only answers from outside the category (Texas for countries) cost 3 seconds.</li>
+        <li>More circles, more points: 10, 30 or 80, times up to ×5 for rare answers. Light all regions for +100.</li>
+        <li>Fill the bar to win ★ stars. Stuck? Tap 💡 Hint (three per round, free).</li>
+        <li>Only answers from outside the pool (Texas for countries) cost 3 seconds. Everything else is free.</li>
         <li>
-          <b>Classic</b>: three conditions on a Venn diagram, sixty seconds. Overlaps score more.
+          <b>∅ Null claim</b>: bet that a region is empty. +60 if right, −60 if wrong.
         </li>
       </ol>
       <p className="fine">Rarity is estimated from Wikipedia readership: a familiarity guess, not a measure of how often players recall an answer.</p>

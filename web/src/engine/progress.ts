@@ -38,17 +38,19 @@ interface SimStats {
 }
 
 /**
- * Star thresholds from the pack's simulated players: 1 star beats the novice's best strategy,
- * 2 the regular player's, 3 the expert's. Rounded to tidy numbers; always strictly increasing.
+ * Star thresholds from the pack's simulated players, set so a first star comes early:
+ * 1 star at half the novice's best strategy, 2 at the novice's best, 3 at the regular player's
+ * (beating the expert is left as a bragging right). Tidy numbers; always strictly increasing.
  */
 export function starThresholds(challenge: Challenge): [number, number, number] {
   const sim = (challenge as Challenge & { stats?: SimStats }).stats?.simulation;
   const best = (s?: Sim) => (s ? Math.max(...Object.values(s)) : 0);
   const tidy = (x: number) => Math.max(10, Math.round(x / 10) * 10);
-  const n = tidy(best(sim?.novice) || 150);
-  const r = Math.max(n + 10, tidy(best(sim?.regular) || 300));
-  const e = Math.max(r + 10, tidy(best(sim?.expert) || 500));
-  return [n, r, e];
+  const novice = best(sim?.novice) || 150;
+  const one = tidy(novice / 2);
+  const two = Math.max(one + 10, tidy(novice));
+  const three = Math.max(two + 10, tidy(best(sim?.regular) || 300));
+  return [one, two, three];
 }
 
 export function starsFor(challenge: Challenge, points: number): 0 | 1 | 2 | 3 {

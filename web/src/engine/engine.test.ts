@@ -6,7 +6,7 @@ import resolverCases from '@content/fixtures/resolver_cases.json';
 import scoringCases from '@content/fixtures/scoring_cases.json';
 import { ChallengeView, factText } from './challenge';
 import { damerauLevenshtein, fuzzyBudget, normalize } from './normalize';
-import { ACTIVE_MIN, PACK, PACKS, activePacks, findChallenge, playChallenges, FAR_CLUES, validatePack, validatePacks } from './pack';
+import { ACTIVE_MIN, PACK, PACKS, activePacks, findChallenge, playChallenges, FAR_CLUES, DRY_CLUES, validatePack, validatePacks } from './pack';
 import poolResolverCases from '@content/fixtures/pool_resolver_cases.json';
 import { Resolver } from './resolver';
 import { RoundEngine } from './round';
@@ -298,14 +298,16 @@ describe('global session selector', () => {
 });
 
 describe('PLAY rotation for players outside Europe and North America', () => {
-  it('leaves out experiments with Western-leaning clues but keeps them in the Archive', () => {
+  it('leaves out experiments with Western-leaning or dry clues but keeps them in the Archive', () => {
     for (const pack of PACKS) {
-      const far = new Set(FAR_CLUES[pack.packId] ?? []);
+      const far = new Set([...(FAR_CLUES[pack.packId] ?? []), ...(DRY_CLUES[pack.packId] ?? [])]);
       const play = playChallenges(pack);
       for (const c of play) expect(c.reagents.some((r) => far.has(r.id))).toBe(false);
       // nothing is deleted: the Archive still lists every validated experiment
       expect(pack.challenges.length).toBeGreaterThanOrEqual(play.length);
     }
-    expect(playChallenges(PACK).length).toBeGreaterThanOrEqual(20);
+    // enough left for variety: Geography keeps everyday clues such as Landlocked, Drives on the left, In Africa
+    expect(playChallenges(PACK).length).toBeGreaterThanOrEqual(10);
+    for (const pack of activePacks(PACKS)) expect(playChallenges(pack).length).toBeGreaterThanOrEqual(10);
   });
 });

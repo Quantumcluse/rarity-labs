@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react';
 import { createPortal } from 'react-dom';
 import { RoundEngine, type RoundSummary, type SubmitResult } from '../engine/round';
-import { streaks } from '../engine/progress';
+import { starThresholds, streaks } from '../engine/progress';
 import type { Resolver } from '../engine/resolver';
 import { article, nounOf } from '../engine/pack';
 import { REGIONS, type ContentPack, type Entity, type Region, type Tier } from '../engine/types';
@@ -50,6 +50,25 @@ function shortMessage(r: SubmitResult): string {
   }
 }
 
+/** A big centre-screen word for the moments worth celebrating, with a burst at the region. */
+interface Callout {
+  id: number;
+  text: string;
+  tier: Tier;
+  depth: number;
+  x: number;
+  y: number;
+}
+
+const TIER_WORD: Partial<Record<Tier, string>> = { rare: 'RARE', exotic: 'EXOTIC', anomaly: 'LEGENDARY' };
+const DEPTH_WORD = ['', '', 'DOUBLE', 'TRIPLE'];
+export const HINTS_PER_ROUND = 3;
+
+function calloutText(tier: Tier, depth: number): string | null {
+  const words = [TIER_WORD[tier], DEPTH_WORD[depth]].filter(Boolean);
+  return words.length ? `${words.join(' ')}!` : null;
+}
+
 interface Gain {
   id: number;
   points: number;
@@ -88,6 +107,12 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
   const [freshId, setFreshId] = useState<string | null>(null);
   const [shake, setShake] = useState(0);
   const [penaltyFlash, setPenaltyFlash] = useState(0);
+  const [callout, setCallout] = useState<Callout | null>(null);
+  const [starPop, setStarPop] = useState<{ n: number; key: number } | null>(null);
+  const [hint, setHint] = useState<{ id: string; text: string; key: number } | null>(null);
+  const [hintsLeft, setHintsLeft] = useState(HINTS_PER_ROUND);
+  const starsEarned = useRef(0);
+  const goals = useMemo(() => starThresholds(ch), [ch]);
   const [timeLeft, setTimeLeft] = useState(roundMs);
   const deadline = useRef(performance.now() + roundMs);
   const pausedAt = useRef<number | null>(null);
@@ -160,8 +185,20 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
         setGain({ id, points: r.points, tier: r.entity!.tier, decayed: !!r.decayed });
         setPulse({ region: r.region!, key: id, tier: r.entity!.tier });
         setFreshId(r.entity!.id);
-        setFlyers((f) => [...f.slice(-3), { id, name: r.entity!.name, region: r.region!, tier: r.entity!.tier, path: flightPath(r.region!) }]);
+        const path = flightPath(r.region!);
+        setFlyers((f) => [...f.slice(-3), { id, name: r.entity!.name, region: r.region!, tier: r.entity!.tier, path }]);
         window.setTimeout(() => setFlyers((f) => f.filter((x) => x.id !== id)), 1900);
+        const word = calloutText(r.entity!.tier, r.region!.length);
+        if (word) setCallout({ id, text: word, tier: r.entity!.tier, depth: r.region!.length, x: path.mx, y: path.my });
+        if (hint && hint.id === r.entity!.id) setHint(null);
+        // a star reached mid-round is a moment of its own
+        const pts = engine.runningPoints;
+        const stars = goals.filter((g) => pts >= g).length;
+        if (stars > starsEarned.current) {
+          starsEarned.current = stars;
+          window.setTimeout(() => sfx.star(stars - 1), 180);
+          setStarPop({ n: stars, key: id });
+        }
         break;
       }
       case 'DECOY_VERIFIED':
@@ -198,6 +235,29 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
     const my = stage ? stage.top + (L.anchor[region].y / VB.h) * stage.height : sy;
     const visible = tray && tray.height > 0;
     return { sx, sy, mx, my, ex: visible ? tray.left + 70 : mx, ey: visible ? tray.top + 22 : my + 60 };
+  };
+
+  /** A free nudge: the most familiar answer not found yet, in an empty region (overlaps first). */
+  const giveHint = () => {
+    if (hintsLeft <= 0 || done.current) return;
+    const logged = new Set(engine.log.map((l) => l.entity?.id).filter(Boolean) as string[]);
+    const byId = new Map(pack.entities.map((e) => [e.id, e]));
+    const order = [...engine.view.scoringRegions].sort((a, b) => engine.countIn(a) - engine.countIn(b) || b.length - a.length);
+    for (const region of order) {
+      const pick = engine.view.regions[region]
+        .filter((id) => !logged.has(id))
+        .map((id) => byId.get(id)!)
+        .sort((a, b) => b.pct - a.pct)[0];
+      if (!pick) continue;
+      const letters = pick.name.replace(/[^\p{L}]/gu, '').length;
+      const where = region.split('').join(' + ');
+      counter.current += 1;
+      setHint({ id: pick.id, text: `Starts with “${pick.name[0]}”, ${letters} letters, fits ${where}`, key: counter.current });
+      setHintsLeft((n) => n - 1);
+      sfx.nullArm();
+      break;
+    }
+    inputRef.current?.focus();
   };
 
   const submit = () => {
@@ -294,9 +354,13 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
   const secs = timeLeft / 1000;
   const frac = timeLeft / roundMs;
   const run = streaks(engine.log).current;
+  const roundPts = engine.runningPoints;
+  const goalTop = goals[2];
+  const lit = engine.view.scoringRegions.filter((r) => counts[r] > 0).length;
+  const allRegions = engine.view.scoringRegions.length;
 
   return (
-    <div className={`screen play ${shake ? `shake-${shake % 2}` : ''}`} data-testid="play">
+    <div className={`screen play ${shake ? `shake-${shake % 2}` : ''} ${secs <= 10 ? 'final' : ''}`} data-testid="play">
       <header className="hud">
         <div className="hud-exp">
           <strong>
@@ -342,6 +406,34 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
         ))}
       </div>
 
+      <div className="goal-bar">
+        <div className="stars-meter" aria-label={`Round points ${roundPts}. Stars at ${goals.join(', ')}`}>
+          <div className="sm-fill" style={{ width: `${Math.min(100, (roundPts / goalTop) * 100)}%` }} />
+          {goals.map((g) => (
+            <span key={g} className={`sm-star ${roundPts >= g ? 'got' : ''}`} style={{ left: `${(g / goalTop) * 100}%` }}>
+              <b>★</b>
+              <small className="mono">{g}</small>
+            </span>
+          ))}
+          {starPop && (
+            <span key={starPop.key} className="star-pop" aria-live="polite">
+              {'★'.repeat(starPop.n)}
+            </span>
+          )}
+        </div>
+        <div
+          className={`spectrum-pips ${lit === allRegions && allRegions > 0 ? 'full' : ''}`}
+          title={`Answer in all ${allRegions} regions for +${pack.scoring.full_spectrum_bonus}`}
+        >
+          {engine.view.scoringRegions.map((r) => (
+            <i key={r} className={`pip d${r.length} ${counts[r] > 0 ? 'on' : ''}`} />
+          ))}
+          <small>
+            {lit}/{allRegions} <b>+{pack.scoring.full_spectrum_bonus}</b>
+          </small>
+        </div>
+      </div>
+
       <main className="play-main">
         <section className="play-venn">
           <Venn
@@ -357,7 +449,18 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
             compact
           />
           {createPortal(
-            flyers.map((f) => (
+            <>
+              {callout && (
+                <div key={callout.id} className={`callout tier-${callout.tier} d${callout.depth}`} aria-hidden="true">
+                  <span className="callout-word">{callout.text}</span>
+                  <span className="burst" style={{ left: callout.x, top: callout.y }}>
+                    {Array.from({ length: 14 }, (_, i) => (
+                      <i key={i} style={{ ['--a' as string]: `${(360 / 14) * i}deg`, ['--d' as string]: `${50 + ((i * 37) % 40)}px` }} />
+                    ))}
+                  </span>
+                </div>
+              )}
+              {flyers.map((f) => (
               <span
                 key={f.id}
                 className={`flyer tier-${f.tier} d${f.region.length}`}
@@ -367,7 +470,8 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
                 {f.name}
                 <i className={`rg rg-${f.region}`}>{f.region.split('').join('+')}</i>
               </span>
-            )),
+              ))}
+            </>,
             document.body,
           )}
         </section>
@@ -407,6 +511,11 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
                 <strong>NULL CLAIM</strong> Tap a region you think is empty: +{pack.scoring.null_confirmed} if right, {pack.scoring.null_refuted} if wrong.
               </div>
             )}
+            {hint && (
+              <div key={hint.key} className="hint-line" role="status">
+                <b>💡</b> {hint.text}
+              </div>
+            )}
             <div id="feedback" className={`feedback ${feedback ? `o-${feedback.r.outcome}` : ''}`} aria-live="polite">
               {feedback && feedback.r.outcome !== 'PLACED' && (
                 <span key={feedback.key} className="fb-line">
@@ -428,6 +537,9 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
               )}
             </div>
             <div className="actions">
+              <button className="btn ghost hint-btn" onClick={giveHint} disabled={hintsLeft <= 0} title="A free hint: the start of an answer you have not found">
+                💡 Hint {hintsLeft}
+              </button>
               <button
                 className={`btn ghost null-btn ${mode === 'null' ? 'active' : ''}`}
                 onClick={toggleNull}

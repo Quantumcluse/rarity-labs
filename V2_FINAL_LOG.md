@@ -463,3 +463,26 @@ Requested by the owner: make the game as fun as a fast rare-answer trivia game, 
 Pakistani names in prompts, Quickfire flow and timeout). Edge QA 125/125 including Quickfire on four
 viewports and the keyboard-open phone. Fixed: the Ctrl+Enter that ends a game no longer also triggers
 "Play again".
+
+## 26. M18: back to the Venn game, made more fun (12 December 2026)
+
+The owner found Quickfire (M17) "another krillion rip off and not even that fun" and chose to return to
+their three-circle game. They named four problems: boring questions, too hard to score, no excitement,
+bland look and feel.
+
+- **Quickfire removed.** PLAY, the daily experiment and the home screen are back to the Venn game.
+- **Boring questions:** `DRY_CLUES` keeps technical clues out of PLAY and the daily (exact areas,
+  population under 1 million, density, tropic lines; botanical families; Chinese zodiac and word tricks).
+  Those experiments stay in the Archive and the packs are unchanged. PLAY now has Geography 11 and
+  Animals 38 experiments.
+- **Too hard to score:** stars come earlier: 1 star at half the simulated novice's best strategy,
+  2 at the novice's best, 3 at the regular player's (typical targets 140 / 270 / 320, were about
+  300 / 500 / 800). Three free **hints** per round give the first letter, length and region of the most
+  familiar answer not yet found, in an empty region.
+- **Excitement:** a star goal bar under the clues (each star reached pops with a sound), region pips
+  that light up toward the +100 Full Spectrum bonus, big callouts with a particle burst (DOUBLE!,
+  TRIPLE!, RARE!, EXOTIC!, LEGENDARY!), and a pulsing red edge in the last ten seconds.
+- Scoring is unchanged (still identical to `scoring_ref.py`).
+
+**Tests:** Vitest 53/53 (new: dry clues stay out of PLAY, goal bar, hints, region pips). Edge QA 115/115 on
+five viewports including the keyboard-open 360x340 phone.

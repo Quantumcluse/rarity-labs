@@ -103,27 +103,8 @@ async function run(name, viewport, { sessions = 1, rounds = 5, extras = true } =
   await page.waitForTimeout(500);
   await page.screenshot({ path: `${out}${name}-1-home.png` });
   check(`${name}: PLAY button visible without scrolling`, await inViewport(page, '.play-btn'));
-  // Quickfire (PLAY): seven prompts back to back, then the reveal
-  await page.click('.play-btn');
-  await page.waitForSelector('[data-testid=quick]');
-  check(`${name}: Quickfire prompt and input visible`, (await inViewport(page, '.q-clues')) && (await inViewport(page, '#qcmd')));
-  for (let p = 0; p < 7; p++) {
-    for (const w of ['india', 'dog', 'apple', 'chair', 'tomato', 'cat', 'knife', 'china']) {
-      await page.fill('#qcmd', w);
-      await page.press('#qcmd', 'Enter');
-    }
-    if (p === 0) await page.screenshot({ path: `${out}${name}-q1-play.png` });
-    await page.press('#qcmd', 'Control+Enter');
-    await page.waitForTimeout(120);
-  }
-  await page.waitForSelector('[data-testid=quick-results]');
-  check(`${name}: Quickfire reveal lists seven prompts`, (await page.locator('.qr-item').count()) === 7);
-  await page.waitForTimeout(900);
-  await page.screenshot({ path: `${out}${name}-q2-results.png`, fullPage: true });
-  await page.click('text=Home');
-  await page.waitForSelector('[data-testid=title]');
   for (let s = 0; s < sessions; s++) {
-    await page.click('.classic-btn');
+    await page.click('.play-btn');
     const pools = [];
     for (let i = 0; i < rounds; i++) pools.push(await playRound(page, name, s === 0 && i === 0));
     check(`${name} shift ${s + 1}: five experiments, ${new Set(pools).size} pools`, pools.length === rounds, pools.join(','));
@@ -162,14 +143,6 @@ async function keyboardFit() {
   page.on('pageerror', (e) => errors.push(`keyboard: ${e.message}`));
   await page.goto(url);
   await page.click('.play-btn');
-  await page.waitForSelector('[data-testid=quick]');
-  await page.focus('#qcmd');
-  await page.waitForTimeout(300);
-  await page.screenshot({ path: `${out}keyboard-360x340-quick.png` });
-  check('keyboard-open phone: Quickfire input visible', await inViewport(page, '#qcmd'));
-  check('keyboard-open phone: Quickfire prompt visible', await inViewport(page, '.q-clues'));
-  await page.goto(url);
-  await page.click('.classic-btn');
   await page.waitForSelector('[data-testid=play]');
   await page.focus('#cmd');
   await page.waitForTimeout(300);

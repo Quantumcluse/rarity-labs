@@ -35,9 +35,19 @@ export const FAR_CLUES: Record<string, string[]> = {
   objects: ['rg'],
 };
 
+/**
+ * Clues too dry or technical for a quick, fun round (exact areas and densities, tropic lines,
+ * botanical families, word tricks). Like FAR_CLUES, their experiments stay in the Archive.
+ */
+export const DRY_CLUES: Record<string, string[]> = {
+  countries: ['area_lt_10000', 'area_lt_1000', 'area_lt_50000', 'pop_lt_1m', 'sparse_lt_10', 'line_capricorn', 'line_cancer'],
+  food: ['be', 'dr', 'ros', 'api', 'bra', 'gra', 'all'],
+  animals: ['zod', 'short', 'hidden'],
+};
+
 /** Core experiments that PLAY and the daily experiment draw from. */
 export function playChallenges(pack: ContentPack): Challenge[] {
-  const far = new Set(FAR_CLUES[pack.packId] ?? []);
+  const far = new Set([...(FAR_CLUES[pack.packId] ?? []), ...(DRY_CLUES[pack.packId] ?? [])]);
   return coreChallenges(pack).filter((c) => !c.reagents.some((r) => far.has(r.id)));
 }
 
