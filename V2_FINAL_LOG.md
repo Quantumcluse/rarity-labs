@@ -377,3 +377,39 @@ Screenshots in `docs/screenshots/` were refreshed.
 **Limitations:** star thresholds come from simulated players, not real ones, and may need calibration
 after playtesting. The daily experiment is chosen on the device from the local date, so players in
 different time zones change over at different moments. There is no server-side leaderboard.
+
+## 23. M15: calmer play screen and a rotation for Pakistani players (12 December 2026)
+
+Requested by the owner: no screen between experiments, the conditions in big readable text, answers
+that show where they belong and then move out of the way, much less text, one How to play, and
+questions a player in Pakistan can enjoy (too many felt American or European).
+
+**Play screen**
+- The 3-second "Reagents loaded" intro is gone: PLAY and Next go straight into the experiment.
+- The three conditions sit in a large clue bar above the diagram; the circles carry only A, B, C.
+- The diagram shows counts only. Each correct answer leaves the input, flies to its region with the
+  conditions it meets (for example "Kenya B+C"), pauses, then drops into an answer tray at the bottom,
+  so the diagram never fills up. Reduced motion skips the flight.
+- Shorter feedback ("Not in the list. No penalty."), whole-second timer, no log or eyebrow labels, and
+  the diagram is sized so the whole round, tray included, fits on a 1440x900 screen.
+- How to play is four lines; Home has one tagline and no "in the lab" list (the Archive still has it).
+
+**Content for Pakistani players** (no experiment, fact or validation rule changed)
+- 251 Roman Urdu / Pakistani names are now accepted answers: 137 food (aloo, bhindi, baingan, palak,
+  amrood, shimla mirch, haldi, chai...), 53 animal (sher, hathi, mor, bhains...), 61 object (almirah,
+  chappal, belan, pankha...). Names shared by two answers ask which one (nimbu: lemon or lime).
+  Rebuilt with `build-pools`: every challenge is byte-identical; only `keys` and pack hashes changed.
+- PLAY and the daily experiment skip experiments that use Western-leaning clues (`FAR_CLUES` in
+  `web/src/engine/pack.ts`): EU, euro, NATO, OECD, Baltic, Caribbean, Western Europe; the alcoholic
+  drink clue for food; garden shed or garage for objects. They remain in the Archive. The PLAY
+  rotation is now Geography 28, Animals 53, Food 46 (Objects still in the lab with 40 of 45).
+
+**Tests:** Vitest **49/49** (new: rotation filter, Urdu names), typecheck clean, production build OK.
+Edge QA `scripts/qa.mjs` **115/115** checks, no console errors, including the 360x340 keyboard-open
+phone (conditions and input visible). pytest was not re-run (only aliases changed; the build passed
+its own alias validation).
+
+**Limitations / for the owner:** typo tolerance can link a word from another pool to a new name
+(in a food round "chair" reads as chai and gives Tea). The pools still lack some South Asian staples
+(cricket bat, pressure cooker, markhor, bottle gourd); adding them needs new curated entities with
+familiarity data. OIC and Commonwealth clues suit this audience; OIC is still Specialist only.

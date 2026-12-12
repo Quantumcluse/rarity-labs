@@ -25,6 +25,8 @@ interface Props {
   onRegion?: (r: Region) => void;
   patterns?: boolean;
   labels: [string, string, string];
+  /** Play mode: no answer tags, big counts in each region, letters only on the circles (the clue bar shows the text). */
+  compact?: boolean;
   children?: ReactNode;
 }
 
@@ -59,7 +61,7 @@ function RegionShape({ r, className }: { r: Region; className: string }) {
   return node;
 }
 
-export function Venn({ chips, counts, totals, certified, nullMode, claimable, claimed, pulse, onRegion, patterns, labels, children }: Props) {
+export function Venn({ chips, counts, totals, certified, nullMode, claimable, claimed, pulse, onRegion, patterns, labels, compact = false, children }: Props) {
   const L = layout();
   const byRegion = useMemo(() => {
     const out: Record<Region, ChipData[]> = { A: [], B: [], C: [], AB: [], AC: [], BC: [], ABC: [] };
@@ -79,16 +81,29 @@ export function Venn({ chips, counts, totals, certified, nullMode, claimable, cl
   const notMasks: string[] = ['A', 'B', 'C', 'AB', 'AC', 'BC'];
 
   return (
-    <div className={`venn ${nullMode ? 'is-null-mode' : ''} ${patterns ? 'has-patterns' : ''}`}>
+    <div className={`venn ${nullMode ? 'is-null-mode' : ''} ${patterns ? 'has-patterns' : ''} ${compact ? 'compact' : ''}`}>
       <div className="venn-labels top">
-        <span className="reagent-label a">
-          <i>A</i>
-          {labels[0]}
-        </span>
-        <span className="reagent-label b">
-          <i>B</i>
-          {labels[1]}
-        </span>
+        {compact ? (
+          <>
+            <span className="venn-letter a" aria-hidden="true">
+              A
+            </span>
+            <span className="venn-letter b" aria-hidden="true">
+              B
+            </span>
+          </>
+        ) : (
+          <>
+            <span className="reagent-label a">
+              <i>A</i>
+              {labels[0]}
+            </span>
+            <span className="reagent-label b">
+              <i>B</i>
+              {labels[1]}
+            </span>
+          </>
+        )}
       </div>
       <div className="venn-stage" onClick={handleClick} role={onRegion ? 'group' : undefined} aria-label={onRegion ? 'Venn regions' : undefined}>
         <svg viewBox={`0 0 ${VB.w} ${VB.h}`} className="venn-svg" aria-hidden="true">
@@ -165,7 +180,7 @@ export function Venn({ chips, counts, totals, certified, nullMode, claimable, cl
             const total = totals?.[r];
             return (
               <div key={r} className={`region-layer r-${r}`}>
-                {shown.map((c, i) => (
+                {!compact && shown.map((c, i) => (
                   <div
                     key={`${c.entity.id}${c.ghost ? '-g' : ''}`}
                     className={`chip tier-${c.entity.tier} ${c.ghost ? 'ghost' : ''} ${c.fresh ? 'fresh' : ''}`}
@@ -180,8 +195,8 @@ export function Venn({ chips, counts, totals, certified, nullMode, claimable, cl
                 ))}
                 {(count > 0 || total !== undefined || nullMode || certified?.includes(r)) && (
                   <div
-                    className={`badge ${nullMode ? (claimable?.(r) ? 'claim' : 'claim off') : ''} ${certified?.includes(r) ? 'certified' : ''}`}
-                    style={pct(L.badge[r])}
+                    className={`badge ${nullMode ? (claimable?.(r) ? 'claim' : 'claim off') : ''} ${certified?.includes(r) ? 'certified' : ''} ${compact ? 'big' : ''}`}
+                    style={pct(compact ? L.anchor[r] : L.badge[r])}
                   >
                     {nullMode ? (
                       <>
@@ -217,10 +232,16 @@ export function Venn({ chips, counts, totals, certified, nullMode, claimable, cl
         </div>
       </div>
       <div className="venn-labels bottom">
-        <span className="reagent-label c">
-          <i>C</i>
-          {labels[2]}
-        </span>
+        {compact ? (
+          <span className="venn-letter c" aria-hidden="true">
+            C
+          </span>
+        ) : (
+          <span className="reagent-label c">
+            <i>C</i>
+            {labels[2]}
+          </span>
+        )}
       </div>
     </div>
   );

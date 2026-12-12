@@ -216,7 +216,9 @@
    "name": "Almond",
    "keys": [
     "almond",
-    "almonds"
+    "almonds",
+    "badaam",
+    "badam"
    ],
    "pct": 78.974,
    "tier": "common",
@@ -325,7 +327,9 @@
    "name": "Apple",
    "keys": [
     "apple",
-    "apples"
+    "apples",
+    "saib",
+    "seb"
    ],
    "pct": 99.744,
    "tier": "common",
@@ -379,7 +383,9 @@
    "name": "Apricot",
    "keys": [
     "apricot",
-    "apricots"
+    "apricots",
+    "khubani",
+    "khurmani"
    ],
    "pct": 30.769,
    "tier": "rare",
@@ -543,6 +549,8 @@
    "keys": [
     "aubergine",
     "aubergines",
+    "baingan",
+    "bengan",
     "brinjal",
     "eggplant"
    ],
@@ -708,7 +716,8 @@
    "name": "Banana",
    "keys": [
     "banana",
-    "bananas"
+    "bananas",
+    "kela"
    ],
    "pct": 99.744,
    "tier": "common",
@@ -762,7 +771,8 @@
    "name": "Barley",
    "keys": [
     "barley",
-    "barleys"
+    "barleys",
+    "jau"
    ],
    "pct": 93.846,
    "tier": "common",
@@ -873,7 +883,9 @@
     "bay leaf",
     "bay leafs",
     "bay leaves",
-    "laurel"
+    "laurel",
+    "tej patta",
+    "tez patta"
    ],
    "pct": 15.385,
    "tier": "rare",
@@ -928,7 +940,8 @@
    "keys": [
     "beet",
     "beetroot",
-    "beetroots"
+    "beetroots",
+    "chukandar"
    ],
    "pct": 37.692,
    "tier": "uncommon",
@@ -986,6 +999,7 @@
     "capsicum",
     "green pepper",
     "red pepper",
+    "shimla mirch",
     "sweet pepper"
    ],
    "pct": 32.308,
@@ -1152,6 +1166,7 @@
    "keys": [
     "black pepper",
     "black peppers",
+    "kali mirch",
     "pepper",
     "peppercorn",
     "peppercorns"
@@ -1866,6 +1881,8 @@
    "id": "cabbage",
    "name": "Cabbage",
    "keys": [
+    "band gobi",
+    "bandh gobi",
     "cabbage",
     "cabbages",
     "red cabbage"
@@ -2031,7 +2048,9 @@
    "keys": [
     "cardamom",
     "cardamoms",
-    "cardamon"
+    "cardamon",
+    "elaichi",
+    "ilaichi"
    ],
    "pct": 55.385,
    "tier": "uncommon",
@@ -2085,7 +2104,8 @@
    "name": "Carrot",
    "keys": [
     "carrot",
-    "carrots"
+    "carrots",
+    "gajar"
    ],
    "pct": 72.821,
    "tier": "common",
@@ -2139,7 +2159,8 @@
    "name": "Cashew",
    "keys": [
     "cashew",
-    "cashews"
+    "cashews",
+    "kaju"
    ],
    "pct": 89.744,
    "tier": "common",
@@ -2250,7 +2271,10 @@
    "name": "Cauliflower",
    "keys": [
     "cauliflower",
-    "cauliflowers"
+    "cauliflowers",
+    "gobhi",
+    "gobi",
+    "phool gobi"
    ],
    "pct": 36.41,
    "tier": "uncommon",
@@ -2689,8 +2713,13 @@
    "id": "chickpea",
    "name": "Chickpea",
    "keys": [
+    "chana",
+    "chanay",
+    "channa",
     "chickpea",
     "chickpeas",
+    "cholay",
+    "chole",
     "garbanzo",
     "garbanzo bean"
    ],
@@ -2750,7 +2779,10 @@
     "chilli",
     "chilli pepper",
     "chillis",
-    "jalapeno"
+    "hari mirch",
+    "jalapeno",
+    "lal mirch",
+    "mirch"
    ],
    "pct": 77.949,
    "tier": "common",
@@ -2858,7 +2890,8 @@
    "name": "Cinnamon",
    "keys": [
     "cinnamon",
-    "cinnamons"
+    "cinnamons",
+    "dalchini"
    ],
    "pct": 82.051,
    "tier": "common",
@@ -2912,7 +2945,8 @@
    "name": "Clove",
    "keys": [
     "clove",
-    "cloves"
+    "cloves",
+    "laung"
    ],
    "pct": 82.564,
    "tier": "common",
@@ -3024,7 +3058,9 @@
    "name": "Coconut",
    "keys": [
     "coconut",
-    "coconuts"
+    "coconuts",
+    "khopra",
+    "nariyal"
    ],
    "pct": 45.641,
    "tier": "uncommon",
@@ -3135,7 +3171,9 @@
    "keys": [
     "cilantro",
     "coriander",
-    "corianders"
+    "corianders",
+    "dhania",
+    "dhaniya"
    ],
    "pct": 91.795,
    "tier": "common",
@@ -3299,7 +3337,9 @@
    "keys": [
     "cucumber",
     "cucumbers",
-    "gherkin"
+    "gherkin",
+    "kheera",
+    "khira"
    ],
    "pct": 81.538,
    "tier": "common",
@@ -3353,7 +3393,10 @@
    "name": "Cumin",
    "keys": [
     "cumin",
-    "cumins"
+    "cumins",
+    "jeera",
+    "zeera",
+    "zira"
    ],
    "pct": 57.949,
    "tier": "uncommon",
@@ -3462,7 +3505,9 @@
    "name": "Date",
    "keys": [
     "date",
-    "dates"
+    "dates",
+    "khajoor",
+    "khajur"
    ],
    "pct": 86.667,
    "tier": "common",
@@ -3736,7 +3781,8 @@
    "keys": [
     "fennel",
     "fennels",
-    "florence fennel"
+    "florence fennel",
+    "saunf"
    ],
    "pct": 74.872,
    "tier": "common",
@@ -3844,6 +3890,8 @@
    "id": "fig",
    "name": "Fig",
    "keys": [
+    "anjeer",
+    "anjir",
     "fig",
     "figs"
    ],
@@ -3898,6 +3946,7 @@
    "id": "flax",
    "name": "Flax",
    "keys": [
+    "alsi",
     "flax",
     "flaxes",
     "flaxseed",
@@ -3955,7 +4004,10 @@
    "name": "Garlic",
    "keys": [
     "garlic",
-    "garlics"
+    "garlics",
+    "lahsun",
+    "lehsan",
+    "lehsun"
    ],
    "pct": 78.462,
    "tier": "common",
@@ -4008,6 +4060,7 @@
    "id": "ginger",
    "name": "Ginger",
    "keys": [
+    "adrak",
     "ginger",
     "gingers"
    ],
@@ -4172,6 +4225,8 @@
    "id": "grape",
    "name": "Grape",
    "keys": [
+    "angoor",
+    "angur",
     "grape",
     "grapes"
    ],
@@ -4336,6 +4391,8 @@
    "id": "guava",
    "name": "Guava",
    "keys": [
+    "amrood",
+    "amrud",
     "guava",
     "guavas"
    ],
@@ -4556,7 +4613,8 @@
    "name": "Jackfruit",
    "keys": [
     "jackfruit",
-    "jackfruits"
+    "jackfruits",
+    "kathal"
    ],
    "pct": 85.641,
    "tier": "common",
@@ -4719,6 +4777,7 @@
    "id": "jujube",
    "name": "Jujube",
    "keys": [
+    "ber",
     "chinese date",
     "jujube",
     "jujubes",
@@ -4888,6 +4947,7 @@
    "keys": [
     "kidney bean",
     "kidney beans",
+    "rajma",
     "red kidney bean"
    ],
    "pct": 2.564,
@@ -5271,7 +5331,9 @@
    "name": "Lemon",
    "keys": [
     "lemon",
-    "lemons"
+    "lemons",
+    "nimboo",
+    "nimbu"
    ],
    "pct": 90.256,
    "tier": "common",
@@ -5380,7 +5442,8 @@
    "name": "Lentil",
    "keys": [
     "lentil",
-    "lentils"
+    "lentils",
+    "masoor"
    ],
    "pct": 72.308,
    "tier": "common",
@@ -5491,7 +5554,9 @@
    "name": "Lime",
    "keys": [
     "lime",
-    "limes"
+    "limes",
+    "nimboo",
+    "nimbu"
    ],
    "pct": 20.0,
    "tier": "rare",
@@ -5653,6 +5718,7 @@
    "id": "loquat",
    "name": "Loquat",
    "keys": [
+    "lokat",
     "loquat",
     "loquats"
    ],
@@ -5708,6 +5774,7 @@
    "name": "Lychee",
    "keys": [
     "lichee",
+    "lichi",
     "litchi",
     "lychee",
     "lychees"
@@ -5819,10 +5886,13 @@
    "id": "maize",
    "name": "Maize",
    "keys": [
+    "bhutta",
     "corn",
     "corn on the cob",
     "maize",
     "maizes",
+    "makai",
+    "makki",
     "sweet corn",
     "sweetcorn"
    ],
@@ -5878,6 +5948,9 @@
    "name": "Mandarin",
    "keys": [
     "clementine",
+    "kinnow",
+    "kinnu",
+    "kino",
     "mandarin",
     "mandarin orange",
     "mandarins",
@@ -5935,6 +6008,7 @@
    "id": "mango",
    "name": "Mango",
    "keys": [
+    "aam",
     "mango",
     "mangoes",
     "mangos"
@@ -6101,6 +6175,8 @@
     "cantaloupe",
     "honeydew",
     "honeydew melon",
+    "kharbooza",
+    "kharbuza",
     "melon",
     "melons",
     "muskmelon"
@@ -6159,6 +6235,8 @@
     "mint",
     "mints",
     "peppermint",
+    "podina",
+    "pudina",
     "spearmint"
    ],
    "pct": 39.744,
@@ -6213,7 +6291,9 @@
    "name": "Mulberry",
    "keys": [
     "mulberries",
-    "mulberry"
+    "mulberry",
+    "shahtoot",
+    "shehtoot"
    ],
    "pct": 63.077,
    "tier": "common",
@@ -6325,7 +6405,8 @@
     "mustard",
     "mustard seed",
     "mustard seeds",
-    "mustards"
+    "mustards",
+    "sarson"
    ],
    "pct": 1.026,
    "tier": "anomaly",
@@ -6433,6 +6514,7 @@
    "id": "nutmeg",
    "name": "Nutmeg",
    "keys": [
+    "jaiphal",
     "nutmeg",
     "nutmegs"
    ],
@@ -6543,8 +6625,12 @@
    "id": "okra",
    "name": "Okra",
    "keys": [
+    "bhindi",
     "gumbo",
     "ladies fingers",
+    "lady finger",
+    "lady fingers",
+    "ladyfinger",
     "okra",
     "okras"
    ],
@@ -6654,7 +6740,10 @@
    "name": "Onion",
    "keys": [
     "onion",
-    "onions"
+    "onions",
+    "piaz",
+    "pyaaz",
+    "pyaz"
    ],
    "pct": 87.692,
    "tier": "common",
@@ -6707,6 +6796,7 @@
    "id": "orange",
    "name": "Orange",
    "keys": [
+    "malta",
     "orange",
     "oranges"
    ],
@@ -6818,6 +6908,7 @@
    "keys": [
     "papaya",
     "papayas",
+    "papita",
     "pawpaw"
    ],
    "pct": 79.487,
@@ -7092,6 +7183,8 @@
     "garden pea",
     "green pea",
     "mangetout",
+    "matar",
+    "mattar",
     "pea",
     "peas",
     "snow pea"
@@ -7147,6 +7240,8 @@
    "id": "peach",
    "name": "Peach",
    "keys": [
+    "aadu",
+    "aaru",
     "nectarine",
     "peach",
     "peaches"
@@ -7204,6 +7299,8 @@
    "keys": [
     "groundnut",
     "monkey nut",
+    "moongphali",
+    "mungphali",
     "peanut",
     "peanuts"
    ],
@@ -7258,6 +7355,8 @@
    "id": "pear",
    "name": "Pear",
    "keys": [
+    "naashpati",
+    "nashpati",
     "pear",
     "pears"
    ],
@@ -7366,6 +7465,8 @@
    "id": "persimmon",
    "name": "Persimmon",
    "keys": [
+    "amlok",
+    "japani phal",
     "kaki",
     "persimmon",
     "persimmons",
@@ -7587,6 +7688,7 @@
    "id": "pistachio",
    "name": "Pistachio",
    "keys": [
+    "pista",
     "pistachio",
     "pistachioes",
     "pistachios"
@@ -7697,6 +7799,8 @@
    "id": "plum",
    "name": "Plum",
    "keys": [
+    "aloo bukhara",
+    "alubukhara",
     "damson",
     "greengage",
     "plum",
@@ -7753,6 +7857,8 @@
    "id": "pomegranate",
    "name": "Pomegranate",
    "keys": [
+    "anaar",
+    "anar",
     "pomegranate",
     "pomegranates"
    ],
@@ -7863,6 +7969,8 @@
    "id": "potato",
    "name": "Potato",
    "keys": [
+    "aloo",
+    "alu",
     "potato",
     "potatoes",
     "potatos"
@@ -7974,6 +8082,8 @@
    "id": "pumpkin",
    "name": "Pumpkin",
    "keys": [
+    "halwa kaddu",
+    "kaddu",
     "pumpkin",
     "pumpkins"
    ],
@@ -8192,6 +8302,8 @@
    "name": "Radish",
    "keys": [
     "daikon",
+    "mooli",
+    "muli",
     "radish",
     "radishes"
    ],
@@ -8519,6 +8631,7 @@
    "id": "rice",
    "name": "Rice",
    "keys": [
+    "chawal",
     "rice",
     "rices"
    ],
@@ -8847,8 +8960,10 @@
    "id": "saffron",
    "name": "Saffron",
    "keys": [
+    "kesar",
     "saffron",
-    "saffrons"
+    "saffrons",
+    "zafran"
    ],
    "pct": 76.154,
    "tier": "common",
@@ -8958,7 +9073,8 @@
     "sesame",
     "sesame seed",
     "sesame seeds",
-    "sesames"
+    "sesames",
+    "til"
    ],
    "pct": 70.769,
    "tier": "common",
@@ -9343,6 +9459,7 @@
    "id": "spinach",
    "name": "Spinach",
    "keys": [
+    "palak",
     "spinach",
     "spinaches"
    ],
@@ -9398,6 +9515,7 @@
    "name": "Spring onion",
    "keys": [
     "green onion",
+    "hara pyaz",
     "scallion",
     "spring onion",
     "spring onions"
@@ -9453,6 +9571,8 @@
    "id": "star anise",
    "name": "Star anise",
    "keys": [
+    "badian",
+    "badiyan",
     "star anise",
     "star anises"
    ],
@@ -9617,6 +9737,7 @@
    "id": "sugarcane",
    "name": "Sugarcane",
    "keys": [
+    "ganna",
     "sugar cane",
     "sugarcane",
     "sugarcanes"
@@ -9784,6 +9905,8 @@
    "name": "Sweet potato",
    "keys": [
     "kumara",
+    "shakar kandi",
+    "shakarkandi",
     "sweet potato",
     "sweet potatoes",
     "sweet potatos"
@@ -9839,6 +9962,7 @@
    "id": "tamarind",
    "name": "Tamarind",
    "keys": [
+    "imli",
     "tamarind",
     "tamarinds"
    ],
@@ -9893,6 +10017,7 @@
    "id": "taro",
    "name": "Taro",
    "keys": [
+    "arvi",
     "dasheen",
     "taro",
     "taroes",
@@ -10003,6 +10128,8 @@
    "id": "tea",
    "name": "Tea",
    "keys": [
+    "chai",
+    "chaye",
     "tea",
     "tea leaves",
     "tea plant",
@@ -10168,6 +10295,8 @@
    "id": "tomato",
    "name": "Tomato",
    "keys": [
+    "tamatar",
+    "timatar",
     "tomato",
     "tomatoes",
     "tomatos"
@@ -10223,6 +10352,7 @@
    "id": "turmeric",
    "name": "Turmeric",
    "keys": [
+    "haldi",
     "turmeric",
     "turmerics"
    ],
@@ -10277,6 +10407,8 @@
    "id": "turnip",
    "name": "Turnip",
    "keys": [
+    "shalgam",
+    "shaljam",
     "turnip",
     "turnips"
    ],
@@ -10385,6 +10517,7 @@
    "id": "walnut",
    "name": "Walnut",
    "keys": [
+    "akhrot",
     "walnut",
     "walnuts"
    ],
@@ -10602,6 +10735,8 @@
    "id": "watermelon",
    "name": "Watermelon",
    "keys": [
+    "tarbooz",
+    "tarbuz",
     "watermelon",
     "watermelons"
    ],
@@ -10656,6 +10791,8 @@
    "id": "wheat",
    "name": "Wheat",
    "keys": [
+    "gandum",
+    "gehun",
     "wheat",
     "wheats"
    ],
@@ -16048,5 +16185,5 @@
    }
   }
  ],
- "hash": "4bc723018c8c1ad4814a1fbd50d45fa1bcca6470fa6b3343e69762d485b850c5"
+ "hash": "5af50df968010755ad300b4b6c8b6f7203289e81d3268f512216323671525360"
 }

@@ -9,11 +9,11 @@ import { sfx } from './audio';
 import { useSystemReducedMotion, useVisualViewport } from './hooks';
 import { Archive, Home, Stats } from './home';
 import { Play } from './Play';
-import { Intro, Recap, Results } from './screens';
+import { Recap, Results } from './screens';
 import { Settings } from './Settings';
 import { HISTORY_LENGTH, defaultSave, loadSave, writeSave, type Flag, type SaveData } from './storage';
 
-type Screen = 'title' | 'archive' | 'stats' | 'intro' | 'play' | 'recap' | 'results';
+type Screen = 'title' | 'archive' | 'stats' | 'play' | 'recap' | 'results';
 
 export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: number }) {
   const resolvers = useMemo(() => new Map(packs.map((p) => [p.packId, new Resolver(p)])), [packs]);
@@ -79,7 +79,8 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
       setSummaries([]);
       setPreviousBest(save.records.bestSession);
       setLifetimeBefore(save.records.lifetimePoints);
-      setScreen('intro');
+      sfx.start();
+      setScreen('play');
     },
     [save.records.bestSession, save.records.lifetimePoints],
   );
@@ -102,7 +103,6 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
     else playPool(lastStart);
   }, [lastStart, start, playOne, playPool]);
 
-  const go = useCallback(() => setScreen((s) => (s === 'intro' ? 'play' : s)), []);
 
   const roundDone = useCallback(
     (summary: RoundSummary) => {
@@ -144,7 +144,8 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
   const next = useCallback(() => {
     if (index + 1 < session.length) {
       setIndex((i) => i + 1);
-      setScreen('intro');
+      sfx.start();
+      setScreen('play');
     } else {
       const total = summaries.reduce((s, r) => s + r.score.points, 0);
       update((s) => ({ ...s, records: { ...s.records, sessions: s.records.sessions + 1, bestSession: Math.max(s.records.bestSession, total) } }));
@@ -218,7 +219,6 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
         )}
         {screen === 'archive' && <Archive packs={packs} save={save} onPlayOne={playOne} onPlayPool={playPool} onBack={() => setScreen('title')} />}
         {screen === 'stats' && <Stats packs={packs} save={save} onBack={() => setScreen('title')} />}
-        {screen === 'intro' && ch && <Intro pack={ref.pack} challenge={ch} index={index} total={session.length} onGo={go} />}
         {screen === 'play' && ch && (
           <Play
             pack={ref.pack}

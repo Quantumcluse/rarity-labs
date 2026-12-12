@@ -40,7 +40,6 @@ export function Home({ packs, save, onPlay, onDaily, onArchive, onStats, onSetti
   const starTotal = Object.values(save.records.stars).reduce((n, v) => n + v, 0);
   const starMax = packs.reduce((n, p) => n + p.challenges.length * 3, 0);
   const active = packs.filter((p) => isActive(p));
-  const lab = packs.filter((p) => !isActive(p));
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Enter' && !(e.target instanceof HTMLButtonElement) && !(e.target instanceof HTMLInputElement)) onPlay();
@@ -56,15 +55,10 @@ export function Home({ packs, save, onPlay, onDaily, onArchive, onStats, onSetti
         <span className="orb c" />
       </div>
       <div className="title-copy">
-        <p className="eyebrow glow-cyan">Night shift · {active.length} active pools · five experiments a shift</p>
         <h1 className="logo">
           RARITY<span>LABS</span>
         </h1>
-        <p className="tagline">
-          Three conditions. Seven regions. Sixty seconds.
-          <br />
-          Name what fits, and hunt the rare ones in the overlaps.
-        </p>
+        <p className="tagline">Three conditions. Sixty seconds. Name what fits.</p>
         <div className="title-actions">
           <button className="btn primary big play-btn" onClick={onPlay} autoFocus>
             PLAY <kbd>Enter</kbd>
@@ -101,11 +95,6 @@ export function Home({ packs, save, onPlay, onDaily, onArchive, onStats, onSetti
           {active.map((p) => (
             <li key={p.packId}>
               <PoolBadge pack={p} />
-            </li>
-          ))}
-          {lab.map((p) => (
-            <li key={p.packId} className="in-lab" title={`${coreChallenges(p).length} of ${ACTIVE_MIN} validated experiments: not yet in PLAY rotation`}>
-              <PoolBadge pack={p} small /> <small>in the lab · {coreChallenges(p).length}/{ACTIVE_MIN}</small>
             </li>
           ))}
         </ul>
@@ -152,35 +141,16 @@ export function HowTo() {
     <div className="howto panel">
       <ol>
         <li>
-          Each experiment shows <b className="ca">three conditions</b>, <b className="cb">one per</b> <b className="cc">circle</b>. Type any answer from the pool shown
-          (a country, an animal, a food…) and press <kbd>Enter</kbd>: it lands in the region where it belongs.
+          Three <b className="ca">conditions</b>, one per <b className="cb">circle</b>. Type anything that fits and press <kbd>Enter</kbd>: it flies to the{' '}
+          <b className="cc">region</b> it belongs to.
         </li>
+        <li>More circles, more points: 10, 30 or 80, times up to ×5 for rare answers. Fill every region for +100.</li>
+        <li>Only answers from outside the pool (Texas for countries) cost 3 seconds. Everything else is free.</li>
         <li>
-          Deeper is richer: one circle 10, two circles 30, all three 80 points, multiplied by estimated rarity (×1 to ×5). In one-circle regions answers after the 3rd
-          score half; in two-circle regions after the 4th.
-        </li>
-        <li>Fill every region that has members for a +100 Full Spectrum bonus.</li>
-        <li>
-          <b>Null claim</b> (<kbd>Shift</kbd>+<kbd>Enter</kbd>, then <kbd>1</kbd>–<kbd>7</kbd>): bet that a region is empty. +60 if it is certified empty, −60 if
-          not.
-        </li>
-        <li>
-          Beat the simulated novice, regular and expert players for <b>1–3 stars</b>. Answers in a row build a <b>streak</b> (just for fun: it does not change the
-          score). End early with <kbd>Ctrl</kbd>+<kbd>Enter</kbd>.
-        </li>
-        <li>
-          The <b>Daily experiment</b> is the same for everyone each day. Play it on consecutive days to grow your day streak. Every point you score raises your
-          lab rank.
-        </li>
-        <li>
-          Only things that are definitely outside the pool (Texas for countries, a unicorn for animals) cost 3 seconds. Typos, unknowns, VOID (uncertain facts) and
-          excluded items are free.
+          <b>∅ Null claim</b>: bet that a region is empty. +60 if right, −60 if wrong.
         </li>
       </ol>
-      <p className="fine">
-        Rarity is <em>estimated</em>: for countries from English Wikipedia pageviews, for the curated pools from pageviews and the number of Wikipedia language
-        editions. It is a familiarity proxy, not a measure of how often players recall an answer. Every pool's definition is shown in the Archive.
-      </p>
+      <p className="fine">Rarity is estimated from Wikipedia readership: a familiarity guess, not a measure of how often players recall an answer.</p>
     </div>
   );
 }

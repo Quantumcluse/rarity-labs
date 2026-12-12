@@ -9,8 +9,8 @@ import { STORAGE_KEY, loadSave } from './storage';
 function startShift() {
   render(<App seed={1} packs={[PACK]} />);
   fireEvent.click(screen.getByRole('button', { name: /^play/i }));
-  expect(screen.getByTestId('intro')).toBeTruthy();
-  fireEvent.click(screen.getByRole('button', { name: /skip/i }));
+  // no screen between PLAY and the experiment: the round starts at once
+  expect(screen.queryByTestId('intro')).toBeNull();
   return screen.getByTestId('play');
 }
 
@@ -61,7 +61,10 @@ describe('App flow', () => {
     // one score pop beside the score, none on the diagram
     expect(document.querySelectorAll('.gain-pop').length).toBe(1);
     expect(document.querySelectorAll('.score-pop').length).toBe(0);
-    expect(document.querySelectorAll('.chip').length).toBe(1);
+    // the answer flies to its region and lands in the tray; the diagram itself shows counts only
+    expect(document.querySelectorAll('.tray-item').length).toBe(1);
+    expect(document.querySelectorAll('.flyer').length).toBe(1);
+    expect(document.querySelectorAll('.play .chip').length).toBe(0);
 
     type('Texas');
     expect(screen.getByText(/not a country/i)).toBeTruthy();
@@ -112,7 +115,6 @@ describe('App flow', () => {
   it('runs a full five-experiment shift to the shift report and records the best score', () => {
     startShift();
     for (let i = 0; i < 5; i++) {
-      if (i > 0) fireEvent.click(screen.getByRole('button', { name: /skip/i }));
       type('', { ctrlKey: true });
       fireEvent.click(screen.getByRole('button', { name: i < 4 ? /next experiment/i : /shift report/i }));
     }
@@ -160,8 +162,10 @@ describe('V2 home, archive and stats', () => {
   it('PLAY starts a mixed shift immediately, with no category screen', () => {
     render(<App seed={3} />);
     fireEvent.click(screen.getByRole('button', { name: /^play/i }));
-    const intro = screen.getByTestId('intro');
-    expect(intro.querySelector('.pool-badge')).toBeTruthy();
+    const play = screen.getByTestId('play');
+    expect(play.querySelector('.pool-badge')).toBeTruthy();
+    // the three conditions are shown in large text above the diagram
+    expect(play.querySelectorAll('.clue-bar .clue').length).toBe(3);
   });
 
   it('lists every pool in the Archive, including pools still in the lab and the specialist collection', () => {
@@ -172,7 +176,7 @@ describe('V2 home, archive and stats', () => {
     fireEvent.click(screen.getByRole('button', { name: /specialist/i }));
     expect(screen.getByRole('button', { name: /Play EXP-12/ })).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: /Play EXP-12/ }));
-    expect(screen.getByTestId('intro').textContent).toContain('Experiment 1 of 1');
+    expect(screen.getByTestId('play').querySelector('.hud-exp')!.textContent).toContain('1/1');
   });
 
   it('shows records by pool', () => {

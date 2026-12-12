@@ -641,7 +641,9 @@
    "name": "Ant",
    "keys": [
     "ant",
-    "ants"
+    "ants",
+    "cheenti",
+    "chiwnti"
    ],
    "pct": 83.81,
    "tier": "common",
@@ -2857,7 +2859,8 @@
    "name": "Butterfly",
    "keys": [
     "butterflies",
-    "butterfly"
+    "butterfly",
+    "titli"
    ],
    "pct": 81.27,
    "tier": "common",
@@ -3004,7 +3007,9 @@
    "keys": [
     "camel",
     "camels",
-    "dromedary"
+    "dromedary",
+    "oont",
+    "unt"
    ],
    "pct": 89.524,
    "tier": "common",
@@ -3443,6 +3448,7 @@
    "id": "cat",
    "name": "Cat",
    "keys": [
+    "billi",
     "cat",
     "cats",
     "domestic cat",
@@ -3817,6 +3823,9 @@
     "chickens",
     "cockerel",
     "hen",
+    "murga",
+    "murghi",
+    "murgi",
     "rooster"
    ],
    "pct": 97.778,
@@ -4781,6 +4790,8 @@
     "cattle",
     "cow",
     "cows",
+    "gai",
+    "gaye",
     "ox",
     "oxen"
    ],
@@ -5223,7 +5234,8 @@
    "keys": [
     "croc",
     "crocodile",
-    "crocodiles"
+    "crocodiles",
+    "magarmach"
    ],
    "pct": 84.444,
    "tier": "common",
@@ -5296,7 +5308,9 @@
    "name": "Crow",
    "keys": [
     "crow",
-    "crows"
+    "crows",
+    "kawa",
+    "kawwa"
    ],
    "pct": 31.111,
    "tier": "rare",
@@ -5445,6 +5459,7 @@
     "deers",
     "doe",
     "fawn",
+    "hiran",
     "stag"
    ],
    "pct": 93.333,
@@ -5595,6 +5610,7 @@
     "dogs",
     "domestic dog",
     "hound",
+    "kutta",
     "puppy"
    ],
    "pct": 99.841,
@@ -5742,7 +5758,8 @@
    "keys": [
     "ass",
     "donkey",
-    "donkeys"
+    "donkeys",
+    "gadha"
    ],
    "pct": 88.889,
    "tier": "common",
@@ -6628,7 +6645,9 @@
    "name": "Elephant",
    "keys": [
     "elephant",
-    "elephants"
+    "elephants",
+    "haathi",
+    "hathi"
    ],
    "pct": 98.095,
    "tier": "common",
@@ -6773,9 +6792,11 @@
    "id": "falcon",
    "name": "Falcon",
    "keys": [
+    "baaz",
     "falcon",
     "falcons",
-    "peregrine falcon"
+    "peregrine falcon",
+    "shaheen"
    ],
    "pct": 62.857,
    "tier": "common",
@@ -7437,6 +7458,7 @@
    "keys": [
     "fox",
     "foxes",
+    "lomri",
     "red fox"
    ],
    "pct": 90.794,
@@ -7510,7 +7532,9 @@
    "name": "Frog",
    "keys": [
     "frog",
-    "frogs"
+    "frogs",
+    "maindak",
+    "mendak"
    ],
    "pct": 88.254,
    "tier": "common",
@@ -8028,7 +8052,8 @@
    "keys": [
     "giraffe",
     "giraffes",
-    "girafves"
+    "girafves",
+    "zarafa"
    ],
    "pct": 77.46,
    "tier": "common",
@@ -8100,6 +8125,7 @@
    "id": "goat",
    "name": "Goat",
    "keys": [
+    "bakri",
     "billy goat",
     "goat",
     "goats",
@@ -9798,6 +9824,8 @@
    "name": "Horse",
    "keys": [
     "foal",
+    "ghoda",
+    "ghora",
     "horse",
     "horses",
     "mare",
@@ -9878,7 +9906,9 @@
     "fly",
     "house fly",
     "houseflies",
-    "housefly"
+    "housefly",
+    "makhi",
+    "makkhi"
    ],
    "pct": 36.19,
    "tier": "uncommon",
@@ -11717,7 +11747,8 @@
    "name": "Leopard",
    "keys": [
     "leopard",
-    "leopards"
+    "leopards",
+    "tendua"
    ],
    "pct": 96.19,
    "tier": "common",
@@ -11789,9 +11820,11 @@
    "id": "lion",
    "name": "Lion",
    "keys": [
+    "babbar sher",
     "lion",
     "lioness",
-    "lions"
+    "lions",
+    "sher"
    ],
    "pct": 99.365,
    "tier": "common",
@@ -13254,7 +13287,9 @@
    "name": "Mongoose",
    "keys": [
     "mongoose",
-    "mongooses"
+    "mongooses",
+    "neola",
+    "nevla"
    ],
    "pct": 79.683,
    "tier": "common",
@@ -13549,6 +13584,8 @@
    "id": "mosquito",
    "name": "Mosquito",
    "keys": [
+    "machar",
+    "machhar",
     "mosquito",
     "mosquitoes",
     "mosquitos"
@@ -14879,7 +14916,8 @@
    "name": "Owl",
    "keys": [
     "owl",
-    "owls"
+    "owls",
+    "ullu"
    ],
    "pct": 88.571,
    "tier": "common",
@@ -15099,7 +15137,9 @@
    "name": "Parrot",
    "keys": [
     "parrot",
-    "parrots"
+    "parrots",
+    "tota",
+    "totta"
    ],
    "pct": 83.492,
    "tier": "common",
@@ -15171,6 +15211,7 @@
    "id": "peacock",
    "name": "Peacock",
    "keys": [
+    "mor",
     "peacock",
     "peacocks",
     "peafowl",
@@ -15543,6 +15584,8 @@
    "keys": [
     "dove",
     "doves",
+    "kabootar",
+    "kabutar",
     "pigeon",
     "pigeons"
    ],
@@ -16795,6 +16838,7 @@
    "name": "Rabbit",
    "keys": [
     "bunny",
+    "khargosh",
     "rabbit",
     "rabbits"
    ],
@@ -17308,6 +17352,7 @@
    "id": "rhinoceros",
    "name": "Rhinoceros",
    "keys": [
+    "gainda",
     "rhino",
     "rhinoceros",
     "rhinoceroses",
@@ -17750,6 +17795,8 @@
    "id": "scorpion",
    "name": "Scorpion",
    "keys": [
+    "bichhu",
+    "bichu",
     "scorpion",
     "scorpions"
    ],
@@ -18634,6 +18681,7 @@
    "id": "sheep",
    "name": "Sheep",
    "keys": [
+    "bhed",
     "ewe",
     "lamb",
     "ram",
@@ -19518,6 +19566,8 @@
    "id": "sparrow",
    "name": "Sparrow",
    "keys": [
+    "chiriya",
+    "chirya",
     "sparrow",
     "sparrows"
    ],
@@ -22452,6 +22502,8 @@
    "id": "water buffalo",
    "name": "Water buffalo",
    "keys": [
+    "bhains",
+    "bhens",
     "buffalo",
     "water buffalo",
     "water buffaloes",
@@ -22824,6 +22876,7 @@
    "id": "wolf",
    "name": "Wolf",
    "keys": [
+    "bhediya",
     "gray wolf",
     "grey wolf",
     "wolf",
@@ -28861,5 +28914,5 @@
    }
   }
  ],
- "hash": "07d3f22d2dce3602b658475bc432fba481303b29c9fc89b57696a7796380fd27"
+ "hash": "32c51edd63f7a88f178544a544aa9e38146f52fd7e2c3ec23e0f0e4ae3d92180"
 }

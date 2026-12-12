@@ -968,7 +968,8 @@
    "name": "Bed",
    "keys": [
     "bed",
-    "beds"
+    "beds",
+    "palang"
    ],
    "pct": 80.645,
    "tier": "common",
@@ -1425,7 +1426,8 @@
    "name": "Blanket",
    "keys": [
     "blanket",
-    "blankets"
+    "blankets",
+    "kambal"
    ],
    "pct": 63.978,
    "tier": "common",
@@ -1620,7 +1622,9 @@
    "name": "Book",
    "keys": [
     "book",
-    "books"
+    "books",
+    "kitaab",
+    "kitab"
    ],
    "pct": 99.462,
    "tier": "common",
@@ -1815,6 +1819,7 @@
    "id": "bottle",
    "name": "Bottle",
    "keys": [
+    "botal",
     "bottle",
     "bottles",
     "water bottle"
@@ -1945,7 +1950,8 @@
    "name": "Bowl",
    "keys": [
     "bowl",
-    "bowls"
+    "bowls",
+    "katori"
    ],
    "pct": 46.371,
    "tier": "uncommon",
@@ -2204,6 +2210,8 @@
    "keys": [
     "broom",
     "brooms",
+    "jhaadu",
+    "jharu",
     "sweeping brush"
    ],
    "pct": 72.984,
@@ -2267,6 +2275,7 @@
    "id": "bucket",
    "name": "Bucket",
    "keys": [
+    "balti",
     "bucket",
     "buckets",
     "pail"
@@ -2917,7 +2926,8 @@
    "name": "Chair",
    "keys": [
     "chair",
-    "chairs"
+    "chairs",
+    "kursi"
    ],
    "pct": 93.28,
    "tier": "common",
@@ -4158,7 +4168,9 @@
    "name": "Comb",
    "keys": [
     "comb",
-    "combs"
+    "combs",
+    "kanga",
+    "kanghi"
    ],
    "pct": 58.065,
    "tier": "uncommon",
@@ -4746,6 +4758,8 @@
    "keys": [
     "cup",
     "cups",
+    "piyala",
+    "pyali",
     "teacup"
    ],
    "pct": 61.828,
@@ -4876,7 +4890,8 @@
    "keys": [
     "curtain",
     "curtains",
-    "drapes"
+    "drapes",
+    "parda"
    ],
    "pct": 52.688,
    "tier": "uncommon",
@@ -5787,7 +5802,9 @@
     "comforter",
     "duvet",
     "duvets",
-    "quilt"
+    "quilt",
+    "rajai",
+    "razai"
    ],
    "pct": 52.957,
    "tier": "uncommon",
@@ -6436,10 +6453,12 @@
    "id": "fan",
    "name": "Fan",
    "keys": [
+    "ceiling fan",
     "desk fan",
     "electric fan",
     "fan",
-    "fans"
+    "fans",
+    "pankha"
    ],
    "pct": 71.371,
    "tier": "common",
@@ -8401,7 +8420,8 @@
    "name": "Hammer",
    "keys": [
     "hammer",
-    "hammers"
+    "hammers",
+    "hathora"
    ],
    "pct": 86.29,
    "tier": "common",
@@ -9898,6 +9918,8 @@
     "clothes iron",
     "iron",
     "irons",
+    "istri",
+    "press",
     "steam iron"
    ],
    "pct": 68.548,
@@ -10416,6 +10438,8 @@
    "id": "key",
    "name": "Key",
    "keys": [
+    "chaabi",
+    "chabi",
     "key",
     "keys"
    ],
@@ -10611,8 +10635,10 @@
    "id": "kite",
    "name": "Kite",
    "keys": [
+    "guddi",
     "kite",
-    "kites"
+    "kites",
+    "patang"
    ],
    "pct": 84.946,
    "tier": "common",
@@ -10675,6 +10701,8 @@
    "id": "knife",
    "name": "Knife",
    "keys": [
+    "chhuri",
+    "churi",
     "kitchen knife",
     "knife",
     "knifes",
@@ -11782,6 +11810,8 @@
    "id": "marbles",
    "name": "Marbles",
    "keys": [
+    "bante",
+    "kanche",
     "marble",
     "marbles",
     "marbleses"
@@ -11980,6 +12010,7 @@
    "id": "mattress",
    "name": "Mattress",
    "keys": [
+    "gadda",
     "mattress",
     "mattresses"
    ],
@@ -12240,6 +12271,8 @@
    "id": "mirror",
    "name": "Mirror",
    "keys": [
+    "aaina",
+    "aina",
     "mirror",
     "mirrors"
    ],
@@ -12959,7 +12992,8 @@
    "keys": [
     "needle",
     "needles",
-    "sewing needle"
+    "sewing needle",
+    "sui"
    ],
    "pct": 61.29,
    "tier": "common",
@@ -13417,7 +13451,9 @@
    "keys": [
     "lock",
     "padlock",
-    "padlocks"
+    "padlocks",
+    "taala",
+    "tala"
    ],
    "pct": 38.172,
    "tier": "uncommon",
@@ -13872,7 +13908,8 @@
     "ballpoint pen",
     "biro",
     "pen",
-    "pens"
+    "pens",
+    "qalam"
    ],
    "pct": 83.065,
    "tier": "common",
@@ -14396,7 +14433,8 @@
    "keys": [
     "cushion",
     "pillow",
-    "pillows"
+    "pillows",
+    "takiya"
    ],
    "pct": 76.344,
    "tier": "common",
@@ -15958,6 +15996,7 @@
    "id": "rolling pin",
    "name": "Rolling pin",
    "keys": [
+    "belan",
     "rolling pin",
     "rolling pins"
    ],
@@ -16801,6 +16840,8 @@
    "id": "saucepan",
    "name": "Saucepan",
    "keys": [
+    "handi",
+    "patila",
     "pot",
     "saucepan",
     "saucepans"
@@ -17063,6 +17104,8 @@
    "id": "scissors",
    "name": "Scissors",
    "keys": [
+    "kainchi",
+    "qainchi",
     "scissors",
     "scissorses"
    ],
@@ -18487,6 +18530,8 @@
    "id": "slippers",
    "name": "Slippers",
    "keys": [
+    "chappal",
+    "chappals",
     "slipper",
     "slippers",
     "slipperses"
@@ -18749,6 +18794,8 @@
    "name": "Soap",
    "keys": [
     "bar of soap",
+    "saabun",
+    "sabun",
     "soap",
     "soaps"
    ],
@@ -19332,6 +19379,8 @@
    "id": "spinning top",
    "name": "Spinning top",
    "keys": [
+    "latoo",
+    "lattu",
     "spinning top",
     "spinning tops",
     "top"
@@ -19526,6 +19575,8 @@
    "id": "spoon",
    "name": "Spoon",
    "keys": [
+    "chamach",
+    "chamcha",
     "spoon",
     "spoons",
     "tablespoon",
@@ -20252,6 +20303,8 @@
    "keys": [
     "dining table",
     "kitchen table",
+    "maiz",
+    "mez",
     "table",
     "tables"
    ],
@@ -20577,6 +20630,8 @@
    "id": "teapot",
    "name": "Teapot",
    "keys": [
+    "chaidani",
+    "chaydani",
     "teapot",
     "teapots"
    ],
@@ -22008,6 +22063,8 @@
    "name": "Towel",
    "keys": [
     "bath towel",
+    "tauliya",
+    "tolia",
     "towel",
     "towels"
    ],
@@ -22788,6 +22845,8 @@
    "name": "Umbrella",
    "keys": [
     "brolly",
+    "chatri",
+    "chhatri",
     "umbrella",
     "umbrellas"
    ],
@@ -23310,6 +23369,8 @@
    "id": "wardrobe",
    "name": "Wardrobe",
    "keys": [
+    "almari",
+    "almirah",
     "armoire",
     "closet",
     "wardrobe",
@@ -28987,5 +29048,5 @@
    }
   }
  ],
- "hash": "616b053f5aca98b3196f642e7b3f974da16eb0b6846fbb2ad54d7be3774976f4"
+ "hash": "1765d0fc1ba07ccc82894ffa8201d3874b658f119ad8fc3441b8cb8ca9924ea9"
 }

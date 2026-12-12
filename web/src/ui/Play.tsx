@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react';
+import { createPortal } from 'react-dom';
 import { RoundEngine, type RoundSummary, type SubmitResult } from '../engine/round';
 import { streaks } from '../engine/progress';
 import type { Resolver } from '../engine/resolver';
@@ -6,7 +7,8 @@ import { article, nounOf } from '../engine/pack';
 import { REGIONS, type ContentPack, type Entity, type Region, type Tier } from '../engine/types';
 import { sfx } from './audio';
 import { useTween } from './hooks';
-import { REGION_KEYS, Venn, type ChipData } from './Venn';
+import { REGION_KEYS, Venn } from './Venn';
+import { VB, layout } from './geometry';
 import { PoolBadge } from './home';
 
 interface Props {
@@ -19,6 +21,33 @@ interface Props {
   paused: boolean;
   patterns: boolean;
   onDone: (summary: RoundSummary) => void;
+}
+
+/** Screen coordinates (px) of one answer's flight: input -> its region -> the tray. */
+interface Flyer {
+  id: number;
+  name: string;
+  region: Region;
+  tier: Tier;
+  path: { sx: number; sy: number; mx: number; my: number; ex: number; ey: number };
+}
+
+/** Short, calm wording for the feedback line (the engine's messages stay in the log and recap). */
+function shortMessage(r: SubmitResult): string {
+  switch (r.outcome) {
+    case 'UNRESOLVED':
+      return 'Not in the list. No penalty.';
+    case 'VOID':
+      return `${r.entity?.name ?? r.input}: too uncertain to call. No penalty.`;
+    case 'DUPLICATE':
+      return r.entity ? `${r.entity.name}: already in.` : r.message;
+    case 'COOLDOWN':
+      return 'Slow down a moment. No penalty.';
+    case 'AMBIGUOUS':
+      return 'Which one?';
+    default:
+      return r.message;
+  }
 }
 
 interface Gain {
@@ -53,6 +82,7 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
   const [pending, setPending] = useState<{ input: string; choices: Entity[] } | null>(null);
   const [feedback, setFeedback] = useState<{ r: SubmitResult; key: number } | null>(null);
   const [gain, setGain] = useState<Gain | null>(null);
+  const [flyers, setFlyers] = useState<Flyer[]>([]);
   const [streakPop, setStreakPop] = useState(0);
   const [pulse, setPulse] = useState<{ region: Region; key: number; tier: Tier } | null>(null);
   const [freshId, setFreshId] = useState<string | null>(null);
@@ -130,6 +160,8 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
         setGain({ id, points: r.points, tier: r.entity!.tier, decayed: !!r.decayed });
         setPulse({ region: r.region!, key: id, tier: r.entity!.tier });
         setFreshId(r.entity!.id);
+        setFlyers((f) => [...f.slice(-3), { id, name: r.entity!.name, region: r.region!, tier: r.entity!.tier, path: flightPath(r.region!) }]);
+        window.setTimeout(() => setFlyers((f) => f.filter((x) => x.id !== id)), 1900);
         break;
       }
       case 'DECOY_VERIFIED':
@@ -151,6 +183,21 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
     }
     if (r.cooldownMs) cooldownUntil.current = performance.now() + r.cooldownMs;
     bump();
+  };
+
+  /** Where the answer starts (the input), where it pauses (its region) and where it lands (the tray). */
+  const flightPath = (region: Region): Flyer['path'] => {
+    const box = (sel: string) => document.querySelector(sel)?.getBoundingClientRect();
+    const input = inputRef.current?.getBoundingClientRect();
+    const stage = box('.play-venn .venn-stage');
+    const tray = box('.play .tray');
+    const L = layout();
+    const sx = input ? input.left + Math.min(input.width / 2, 120) : 0;
+    const sy = input ? input.top + input.height / 2 : 0;
+    const mx = stage ? stage.left + (L.anchor[region].x / VB.w) * stage.width : sx;
+    const my = stage ? stage.top + (L.anchor[region].y / VB.h) * stage.height : sy;
+    const visible = tray && tray.height > 0;
+    return { sx, sy, mx, my, ex: visible ? tray.left + 70 : mx, ey: visible ? tray.top + 22 : my + 60 };
   };
 
   const submit = () => {
@@ -243,27 +290,22 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
   };
 
   const counts = Object.fromEntries(REGIONS.map((r) => [r, engine.countIn(r)])) as Record<Region, number>;
-  const chips: ChipData[] = engine.placed.map((p) => ({ entity: p.entity, region: p.region, points: p.points, fresh: p.entity.id === freshId }));
   const score = useTween(sessionScore + engine.runningPoints, 450);
   const secs = timeLeft / 1000;
   const frac = timeLeft / roundMs;
-  const log = engine.log.slice(-5).reverse();
   const run = streaks(engine.log).current;
 
   return (
     <div className={`screen play ${shake ? `shake-${shake % 2}` : ''}`} data-testid="play">
       <header className="hud">
         <div className="hud-exp">
-          <span className="eyebrow">Experiment</span>
           <strong>
             {index + 1}
             <small>/{total}</small>
           </strong>
-          <span className={`diff ${ch.difficulty}`}>{ch.difficulty}</span>
           <PoolBadge pack={pack} small />
         </div>
         <div className="hud-score" aria-live="off">
-          <span className="eyebrow">Score</span>
           <strong className="mono">{Math.round(score).toLocaleString('en-GB')}</strong>
           {gain && (
             <span key={gain.id} className={`gain-pop tier-${gain.tier} ${gain.decayed ? 'decayed' : ''}`} aria-hidden="true">
@@ -282,7 +324,7 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
         </div>
         <div className={`hud-timer ${secs <= 10 ? 'danger' : ''}`} role="timer" aria-label={`${Math.ceil(secs)} seconds left`}>
           <Beaker frac={frac} danger={secs <= 10} />
-          <strong className="mono">{secs.toFixed(1)}</strong>
+          <strong className="mono">{Math.ceil(secs)}</strong>
           {penaltyFlash > 0 && (
             <span key={penaltyFlash} className="penalty-pop">
               −{pack.scoring.decoy_penalty_seconds}s
@@ -291,10 +333,19 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
         </div>
       </header>
 
+      <div className="clue-bar" aria-label="Conditions">
+        {ch.reagents.map((r, i) => (
+          <div key={r.id} className={`clue reagent-label ${'abc'[i]}`} title={r.detail}>
+            <i>{'ABC'[i]}</i>
+            {r.label}
+          </div>
+        ))}
+      </div>
+
       <main className="play-main">
         <section className="play-venn">
           <Venn
-            chips={chips}
+            chips={[]}
             counts={counts}
             nullMode={mode === 'null'}
             claimable={(r) => engine.canClaim(r)}
@@ -303,7 +354,22 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
             onRegion={mode === 'null' ? claim : undefined}
             patterns={patterns}
             labels={[ch.reagents[0].label, ch.reagents[1].label, ch.reagents[2].label]}
+            compact
           />
+          {createPortal(
+            flyers.map((f) => (
+              <span
+                key={f.id}
+                className={`flyer tier-${f.tier} d${f.region.length}`}
+                style={Object.fromEntries(Object.entries(f.path).map(([k, v]) => [`--${k}`, `${Math.round(v)}px`]))}
+                aria-hidden="true"
+              >
+                {f.name}
+                <i className={`rg rg-${f.region}`}>{f.region.split('').join('+')}</i>
+              </span>
+            )),
+            document.body,
+          )}
         </section>
 
         <aside className="play-side">
@@ -311,14 +377,6 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
             <label htmlFor="cmd" className="sr-only">
               Specimen input
             </label>
-            <div className="mini-reagents" aria-hidden="true">
-              {ch.reagents.map((r, i) => (
-                <span key={r.id} className={`mini ${'abc'[i]}`}>
-                  <i>{'ABC'[i]}</i>
-                  {r.label}
-                </span>
-              ))}
-            </div>
             <div className={`cmd ${mode}`}>
               <span className="prompt">{mode === 'null' ? '∅' : '›'}</span>
               <input
@@ -331,7 +389,7 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
                 autoCorrect="off"
                 autoCapitalize="off"
                 spellCheck={false}
-                placeholder={mode === 'null' ? 'Press 1–7 or click a region' : `Type ${article(nounOf(pack))}, press Enter`}
+                placeholder={mode === 'null' ? 'Press 1–7 or tap a region' : `Type ${article(nounOf(pack))}`}
                 aria-describedby="feedback"
               />
             </div>
@@ -342,21 +400,30 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
                     <kbd>{i + 1}</kbd> {c.name}
                   </button>
                 ))}
-                <span className="hint">Esc to skip</span>
               </div>
             )}
             {mode === 'null' && (
               <div className="null-help">
-                <strong>NULL CLAIM</strong> Claim a region you believe <em>no {nounOf(pack)}</em> can fill. +{pack.scoring.null_confirmed} if certified empty, {pack.scoring.null_refuted} if
-                it has members. One per experiment. <kbd>Esc</kbd> to cancel.
+                <strong>NULL CLAIM</strong> Tap a region you think is empty: +{pack.scoring.null_confirmed} if right, {pack.scoring.null_refuted} if wrong.
               </div>
             )}
             <div id="feedback" className={`feedback ${feedback ? `o-${feedback.r.outcome}` : ''}`} aria-live="polite">
-              {feedback && (
+              {feedback && feedback.r.outcome !== 'PLACED' && (
                 <span key={feedback.key} className="fb-line">
                   {feedback.r.input && <b className="fb-tag">{OUTCOME_ICON[feedback.r.outcome]}</b>}
+                  {shortMessage(feedback.r)}
+                </span>
+              )}
+              {feedback && feedback.r.outcome === 'PLACED' && feedback.r.entity && (
+                <span key={feedback.key} className="fb-line">
+                  <b className="fb-tag">{OUTCOME_ICON.PLACED}</b>
+                  {feedback.r.entity.name}
+                  {feedback.r.stage === 'typo' || feedback.r.stage === 'phonetic' ? <em> (from “{feedback.r.input}”)</em> : null}
+                </span>
+              )}
+              {feedback && feedback.r.outcome === 'PLACED' && !feedback.r.entity && (
+                <span key={feedback.key} className="fb-line">
                   {feedback.r.message}
-                  {feedback.r.stage === 'typo' || feedback.r.stage === 'phonetic' ? <em> (read “{feedback.r.input}” as {feedback.r.entity?.name})</em> : null}
                 </span>
               )}
             </div>
@@ -370,28 +437,23 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
                 ∅ Null claim
               </button>
               <button className="btn ghost" onClick={finish} title="End this experiment now (Ctrl+Enter)">
-                End experiment
+                End
               </button>
             </div>
           </div>
-
-          <ol className="log" aria-label="Specimen log">
-            {log.map((l, i) => (
-              <li key={engine.log.length - i} className={`log-row o-${l.outcome}`}>
-                <span className="log-tag" aria-label={l.outcome.toLowerCase()}>
-                  {OUTCOME_ICON[l.outcome]}
-                </span>
-                <span className="log-name">{l.entity?.name ?? l.label ?? l.input}</span>
-                <span className="log-pts mono">
-                  {l.outcome === 'PLACED' ? `+${l.points}` : l.penaltySeconds ? `−${l.penaltySeconds}s` : ''}
-                  {l.region ? <i className={`rg rg-${l.region}`}>{l.region}</i> : null}
-                </span>
-              </li>
-            ))}
-            {log.length === 0 && <li className="log-empty">Name anything that fits a circle. Overlaps score more.</li>}
-          </ol>
         </aside>
       </main>
+
+      <ol className="tray" aria-label="Your answers">
+        {[...engine.placed].reverse().map((p) => (
+          <li key={p.entity.id} className={`tray-item tier-${p.entity.tier} d${p.region.length} ${p.entity.id === freshId ? 'fresh' : ''}`}>
+            <span className="tray-name">{p.entity.name}</span>
+            <i className={`rg rg-${p.region}`}>{p.region}</i>
+            <b className="mono">+{p.points}</b>
+          </li>
+        ))}
+        {engine.placed.length === 0 && <li className="tray-empty">Your answers land here.</li>}
+      </ol>
     </div>
   );
 }

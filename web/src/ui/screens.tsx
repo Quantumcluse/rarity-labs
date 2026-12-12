@@ -3,7 +3,7 @@ import { ChallengeView, factText } from '../engine/challenge';
 import type { RoundSummary } from '../engine/round';
 import type { ChallengeRef } from '../engine/pack';
 import { bestAnswers, rankFor, rankProgress, shareText, starThresholds, starsFor, starsText, streaks } from '../engine/progress';
-import { REGIONS, type Challenge, type ContentPack, type Entity, type Region, type Tier } from '../engine/types';
+import { REGIONS, type ContentPack, type Entity, type Region, type Tier } from '../engine/types';
 import { sfx } from './audio';
 import type { Flag } from './storage';
 import { PoolBadge } from './home';
@@ -17,53 +17,6 @@ export function TierBadge({ tier }: { tier: Tier }) {
     <span className={`tier-badge tier-${tier}`}>
       {TIER_LABEL[tier]} <small>est.</small>
     </span>
-  );
-}
-
-/* ------------------------------------------------------------------ Intro */
-
-export function Intro({ pack, challenge, index, total, onGo }: { pack: ContentPack; challenge: Challenge; index: number; total: number; onGo: () => void }) {
-  const [left, setLeft] = useState(3);
-  useEffect(() => {
-    sfx.start();
-    const t = window.setInterval(() => setLeft((l) => l - 1), 1000);
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        onGo();
-      }
-    };
-    window.addEventListener('keydown', onKey);
-    return () => {
-      window.clearInterval(t);
-      window.removeEventListener('keydown', onKey);
-    };
-  }, [onGo]);
-  useEffect(() => {
-    if (left <= 0) onGo();
-  }, [left, onGo]);
-  return (
-    <div className="screen intro" data-testid="intro">
-      <p className="eyebrow">
-        <PoolBadge pack={pack} /> Experiment {index + 1} of {total} · <span className={`diff ${challenge.difficulty}`}>{challenge.difficulty}</span>
-      </p>
-      <h2 className="intro-title">Reagents loaded</h2>
-      <div className="reagent-cards">
-        {challenge.reagents.map((r, i) => (
-          <div key={r.id} className={`reagent-card ${['a', 'b', 'c'][i]}`} style={{ animationDelay: `${i * 140}ms` }}>
-            <span className="rc-letter">{'ABC'[i]}</span>
-            <strong>{r.label}</strong>
-            <p>{r.detail}</p>
-          </div>
-        ))}
-      </div>
-      <div className="countdown mono" aria-live="polite">
-        {Math.max(left, 1)}
-      </div>
-      <button className="btn ghost" onClick={onGo}>
-        Skip <kbd>Enter</kbd>
-      </button>
-    </div>
   );
 }
 
