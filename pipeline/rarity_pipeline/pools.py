@@ -113,7 +113,8 @@ def pool_config(pool: PoolDef) -> dict:
     with open(CONFIG, "rb") as f:
         cfg = tomllib.load(f)
     cfg = copy.deepcopy(cfg)
-    cfg["selection"].pop("approved", None)  # approval lists belong to the countries pool
+    cfg["selection"].pop("approved", None)
+    cfg["selection"].pop("difficulty_scale", None)  # approval lists belong to the countries pool
     for section, values in pool.overrides.items():
         cfg.setdefault(section, {}).update(values)
     return cfg
@@ -390,8 +391,16 @@ def build_pool(pid: str, write: bool = True) -> dict:
     return result
 
 
+def _with_article(kind: str) -> str:
+    """'poisonous plant' -> 'a poisonous plant', as the game shows it: 'Foxglove is a poisonous plant'."""
+    kind = kind.strip()
+    if kind.split(" ", 1)[0].lower() in {"a", "an", "the"}:
+        return kind
+    return ("an " if kind[:1].lower() in "aeiou" else "a ") + kind
+
+
 def _decoys(pool: PoolDef) -> list[dict]:
-    return [{"label": d["label"], "kind": d["kind"], "keys": sorted({normalize(k) for k in d["keys"].split(";") if k.strip()})}
+    return [{"label": d["label"], "kind": _with_article(d["kind"]), "keys": sorted({normalize(k) for k in d["keys"].split(";") if k.strip()})}
             for d in pool.decoys]
 
 

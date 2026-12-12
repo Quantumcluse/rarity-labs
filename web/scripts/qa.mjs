@@ -1,5 +1,6 @@
-// Visual QA and scripted playthrough against a running server, using the installed Microsoft Edge.
+// Visual QA and scripted cross-pool playthroughs against a running server, using the installed Microsoft Edge.
 // Usage: node scripts/qa.mjs [url] [outDir]
+// Scripted means scripted: answers come from the content packs. This is not human playtesting.
 import { chromium } from 'playwright-core';
 import { readFileSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -7,22 +8,36 @@ import { fileURLToPath } from 'node:url';
 const url = process.argv[2] ?? 'http://localhost:4173/';
 const out = process.argv[3] ?? fileURLToPath(new URL('../../qa/', import.meta.url));
 mkdirSync(out, { recursive: true });
-const pack = JSON.parse(readFileSync(new URL('../../content/countries.v1.json', import.meta.url), 'utf8'));
+const load = (f) => JSON.parse(readFileSync(new URL(`../../content/${f}.v1.json`, import.meta.url), 'utf8'));
+const PACKS = ['countries', 'animals', 'food', 'objects'].map(load);
+const TITLE = (p) => (p.packId === 'countries' ? 'Geography' : p.pool.name);
+const DECOY = { countries: 'texas', animals: 'unicorn', food: 'foxglove', objects: 'elephant' };
 const EDGE = process.env.EDGE_PATH ?? 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
 const MASK = { 1: 'A', 2: 'B', 4: 'C', 3: 'AB', 5: 'AC', 6: 'BC', 7: 'ABC' };
+const REGIONS = ['A', 'B', 'C', 'AB', 'AC', 'BC', 'ABC'];
 
 const browser = await chromium.launch({ executablePath: EDGE, headless: true });
 const errors = [];
 const report = [];
+const checks = [];
+const poolsPlayed = new Set();
 
-async function currentChallenge(page) {
+function check(name, ok, detail = '') {
+  checks.push({ name, ok, detail });
+}
+
+async function currentChallenge(page, poolName) {
   const a = (await page.textContent('.reagent-label.a')).slice(1);
   const b = (await page.textContent('.reagent-label.b')).slice(1);
   const c = (await page.textContent('.reagent-label.c')).slice(1);
-  return pack.challenges.find((ch) => ch.reagents[0].label === a && ch.reagents[1].label === b && ch.reagents[2].label === c);
+  for (const pack of PACKS.filter((p) => !poolName || TITLE(p).toUpperCase() === poolName.toUpperCase())) {
+    const ch = pack.challenges.find((x) => x.reagents[0].label === a && x.reagents[1].label === b && x.reagents[2].label === c);
+    if (ch) return { pack, ch };
+  }
+  throw new Error(`challenge not found: ${a} / ${b} / ${c}`);
 }
 
-function members(ch) {
+function members(pack, ch) {
   const by = {};
   pack.entities.forEach((e, i) => {
     const cell = ch.cells[i];
@@ -34,85 +49,116 @@ function members(ch) {
 async function typeAnswer(page, text) {
   await page.fill('#cmd', text);
   await page.press('#cmd', 'Enter');
-  await page.waitForTimeout(90);
+  await page.waitForTimeout(80);
 }
 
-async function run(name, viewport, full) {
+async function inViewport(page, selector) {
+  const box = await page.locator(selector).first().boundingBox();
+  const vp = page.viewportSize();
+  return !!box && box.y >= 0 && box.y + Math.min(box.height, 40) <= vp.height;
+}
+
+/** One experiment from intro to recap; returns the pool played. */
+async function playRound(page, name, shots) {
+  const intro = await page.waitForSelector('[data-testid=intro]');
+  const poolName = (await intro.$eval('.pool-badge', (n) => n.textContent)).trim();
+  if (shots) await page.screenshot({ path: `${out}${name}-2-intro.png` });
+  await page.keyboard.press('Enter');
+  await page.waitForSelector('[data-testid=play]');
+  const { pack, ch } = await currentChallenge(page, poolName);
+  poolsPlayed.add(pack.packId);
+  const by = members(pack, ch);
+  const plan = [];
+  for (const r of REGIONS) plan.push(...(by[r] ?? []).sort((x, y) => x.pct - y.pct).slice(0, r.length === 1 ? 4 : 3));
+  for (const e of plan.slice(0, 5)) await typeAnswer(page, e.name);
+  await typeAnswer(page, DECOY[pack.packId]);
+  if (shots) await page.screenshot({ path: `${out}${name}-3-play.png` });
+  for (const e of plan.slice(5)) await typeAnswer(page, e.name.toLowerCase());
+  const target = ch.certifiedEmpty[0] ?? 'ABC';
+  await page.fill('#cmd', '');
+  await page.press('#cmd', 'Shift+Enter');
+  await page.waitForTimeout(200);
+  await page.keyboard.press(String(REGIONS.indexOf(target) + 1));
+  await page.waitForTimeout(500);
+  if (shots) await page.screenshot({ path: `${out}${name}-4-play-full.png` });
+  const placed = await page.locator('.chip').count();
+  await page.press('#cmd', 'Control+Enter');
+  await page.waitForSelector('[data-testid=recap]');
+  await page.waitForTimeout(900);
+  const recapScore = await page.textContent('.recap-score strong');
+  report.push({ viewport: name, pool: pack.packId, challenge: ch.id, typed: plan.length + 1, chipsOnBoard: placed, recapScore });
+  check(`${name} ${ch.id}: answers placed on the board`, placed >= Math.min(plan.length, 3), `${placed} chips`);
+  if (shots) await page.screenshot({ path: `${out}${name}-5-recap.png`, fullPage: true });
+  await page.keyboard.press('Enter');
+  return pack.packId;
+}
+
+async function run(name, viewport, { sessions = 1, rounds = 5, extras = true } = {}) {
   const page = await browser.newPage({ viewport });
   page.on('console', (m) => m.type() === 'error' && errors.push(`${name}: ${m.text()}`));
   page.on('pageerror', (e) => errors.push(`${name}: ${e.message}`));
   await page.goto(url);
   await page.waitForSelector('[data-testid=title]');
-  await page.waitForTimeout(600);
-  await page.screenshot({ path: `${out}${name}-1-title.png` });
-  await page.click('text=How to play');
-  await page.waitForTimeout(300);
-  await page.screenshot({ path: `${out}${name}-1b-howto.png`, fullPage: true });
-  await page.click('text=Start shift');
-  await page.waitForSelector('[data-testid=intro]');
-  await page.waitForTimeout(900);
-  await page.screenshot({ path: `${out}${name}-2-intro.png` });
-  const rounds = full ? 5 : 1;
-  for (let i = 0; i < rounds; i++) {
-    if (i > 0 || true) await page.keyboard.press('Enter');
-    await page.waitForSelector('[data-testid=play]');
-    const ch = await currentChallenge(page);
-    const by = members(ch);
-    // a realistic spread: a few answers per region, rare ones first in the overlaps
-    const plan = [];
-    for (const r of ['A', 'B', 'C', 'AB', 'AC', 'BC', 'ABC']) {
-      const list = (by[r] ?? []).sort((x, y) => x.pct - y.pct);
-      plan.push(...list.slice(0, r.length === 1 ? 5 : 3));
-    }
-    for (const e of plan.slice(0, 6)) await typeAnswer(page, e.name);
-    await typeAnswer(page, 'texas');
-    await page.waitForTimeout(150);
-    if (i === 0) await page.screenshot({ path: `${out}${name}-3-play-decoy.png` });
-    for (const e of plan.slice(6)) await typeAnswer(page, e.name.toLowerCase());
-    await typeAnswer(page, 'kyrgistan');
-    await typeAnswer(page, 'korea');
-    await page.waitForTimeout(200);
-    if (i === 0) await page.screenshot({ path: `${out}${name}-4-play-ambiguous.png` });
-    await page.keyboard.press('1');
-    await page.waitForTimeout(150);
-    // null claim on a certified region if there is one, otherwise the centre
-    const target = ch.certifiedEmpty[0] ?? 'ABC';
-    await page.fill('#cmd', '');
-    await page.press('#cmd', 'Shift+Enter');
-    await page.waitForTimeout(250);
-    if (i === 0) await page.screenshot({ path: `${out}${name}-5-play-null-mode.png` });
-    await page.keyboard.press(String(['A', 'B', 'C', 'AB', 'AC', 'BC', 'ABC'].indexOf(target) + 1));
-    await page.waitForTimeout(700);
-    if (i === 0) await page.screenshot({ path: `${out}${name}-6-play-full.png` });
-    const scoreText = await page.textContent('.hud-score strong');
-    await page.press('#cmd', 'Control+Enter');
-    await page.waitForSelector('[data-testid=recap]');
-    await page.waitForTimeout(1100);
-    const recapScore = await page.textContent('.recap-score strong');
-    report.push({ viewport: name, round: i + 1, challenge: ch.id, typed: plan.length + 4, hudBeforeEnd: scoreText, recapScore });
-    if (i === 0) await page.screenshot({ path: `${out}${name}-7-recap.png`, fullPage: true });
-    await page.keyboard.press('Enter');
-    if (i < rounds - 1) {
-      await page.waitForSelector('[data-testid=intro]');
-      await page.waitForTimeout(200);
-    }
-  }
-  if (full) {
+  await page.waitForTimeout(500);
+  await page.screenshot({ path: `${out}${name}-1-home.png` });
+  check(`${name}: PLAY button visible without scrolling`, await inViewport(page, '.play-btn'));
+  for (let s = 0; s < sessions; s++) {
+    await page.click('.play-btn');
+    const pools = [];
+    for (let i = 0; i < rounds; i++) pools.push(await playRound(page, name, s === 0 && i === 0));
+    check(`${name} shift ${s + 1}: five experiments, ${new Set(pools).size} pools`, pools.length === rounds, pools.join(','));
     await page.waitForSelector('[data-testid=results]');
-    await page.waitForTimeout(1600);
-    await page.screenshot({ path: `${out}${name}-8-results.png`, fullPage: true });
-    const saved = await page.evaluate(() => localStorage.getItem('rarity-labs'));
-    report.push({ viewport: name, saved: JSON.parse(saved).records });
+    await page.waitForTimeout(1200);
+    if (s === 0) await page.screenshot({ path: `${out}${name}-6-results.png`, fullPage: true });
+    await page.click('text=Title');
+    await page.waitForSelector('[data-testid=title]');
   }
-  // settings modal
-  await page.click('button[aria-label=Settings]');
-  await page.waitForTimeout(300);
-  await page.screenshot({ path: `${out}${name}-9-settings.png` });
+  if (extras) {
+    await page.click('text=Archive');
+    await page.waitForSelector('[data-testid=archive]');
+    await page.screenshot({ path: `${out}${name}-7-archive.png`, fullPage: true });
+    // a pool still in the lab is playable from the Archive
+    await page.click('role=tab[name=/Everyday Objects/]');
+    await page.click('.archive-item >> nth=0');
+    await playRound(page, `${name}-archive`, false);
+    await page.waitForSelector('[data-testid=results]');
+    await page.click('text=Title');
+    await page.click('text=Stats');
+    await page.waitForSelector('[data-testid=stats]');
+    await page.screenshot({ path: `${out}${name}-8-stats.png`, fullPage: true });
+    await page.keyboard.press('Escape');
+    await page.click('button[aria-label=Settings]');
+    await page.waitForTimeout(300);
+    await page.screenshot({ path: `${out}${name}-9-settings.png` });
+    const saved = JSON.parse(await page.evaluate(() => localStorage.getItem('rarity-labs')));
+    report.push({ viewport: name, recentHistory: saved.recent.length, poolRounds: saved.records.poolRounds });
+  }
   await page.close();
 }
 
-await run('desktop', { width: 1440, height: 900 }, true);
-await run('mobile', { width: 390, height: 844 }, false);
-await run('tablet', { width: 900, height: 1180 }, false);
+/** Small phone with the on-screen keyboard open: the visible area is about 360x340. */
+async function keyboardFit() {
+  const page = await browser.newPage({ viewport: { width: 360, height: 340 } });
+  page.on('pageerror', (e) => errors.push(`keyboard: ${e.message}`));
+  await page.goto(url);
+  await page.click('.play-btn');
+  await page.waitForSelector('[data-testid=intro]');
+  await page.keyboard.press('Enter');
+  await page.waitForSelector('[data-testid=play]');
+  await page.focus('#cmd');
+  await page.waitForTimeout(300);
+  await page.screenshot({ path: `${out}keyboard-360x340-play.png` });
+  check('keyboard-open phone: input visible', await inViewport(page, '#cmd'));
+  check('keyboard-open phone: top of the diagram visible', await inViewport(page, '.play-venn .venn'));
+  await page.close();
+}
+
+await run('desktop-1440x900', { width: 1440, height: 900 }, { sessions: 3 });
+await run('tablet-820x1180', { width: 820, height: 1180 }, { sessions: 1, rounds: 5 });
+await run('large-phone-430x932', { width: 430, height: 932 }, { sessions: 1, rounds: 5 });
+await run('small-phone-360x640', { width: 360, height: 640 }, { sessions: 1, rounds: 5 });
+await keyboardFit();
 await browser.close();
-console.log(JSON.stringify({ report, errors }, null, 1));
+const failed = checks.filter((c) => !c.ok);
+console.log(JSON.stringify({ poolsPlayed: [...poolsPlayed], report, checks: { total: checks.length, failed }, errors }, null, 1));
+process.exitCode = failed.length || errors.length ? 1 : 0;

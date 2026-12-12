@@ -7,6 +7,7 @@ import { sfx } from './audio';
 import { layout, pct } from './geometry';
 import { useTween } from './hooks';
 import { REGION_KEYS, Venn, type ChipData } from './Venn';
+import { PoolBadge } from './home';
 
 interface Props {
   pack: ContentPack;
@@ -254,6 +255,7 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
             <small>/{total}</small>
           </strong>
           <span className={`diff ${ch.difficulty}`}>{ch.difficulty}</span>
+          <PoolBadge pack={pack} small />
         </div>
         <div className="hud-score" aria-live="off">
           <span className="eyebrow">Score</span>

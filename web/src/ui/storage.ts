@@ -38,10 +38,17 @@ export interface SaveData {
     bestSession: number;
     bestRound: Record<string, number>;
     rarest: RarestFind | null;
+    /** Rounds played per pool (packId). */
+    poolRounds: Record<string, number>;
+    /** Rarest find per pool (packId). */
+    rarestByPool: Record<string, RarestFind>;
   };
   recent: string[];
   flags: Flag[];
 }
+
+/** Experiments remembered for the session selector's cooldowns (most recent first). */
+export const HISTORY_LENGTH = 150;
 
 export const DEFAULT_SETTINGS: Settings = { sound: true, volume: 0.6, motion: 'system', patterns: false };
 
@@ -49,7 +56,7 @@ export function defaultSave(): SaveData {
   return {
     v: 1,
     settings: { ...DEFAULT_SETTINGS },
-    records: { sessions: 0, bestSession: 0, bestRound: {}, rarest: null },
+    records: { sessions: 0, bestSession: 0, bestRound: {}, rarest: null, poolRounds: {}, rarestByPool: {} },
     recent: [],
     flags: [],
   };
@@ -80,7 +87,7 @@ export function loadSave(): SaveData {
       v: 1,
       settings: { ...d.settings, ...data.settings },
       records: { ...d.records, ...data.records },
-      recent: Array.isArray(data.recent) ? data.recent.slice(0, 30) : [],
+      recent: Array.isArray(data.recent) ? data.recent.slice(0, HISTORY_LENGTH) : [],
       flags: Array.isArray(data.flags) ? data.flags : [],
     };
   } catch {

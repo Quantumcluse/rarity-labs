@@ -8,7 +8,7 @@ import { STORAGE_KEY, loadSave } from './storage';
 
 function startShift() {
   render(<App seed={1} packs={[PACK]} />);
-  fireEvent.click(screen.getByRole('button', { name: /start shift/i }));
+  fireEvent.click(screen.getByRole('button', { name: /^play/i }));
   expect(screen.getByTestId('intro')).toBeTruthy();
   fireEvent.click(screen.getByRole('button', { name: /skip/i }));
   return screen.getByTestId('play');
@@ -150,5 +150,32 @@ describe('App flow', () => {
     expect(localStorage.getItem(`${STORAGE_KEY}:backup-v99`)).toBe('{"v":99}');
     localStorage.setItem(STORAGE_KEY, 'not json');
     expect(loadSave().records.sessions).toBe(0);
+  });
+});
+
+describe('V2 home, archive and stats', () => {
+  it('PLAY starts a mixed shift immediately, with no category screen', () => {
+    render(<App seed={3} />);
+    fireEvent.click(screen.getByRole('button', { name: /^play/i }));
+    const intro = screen.getByTestId('intro');
+    expect(intro.querySelector('.pool-badge')).toBeTruthy();
+  });
+
+  it('lists every pool in the Archive, including pools still in the lab and the specialist collection', () => {
+    render(<App seed={3} />);
+    fireEvent.click(screen.getByRole('button', { name: /archive/i }));
+    const tabs = screen.getAllByRole('tab');
+    expect(tabs.map((t) => t.textContent)).toEqual(expect.arrayContaining([expect.stringMatching(/Geography/), expect.stringMatching(/Animals/)]));
+    fireEvent.click(screen.getByRole('button', { name: /specialist/i }));
+    expect(screen.getByRole('button', { name: /Play EXP-12/ })).toBeTruthy();
+    fireEvent.click(screen.getByRole('button', { name: /Play EXP-12/ }));
+    expect(screen.getByTestId('intro').textContent).toContain('Experiment 1 of 1');
+  });
+
+  it('shows records by pool', () => {
+    render(<App seed={3} />);
+    fireEvent.click(screen.getByRole('button', { name: /^stats$/i }));
+    const table = screen.getByRole('table');
+    expect(within(table).getAllByRole('row').length).toBeGreaterThanOrEqual(3);
   });
 });

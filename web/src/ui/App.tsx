@@ -1,17 +1,18 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { PACKS, validatePacks, type ChallengeRef } from '../engine/pack';
+import { PACKS, findChallenge, validatePacks, type ChallengeRef } from '../engine/pack';
 import { Resolver } from '../engine/resolver';
 import type { RoundSummary } from '../engine/round';
-import { pickMixedSession } from '../engine/session';
+import { pickMixedSession, pickSession } from '../engine/session';
 import type { ContentPack } from '../engine/types';
 import { sfx } from './audio';
-import { useSystemReducedMotion } from './hooks';
+import { useSystemReducedMotion, useVisualViewport } from './hooks';
+import { Archive, Home, Stats } from './home';
 import { Play } from './Play';
-import { Intro, Recap, Results, Title } from './screens';
+import { Intro, Recap, Results } from './screens';
 import { Settings } from './Settings';
-import { defaultSave, loadSave, writeSave, type Flag, type SaveData } from './storage';
+import { HISTORY_LENGTH, defaultSave, loadSave, writeSave, type Flag, type SaveData } from './storage';
 
-type Screen = 'title' | 'intro' | 'play' | 'recap' | 'results';
+type Screen = 'title' | 'archive' | 'stats' | 'intro' | 'play' | 'recap' | 'results';
 
 export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: number }) {
   const resolvers = useMemo(() => new Map(packs.map((p) => [p.packId, new Resolver(p)])), [packs]);
@@ -24,7 +25,9 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [previousBest, setPreviousBest] = useState(0);
   const [toast, setToast] = useState<string | null>(null);
+  const [lastStart, setLastStart] = useState<'mixed' | ContentPack | ChallengeRef>('mixed');
   const systemReduced = useSystemReducedMotion();
+  useVisualViewport();
 
   const update = useCallback((fn: (s: SaveData) => SaveData) => {
     setSave((prev) => {
@@ -61,15 +64,32 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
     return () => window.clearTimeout(t);
   }, [toast]);
 
-  const start = useCallback(() => {
-    sfx.unlock();
-    const picked = pickMixedSession(packs, seed ?? (Date.now() & 0x7fffffff), { recent: save.recent });
-    setSession(picked);
-    setIndex(0);
-    setSummaries([]);
-    setPreviousBest(save.records.bestSession);
-    setScreen('intro');
-  }, [packs, seed, save.recent, save.records.bestSession]);
+  const begin = useCallback(
+    (refs: ChallengeRef[], how: 'mixed' | ContentPack | ChallengeRef) => {
+      if (!refs.length) return;
+      sfx.unlock();
+      setLastStart(how);
+      setSession(refs);
+      setIndex(0);
+      setSummaries([]);
+      setPreviousBest(save.records.bestSession);
+      setScreen('intro');
+    },
+    [save.records.bestSession],
+  );
+  const newSeed = useCallback(() => seed ?? (Date.now() & 0x7fffffff), [seed]);
+  /** PLAY: five experiments across every active pool, chosen by the history-aware selector. */
+  const start = useCallback(() => begin(pickMixedSession(packs, newSeed(), { recent: save.recent }), 'mixed'), [begin, packs, newSeed, save.recent]);
+  const playPool = useCallback(
+    (pack: ContentPack) => begin(pickSession(pack, newSeed(), save.recent).map((challenge) => ({ pack, challenge })), pack),
+    [begin, newSeed, save.recent],
+  );
+  const playOne = useCallback((ref: ChallengeRef) => begin([ref], ref), [begin]);
+  const again = useCallback(() => {
+    if (lastStart === 'mixed') start();
+    else if ('challenge' in lastStart) playOne(lastStart);
+    else playPool(lastStart);
+  }, [lastStart, start, playOne, playPool]);
 
   const go = useCallback(() => setScreen((s) => (s === 'intro' ? 'play' : s)), []);
 
@@ -80,15 +100,20 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
         const best = Math.max(s.records.bestRound[summary.challengeId] ?? 0, summary.score.points);
         const rarest = [...summary.placed].sort((a, b) => a.entity.pct - b.entity.pct)[0];
         const keep = s.records.rarest && (!rarest || s.records.rarest.pct <= rarest.entity.pct);
+        const poolId = findChallenge(summary.challengeId)?.pack.packId ?? 'unknown';
+        const find = rarest
+          ? { id: rarest.entity.id, name: rarest.entity.name, pct: rarest.entity.pct, tier: rarest.entity.tier, challengeId: summary.challengeId, at: new Date().toISOString() }
+          : null;
+        const poolBest = s.records.rarestByPool[poolId];
         return {
           ...s,
-          recent: [summary.challengeId, ...s.recent.filter((id) => id !== summary.challengeId)].slice(0, 30),
+          recent: [summary.challengeId, ...s.recent.filter((id) => id !== summary.challengeId)].slice(0, HISTORY_LENGTH),
           records: {
             ...s.records,
             bestRound: { ...s.records.bestRound, [summary.challengeId]: best },
-            rarest: keep || !rarest
-              ? s.records.rarest
-              : { id: rarest.entity.id, name: rarest.entity.name, pct: rarest.entity.pct, tier: rarest.entity.tier, challengeId: summary.challengeId, at: new Date().toISOString() },
+            rarest: keep || !find ? s.records.rarest : find,
+            poolRounds: { ...s.records.poolRounds, [poolId]: (s.records.poolRounds[poolId] ?? 0) + 1 },
+            rarestByPool: find && (!poolBest || find.pct < poolBest.pct) ? { ...s.records.rarestByPool, [poolId]: find } : s.records.rarestByPool,
           },
         };
       });
@@ -161,8 +186,19 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
       </div>
 
       <div className="stage" key={`${screen}-${index}`}>
-        {screen === 'title' && <Title save={save} onStart={start} onSettings={() => setSettingsOpen(true)} />}
-        {screen === 'intro' && ch && <Intro challenge={ch} index={index} total={session.length} onGo={go} />}
+        {screen === 'title' && (
+          <Home
+            packs={packs}
+            save={save}
+            onPlay={start}
+            onArchive={() => setScreen('archive')}
+            onStats={() => setScreen('stats')}
+            onSettings={() => setSettingsOpen(true)}
+          />
+        )}
+        {screen === 'archive' && <Archive packs={packs} save={save} onPlayOne={playOne} onPlayPool={playPool} onBack={() => setScreen('title')} />}
+        {screen === 'stats' && <Stats packs={packs} save={save} onBack={() => setScreen('title')} />}
+        {screen === 'intro' && ch && <Intro pack={ref.pack} challenge={ch} index={index} total={session.length} onGo={go} />}
         {screen === 'play' && ch && (
           <Play
             pack={ref.pack}
@@ -194,7 +230,7 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
             summaries={summaries}
             previousBest={previousBest}
             flagsCount={save.flags.length}
-            onAgain={start}
+            onAgain={again}
             onTitle={() => setScreen('title')}
             onExportFlags={exportFlags}
           />

@@ -4,7 +4,8 @@ import type { RoundSummary } from '../engine/round';
 import type { ChallengeRef } from '../engine/pack';
 import { REGIONS, type Challenge, type ContentPack, type Entity, type Region, type Tier } from '../engine/types';
 import { sfx } from './audio';
-import type { Flag, SaveData } from './storage';
+import type { Flag } from './storage';
+import { PoolBadge } from './home';
 import { useTween } from './hooks';
 import { Venn, type ChipData } from './Venn';
 
@@ -18,102 +19,9 @@ export function TierBadge({ tier }: { tier: Tier }) {
   );
 }
 
-/* ------------------------------------------------------------------ Title */
-
-export function Title({ save, onStart, onSettings }: { save: SaveData; onStart: () => void; onSettings: () => void }) {
-  const [howTo, setHowTo] = useState(false);
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Enter' && !(e.target instanceof HTMLButtonElement)) onStart();
-    };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [onStart]);
-  return (
-    <div className="screen title" data-testid="title">
-      <div className="title-orb" aria-hidden="true">
-        <span className="orb a" />
-        <span className="orb b" />
-        <span className="orb c" />
-      </div>
-      <div className="title-copy">
-        <p className="eyebrow glow-cyan">Night shift · Countries pool · v0.1</p>
-        <h1 className="logo">
-          RARITY<span>LABS</span>
-        </h1>
-        <p className="tagline">
-          Three conditions. Seven regions. Sixty seconds.
-          <br />
-          Name the countries that fit, and hunt the rare ones in the overlaps.
-        </p>
-        <div className="title-actions">
-          <button className="btn primary big" onClick={onStart} autoFocus>
-            Start shift <kbd>Enter</kbd>
-          </button>
-          <button className="btn ghost" onClick={() => setHowTo((v) => !v)} aria-expanded={howTo}>
-            How to play
-          </button>
-          <button className="btn ghost" onClick={onSettings}>
-            Settings
-          </button>
-        </div>
-        {save.records.sessions > 0 && (
-          <div className="title-records">
-            <div>
-              <span className="eyebrow">Best shift</span>
-              <strong className="mono">{save.records.bestSession.toLocaleString('en-GB')}</strong>
-            </div>
-            <div>
-              <span className="eyebrow">Shifts</span>
-              <strong className="mono">{save.records.sessions}</strong>
-            </div>
-            {save.records.rarest && (
-              <div>
-                <span className="eyebrow">Rarest find</span>
-                <strong>{save.records.rarest.name}</strong> <TierBadge tier={save.records.rarest.tier} />
-              </div>
-            )}
-          </div>
-        )}
-        {howTo && <HowTo />}
-      </div>
-    </div>
-  );
-}
-
-function HowTo() {
-  return (
-    <div className="howto panel">
-      <ol>
-        <li>
-          Each experiment shows <b className="ca">three conditions</b>, <b className="cb">one per</b> <b className="cc">circle</b>. Type any country and press{' '}
-          <kbd>Enter</kbd>: it lands in the region where it belongs.
-        </li>
-        <li>
-          Deeper is richer: one circle 10, two circles 30, all three 80 points, multiplied by estimated rarity (×1 to ×5). In one-circle regions answers after the 3rd
-          score half; in two-circle regions after the 4th.
-        </li>
-        <li>Fill every region that has members for a +100 Full Spectrum bonus.</li>
-        <li>
-          <b>Null claim</b> (<kbd>Shift</kbd>+<kbd>Enter</kbd>, then <kbd>1</kbd>–<kbd>7</kbd>): bet that a region is empty. +60 if it is certified empty, −60 if
-          not.
-        </li>
-        <li>
-          Only things that are definitely not countries (Texas, Paris…) cost 3 seconds. Typos, unknowns, VOID (uncertain data) and excluded places (Kosovo, Scotland…)
-          are free.
-        </li>
-      </ol>
-      <p className="fine">
-        Rarity is <em>estimated</em> from English Wikipedia pageviews of each country's article. It is a familiarity proxy, not a measure of how often players recall
-        an answer. Pool: 193 UN member states plus the Holy See and Palestine.
-      </p>
-    </div>
-  );
-}
-
 /* ------------------------------------------------------------------ Intro */
 
-export function Intro({ challenge, index, total, onGo }: { challenge: Challenge; index: number; total: number; onGo: () => void }) {
+export function Intro({ pack, challenge, index, total, onGo }: { pack: ContentPack; challenge: Challenge; index: number; total: number; onGo: () => void }) {
   const [left, setLeft] = useState(3);
   useEffect(() => {
     sfx.start();
@@ -136,7 +44,7 @@ export function Intro({ challenge, index, total, onGo }: { challenge: Challenge;
   return (
     <div className="screen intro" data-testid="intro">
       <p className="eyebrow">
-        Experiment {index + 1} of {total} · <span className={`diff ${challenge.difficulty}`}>{challenge.difficulty}</span>
+        <PoolBadge pack={pack} /> Experiment {index + 1} of {total} · <span className={`diff ${challenge.difficulty}`}>{challenge.difficulty}</span>
       </p>
       <h2 className="intro-title">Reagents loaded</h2>
       <div className="reagent-cards">
@@ -379,10 +287,13 @@ export function Results({ refs, summaries, previousBest, flagsCount, onAgain, on
           <h3>Experiments</h3>
           <ol className="exp-list">
             {summaries.map((s) => {
-              const c = refs.find((r) => r.challenge.id === s.challengeId)!.challenge;
+              const r = refs.find((x) => x.challenge.id === s.challengeId)!;
+              const c = r.challenge;
               return (
                 <li key={s.challengeId}>
-                  <span className="exp-title">{c.title}</span>
+                  <span className="exp-title">
+                    <PoolBadge pack={r.pack} small /> {c.title}
+                  </span>
                   <span className="mono">{s.score.points}</span>
                   <span className="exp-tags">
                     {s.score.full_spectrum && <b className="t-spec">FULL SPECTRUM</b>}

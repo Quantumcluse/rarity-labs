@@ -39,3 +39,43 @@ export function useSystemReducedMotion(): boolean {
   }, [query]);
   return reduced;
 }
+
+/**
+ * Track the visual viewport (the part not covered by an on-screen keyboard). Sets --vvh on the root
+ * element and toggles `kb-open` when the visible height is short on a phone or tablet: either a
+ * keyboard has taken a large share of the tallest height seen at this width (works whether the
+ * browser resizes the layout viewport or only the visual one), or the screen itself is short
+ * (landscape phones). The play screen then fits the input and the diagram into what is visible.
+ */
+export function useVisualViewport(): void {
+  useEffect(() => {
+    const vv = typeof window !== 'undefined' ? window.visualViewport : undefined;
+    if (!vv) return;
+    const root = document.documentElement;
+    let width = window.innerWidth;
+    let tallest = Math.max(window.innerHeight, vv.height);
+    const update = () => {
+      if (window.innerWidth !== width) {
+        // rotation or a resized window: start measuring again
+        width = window.innerWidth;
+        tallest = 0;
+      }
+      tallest = Math.max(tallest, window.innerHeight, vv.height);
+      root.style.setProperty('--vvh', `${Math.round(vv.height)}px`);
+      const keyboard = tallest - vv.height > 140;
+      const open = window.innerWidth <= 980 && (keyboard || vv.height <= 520);
+      root.classList.toggle('kb-open', open);
+      if (open && keyboard && window.scrollY > 0 && vv.offsetTop === 0) window.scrollTo(0, 0);
+    };
+    update();
+    vv.addEventListener('resize', update);
+    vv.addEventListener('scroll', update);
+    window.addEventListener('resize', update);
+    return () => {
+      vv.removeEventListener('resize', update);
+      vv.removeEventListener('scroll', update);
+      window.removeEventListener('resize', update);
+      root.classList.remove('kb-open');
+    };
+  }, []);
+}

@@ -24346,7 +24346,7 @@
  "decoys": [
   {
    "label": "Dog",
-   "kind": "animal",
+   "kind": "an animal",
    "keys": [
     "dog",
     "dogs",
@@ -24355,7 +24355,7 @@
   },
   {
    "label": "Elephant",
-   "kind": "animal",
+   "kind": "an animal",
    "keys": [
     "elephant",
     "elephants"
@@ -24363,7 +24363,7 @@
   },
   {
    "label": "Banana",
-   "kind": "food",
+   "kind": "a food",
    "keys": [
     "banana",
     "bananas"
@@ -24371,7 +24371,7 @@
   },
   {
    "label": "Mountain",
-   "kind": "natural feature",
+   "kind": "a natural feature",
    "keys": [
     "mountain",
     "mountains"
@@ -24379,7 +24379,7 @@
   },
   {
    "label": "Rainbow",
-   "kind": "natural phenomenon",
+   "kind": "a natural phenomenon",
    "keys": [
     "rainbow",
     "rainbows"
@@ -24387,7 +24387,7 @@
   },
   {
    "label": "Water",
-   "kind": "substance",
+   "kind": "a substance",
    "keys": [
     "water"
    ]
@@ -28987,5 +28987,5 @@
    }
   }
  ],
- "hash": "208fd327135abfc168e52992d203dba206def75d332ae368bab59802822bee10"
+ "hash": "616b053f5aca98b3196f642e7b3f974da16eb0b6846fbb2ad54d7be3774976f4"
 }

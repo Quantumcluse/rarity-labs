@@ -23338,7 +23338,7 @@
  "decoys": [
   {
    "label": "Unicorn",
-   "kind": "mythical creature",
+   "kind": "a mythical creature",
    "keys": [
     "unicorn",
     "unicorns"
@@ -23346,7 +23346,7 @@
   },
   {
    "label": "Dragon",
-   "kind": "mythical creature",
+   "kind": "a mythical creature",
    "keys": [
     "dragon",
     "dragons"
@@ -23354,14 +23354,14 @@
   },
   {
    "label": "Phoenix",
-   "kind": "mythical creature",
+   "kind": "a mythical creature",
    "keys": [
     "phoenix"
    ]
   },
   {
    "label": "Griffin",
-   "kind": "mythical creature",
+   "kind": "a mythical creature",
    "keys": [
     "griffin",
     "gryphon"
@@ -23369,7 +23369,7 @@
   },
   {
    "label": "Mermaid",
-   "kind": "mythical creature",
+   "kind": "a mythical creature",
    "keys": [
     "mermaid",
     "mermaids"
@@ -23377,7 +23377,7 @@
   },
   {
    "label": "Yeti",
-   "kind": "mythical creature",
+   "kind": "a mythical creature",
    "keys": [
     "bigfoot",
     "sasquatch",
@@ -23386,21 +23386,21 @@
   },
   {
    "label": "Pegasus",
-   "kind": "mythical creature",
+   "kind": "a mythical creature",
    "keys": [
     "pegasus"
    ]
   },
   {
    "label": "Kraken",
-   "kind": "mythical creature",
+   "kind": "a mythical creature",
    "keys": [
     "kraken"
    ]
   },
   {
    "label": "Loch Ness Monster",
-   "kind": "mythical creature",
+   "kind": "a mythical creature",
    "keys": [
     "loch ness monster",
     "nessie"
@@ -28861,5 +28861,5 @@
    }
   }
  ],
- "hash": "ecc02dc46e68fff659eaf7596e991cd0a897af3d73379155e2c386c8e12a15c7"
+ "hash": "07d3f22d2dce3602b658475bc432fba481303b29c9fc89b57696a7796380fd27"
 }

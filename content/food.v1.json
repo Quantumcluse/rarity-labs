@@ -10818,7 +10818,7 @@
  "decoys": [
   {
    "label": "Foxglove",
-   "kind": "poisonous plant",
+   "kind": "a poisonous plant",
    "keys": [
     "digitalis",
     "foxglove",
@@ -10827,7 +10827,7 @@
   },
   {
    "label": "Deadly nightshade",
-   "kind": "poisonous plant",
+   "kind": "a poisonous plant",
    "keys": [
     "belladonna",
     "deadly nightshade"
@@ -10835,28 +10835,28 @@
   },
   {
    "label": "Hemlock",
-   "kind": "poisonous plant",
+   "kind": "a poisonous plant",
    "keys": [
     "hemlock"
    ]
   },
   {
    "label": "Poison ivy",
-   "kind": "poisonous plant",
+   "kind": "a poisonous plant",
    "keys": [
     "poison ivy"
    ]
   },
   {
    "label": "Holly",
-   "kind": "decorative plant",
+   "kind": "a decorative plant",
    "keys": [
     "holly"
    ]
   },
   {
    "label": "Daffodil",
-   "kind": "poisonous flower",
+   "kind": "a poisonous flower",
    "keys": [
     "daffodil",
     "daffodils"
@@ -10864,7 +10864,7 @@
   },
   {
    "label": "Rose",
-   "kind": "flower (rose hips are in the pool)",
+   "kind": "a flower (rose hips are in the pool)",
    "keys": [
     "rose",
     "roses"
@@ -10872,7 +10872,7 @@
   },
   {
    "label": "Oak",
-   "kind": "tree",
+   "kind": "a tree",
    "keys": [
     "oak",
     "oak tree"
@@ -10880,7 +10880,7 @@
   },
   {
    "label": "Cactus",
-   "kind": "plant group",
+   "kind": "a plant group",
    "keys": [
     "cacti",
     "cactus"
@@ -16048,5 +16048,5 @@
    }
   }
  ],
- "hash": "ea116200306d9d0b45c732291d4f7fa14b8b74decce34c82d8e28a788348af30"
+ "hash": "4bc723018c8c1ad4814a1fbd50d45fa1bcca6470fa6b3343e69762d485b850c5"
 }
