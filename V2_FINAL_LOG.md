@@ -486,3 +486,23 @@ bland look and feel.
 
 **Tests:** Vitest 53/53 (new: dry clues stay out of PLAY, goal bar, hints, region pips). Edge QA 115/115 on
 five viewports including the keyboard-open 360x340 phone.
+
+## 27. M19: the play arena (12 December 2026)
+
+The owner liked the mechanics but not the play screen: the diagram was small and answers went to a
+box saying "Your answers land here". The round screen is rebuilt as one full-height arena.
+
+- **No scrolling, no tray.** HUD, clues, goal bar, the board and the input fill exactly the visible
+  height (`--vvh`, so it also fits above a phone keyboard). The board is a CSS size container and the
+  diagram takes every pixel it can (`min(100cqw, 100cqh * 1.136)`).
+- **Answers land in their regions.** An answer flies from the input to the exact slot its tag will take
+  and settles there. Tags are 150x36 units (8-9 per single region, 2-3 per overlap); a full region keeps
+  its newest tags and shows "+n". Below 540 px of diagram (phones) each region shows a big tally instead.
+- **Laptops** (at least 1100 px wide, 3:2 or wider): the conditions move beside their circles, so 1280x720
+  and 1366x768 get tags too. Circle letters sit on the rims.
+- **Console:** a full-width input with a send button and Hint, Null and End tools; on phones the tools sit
+  beside the message line. The streak shows as a flame counter.
+- Scoring and content unchanged.
+
+**Tests:** Vitest 53/53. Edge QA 237/237 on 1440x900, 820x1180, 430x932, 360x640, 1366x768, 1280x720 and a
+keyboard-open 360x340 phone (new checks: no tray, tags or tallies on the board, the page never scrolls).

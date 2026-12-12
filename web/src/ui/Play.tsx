@@ -7,8 +7,8 @@ import { article, nounOf } from '../engine/pack';
 import { REGIONS, type ContentPack, type Entity, type Region, type Tier } from '../engine/types';
 import { sfx } from './audio';
 import { useTween } from './hooks';
-import { REGION_KEYS, Venn } from './Venn';
-import { VB, layout } from './geometry';
+import { REGION_KEYS, Venn, type ChipData } from './Venn';
+import { CHIP, VB, layout } from './geometry';
 import { PoolBadge } from './home';
 
 interface Props {
@@ -63,6 +63,8 @@ interface Callout {
 const TIER_WORD: Partial<Record<Tier, string>> = { rare: 'RARE', exotic: 'EXOTIC', anomaly: 'LEGENDARY' };
 const DEPTH_WORD = ['', '', 'DOUBLE', 'TRIPLE'];
 export const HINTS_PER_ROUND = 3;
+/** Answer tags show on the board when a tag would be at least this wide; smaller boards show tallies. */
+export const TAG_MIN_PX = 81;
 
 function calloutText(tier: Tier, depth: number): string | null {
   const words = [TIER_WORD[tier], DEPTH_WORD[depth]].filter(Boolean);
@@ -187,7 +189,7 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
         setFreshId(r.entity!.id);
         const path = flightPath(r.region!);
         setFlyers((f) => [...f.slice(-3), { id, name: r.entity!.name, region: r.region!, tier: r.entity!.tier, path }]);
-        window.setTimeout(() => setFlyers((f) => f.filter((x) => x.id !== id)), 1900);
+        window.setTimeout(() => setFlyers((f) => f.filter((x) => x.id !== id)), 800);
         const word = calloutText(r.entity!.tier, r.region!.length);
         if (word) setCallout({ id, text: word, tier: r.entity!.tier, depth: r.region!.length, x: path.mx, y: path.my });
         if (hint && hint.id === r.entity!.id) setHint(null);
@@ -222,19 +224,21 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
     bump();
   };
 
-  /** Where the answer starts (the input), where it pauses (its region) and where it lands (the tray). */
+  /** Where the answer starts (the input) and where it lands: its tag slot, or the tally on a small board. */
   const flightPath = (region: Region): Flyer['path'] => {
-    const box = (sel: string) => document.querySelector(sel)?.getBoundingClientRect();
     const input = inputRef.current?.getBoundingClientRect();
-    const stage = box('.play-venn .venn-stage');
-    const tray = box('.play .tray');
+    const stage = document.querySelector('.arena-board .venn-stage')?.getBoundingClientRect();
     const L = layout();
-    const sx = input ? input.left + Math.min(input.width / 2, 120) : 0;
+    const sx = input ? input.left + Math.min(input.width / 2, 160) : 0;
     const sy = input ? input.top + input.height / 2 : 0;
-    const mx = stage ? stage.left + (L.anchor[region].x / VB.w) * stage.width : sx;
-    const my = stage ? stage.top + (L.anchor[region].y / VB.h) * stage.height : sy;
-    const visible = tray && tray.height > 0;
-    return { sx, sy, mx, my, ex: visible ? tray.left + 70 : mx, ey: visible ? tray.top + 22 : my + 60 };
+    if (!stage) return { sx, sy, mx: sx, my: sy, ex: sx, ey: sy };
+    const slots = L.slots[region];
+    const n = engine.countIn(region);
+    const tags = stage.width * (CHIP.w / VB.w) >= TAG_MIN_PX && slots.length > 0;
+    const p = tags ? slots[Math.min(n, slots.length) - 1] : L.anchor[region];
+    const mx = stage.left + (p.x / VB.w) * stage.width;
+    const my = stage.top + (p.y / VB.h) * stage.height;
+    return { sx, sy, mx, my, ex: mx, ey: my };
   };
 
   /** A free nudge: the most familiar answer not found yet, in an empty region (overlaps first). */
@@ -355,13 +359,14 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
   const frac = timeLeft / roundMs;
   const run = streaks(engine.log).current;
   const roundPts = engine.runningPoints;
+  const chips: ChipData[] = engine.placed.map((p) => ({ entity: p.entity, region: p.region, points: p.points, fresh: p.entity.id === freshId, decayed: p.decayed }));
   const goalTop = goals[2];
   const lit = engine.view.scoringRegions.filter((r) => counts[r] > 0).length;
   const allRegions = engine.view.scoringRegions.length;
 
   return (
-    <div className={`screen play ${shake ? `shake-${shake % 2}` : ''} ${secs <= 10 ? 'final' : ''}`} data-testid="play">
-      <header className="hud">
+    <div className={`screen play arena ${shake ? `shake-${shake % 2}` : ''} ${secs <= 10 ? 'final' : ''}`} data-testid="play">
+      <header className="arena-hud">
         <div className="hud-exp">
           <strong>
             {index + 1}
@@ -376,15 +381,11 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
               +{gain.points}
             </span>
           )}
-          <span className={`streak ${run >= 2 ? 'on' : ''} ${run >= 10 ? 'hot' : ''}`} aria-live="off" title="Correct answers in a row (just for fun: it does not change the score)">
-            {run >= 2 ? (
-              <>
-                <b key={streakPop === run ? `m${run}` : run}>{run}</b> in a row
-              </>
-            ) : (
-              ' '
-            )}
-          </span>
+          {run >= 2 && (
+            <span className={`streak on ${run >= 10 ? 'hot' : ''}`} title="Correct answers in a row">
+              🔥<b key={streakPop === run ? `m${run}` : run}>{run}</b>
+            </span>
+          )}
         </div>
         <div className={`hud-timer ${secs <= 10 ? 'danger' : ''}`} role="timer" aria-label={`${Math.ceil(secs)} seconds left`}>
           <Beaker frac={frac} danger={secs <= 10} />
@@ -434,138 +435,129 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
         </div>
       </div>
 
-      <main className="play-main">
-        <section className="play-venn">
-          <Venn
-            chips={[]}
-            counts={counts}
-            nullMode={mode === 'null'}
-            claimable={(r) => engine.canClaim(r)}
-            claimed={engine.nullClaim ? { region: engine.nullClaim.region } : null}
-            pulse={pulse}
-            onRegion={mode === 'null' ? claim : undefined}
-            patterns={patterns}
-            labels={[ch.reagents[0].label, ch.reagents[1].label, ch.reagents[2].label]}
-            compact
-          />
-          {createPortal(
-            <>
-              {callout && (
-                <div key={callout.id} className={`callout tier-${callout.tier} d${callout.depth}`} aria-hidden="true">
-                  <span className="callout-word">{callout.text}</span>
-                  <span className="burst" style={{ left: callout.x, top: callout.y }}>
-                    {Array.from({ length: 14 }, (_, i) => (
-                      <i key={i} style={{ ['--a' as string]: `${(360 / 14) * i}deg`, ['--d' as string]: `${50 + ((i * 37) % 40)}px` }} />
-                    ))}
-                  </span>
-                </div>
-              )}
-              {flyers.map((f) => (
+      <section className="arena-board play-venn">
+        <Venn
+          chips={chips}
+          counts={counts}
+          nullMode={mode === 'null'}
+          claimable={(r) => engine.canClaim(r)}
+          claimed={engine.nullClaim ? { region: engine.nullClaim.region } : null}
+          pulse={pulse}
+          onRegion={mode === 'null' ? claim : undefined}
+          patterns={patterns}
+          labels={[ch.reagents[0].label, ch.reagents[1].label, ch.reagents[2].label]}
+          bare
+        />
+        {createPortal(
+          <>
+            {callout && (
+              <div key={callout.id} className={`callout tier-${callout.tier} d${callout.depth}`} aria-hidden="true">
+                <span className="callout-word">{callout.text}</span>
+                <span className="burst" style={{ left: callout.x, top: callout.y }}>
+                  {Array.from({ length: 14 }, (_, i) => (
+                    <i key={i} style={{ ['--a' as string]: `${(360 / 14) * i}deg`, ['--d' as string]: `${50 + ((i * 37) % 40)}px` }} />
+                  ))}
+                </span>
+              </div>
+            )}
+            {flyers.map((f) => (
               <span
                 key={f.id}
-                className={`flyer tier-${f.tier} d${f.region.length}`}
+                className={`flyer land tier-${f.tier} d${f.region.length}`}
                 style={Object.fromEntries(Object.entries(f.path).map(([k, v]) => [`--${k}`, `${Math.round(v)}px`]))}
                 aria-hidden="true"
               >
                 {f.name}
-                <i className={`rg rg-${f.region}`}>{f.region.split('').join('+')}</i>
               </span>
+            ))}
+          </>,
+          document.body,
+        )}
+      </section>
+
+      <footer className="arena-console">
+        <div className="arena-msg">
+          {mode === 'ambiguous' && pending ? (
+            <div className="choices" role="group" aria-label="Which did you mean?">
+              {pending.choices.map((c, i) => (
+                <button key={c.id} className="choice" onClick={() => choose(c)}>
+                  <kbd>{i + 1}</kbd> {c.name}
+                </button>
               ))}
-            </>,
-            document.body,
-          )}
-        </section>
-
-        <aside className="play-side">
-          <div className="console">
-            <label htmlFor="cmd" className="sr-only">
-              Specimen input
-            </label>
-            <div className={`cmd ${mode}`}>
-              <span className="prompt">{mode === 'null' ? '∅' : '›'}</span>
-              <input
-                id="cmd"
-                ref={inputRef}
-                value={text}
-                onChange={(e) => setText(e.target.value)}
-                onKeyDown={onKeyDown}
-                autoComplete="off"
-                autoCorrect="off"
-                autoCapitalize="off"
-                spellCheck={false}
-                placeholder={mode === 'null' ? 'Press 1–7 or tap a region' : `Type ${article(nounOf(pack))}`}
-                aria-describedby="feedback"
-              />
             </div>
-            {mode === 'ambiguous' && pending && (
-              <div className="choices" role="group" aria-label="Which did you mean?">
-                {pending.choices.map((c, i) => (
-                  <button key={c.id} className="choice" onClick={() => choose(c)}>
-                    <kbd>{i + 1}</kbd> {c.name}
-                  </button>
-                ))}
-              </div>
-            )}
-            {mode === 'null' && (
-              <div className="null-help">
-                <strong>NULL CLAIM</strong> Tap a region you think is empty: +{pack.scoring.null_confirmed} if right, {pack.scoring.null_refuted} if wrong.
-              </div>
-            )}
-            {hint && (
-              <div key={hint.key} className="hint-line" role="status">
-                <b>💡</b> {hint.text}
-              </div>
-            )}
-            <div id="feedback" className={`feedback ${feedback ? `o-${feedback.r.outcome}` : ''}`} aria-live="polite">
-              {feedback && feedback.r.outcome !== 'PLACED' && (
-                <span key={feedback.key} className="fb-line">
-                  {feedback.r.input && <b className="fb-tag">{OUTCOME_ICON[feedback.r.outcome]}</b>}
-                  {shortMessage(feedback.r)}
-                </span>
-              )}
-              {feedback && feedback.r.outcome === 'PLACED' && feedback.r.entity && (
-                <span key={feedback.key} className="fb-line">
-                  <b className="fb-tag">{OUTCOME_ICON.PLACED}</b>
-                  {feedback.r.entity.name}
-                  {feedback.r.stage === 'typo' || feedback.r.stage === 'phonetic' ? <em> (from “{feedback.r.input}”)</em> : null}
-                </span>
-              )}
-              {feedback && feedback.r.outcome === 'PLACED' && !feedback.r.entity && (
-                <span key={feedback.key} className="fb-line">
-                  {feedback.r.message}
-                </span>
-              )}
+          ) : mode === 'null' ? (
+            <div className="null-help">
+              <strong>NULL CLAIM</strong> Tap a region you think is empty: +{pack.scoring.null_confirmed} if right, {pack.scoring.null_refuted} if wrong.
             </div>
-            <div className="actions">
-              <button className="btn ghost hint-btn" onClick={giveHint} disabled={hintsLeft <= 0} title="A free hint: the start of an answer you have not found">
-                💡 Hint {hintsLeft}
-              </button>
-              <button
-                className={`btn ghost null-btn ${mode === 'null' ? 'active' : ''}`}
-                onClick={toggleNull}
-                disabled={!!engine.nullClaim}
-                title="Bet that a region is empty (Shift+Enter)"
-              >
-                ∅ Null claim
-              </button>
-              <button className="btn ghost" onClick={finish} title="End this experiment now (Ctrl+Enter)">
-                End
-              </button>
+          ) : hint ? (
+            <div key={hint.key} className="hint-line" role="status">
+              <b>💡</b> {hint.text}
             </div>
+          ) : null}
+          <div id="feedback" className={`feedback ${feedback ? `o-${feedback.r.outcome}` : ''}`} aria-live="polite">
+            {feedback && feedback.r.outcome !== 'PLACED' && (
+              <span key={feedback.key} className="fb-line">
+                {feedback.r.input && <b className="fb-tag">{OUTCOME_ICON[feedback.r.outcome]}</b>}
+                {shortMessage(feedback.r)}
+              </span>
+            )}
+            {feedback && feedback.r.outcome === 'PLACED' && feedback.r.entity && (
+              <span key={feedback.key} className={`fb-line tier-${feedback.r.entity.tier}`}>
+                <b className="fb-tag">{OUTCOME_ICON.PLACED}</b>
+                {feedback.r.entity.name}
+                <span className="fb-pts mono">+{feedback.r.points}</span>
+                {feedback.r.stage === 'typo' || feedback.r.stage === 'phonetic' ? <em> (from “{feedback.r.input}”)</em> : null}
+              </span>
+            )}
+            {feedback && feedback.r.outcome === 'PLACED' && !feedback.r.entity && (
+              <span key={feedback.key} className="fb-line">
+                {feedback.r.message}
+              </span>
+            )}
           </div>
-        </aside>
-      </main>
-
-      <ol className="tray" aria-label="Your answers">
-        {[...engine.placed].reverse().map((p) => (
-          <li key={p.entity.id} className={`tray-item tier-${p.entity.tier} d${p.region.length} ${p.entity.id === freshId ? 'fresh' : ''}`}>
-            <span className="tray-name">{p.entity.name}</span>
-            <i className={`rg rg-${p.region}`}>{p.region}</i>
-            <b className="mono">+{p.points}</b>
-          </li>
-        ))}
-        {engine.placed.length === 0 && <li className="tray-empty">Your answers land here.</li>}
-      </ol>
+        </div>
+        <div className="arena-input">
+          <label htmlFor="cmd" className="sr-only">
+            Specimen input
+          </label>
+          <div className={`cmd ${mode}`}>
+            <span className="prompt">{mode === 'null' ? '∅' : '›'}</span>
+            <input
+              id="cmd"
+              ref={inputRef}
+              value={text}
+              onChange={(e) => setText(e.target.value)}
+              onKeyDown={onKeyDown}
+              autoComplete="off"
+              autoCorrect="off"
+              autoCapitalize="off"
+              spellCheck={false}
+              enterKeyHint="send"
+              placeholder={mode === 'null' ? 'Press 1–7 or tap a region' : `Type ${article(nounOf(pack))}…`}
+              aria-describedby="feedback"
+            />
+            <button className="cmd-go" onClick={submit} aria-label="Submit" tabIndex={-1}>
+              ⏎
+            </button>
+          </div>
+          <div className="arena-tools">
+            <button className="tool hint-btn" onClick={giveHint} disabled={hintsLeft <= 0} title="A free hint: the start of an answer you have not found">
+              💡<span>Hint {hintsLeft}</span>
+            </button>
+            <button
+              className={`tool null-btn ${mode === 'null' ? 'active' : ''}`}
+              onClick={toggleNull}
+              disabled={!!engine.nullClaim}
+              title="Null claim: bet that a region is empty (Shift+Enter)"
+            >
+              ∅<span>Null</span>
+            </button>
+            <button className="tool end-btn" onClick={finish} title="End this experiment now (Ctrl+Enter)">
+              ■<span>End</span>
+            </button>
+          </div>
+        </div>
+      </footer>
     </div>
   );
 }

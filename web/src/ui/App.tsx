@@ -182,7 +182,7 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
   const sessionScore = summaries.reduce((s, r) => s + r.score.points, 0);
 
   return (
-    <div className={`app ${settingsOpen ? 'modal-open' : ''}`}>
+    <div className={`app ${settingsOpen ? 'modal-open' : ''} ${screen === 'play' ? 'playing' : ''}`}>
       <div className="bg-grid" aria-hidden="true" />
       <div className="bg-glow" aria-hidden="true" />
       <div className="topbar">

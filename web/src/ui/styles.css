@@ -3079,3 +3079,632 @@ body {
 .kb-open .sm-star b { font-size: 1rem; }
 .kb-open .spectrum-pips { padding: 2px 6px; }
 .kb-open .spectrum-pips small { display: none; }
+
+/* ==========================================================================
+   M19: the play arena. One screen, no scrolling: HUD, clues, goals, a board
+   that takes every pixel left, and the input docked underneath. Answers land
+   as tags in their regions (tallies on a small board).
+   ========================================================================== */
+.app.playing {
+  height: var(--vvh, 100dvh);
+  min-height: 0;
+  overflow: hidden;
+}
+.app.playing .topbar {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 20;
+  padding: 14px clamp(12px, 2.4vw, 28px);
+}
+.app.playing .brand {
+  display: none;
+}
+.app.playing .stage {
+  min-height: 0;
+}
+.screen.play.arena {
+  height: 100%;
+  min-height: 0;
+  max-width: 1180px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px clamp(12px, 2.4vw, 28px) max(14px, env(safe-area-inset-bottom));
+}
+
+/* HUD: round + pool | score | timer, clear of the sound/settings buttons */
+.arena-hud {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 12px;
+  min-height: 54px;
+  padding-right: 104px;
+}
+.arena .hud-exp {
+  align-items: center;
+}
+.arena .hud-exp strong {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+.arena .hud-score {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 10px;
+  min-width: 6ch;
+}
+.arena .hud-score strong {
+  font-size: clamp(2rem, 4.2vw, 3rem);
+  line-height: 1;
+}
+.arena .gain-pop {
+  left: 100%;
+  top: -0.2em;
+  margin-left: 6px;
+}
+.arena .streak {
+  display: inline-flex;
+  align-items: baseline;
+  min-height: 0;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 209, 102, 0.45);
+  background: rgba(255, 209, 102, 0.08);
+  font-size: 0.8rem;
+}
+.arena .streak b {
+  font-size: 1rem;
+}
+.arena .streak.hot {
+  border-color: var(--plasma);
+  color: var(--plasma);
+  box-shadow: 0 0 14px rgba(255, 61, 168, 0.4);
+}
+.arena .hud-timer {
+  justify-self: end;
+}
+.arena .hud-timer .beaker {
+  width: 26px;
+  height: 42px;
+}
+.arena .hud-timer strong {
+  font-size: clamp(1.8rem, 3.4vw, 2.5rem);
+  line-height: 1;
+}
+
+/* clues: the three conditions, big and coloured like their circles */
+.arena .clue-bar {
+  gap: 10px;
+}
+.arena .clue {
+  justify-content: center;
+  text-align: center;
+  min-height: 54px;
+  padding: 8px 14px;
+  font-size: clamp(1rem, 1.7vw, 1.4rem);
+  border-width: 2px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(10, 14, 24, 0.8));
+}
+.arena .clue i {
+  flex: none;
+}
+
+/* goals */
+.arena .goal-bar {
+  margin-top: 2px;
+}
+
+/* the board: takes all remaining height, the diagram fits inside it */
+.arena-board {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 120px;
+  container-type: size;
+  display: grid;
+  place-items: center;
+}
+.screen.play.arena .arena-board .venn {
+  container: arena-venn / inline-size;
+  width: min(100cqw, 100cqh * 1.1364);
+  max-width: none;
+  margin: 0;
+  gap: 0;
+}
+.arena .venn .ring {
+  stroke-width: 4;
+}
+.rim-letter {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: clamp(22px, 4.4cqw, 36px);
+  height: clamp(22px, 4.4cqw, 36px);
+  border-radius: 50%;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: clamp(11px, 2.2cqw, 17px);
+  color: var(--bg);
+}
+.rim-letter.a {
+  background: var(--a);
+  box-shadow: 0 0 16px var(--a);
+}
+.rim-letter.b {
+  background: var(--b);
+  box-shadow: 0 0 16px var(--b);
+}
+.rim-letter.c {
+  background: var(--c);
+  box-shadow: 0 0 16px var(--c);
+}
+
+/* small board: big tallies; large board: answer tags in their regions */
+.arena .venn .chip,
+.arena .venn .badge.more {
+  display: none;
+}
+.arena .venn .badge.tally {
+  font-size: clamp(16px, 5cqw, 30px);
+  padding: 0.05em 0.5em;
+  border-color: rgba(255, 255, 255, 0.28);
+  background: rgba(5, 8, 14, 0.62);
+  backdrop-filter: blur(2px);
+}
+@container arena-venn (min-width: 540px) {
+  .arena .venn .chip {
+    display: flex;
+    font-size: clamp(11px, 1.75cqw, 15px);
+    font-weight: 700;
+    border-radius: 999px;
+    padding: 0 0.7em;
+    background: rgba(8, 11, 19, 0.92);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+  }
+  .arena .venn .chip.fresh {
+    animation: tag-land 0.5s 0.42s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+  }
+  .arena .venn .badge.more {
+    display: flex;
+    font-size: clamp(11px, 1.6cqw, 14px);
+    border-color: rgba(255, 255, 255, 0.3);
+  }
+  .arena .venn .badge.tally {
+    display: none;
+  }
+}
+@keyframes tag-land {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1.5);
+    box-shadow: 0 0 30px var(--tc, var(--acid));
+  }
+}
+.arena .venn.is-null-mode .chip {
+  opacity: 0.18;
+}
+
+/* the answer in flight: input -> its slot, settling into the tag */
+.flyer.land {
+  padding: 0.35em 0.85em;
+  font-size: clamp(14px, 1.5vw, 18px);
+  animation: land 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes land {
+  0% {
+    left: var(--sx);
+    top: var(--sy);
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.85);
+  }
+  12% {
+    opacity: 1;
+  }
+  62% {
+    left: var(--mx);
+    top: var(--my);
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.12);
+  }
+  100% {
+    left: var(--mx);
+    top: var(--my);
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.8);
+  }
+}
+
+/* console: one line of messages, the input bar with its tools */
+.arena-console {
+  display: grid;
+  gap: 6px;
+  width: min(100%, 780px);
+  margin: 0 auto;
+}
+.arena-msg {
+  min-height: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px 14px;
+}
+.arena .feedback {
+  min-height: 0;
+  font-size: 0.95rem;
+  text-align: center;
+}
+.arena .fb-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+}
+.arena .fb-line.tier-uncommon { color: var(--t-uncommon); }
+.arena .fb-line.tier-rare { color: var(--t-rare); }
+.arena .fb-line.tier-exotic { color: var(--t-exotic); }
+.arena .fb-line.tier-anomaly { color: var(--t-anomaly); }
+.fb-pts {
+  font-weight: 700;
+  color: var(--text);
+}
+.arena .hint-line {
+  margin: 0;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+}
+.arena .null-help {
+  padding: 6px 12px;
+  font-size: 0.85rem;
+}
+.arena-input {
+  display: flex;
+  gap: 8px;
+  align-items: stretch;
+}
+.arena .cmd {
+  flex: 1;
+  min-width: 0;
+  min-height: 58px;
+  padding: 4px 6px 4px 18px;
+  border-radius: 16px;
+  border-width: 2px;
+}
+.arena .cmd input {
+  font-size: clamp(1.1rem, 1.8vw, 1.35rem);
+  min-width: 0;
+}
+.cmd-go {
+  flex: none;
+  width: 46px;
+  height: 46px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--acid);
+  color: var(--bg);
+  font-size: 1.2rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 0 18px rgba(182, 255, 59, 0.45);
+  transition: transform 0.12s, box-shadow 0.2s;
+}
+.cmd-go:active {
+  transform: scale(0.92);
+}
+.cmd.null .cmd-go {
+  background: var(--plasma);
+  box-shadow: 0 0 18px rgba(255, 61, 168, 0.5);
+}
+.arena-tools {
+  display: flex;
+  gap: 6px;
+}
+.tool {
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 2px;
+  min-width: 58px;
+  padding: 4px 8px;
+  border-radius: 14px;
+  border: 1px solid var(--line-2);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text);
+  font-size: 1.05rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s, opacity 0.2s;
+}
+.tool span {
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.tool:hover:not(:disabled) {
+  border-color: var(--cyan);
+  box-shadow: 0 0 16px rgba(47, 217, 255, 0.25);
+}
+.tool:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.tool.hint-btn {
+  color: var(--gold);
+  border-color: rgba(255, 209, 102, 0.4);
+}
+.tool.null-btn.active {
+  border-color: var(--plasma);
+  background: rgba(255, 61, 168, 0.12);
+  box-shadow: 0 0 16px rgba(255, 61, 168, 0.4);
+}
+
+/* tablet and phone */
+@media (max-width: 720px) {
+  .screen.play.arena {
+    gap: 8px;
+    padding-top: 10px;
+  }
+  .arena-hud {
+    min-height: 44px;
+    padding-right: 92px;
+    gap: 8px;
+  }
+  .app.playing .topbar {
+    padding: 10px 12px;
+  }
+  .app.playing .icon-btn {
+    width: 36px;
+    height: 36px;
+  }
+  .arena .hud-exp .pool-badge {
+    display: none;
+  }
+  .arena .hud-score {
+    gap: 6px;
+  }
+  .arena .hud-timer {
+    gap: 6px;
+  }
+  .arena .hud-timer .beaker {
+    width: 18px;
+    height: 30px;
+  }
+  .arena .clue-bar {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .arena .clue {
+    min-height: 46px;
+    padding: 5px 6px;
+    font-size: 0.86rem;
+    line-height: 1.15;
+    border-radius: 12px;
+  }
+  .arena .clue i {
+    display: none;
+  }
+  .arena .cmd {
+    min-height: 52px;
+    padding-left: 12px;
+  }
+  .cmd-go {
+    width: 40px;
+    height: 40px;
+  }
+  .tool {
+    min-width: 44px;
+    padding: 4px 6px;
+  }
+  .tool span {
+    display: none;
+  }
+  .arena-msg {
+    min-height: 26px;
+  }
+  .arena .feedback,
+  .arena .hint-line {
+    font-size: 0.85rem;
+  }
+}
+
+/* keyboard up: everything but the clues, the board and the input tightens */
+.kb-open .screen.play.arena {
+  gap: 5px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+.kb-open .arena-hud {
+  min-height: 34px;
+  padding-right: 0;
+}
+.kb-open .arena .hud-score strong {
+  font-size: 1.5rem;
+}
+.kb-open .arena .hud-timer strong {
+  font-size: 1.5rem;
+}
+.kb-open .arena .hud-exp strong {
+  font-size: 1.1rem;
+}
+.kb-open .arena .clue {
+  min-height: 36px;
+  padding: 3px 5px;
+  font-size: 0.78rem;
+}
+.kb-open .arena-msg {
+  min-height: 20px;
+}
+.kb-open .arena .cmd {
+  min-height: 46px;
+}
+.kb-open .cmd-go {
+  width: 36px;
+  height: 36px;
+}
+.kb-open .rim-letter {
+  display: none;
+}
+
+/* M19 refinements ---------------------------------------------------------- */
+.arena-console > * {
+  min-width: 0;
+}
+.arena-console {
+  grid-template-columns: minmax(0, 1fr);
+}
+@container arena-venn (min-width: 540px) {
+  .arena .venn .chip {
+    font-size: clamp(11.5px, 2cqw, 16px);
+  }
+  .arena .venn .chip-name.long {
+    font-size: 0.92em;
+  }
+}
+@media (max-width: 720px) {
+  .arena .sm-star small {
+    display: none;
+  }
+  .arena .stars-meter {
+    margin-bottom: 0;
+  }
+}
+
+/* Wide, short screens (laptops): the conditions move beside their circles, so the
+   board gets the height of the clue row and answer tags stay readable. The clue
+   layer shares the board's grid cell and sizes each clue to the side gutter. */
+@media (min-width: 1100px) and (min-aspect-ratio: 3/2) {
+  .screen.play.arena {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto minmax(0, 1fr) auto;
+    grid-template-areas: 'hud' 'goal' 'board' 'console';
+    max-width: 1640px;
+  }
+  .arena-hud {
+    grid-area: hud;
+  }
+  .arena .goal-bar {
+    grid-area: goal;
+  }
+  .arena-board {
+    grid-area: board;
+  }
+  .arena-console {
+    grid-area: console;
+  }
+  .arena .clue-bar {
+    grid-area: board;
+    position: relative;
+    z-index: 3;
+    display: block;
+    container-type: size;
+    pointer-events: none;
+  }
+  .arena .clue {
+    position: absolute;
+    width: clamp(150px, calc((100cqw - 100cqh * 1.1364) / 2 - 28px), 320px);
+    min-height: 0;
+    padding: 14px 18px;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 8px;
+    text-align: left;
+    font-size: clamp(1.15rem, 1.7vw, 1.6rem);
+    pointer-events: auto;
+  }
+  .arena .clue i {
+    font-size: 0.7em;
+  }
+  .arena .clue.a {
+    left: 0;
+    top: 10%;
+  }
+  .arena .clue.reagent-label.b {
+    right: 0;
+    top: 10%;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+  }
+  .arena .clue.c {
+    left: 0;
+    bottom: 8%;
+  }
+}
+@media (max-width: 720px) {
+  /* phone: the tools sit beside the message line, the input gets the full width */
+  .arena-console {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: 'msg tools' 'cmd cmd';
+    align-items: center;
+    column-gap: 8px;
+  }
+  .arena-input {
+    display: contents;
+  }
+  .arena-msg {
+    grid-area: msg;
+    justify-content: flex-start;
+  }
+  .arena .feedback {
+    text-align: left;
+  }
+  .arena .cmd {
+    grid-area: cmd;
+  }
+  .arena-tools {
+    grid-area: tools;
+    gap: 5px;
+  }
+  .tool {
+    min-width: 40px;
+    height: 34px;
+    border-radius: 10px;
+    font-size: 0.95rem;
+  }
+}
+@media (min-width: 1100px) and (min-aspect-ratio: 3/2) {
+  .screen.play.arena {
+    gap: 8px;
+    padding-top: 10px;
+  }
+  .arena-hud {
+    min-height: 48px;
+  }
+  .arena .cmd {
+    min-height: 54px;
+  }
+  .arena-msg {
+    min-height: 26px;
+  }
+}
+@container arena-venn (min-width: 540px) {
+  .arena .venn .chip {
+    justify-content: flex-start;
+    font-size: clamp(11.5px, 1.8cqw, 15px);
+  }
+  .arena .venn .chip-name {
+    display: block;
+  }
+  .arena .venn .chip-name.long {
+    font-size: 0.86em;
+    letter-spacing: -0.02em;
+  }
+  .arena .venn .chip-glyph {
+    margin-left: auto;
+  }
+}
+/* the star pop shows just under the bar, over the board, never over the clues */
+.arena .star-pop {
+  top: 18px;
+  right: auto;
+  left: 50%;
+  transform-origin: center;
+  translate: -50% 0;
+  z-index: 6;
+}

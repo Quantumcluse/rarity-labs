@@ -1,7 +1,7 @@
 import { useMemo, type CSSProperties, type MouseEvent, type ReactNode } from 'react';
 import type { Entity, Region, Tier } from '../engine/types';
 import { REGIONS } from '../engine/types';
-import { CHIP, CIRCLES, R, VB, layout, maskAt, pct } from './geometry';
+import { CHIP, CIRCLES, R, RIM, VB, layout, maskAt, pct } from './geometry';
 import { MASK_TO_REGION } from '../engine/types';
 
 export interface ChipData {
@@ -27,6 +27,12 @@ interface Props {
   labels: [string, string, string];
   /** Play mode: no answer tags, big counts in each region, letters only on the circles (the clue bar shows the text). */
   compact?: boolean;
+  /**
+   * Play arena: no label rows (the clue bar names the conditions), letters on the rims, answer tags in
+   * their regions with a tally and a "+n" overflow badge. CSS shows tags on a large board and the
+   * tally alone on a small one.
+   */
+  bare?: boolean;
   children?: ReactNode;
 }
 
@@ -61,7 +67,7 @@ function RegionShape({ r, className }: { r: Region; className: string }) {
   return node;
 }
 
-export function Venn({ chips, counts, totals, certified, nullMode, claimable, claimed, pulse, onRegion, patterns, labels, compact = false, children }: Props) {
+export function Venn({ chips, counts, totals, certified, nullMode, claimable, claimed, pulse, onRegion, patterns, labels, compact = false, bare = false, children }: Props) {
   const L = layout();
   const byRegion = useMemo(() => {
     const out: Record<Region, ChipData[]> = { A: [], B: [], C: [], AB: [], AC: [], BC: [], ABC: [] };
@@ -81,8 +87,8 @@ export function Venn({ chips, counts, totals, certified, nullMode, claimable, cl
   const notMasks: string[] = ['A', 'B', 'C', 'AB', 'AC', 'BC'];
 
   return (
-    <div className={`venn ${nullMode ? 'is-null-mode' : ''} ${patterns ? 'has-patterns' : ''} ${compact ? 'compact' : ''}`}>
-      <div className="venn-labels top">
+    <div className={`venn ${nullMode ? 'is-null-mode' : ''} ${patterns ? 'has-patterns' : ''} ${compact ? 'compact' : ''} ${bare ? 'bare' : ''}`}>
+      {!bare && <div className="venn-labels top">
         {compact ? (
           <>
             <span className="venn-letter a" aria-hidden="true">
@@ -104,7 +110,7 @@ export function Venn({ chips, counts, totals, certified, nullMode, claimable, cl
             </span>
           </>
         )}
-      </div>
+      </div>}
       <div className="venn-stage" onClick={handleClick} role={onRegion ? 'group' : undefined} aria-label={onRegion ? 'Venn regions' : undefined}>
         <svg viewBox={`0 0 ${VB.w} ${VB.h}`} className="venn-svg" aria-hidden="true">
           <defs>
@@ -189,14 +195,26 @@ export function Venn({ chips, counts, totals, certified, nullMode, claimable, cl
                   >
                     <span className="chip-dot" />
                     <span className={`chip-name ${shortName(c.entity.name).length > 9 ? 'long' : ''}`}>{shortName(c.entity.name)}</span>
-                    <span className="chip-code">{c.entity.id}</span>
+                    {!bare && <span className="chip-code">{c.entity.id}</span>}
                     {TIER_GLYPH[c.entity.tier] && <span className="chip-glyph">{TIER_GLYPH[c.entity.tier]}</span>}
                   </div>
                 ))}
-                {(count > 0 || total !== undefined || nullMode || certified?.includes(r)) && (
+                {bare && !nullMode && count > 0 && (
+                  <>
+                    <div className="badge big tally" style={pct(L.anchor[r])}>
+                      <b>{count}</b>
+                    </div>
+                    {hidden > 0 && (
+                      <div className="badge more" style={pct(L.badge[r])}>
+                        <small>+{hidden}</small>
+                      </div>
+                    )}
+                  </>
+                )}
+                {(bare ? nullMode : count > 0 || total !== undefined || nullMode || certified?.includes(r)) && (
                   <div
                     className={`badge ${nullMode ? (claimable?.(r) ? 'claim' : 'claim off') : ''} ${certified?.includes(r) ? 'certified' : ''} ${compact ? 'big' : ''}`}
-                    style={pct(compact ? L.anchor[r] : L.badge[r])}
+                    style={pct(compact || bare ? L.anchor[r] : L.badge[r])}
                   >
                     {nullMode ? (
                       <>
@@ -223,6 +241,12 @@ export function Venn({ chips, counts, totals, certified, nullMode, claimable, cl
               </div>
             );
           })}
+          {bare &&
+            (['A', 'B', 'C'] as const).map((c) => (
+              <span key={c} className={`rim-letter ${c.toLowerCase()}`} style={pct(RIM[c])} aria-hidden="true">
+                {c}
+              </span>
+            ))}
           {claimed && (
             <div className={`null-stamp ${claimed.verdict ?? 'pending'}`} style={pct(L.anchor[claimed.region])}>
               NULL{claimed.verdict ? ` · ${claimed.verdict}` : ''}
@@ -231,7 +255,7 @@ export function Venn({ chips, counts, totals, certified, nullMode, claimable, cl
           {children}
         </div>
       </div>
-      <div className="venn-labels bottom">
+      {!bare && <div className="venn-labels bottom">
         {compact ? (
           <span className="venn-letter c" aria-hidden="true">
             C
@@ -242,7 +266,7 @@ export function Venn({ chips, counts, totals, certified, nullMode, claimable, cl
             {labels[2]}
           </span>
         )}
-      </div>
+      </div>}
     </div>
   );
 }

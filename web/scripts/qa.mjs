@@ -79,16 +79,24 @@ async function playRound(page, name, shots) {
   await page.waitForTimeout(200);
   await page.keyboard.press(String(REGIONS.indexOf(target) + 1));
   await page.waitForTimeout(500);
+  // a refused claim (the region already has answers) leaves claim mode open: close it
+  if (await page.locator('.cmd.null').count()) await page.press('#cmd', 'Escape');
   if (shots) await page.screenshot({ path: `${out}${name}-4-play-full.png` });
-  await page.waitForTimeout(1800); // let the last answer fly to its region and drop into the tray
-  const placed = await page.locator('.tray-item').count();
-  check(`${name}: diagram shows counts only while playing`, (await page.locator('.play .chip').count()) === 0);
+  await page.waitForTimeout(1200); // let the last answer fly to its region and settle
+  // a large board shows answer tags in their regions; a small one shows a tally per region
+  const tags = await page.locator('.play .venn .chip:visible').count();
+  const tallies = await page.$$eval('.play .badge.tally', (n) => n.filter((x) => getComputedStyle(x).display !== 'none').reduce((s, x) => s + Number(x.textContent), 0));
+  const vennW = await page.$eval('.arena-board .venn', (n) => n.getBoundingClientRect().width);
+  const placed = vennW >= 540 ? tags + (await page.$$eval('.play .badge.more', (n) => n.reduce((s, x) => s + Number(x.textContent.replace('+', '')), 0))) : tallies;
+  check(`${name}: no answer tray`, (await page.locator('.tray').count()) === 0);
+  check(`${name}: ${vennW >= 540 ? 'answer tags' : 'tallies'} on the board (venn ${Math.round(vennW)}px)`, placed > 0, `${placed}`);
+  check(`${name}: page does not scroll while playing`, (await page.evaluate(() => document.documentElement.scrollHeight - window.innerHeight)) <= 1);
   await page.press('#cmd', 'Control+Enter');
   await page.waitForSelector('[data-testid=recap]');
   await page.waitForTimeout(900);
   const recapScore = await page.textContent('.recap-score strong');
   report.push({ viewport: name, pool: pack.packId, challenge: ch.id, typed: plan.length + 1, chipsOnBoard: placed, recapScore });
-  check(`${name} ${ch.id}: answers placed in the tray`, placed >= Math.min(plan.length, 3), `${placed} answers`);
+  check(`${name} ${ch.id}: answers placed on the board`, placed >= Math.min(plan.length, 3), `${placed} answers`);
   if (shots) await page.screenshot({ path: `${out}${name}-5-recap.png`, fullPage: true });
   await page.keyboard.press('Enter');
   return pack.packId;
@@ -157,6 +165,8 @@ await run('desktop-1440x900', { width: 1440, height: 900 }, { sessions: 3 });
 await run('tablet-820x1180', { width: 820, height: 1180 }, { sessions: 1, rounds: 5 });
 await run('large-phone-430x932', { width: 430, height: 932 }, { sessions: 1, rounds: 5 });
 await run('small-phone-360x640', { width: 360, height: 640 }, { sessions: 1, rounds: 5 });
+await run('laptop-1366x768', { width: 1366, height: 768 }, { sessions: 1, rounds: 5, extras: false });
+await run('laptop-1280x720', { width: 1280, height: 720 }, { sessions: 1, rounds: 5, extras: false });
 await keyboardFit();
 await browser.close();
 const failed = checks.filter((c) => !c.ok);

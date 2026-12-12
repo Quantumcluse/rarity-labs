@@ -8,7 +8,9 @@ export const CIRCLES = {
   B: { cx: 650, cy: 310 },
   C: { cx: 500, cy: 570 },
 } as const;
-export const CHIP = { w: 130, h: 32 };
+export const CHIP = { w: 150, h: 36 };
+/** Where each circle's letter sits on its rim (outer side, clear of the overlaps). */
+export const RIM = { A: { x: 128, y: 88 }, B: { x: 872, y: 88 }, C: { x: 500, y: 874 } } as const;
 
 export function maskAt(x: number, y: number): number {
   let m = 0;

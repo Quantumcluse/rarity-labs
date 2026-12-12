@@ -61,10 +61,12 @@ describe('App flow', () => {
     // one score pop beside the score, none on the diagram
     expect(document.querySelectorAll('.gain-pop').length).toBe(1);
     expect(document.querySelectorAll('.score-pop').length).toBe(0);
-    // the answer flies to its region and lands in the tray; the diagram itself shows counts only
-    expect(document.querySelectorAll('.tray-item').length).toBe(1);
+    // the answer flies from the input and lands as a tag in its region (a tally on small boards); no tray
     expect(document.querySelectorAll('.flyer').length).toBe(1);
-    expect(document.querySelectorAll('.play .chip').length).toBe(0);
+    expect(document.querySelectorAll('.play .venn .chip').length).toBe(1);
+    expect(document.querySelectorAll('.play .badge.tally').length).toBe(1);
+    expect(document.querySelector('.tray')).toBeNull();
+    expect(screen.queryByText(/land here/i)).toBeNull();
 
     type('Texas');
     expect(screen.getByText(/not a country/i)).toBeTruthy();
