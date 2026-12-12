@@ -8,8 +8,8 @@ import { STORAGE_KEY, loadSave } from './storage';
 
 function startShift() {
   render(<App seed={1} packs={[PACK]} />);
-  fireEvent.click(screen.getByRole('button', { name: /^play/i }));
-  // no screen between PLAY and the experiment: the round starts at once
+  fireEvent.click(screen.getByRole('button', { name: /^classic$/i }));
+  // no screen between Classic and the experiment: the round starts at once
   expect(screen.queryByTestId('intro')).toBeNull();
   return screen.getByTestId('play');
 }
@@ -159,9 +159,9 @@ describe('App flow', () => {
 });
 
 describe('V2 home, archive and stats', () => {
-  it('PLAY starts a mixed shift immediately, with no category screen', () => {
+  it('Classic starts a mixed shift immediately, with no category screen', () => {
     render(<App seed={3} />);
-    fireEvent.click(screen.getByRole('button', { name: /^play/i }));
+    fireEvent.click(screen.getByRole('button', { name: /^classic$/i }));
     const play = screen.getByTestId('play');
     expect(play.querySelector('.pool-badge')).toBeTruthy();
     // the three conditions are shown in large text above the diagram
@@ -184,5 +184,51 @@ describe('V2 home, archive and stats', () => {
     fireEvent.click(screen.getByRole('button', { name: /^stats$/i }));
     const table = screen.getByRole('table');
     expect(within(table).getAllByRole('row').length).toBeGreaterThanOrEqual(3);
+  });
+});
+
+describe('Quickfire', () => {
+  function quickType(text: string, opts: { ctrlKey?: boolean } = {}) {
+    const input = screen.getByLabelText(/your answer/i) as HTMLInputElement;
+    fireEvent.change(input, { target: { value: text } });
+    fireEvent.keyDown(input, { key: 'Enter', ...opts });
+  }
+
+  it('PLAY starts Quickfire at once: a big prompt, rare answers score more, and the reveal at the end', () => {
+    render(<App seed={5} />);
+    fireEvent.click(screen.getByRole('button', { name: /^play/i }));
+    const quick = screen.getByTestId('quick');
+    expect(quick.querySelector('.q-clues')!.textContent!.length).toBeGreaterThan(3);
+    for (let i = 0; i < 7; i++) {
+      expect(screen.getByLabelText(/prompt \d of 7/i).getAttribute('aria-label')).toBe(`Prompt ${i + 1} of 7`);
+      quickType('', { ctrlKey: true });
+    }
+    const results = screen.getByTestId('quick-results');
+    expect(results.querySelectorAll('.qr-item').length).toBe(7);
+    expect(within(results).getAllByText(/rare ones you missed/i).length).toBeGreaterThan(0);
+    expect(loadSave().records.quickGames).toBe(1);
+    expect(loadSave().recentPrompts.length).toBe(7);
+  });
+
+  it('a correct answer lands as a chip with its points; a wrong one is free', () => {
+    render(<App seed={5} />);
+    fireEvent.click(screen.getByRole('button', { name: /^play/i }));
+    quickType('zzzz');
+    expect(screen.getByText(/not in the list/i)).toBeTruthy();
+    expect(document.querySelectorAll('.q-chip').length).toBe(0);
+  });
+
+  it('times out after 30 seconds and moves straight to the next prompt', () => {
+    vi.useFakeTimers({ toFake: ['requestAnimationFrame', 'cancelAnimationFrame', 'performance', 'setTimeout', 'setInterval', 'clearTimeout', 'clearInterval', 'Date'] });
+    render(<App seed={5} />);
+    fireEvent.click(screen.getByRole('button', { name: /^play/i }));
+    act(() => {
+      vi.advanceTimersByTime(29_000);
+    });
+    expect(screen.getByLabelText(/prompt 1 of 7/i)).toBeTruthy();
+    act(() => {
+      vi.advanceTimersByTime(1_500);
+    });
+    expect(screen.getByLabelText(/prompt 2 of 7/i)).toBeTruthy();
   });
 });

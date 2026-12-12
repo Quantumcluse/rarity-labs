@@ -2,18 +2,20 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { PACKS, findChallenge, validatePacks, type ChallengeRef } from '../engine/pack';
 import { Resolver } from '../engine/resolver';
 import type { RoundSummary } from '../engine/round';
-import { dailyRef, dayKey, liveStreak, recordDaily, starsFor, streaks } from '../engine/progress';
+import { dayKey, liveStreak, recordDaily, starsFor, streaks } from '../engine/progress';
 import { pickMixedSession, pickSession } from '../engine/session';
+import { daySeed, pickPrompts, type Prompt, type PromptSummary } from '../engine/quickfire';
 import type { ContentPack } from '../engine/types';
 import { sfx } from './audio';
 import { useSystemReducedMotion, useVisualViewport } from './hooks';
 import { Archive, Home, Stats } from './home';
 import { Play } from './Play';
+import { QuickResults, Quickfire } from './Quickfire';
 import { Recap, Results } from './screens';
 import { Settings } from './Settings';
 import { HISTORY_LENGTH, defaultSave, loadSave, writeSave, type Flag, type SaveData } from './storage';
 
-type Screen = 'title' | 'archive' | 'stats' | 'play' | 'recap' | 'results';
+type Screen = 'title' | 'archive' | 'stats' | 'play' | 'recap' | 'results' | 'quick' | 'quick-results';
 
 export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: number }) {
   const resolvers = useMemo(() => new Map(packs.map((p) => [p.packId, new Resolver(p)])), [packs]);
@@ -30,6 +32,9 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
   const [lifetimeBefore, setLifetimeBefore] = useState(0);
   const [roundPrevBest, setRoundPrevBest] = useState(0);
   const [dailyDay, setDailyDay] = useState<string | null>(null);
+  const [prompts, setPrompts] = useState<Prompt[]>([]);
+  const [quickSummaries, setQuickSummaries] = useState<PromptSummary[]>([]);
+  const [quickRun, setQuickRun] = useState(0);
   const systemReduced = useSystemReducedMotion();
   useVisualViewport();
 
@@ -92,11 +97,57 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
     [begin, newSeed, save.recent],
   );
   const playOne = useCallback((ref: ChallengeRef) => begin([ref], ref), [begin]);
-  /** The daily experiment: the same one for everyone today. */
-  const startDaily = useCallback(() => {
-    const ref = dailyRef(packs, dayKey());
-    if (ref) begin([ref], 'daily');
-  }, [begin, packs]);
+  /** Quickfire (PLAY): seven prompts from every pool; the daily game is the same for everyone. */
+  const startQuick = useCallback(
+    (day: string | null) => {
+      const ps = pickPrompts(packs, day ? daySeed(day) : newSeed(), day ? [] : save.recentPrompts);
+      if (!ps.length) return;
+      sfx.unlock();
+      sfx.start();
+      setDailyDay(day);
+      setPreviousBest(save.records.quickBest);
+      setPrompts(ps);
+      setQuickRun((n) => n + 1);
+      setScreen('quick');
+    },
+    [packs, newSeed, save.recentPrompts, save.records.quickBest],
+  );
+  const startDaily = useCallback(() => startQuick(dayKey()), [startQuick]);
+  const quickDone = useCallback(
+    (summaries: PromptSummary[]) => {
+      setQuickSummaries(summaries);
+      const total = summaries.reduce((s, x) => s + x.points, 0);
+      const finds = summaries.flatMap((s) => s.found.map((f) => ({ ...f, promptId: s.promptId, poolId: s.pack.packId })));
+      const rarest = [...finds].sort((a, b) => a.entity.pct - b.entity.pct)[0];
+      update((s) => {
+        const find = rarest
+          ? { id: rarest.entity.id, name: rarest.entity.name, pct: rarest.entity.pct, tier: rarest.entity.tier, challengeId: rarest.promptId, at: new Date().toISOString() }
+          : null;
+        const keep = s.records.rarest && (!find || s.records.rarest.pct <= find.pct);
+        const byPool = { ...s.records.rarestByPool };
+        for (const f of finds) {
+          const cur = byPool[f.poolId];
+          if (!cur || f.entity.pct < cur.pct)
+            byPool[f.poolId] = { id: f.entity.id, name: f.entity.name, pct: f.entity.pct, tier: f.entity.tier, challengeId: f.promptId, at: new Date().toISOString() };
+        }
+        return {
+          ...s,
+          recentPrompts: [...summaries.map((x) => x.promptId), ...s.recentPrompts].slice(0, HISTORY_LENGTH),
+          records: {
+            ...s.records,
+            quickBest: Math.max(s.records.quickBest, total),
+            quickGames: s.records.quickGames + 1,
+            lifetimePoints: s.records.lifetimePoints + total,
+            rarest: keep || !find ? s.records.rarest : find,
+            rarestByPool: byPool,
+          },
+          daily: dailyDay ? recordDaily(s.daily, dailyDay, total) : s.daily,
+        };
+      });
+      setScreen('quick-results');
+    },
+    [update, dailyDay],
+  );
   const again = useCallback(() => {
     if (lastStart === 'mixed' || lastStart === 'daily') start();
     else if ('challenge' in lastStart) playOne(lastStart);
@@ -210,7 +261,8 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
           <Home
             packs={packs}
             save={save}
-            onPlay={start}
+            onPlay={() => startQuick(null)}
+            onClassic={start}
             onDaily={startDaily}
             onArchive={() => setScreen('archive')}
             onStats={() => setScreen('stats')}
@@ -219,6 +271,20 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
         )}
         {screen === 'archive' && <Archive packs={packs} save={save} onPlayOne={playOne} onPlayPool={playPool} onBack={() => setScreen('title')} />}
         {screen === 'stats' && <Stats packs={packs} save={save} onBack={() => setScreen('title')} />}
+        {screen === 'quick' && prompts.length > 0 && (
+          <Quickfire key={quickRun} prompts={prompts} resolvers={resolvers} paused={settingsOpen} onDone={quickDone} />
+        )}
+        {screen === 'quick-results' && (
+          <QuickResults
+            summaries={quickSummaries}
+            best={save.records.quickBest}
+            previousBest={previousBest}
+            day={dailyDay}
+            dayStreak={dailyDay ? liveStreak(save.daily, dailyDay) : 0}
+            onAgain={() => startQuick(null)}
+            onHome={() => setScreen('title')}
+          />
+        )}
         {screen === 'play' && ch && (
           <Play
             pack={ref.pack}

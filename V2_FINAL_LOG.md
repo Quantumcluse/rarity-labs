@@ -438,3 +438,28 @@ the classic PLAY rotation is Geography and Animals until the next mode lands. Sa
 for pool experiments may now point at different experiments.
 
 Tests: Vitest 51/51 (new: Pakistani entries resolve; "bat" is ambiguous). pytest not re-run.
+
+## 25. M17: Quickfire becomes PLAY (12 December 2026)
+
+Requested by the owner: make the game as fun as a fast rare-answer trivia game, redesigning if needed.
+
+**Quickfire** (new main mode, `web/src/engine/quickfire.ts`, `web/src/ui/Quickfire.tsx`)
+- Seven prompts back to back, no screen between them: "Name foods: Often green + Originally from Asia".
+  Thirty seconds each; type as many answers as you can. Ctrl+Enter or Next skips ahead.
+- Points by estimated rarity: common 10, uncommon 20, rare 40, exotic 70, anomaly ("Legendary") 100.
+  Wrong answers are free; only out-of-pool decoys cost 3 seconds.
+- The end screen reveals, per prompt, your answers and the three rarest ones you missed, with a
+  spoiler-free "Copy result" line of coloured squares.
+- Prompts are one or two conditions of an existing validated experiment (answers read straight from its
+  cells, no new facts), from all four pools, without Western-leaning clues, and only when fair:
+  6-45 answers, at least 2 common/uncommon and 3 rare-or-rarer. 45-63 fair prompts per pool.
+- A game takes one pool after another, never repeats a condition, avoids recently played prompts and runs
+  from easier to harder. The Daily challenge is a Quickfire game seeded by the date (same for everyone).
+- The Venn game stays as **Classic** (Home button); Archive and Stats are unchanged.
+
+**Save data** gains `records.quickBest`, `records.quickGames` and `recentPrompts` (merged into old saves).
+
+**Tests:** Vitest 59/59 (new: prompt fairness and facts, game picking, daily determinism, scoring,
+Pakistani names in prompts, Quickfire flow and timeout). Edge QA 125/125 including Quickfire on four
+viewports and the keyboard-open phone. Fixed: the Ctrl+Enter that ends a game no longer also triggers
+"Play again".
