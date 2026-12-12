@@ -58,13 +58,12 @@ async function inViewport(page, selector) {
   return !!box && box.y >= 0 && box.y + Math.min(box.height, 40) <= vp.height;
 }
 
-/** One experiment from intro to recap; returns the pool played. */
+/** One experiment from start to recap; returns the pool played. */
 async function playRound(page, name, shots) {
-  const intro = await page.waitForSelector('[data-testid=intro]');
-  const poolName = (await intro.$eval('.pool-badge', (n) => n.textContent)).trim();
-  if (shots) await page.screenshot({ path: `${out}${name}-2-intro.png` });
-  await page.keyboard.press('Enter');
-  await page.waitForSelector('[data-testid=play]');
+  // no intro screen: the experiment starts straight away
+  const play = await page.waitForSelector('[data-testid=play]');
+  const poolName = (await play.$eval('.pool-badge', (n) => n.textContent)).trim();
+  check(`${name}: no screen between experiments`, (await page.locator('[data-testid=intro]').count()) === 0);
   const { pack, ch } = await currentChallenge(page, poolName);
   poolsPlayed.add(pack.packId);
   const by = members(pack, ch);
@@ -81,13 +80,15 @@ async function playRound(page, name, shots) {
   await page.keyboard.press(String(REGIONS.indexOf(target) + 1));
   await page.waitForTimeout(500);
   if (shots) await page.screenshot({ path: `${out}${name}-4-play-full.png` });
-  const placed = await page.locator('.chip').count();
+  await page.waitForTimeout(1800); // let the last answer fly to its region and drop into the tray
+  const placed = await page.locator('.tray-item').count();
+  check(`${name}: diagram shows counts only while playing`, (await page.locator('.play .chip').count()) === 0);
   await page.press('#cmd', 'Control+Enter');
   await page.waitForSelector('[data-testid=recap]');
   await page.waitForTimeout(900);
   const recapScore = await page.textContent('.recap-score strong');
   report.push({ viewport: name, pool: pack.packId, challenge: ch.id, typed: plan.length + 1, chipsOnBoard: placed, recapScore });
-  check(`${name} ${ch.id}: answers placed on the board`, placed >= Math.min(plan.length, 3), `${placed} chips`);
+  check(`${name} ${ch.id}: answers placed in the tray`, placed >= Math.min(plan.length, 3), `${placed} answers`);
   if (shots) await page.screenshot({ path: `${out}${name}-5-recap.png`, fullPage: true });
   await page.keyboard.press('Enter');
   return pack.packId;
@@ -102,8 +103,27 @@ async function run(name, viewport, { sessions = 1, rounds = 5, extras = true } =
   await page.waitForTimeout(500);
   await page.screenshot({ path: `${out}${name}-1-home.png` });
   check(`${name}: PLAY button visible without scrolling`, await inViewport(page, '.play-btn'));
+  // Quickfire (PLAY): seven prompts back to back, then the reveal
+  await page.click('.play-btn');
+  await page.waitForSelector('[data-testid=quick]');
+  check(`${name}: Quickfire prompt and input visible`, (await inViewport(page, '.q-clues')) && (await inViewport(page, '#qcmd')));
+  for (let p = 0; p < 7; p++) {
+    for (const w of ['india', 'dog', 'apple', 'chair', 'tomato', 'cat', 'knife', 'china']) {
+      await page.fill('#qcmd', w);
+      await page.press('#qcmd', 'Enter');
+    }
+    if (p === 0) await page.screenshot({ path: `${out}${name}-q1-play.png` });
+    await page.press('#qcmd', 'Control+Enter');
+    await page.waitForTimeout(120);
+  }
+  await page.waitForSelector('[data-testid=quick-results]');
+  check(`${name}: Quickfire reveal lists seven prompts`, (await page.locator('.qr-item').count()) === 7);
+  await page.waitForTimeout(900);
+  await page.screenshot({ path: `${out}${name}-q2-results.png`, fullPage: true });
+  await page.click('text=Home');
+  await page.waitForSelector('[data-testid=title]');
   for (let s = 0; s < sessions; s++) {
-    await page.click('.play-btn');
+    await page.click('.classic-btn');
     const pools = [];
     for (let i = 0; i < rounds; i++) pools.push(await playRound(page, name, s === 0 && i === 0));
     check(`${name} shift ${s + 1}: five experiments, ${new Set(pools).size} pools`, pools.length === rounds, pools.join(','));
@@ -142,13 +162,20 @@ async function keyboardFit() {
   page.on('pageerror', (e) => errors.push(`keyboard: ${e.message}`));
   await page.goto(url);
   await page.click('.play-btn');
-  await page.waitForSelector('[data-testid=intro]');
-  await page.keyboard.press('Enter');
+  await page.waitForSelector('[data-testid=quick]');
+  await page.focus('#qcmd');
+  await page.waitForTimeout(300);
+  await page.screenshot({ path: `${out}keyboard-360x340-quick.png` });
+  check('keyboard-open phone: Quickfire input visible', await inViewport(page, '#qcmd'));
+  check('keyboard-open phone: Quickfire prompt visible', await inViewport(page, '.q-clues'));
+  await page.goto(url);
+  await page.click('.classic-btn');
   await page.waitForSelector('[data-testid=play]');
   await page.focus('#cmd');
   await page.waitForTimeout(300);
   await page.screenshot({ path: `${out}keyboard-360x340-play.png` });
   check('keyboard-open phone: input visible', await inViewport(page, '#cmd'));
+  check('keyboard-open phone: the three conditions visible', await inViewport(page, '.clue-bar'));
   check('keyboard-open phone: top of the diagram visible', await inViewport(page, '.play-venn .venn'));
   await page.close();
 }

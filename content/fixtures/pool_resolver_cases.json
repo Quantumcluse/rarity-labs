@@ -156,6 +156,16 @@
    "id": "ant"
   },
   {
+   "input": "cheenti",
+   "kind": "entity",
+   "id": "ant"
+  },
+  {
+   "input": "chiwnti",
+   "kind": "entity",
+   "id": "ant"
+  },
+  {
    "input": "Anteater",
    "kind": "entity",
    "id": "anteater"
@@ -534,6 +544,31 @@
    "id": "blackbird"
   },
   {
+   "input": "Blackbuck",
+   "kind": "entity",
+   "id": "blackbuck"
+  },
+  {
+   "input": "blackbucks",
+   "kind": "entity",
+   "id": "blackbuck"
+  },
+  {
+   "input": "indian antelope",
+   "kind": "entity",
+   "id": "blackbuck"
+  },
+  {
+   "input": "kala hiran",
+   "kind": "entity",
+   "id": "blackbuck"
+  },
+  {
+   "input": "blcakbuck",
+   "kind": "entity",
+   "id": "blackbuck"
+  },
+  {
    "input": "Blue whale",
    "kind": "entity",
    "id": "blue whale"
@@ -672,6 +707,21 @@
    "id": "budgerigar"
   },
   {
+   "input": "Bulbul",
+   "kind": "entity",
+   "id": "bulbul"
+  },
+  {
+   "input": "bulbuls",
+   "kind": "entity",
+   "id": "bulbul"
+  },
+  {
+   "input": "bublul",
+   "kind": "entity",
+   "id": "bulbul"
+  },
+  {
    "input": "Bumblebee",
    "kind": "entity",
    "id": "bumblebee"
@@ -698,6 +748,11 @@
   },
   {
    "input": "butterflies",
+   "kind": "entity",
+   "id": "butterfly"
+  },
+  {
+   "input": "titli",
    "kind": "entity",
    "id": "butterfly"
   },
@@ -733,6 +788,11 @@
   },
   {
    "input": "dromedary",
+   "kind": "entity",
+   "id": "camel"
+  },
+  {
+   "input": "oont",
    "kind": "entity",
    "id": "camel"
   },
@@ -822,17 +882,17 @@
    "id": "cat"
   },
   {
+   "input": "billi",
+   "kind": "entity",
+   "id": "cat"
+  },
+  {
    "input": "cats",
    "kind": "entity",
    "id": "cat"
   },
   {
    "input": "domestic cat",
-   "kind": "entity",
-   "id": "cat"
-  },
-  {
-   "input": "house cat",
    "kind": "entity",
    "id": "cat"
   },
@@ -975,6 +1035,31 @@
    "input": "chpimunk",
    "kind": "entity",
    "id": "chipmunk"
+  },
+  {
+   "input": "Chukar",
+   "kind": "entity",
+   "id": "chukar"
+  },
+  {
+   "input": "chakor",
+   "kind": "entity",
+   "id": "chukar"
+  },
+  {
+   "input": "chukar partridge",
+   "kind": "entity",
+   "id": "chukar"
+  },
+  {
+   "input": "chukars",
+   "kind": "entity",
+   "id": "chukar"
+  },
+  {
+   "input": "chkuar",
+   "kind": "entity",
+   "id": "chukar"
   },
   {
    "input": "Cicada",
@@ -1247,6 +1332,11 @@
    "id": "crocodile"
   },
   {
+   "input": "magarmach",
+   "kind": "entity",
+   "id": "crocodile"
+  },
+  {
    "input": "crcoodile",
    "kind": "entity",
    "id": "crocodile"
@@ -1258,6 +1348,16 @@
   },
   {
    "input": "crows",
+   "kind": "entity",
+   "id": "crow"
+  },
+  {
+   "input": "kawa",
+   "kind": "entity",
+   "id": "crow"
+  },
+  {
+   "input": "kawwa",
    "kind": "entity",
    "id": "crow"
   },
@@ -1358,6 +1458,11 @@
   },
   {
    "input": "donkeys",
+   "kind": "entity",
+   "id": "donkey"
+  },
+  {
+   "input": "gadha",
    "kind": "entity",
    "id": "donkey"
   },
@@ -1577,6 +1682,16 @@
    "id": "elephant"
   },
   {
+   "input": "haathi",
+   "kind": "entity",
+   "id": "elephant"
+  },
+  {
+   "input": "hathi",
+   "kind": "entity",
+   "id": "elephant"
+  },
+  {
    "input": "elpehant",
    "kind": "entity",
    "id": "elephant"
@@ -1593,6 +1708,11 @@
   },
   {
    "input": "Falcon",
+   "kind": "entity",
+   "id": "falcon"
+  },
+  {
+   "input": "baaz",
    "kind": "entity",
    "id": "falcon"
   },
@@ -1752,6 +1872,11 @@
    "id": "fox"
   },
   {
+   "input": "lomri",
+   "kind": "entity",
+   "id": "fox"
+  },
+  {
    "input": "red fox",
    "kind": "entity",
    "id": "fox"
@@ -1763,6 +1888,16 @@
   },
   {
    "input": "frogs",
+   "kind": "entity",
+   "id": "frog"
+  },
+  {
+   "input": "maindak",
+   "kind": "entity",
+   "id": "frog"
+  },
+  {
+   "input": "mendak",
    "kind": "entity",
    "id": "frog"
   },
@@ -1892,6 +2027,11 @@
    "id": "giraffe"
   },
   {
+   "input": "zarafa",
+   "kind": "entity",
+   "id": "giraffe"
+  },
+  {
    "input": "giarffe",
    "kind": "entity",
    "id": "giraffe"
@@ -1902,17 +2042,17 @@
    "id": "goat"
   },
   {
+   "input": "bakri",
+   "kind": "entity",
+   "id": "goat"
+  },
+  {
    "input": "billy goat",
    "kind": "entity",
    "id": "goat"
   },
   {
    "input": "goats",
-   "kind": "entity",
-   "id": "goat"
-  },
-  {
-   "input": "nanny goat",
    "kind": "entity",
    "id": "goat"
   },
@@ -2187,6 +2327,26 @@
    "id": "herring"
   },
   {
+   "input": "Hilsa",
+   "kind": "entity",
+   "id": "hilsa"
+  },
+  {
+   "input": "hilsa shad",
+   "kind": "entity",
+   "id": "hilsa"
+  },
+  {
+   "input": "hilsas",
+   "kind": "entity",
+   "id": "hilsa"
+  },
+  {
+   "input": "ilish",
+   "kind": "entity",
+   "id": "hilsa"
+  },
+  {
    "input": "Hippopotamus",
    "kind": "entity",
    "id": "hippopotamus"
@@ -2235,6 +2395,31 @@
    "input": "hoenybee",
    "kind": "entity",
    "id": "honey bee"
+  },
+  {
+   "input": "Hoopoe",
+   "kind": "entity",
+   "id": "hoopoe"
+  },
+  {
+   "input": "hoopoes",
+   "kind": "entity",
+   "id": "hoopoe"
+  },
+  {
+   "input": "hud hud",
+   "kind": "entity",
+   "id": "hoopoe"
+  },
+  {
+   "input": "hudhud",
+   "kind": "entity",
+   "id": "hoopoe"
+  },
+  {
+   "input": "hopooe",
+   "kind": "entity",
+   "id": "hoopoe"
   },
   {
    "input": "Hornbill",
@@ -2302,12 +2487,12 @@
    "id": "horse"
   },
   {
-   "input": "horses",
+   "input": "ghoda",
    "kind": "entity",
    "id": "horse"
   },
   {
-   "input": "mare",
+   "input": "ghora",
    "kind": "entity",
    "id": "horse"
   },
@@ -2465,6 +2650,31 @@
    "id": "impala"
   },
   {
+   "input": "Indus river dolphin",
+   "kind": "entity",
+   "id": "indus river dolphin"
+  },
+  {
+   "input": "bhulan",
+   "kind": "entity",
+   "id": "indus river dolphin"
+  },
+  {
+   "input": "blind dolphin",
+   "kind": "entity",
+   "id": "indus river dolphin"
+  },
+  {
+   "input": "indus dolphin",
+   "kind": "entity",
+   "id": "indus river dolphin"
+  },
+  {
+   "input": "inudsriverdolphin",
+   "kind": "entity",
+   "id": "indus river dolphin"
+  },
+  {
    "input": "Jackal",
    "kind": "entity",
    "id": "jackal"
@@ -2600,6 +2810,26 @@
    "id": "koala"
   },
   {
+   "input": "Koel",
+   "kind": "entity",
+   "id": "koel"
+  },
+  {
+   "input": "asian koel",
+   "kind": "entity",
+   "id": "koel"
+  },
+  {
+   "input": "koel bird",
+   "kind": "entity",
+   "id": "koel"
+  },
+  {
+   "input": "koels",
+   "kind": "entity",
+   "id": "koel"
+  },
+  {
    "input": "Koi",
    "kind": "entity",
    "id": "koi"
@@ -2653,6 +2883,21 @@
    "input": "kokoaburra",
    "kind": "entity",
    "id": "kookaburra"
+  },
+  {
+   "input": "Krait",
+   "kind": "entity",
+   "id": "krait"
+  },
+  {
+   "input": "common krait",
+   "kind": "entity",
+   "id": "krait"
+  },
+  {
+   "input": "kraits",
+   "kind": "entity",
+   "id": "krait"
   },
   {
    "input": "Krill",
@@ -2735,12 +2980,22 @@
    "id": "leopard"
   },
   {
+   "input": "tendua",
+   "kind": "entity",
+   "id": "leopard"
+  },
+  {
    "input": "lepoard",
    "kind": "entity",
    "id": "leopard"
   },
   {
    "input": "Lion",
+   "kind": "entity",
+   "id": "lion"
+  },
+  {
+   "input": "babbar sher",
    "kind": "entity",
    "id": "lion"
   },
@@ -2895,6 +3150,31 @@
    "id": "magpie"
   },
   {
+   "input": "Mahseer",
+   "kind": "entity",
+   "id": "mahseer"
+  },
+  {
+   "input": "golden mahseer",
+   "kind": "entity",
+   "id": "mahseer"
+  },
+  {
+   "input": "mahaseer",
+   "kind": "entity",
+   "id": "mahseer"
+  },
+  {
+   "input": "mahasher",
+   "kind": "entity",
+   "id": "mahseer"
+  },
+  {
+   "input": "masheer",
+   "kind": "entity",
+   "id": "mahseer"
+  },
+  {
    "input": "Manatee",
    "kind": "entity",
    "id": "manatee"
@@ -2948,6 +3228,26 @@
    "input": "matnaray",
    "kind": "entity",
    "id": "manta ray"
+  },
+  {
+   "input": "Markhor",
+   "kind": "entity",
+   "id": "markhor"
+  },
+  {
+   "input": "mar khor",
+   "kind": "entity",
+   "id": "markhor"
+  },
+  {
+   "input": "markhors",
+   "kind": "entity",
+   "id": "markhor"
+  },
+  {
+   "input": "makrhor",
+   "kind": "entity",
+   "id": "markhor"
   },
   {
    "input": "Marlin",
@@ -3040,6 +3340,16 @@
    "id": "mongoose"
   },
   {
+   "input": "neola",
+   "kind": "entity",
+   "id": "mongoose"
+  },
+  {
+   "input": "nevla",
+   "kind": "entity",
+   "id": "mongoose"
+  },
+  {
    "input": "mognoose",
    "kind": "entity",
    "id": "mongoose"
@@ -3110,12 +3420,17 @@
    "id": "mosquito"
   },
   {
-   "input": "mosquitoes",
+   "input": "machar",
    "kind": "entity",
    "id": "mosquito"
   },
   {
-   "input": "mosquitos",
+   "input": "machhar",
+   "kind": "entity",
+   "id": "mosquito"
+  },
+  {
+   "input": "mosquitoes",
    "kind": "entity",
    "id": "mosquito"
   },
@@ -3190,6 +3505,26 @@
    "id": "mussel"
   },
   {
+   "input": "Myna",
+   "kind": "entity",
+   "id": "myna"
+  },
+  {
+   "input": "common myna",
+   "kind": "entity",
+   "id": "myna"
+  },
+  {
+   "input": "indian myna",
+   "kind": "entity",
+   "id": "myna"
+  },
+  {
+   "input": "maina",
+   "kind": "entity",
+   "id": "myna"
+  },
+  {
    "input": "Narwhal",
    "kind": "entity",
    "id": "narwhal"
@@ -3253,6 +3588,31 @@
    "input": "nihgtjar",
    "kind": "entity",
    "id": "nightjar"
+  },
+  {
+   "input": "Nilgai",
+   "kind": "entity",
+   "id": "nilgai"
+  },
+  {
+   "input": "blue bull",
+   "kind": "entity",
+   "id": "nilgai"
+  },
+  {
+   "input": "neel gai",
+   "kind": "entity",
+   "id": "nilgai"
+  },
+  {
+   "input": "nilgais",
+   "kind": "entity",
+   "id": "nilgai"
+  },
+  {
+   "input": "niglai",
+   "kind": "entity",
+   "id": "nilgai"
   },
   {
    "input": "Ocean sunfish",
@@ -3420,6 +3780,11 @@
    "id": "owl"
   },
   {
+   "input": "ullu",
+   "kind": "entity",
+   "id": "owl"
+  },
+  {
    "input": "Oyster",
    "kind": "entity",
    "id": "oyster"
@@ -3465,6 +3830,16 @@
    "id": "parrot"
   },
   {
+   "input": "tota",
+   "kind": "entity",
+   "id": "parrot"
+  },
+  {
+   "input": "totta",
+   "kind": "entity",
+   "id": "parrot"
+  },
+  {
    "input": "parrot",
    "kind": "entity",
    "id": "parrot"
@@ -3475,17 +3850,17 @@
    "id": "peacock"
   },
   {
+   "input": "mor",
+   "kind": "entity",
+   "id": "peacock"
+  },
+  {
    "input": "peacocks",
    "kind": "entity",
    "id": "peacock"
   },
   {
    "input": "peafowl",
-   "kind": "entity",
-   "id": "peacock"
-  },
-  {
-   "input": "peahen",
    "kind": "entity",
    "id": "peacock"
   },
@@ -3570,7 +3945,7 @@
    "id": "pigeon"
   },
   {
-   "input": "pigeons",
+   "input": "kabootar",
    "kind": "entity",
    "id": "pigeon"
   },
@@ -3865,6 +4240,11 @@
    "id": "rabbit"
   },
   {
+   "input": "khargosh",
+   "kind": "entity",
+   "id": "rabbit"
+  },
+  {
    "input": "rabbits",
    "kind": "entity",
    "id": "rabbit"
@@ -3970,17 +4350,17 @@
    "id": "rhinoceros"
   },
   {
+   "input": "gainda",
+   "kind": "entity",
+   "id": "rhinoceros"
+  },
+  {
    "input": "rhino",
    "kind": "entity",
    "id": "rhinoceros"
   },
   {
    "input": "rhinoceroses",
-   "kind": "entity",
-   "id": "rhinoceros"
-  },
-  {
-   "input": "rhinos",
    "kind": "entity",
    "id": "rhinoceros"
   },
@@ -4018,6 +4398,26 @@
    "input": "robins",
    "kind": "entity",
    "id": "robin"
+  },
+  {
+   "input": "Rohu",
+   "kind": "entity",
+   "id": "rohu"
+  },
+  {
+   "input": "rahu",
+   "kind": "entity",
+   "id": "rohu"
+  },
+  {
+   "input": "roho",
+   "kind": "entity",
+   "id": "rohu"
+  },
+  {
+   "input": "rohus",
+   "kind": "entity",
+   "id": "rohu"
   },
   {
    "input": "Salamander",
@@ -4071,6 +4471,16 @@
   },
   {
    "input": "Scorpion",
+   "kind": "entity",
+   "id": "scorpion"
+  },
+  {
+   "input": "bichhu",
+   "kind": "entity",
+   "id": "scorpion"
+  },
+  {
+   "input": "bichu",
    "kind": "entity",
    "id": "scorpion"
   },
@@ -4290,17 +4700,17 @@
    "id": "sheep"
   },
   {
+   "input": "bhed",
+   "kind": "entity",
+   "id": "sheep"
+  },
+  {
    "input": "ewe",
    "kind": "entity",
    "id": "sheep"
   },
   {
    "input": "lamb",
-   "kind": "entity",
-   "id": "sheep"
-  },
-  {
-   "input": "ram",
    "kind": "entity",
    "id": "sheep"
   },
@@ -4471,6 +4881,16 @@
   },
   {
    "input": "Sparrow",
+   "kind": "entity",
+   "id": "sparrow"
+  },
+  {
+   "input": "chiriya",
+   "kind": "entity",
+   "id": "sparrow"
+  },
+  {
+   "input": "chirya",
    "kind": "entity",
    "id": "sparrow"
   },
@@ -4995,6 +5415,21 @@
    "id": "turtle"
   },
   {
+   "input": "Urial",
+   "kind": "entity",
+   "id": "urial"
+  },
+  {
+   "input": "shapo",
+   "kind": "entity",
+   "id": "urial"
+  },
+  {
+   "input": "urials",
+   "kind": "entity",
+   "id": "urial"
+  },
+  {
    "input": "Viper",
    "kind": "entity",
    "id": "viper"
@@ -5085,22 +5520,22 @@
    "id": "water buffalo"
   },
   {
+   "input": "bhains",
+   "kind": "entity",
+   "id": "water buffalo"
+  },
+  {
+   "input": "bhens",
+   "kind": "entity",
+   "id": "water buffalo"
+  },
+  {
    "input": "buffalo",
    "kind": "ambiguous",
    "ids": [
     "bison",
     "water buffalo"
    ]
-  },
-  {
-   "input": "water buffaloes",
-   "kind": "entity",
-   "id": "water buffalo"
-  },
-  {
-   "input": "water buffalos",
-   "kind": "entity",
-   "id": "water buffalo"
   },
   {
    "input": "waetrbuffalo",
@@ -5198,17 +5633,17 @@
    "id": "wolf"
   },
   {
+   "input": "bhediya",
+   "kind": "entity",
+   "id": "wolf"
+  },
+  {
    "input": "gray wolf",
    "kind": "entity",
    "id": "wolf"
   },
   {
    "input": "grey wolf",
-   "kind": "entity",
-   "id": "wolf"
-  },
-  {
-   "input": "wolfs",
    "kind": "entity",
    "id": "wolf"
   },
@@ -5475,6 +5910,31 @@
    "id": "agave"
   },
   {
+   "input": "Ajwain",
+   "kind": "entity",
+   "id": "ajwain"
+  },
+  {
+   "input": "ajowan",
+   "kind": "entity",
+   "id": "ajwain"
+  },
+  {
+   "input": "ajwain seeds",
+   "kind": "entity",
+   "id": "ajwain"
+  },
+  {
+   "input": "ajwains",
+   "kind": "entity",
+   "id": "ajwain"
+  },
+  {
+   "input": "ajawin",
+   "kind": "entity",
+   "id": "ajwain"
+  },
+  {
    "input": "Allspice",
    "kind": "entity",
    "id": "allspice"
@@ -5505,9 +5965,39 @@
    "id": "almond"
   },
   {
+   "input": "badaam",
+   "kind": "entity",
+   "id": "almond"
+  },
+  {
+   "input": "badam",
+   "kind": "entity",
+   "id": "almond"
+  },
+  {
    "input": "alomnd",
    "kind": "entity",
    "id": "almond"
+  },
+  {
+   "input": "Amla",
+   "kind": "entity",
+   "id": "amla"
+  },
+  {
+   "input": "aamla",
+   "kind": "entity",
+   "id": "amla"
+  },
+  {
+   "input": "amlas",
+   "kind": "entity",
+   "id": "amla"
+  },
+  {
+   "input": "emblic",
+   "kind": "entity",
+   "id": "amla"
   },
   {
    "input": "Anise",
@@ -5535,12 +6025,32 @@
    "id": "apple"
   },
   {
+   "input": "saib",
+   "kind": "entity",
+   "id": "apple"
+  },
+  {
+   "input": "seb",
+   "kind": "entity",
+   "id": "apple"
+  },
+  {
    "input": "Apricot",
    "kind": "entity",
    "id": "apricot"
   },
   {
    "input": "apricots",
+   "kind": "entity",
+   "id": "apricot"
+  },
+  {
+   "input": "khubani",
+   "kind": "entity",
+   "id": "apricot"
+  },
+  {
+   "input": "khurmani",
    "kind": "entity",
    "id": "apricot"
   },
@@ -5570,6 +6080,31 @@
    "id": "artichoke"
   },
   {
+   "input": "Asafoetida",
+   "kind": "entity",
+   "id": "asafoetida"
+  },
+  {
+   "input": "asafetida",
+   "kind": "entity",
+   "id": "asafoetida"
+  },
+  {
+   "input": "asafoetidas",
+   "kind": "entity",
+   "id": "asafoetida"
+  },
+  {
+   "input": "heeng",
+   "kind": "entity",
+   "id": "asafoetida"
+  },
+  {
+   "input": "asfaoetida",
+   "kind": "entity",
+   "id": "asafoetida"
+  },
+  {
    "input": "Asparagus",
    "kind": "entity",
    "id": "asparagus"
@@ -5595,12 +6130,12 @@
    "id": "aubergine"
   },
   {
-   "input": "brinjal",
+   "input": "baingan",
    "kind": "entity",
    "id": "aubergine"
   },
   {
-   "input": "eggplant",
+   "input": "bengan",
    "kind": "entity",
    "id": "aubergine"
   },
@@ -5660,6 +6195,11 @@
    "id": "banana"
   },
   {
+   "input": "kela",
+   "kind": "entity",
+   "id": "banana"
+  },
+  {
    "input": "baanna",
    "kind": "entity",
    "id": "banana"
@@ -5671,6 +6211,11 @@
   },
   {
    "input": "barleys",
+   "kind": "entity",
+   "id": "barley"
+  },
+  {
+   "input": "jau",
    "kind": "entity",
    "id": "barley"
   },
@@ -5726,6 +6271,11 @@
   },
   {
    "input": "beetroots",
+   "kind": "entity",
+   "id": "beetroot"
+  },
+  {
+   "input": "chukandar",
    "kind": "entity",
    "id": "beetroot"
   },
@@ -5815,12 +6365,12 @@
    "id": "black pepper"
   },
   {
-   "input": "pepper",
+   "input": "kali mirch",
    "kind": "entity",
    "id": "black pepper"
   },
   {
-   "input": "peppercorn",
+   "input": "pepper",
    "kind": "entity",
    "id": "black pepper"
   },
@@ -5933,6 +6483,31 @@
    "input": "bockhoy",
    "kind": "entity",
    "id": "bok choy"
+  },
+  {
+   "input": "Bottle gourd",
+   "kind": "entity",
+   "id": "bottle gourd"
+  },
+  {
+   "input": "bottle gourds",
+   "kind": "entity",
+   "id": "bottle gourd"
+  },
+  {
+   "input": "calabash",
+   "kind": "entity",
+   "id": "bottle gourd"
+  },
+  {
+   "input": "doodhi",
+   "kind": "entity",
+   "id": "bottle gourd"
+  },
+  {
+   "input": "bottlegourd",
+   "kind": "entity",
+   "id": "bottle gourd"
   },
   {
    "input": "Brazil nut",
@@ -6070,12 +6645,17 @@
    "id": "cabbage"
   },
   {
-   "input": "cabbages",
+   "input": "band gobi",
    "kind": "entity",
    "id": "cabbage"
   },
   {
-   "input": "red cabbage",
+   "input": "bandh gobi",
+   "kind": "entity",
+   "id": "cabbage"
+  },
+  {
+   "input": "cabbages",
    "kind": "entity",
    "id": "cabbage"
   },
@@ -6125,6 +6705,11 @@
    "id": "cardamom"
   },
   {
+   "input": "elaichi",
+   "kind": "entity",
+   "id": "cardamom"
+  },
+  {
    "input": "cadramom",
    "kind": "entity",
    "id": "cardamom"
@@ -6140,6 +6725,11 @@
    "id": "carrot"
   },
   {
+   "input": "gajar",
+   "kind": "entity",
+   "id": "carrot"
+  },
+  {
    "input": "carrot",
    "kind": "entity",
    "id": "carrot"
@@ -6151,6 +6741,11 @@
   },
   {
    "input": "cashews",
+   "kind": "entity",
+   "id": "cashew"
+  },
+  {
+   "input": "kaju",
    "kind": "entity",
    "id": "cashew"
   },
@@ -6191,6 +6786,16 @@
   },
   {
    "input": "cauliflowers",
+   "kind": "entity",
+   "id": "cauliflower"
+  },
+  {
+   "input": "gobhi",
+   "kind": "entity",
+   "id": "cauliflower"
+  },
+  {
+   "input": "gobi",
    "kind": "entity",
    "id": "cauliflower"
   },
@@ -6340,17 +6945,17 @@
    "id": "chickpea"
   },
   {
-   "input": "chickpeas",
+   "input": "chana",
    "kind": "entity",
    "id": "chickpea"
   },
   {
-   "input": "garbanzo",
+   "input": "chanay",
    "kind": "entity",
    "id": "chickpea"
   },
   {
-   "input": "garbanzo bean",
+   "input": "channa",
    "kind": "entity",
    "id": "chickpea"
   },
@@ -6405,6 +7010,11 @@
    "id": "cinnamon"
   },
   {
+   "input": "dalchini",
+   "kind": "entity",
+   "id": "cinnamon"
+  },
+  {
    "input": "cinnamon",
    "kind": "entity",
    "id": "cinnamon"
@@ -6418,6 +7028,36 @@
    "input": "cloves",
    "kind": "entity",
    "id": "clove"
+  },
+  {
+   "input": "laung",
+   "kind": "entity",
+   "id": "clove"
+  },
+  {
+   "input": "Cluster bean",
+   "kind": "entity",
+   "id": "cluster bean"
+  },
+  {
+   "input": "cluster beans",
+   "kind": "entity",
+   "id": "cluster bean"
+  },
+  {
+   "input": "gawar",
+   "kind": "entity",
+   "id": "cluster bean"
+  },
+  {
+   "input": "guar",
+   "kind": "entity",
+   "id": "cluster bean"
+  },
+  {
+   "input": "clsuterbean",
+   "kind": "entity",
+   "id": "cluster bean"
   },
   {
    "input": "Cocoa",
@@ -6446,6 +7086,16 @@
   },
   {
    "input": "coconuts",
+   "kind": "entity",
+   "id": "coconut"
+  },
+  {
+   "input": "khopra",
+   "kind": "entity",
+   "id": "coconut"
+  },
+  {
+   "input": "nariyal",
    "kind": "entity",
    "id": "coconut"
   },
@@ -6491,6 +7141,11 @@
   },
   {
    "input": "corianders",
+   "kind": "entity",
+   "id": "coriander"
+  },
+  {
+   "input": "dhania",
    "kind": "entity",
    "id": "coriander"
   },
@@ -6550,6 +7205,11 @@
    "id": "cucumber"
   },
   {
+   "input": "kheera",
+   "kind": "entity",
+   "id": "cucumber"
+  },
+  {
    "input": "cuucmber",
    "kind": "entity",
    "id": "cucumber"
@@ -6561,6 +7221,16 @@
   },
   {
    "input": "cumins",
+   "kind": "entity",
+   "id": "cumin"
+  },
+  {
+   "input": "jeera",
+   "kind": "entity",
+   "id": "cumin"
+  },
+  {
+   "input": "zeera",
    "kind": "entity",
    "id": "cumin"
   },
@@ -6591,6 +7261,16 @@
   },
   {
    "input": "dates",
+   "kind": "entity",
+   "id": "date"
+  },
+  {
+   "input": "khajoor",
+   "kind": "entity",
+   "id": "date"
+  },
+  {
+   "input": "khajur",
    "kind": "entity",
    "id": "date"
   },
@@ -6665,6 +7345,26 @@
    "id": "elderberry"
   },
   {
+   "input": "Falsa",
+   "kind": "entity",
+   "id": "falsa"
+  },
+  {
+   "input": "falsas",
+   "kind": "entity",
+   "id": "falsa"
+  },
+  {
+   "input": "phalsa",
+   "kind": "entity",
+   "id": "falsa"
+  },
+  {
+   "input": "phalsa berry",
+   "kind": "entity",
+   "id": "falsa"
+  },
+  {
    "input": "Fennel",
    "kind": "entity",
    "id": "fennel"
@@ -6676,6 +7376,11 @@
   },
   {
    "input": "florence fennel",
+   "kind": "entity",
+   "id": "fennel"
+  },
+  {
+   "input": "saunf",
    "kind": "entity",
    "id": "fennel"
   },
@@ -6710,12 +7415,27 @@
    "id": "fig"
   },
   {
+   "input": "anjeer",
+   "kind": "entity",
+   "id": "fig"
+  },
+  {
+   "input": "anjir",
+   "kind": "entity",
+   "id": "fig"
+  },
+  {
    "input": "figs",
    "kind": "entity",
    "id": "fig"
   },
   {
    "input": "Flax",
+   "kind": "entity",
+   "id": "flax"
+  },
+  {
+   "input": "alsi",
    "kind": "entity",
    "id": "flax"
   },
@@ -6730,11 +7450,6 @@
    "id": "flax"
   },
   {
-   "input": "linseed",
-   "kind": "entity",
-   "id": "flax"
-  },
-  {
    "input": "Garlic",
    "kind": "entity",
    "id": "garlic"
@@ -6745,12 +7460,27 @@
    "id": "garlic"
   },
   {
+   "input": "lahsun",
+   "kind": "entity",
+   "id": "garlic"
+  },
+  {
+   "input": "lehsan",
+   "kind": "entity",
+   "id": "garlic"
+  },
+  {
    "input": "galric",
    "kind": "entity",
    "id": "garlic"
   },
   {
    "input": "Ginger",
+   "kind": "entity",
+   "id": "ginger"
+  },
+  {
+   "input": "adrak",
    "kind": "entity",
    "id": "ginger"
   },
@@ -6810,6 +7540,16 @@
    "id": "grape"
   },
   {
+   "input": "angoor",
+   "kind": "entity",
+   "id": "grape"
+  },
+  {
+   "input": "angur",
+   "kind": "entity",
+   "id": "grape"
+  },
+  {
    "input": "grapes",
    "kind": "entity",
    "id": "grape"
@@ -6856,6 +7596,16 @@
   },
   {
    "input": "Guava",
+   "kind": "entity",
+   "id": "guava"
+  },
+  {
+   "input": "amrood",
+   "kind": "entity",
+   "id": "guava"
+  },
+  {
+   "input": "amrud",
    "kind": "entity",
    "id": "guava"
   },
@@ -6930,9 +7680,34 @@
    "id": "jackfruit"
   },
   {
+   "input": "kathal",
+   "kind": "entity",
+   "id": "jackfruit"
+  },
+  {
    "input": "jakcfruit",
    "kind": "entity",
    "id": "jackfruit"
+  },
+  {
+   "input": "Jamun",
+   "kind": "entity",
+   "id": "jamun"
+  },
+  {
+   "input": "black plum",
+   "kind": "entity",
+   "id": "jamun"
+  },
+  {
+   "input": "jaman",
+   "kind": "entity",
+   "id": "jamun"
+  },
+  {
+   "input": "jambolan",
+   "kind": "entity",
+   "id": "jamun"
   },
   {
    "input": "Jerusalem artichoke",
@@ -6980,17 +7755,17 @@
    "id": "jujube"
   },
   {
+   "input": "ber",
+   "kind": "entity",
+   "id": "jujube"
+  },
+  {
    "input": "chinese date",
    "kind": "entity",
    "id": "jujube"
   },
   {
    "input": "jujubes",
-   "kind": "entity",
-   "id": "jujube"
-  },
-  {
-   "input": "red date",
    "kind": "entity",
    "id": "jujube"
   },
@@ -7046,6 +7821,11 @@
   },
   {
    "input": "kidney beans",
+   "kind": "entity",
+   "id": "kidney bean"
+  },
+  {
+   "input": "rajma",
    "kind": "entity",
    "id": "kidney bean"
   },
@@ -7175,6 +7955,22 @@
    "id": "lemon"
   },
   {
+   "input": "nimboo",
+   "kind": "ambiguous",
+   "ids": [
+    "lemon",
+    "lime"
+   ]
+  },
+  {
+   "input": "nimbu",
+   "kind": "ambiguous",
+   "ids": [
+    "lemon",
+    "lime"
+   ]
+  },
+  {
    "input": "Lemongrass",
    "kind": "entity",
    "id": "lemongrass"
@@ -7201,6 +7997,11 @@
   },
   {
    "input": "lentils",
+   "kind": "entity",
+   "id": "lentil"
+  },
+  {
+   "input": "masoor",
    "kind": "entity",
    "id": "lentil"
   },
@@ -7245,6 +8046,22 @@
    "id": "lime"
   },
   {
+   "input": "nimboo",
+   "kind": "ambiguous",
+   "ids": [
+    "lemon",
+    "lime"
+   ]
+  },
+  {
+   "input": "nimbu",
+   "kind": "ambiguous",
+   "ids": [
+    "lemon",
+    "lime"
+   ]
+  },
+  {
    "input": "Lingonberry",
    "kind": "entity",
    "id": "lingonberry"
@@ -7285,6 +8102,11 @@
    "id": "loquat"
   },
   {
+   "input": "lokat",
+   "kind": "entity",
+   "id": "loquat"
+  },
+  {
    "input": "loquats",
    "kind": "entity",
    "id": "loquat"
@@ -7293,6 +8115,31 @@
    "input": "louqat",
    "kind": "entity",
    "id": "loquat"
+  },
+  {
+   "input": "Lotus root",
+   "kind": "entity",
+   "id": "lotus root"
+  },
+  {
+   "input": "bhe",
+   "kind": "entity",
+   "id": "lotus root"
+  },
+  {
+   "input": "bhein",
+   "kind": "entity",
+   "id": "lotus root"
+  },
+  {
+   "input": "kamal kakri",
+   "kind": "entity",
+   "id": "lotus root"
+  },
+  {
+   "input": "loutsroot",
+   "kind": "entity",
+   "id": "lotus root"
   },
   {
    "input": "Lychee",
@@ -7305,12 +8152,12 @@
    "id": "lychee"
   },
   {
-   "input": "litchi",
+   "input": "lichi",
    "kind": "entity",
    "id": "lychee"
   },
   {
-   "input": "lychees",
+   "input": "litchi",
    "kind": "entity",
    "id": "lychee"
   },
@@ -7350,17 +8197,17 @@
    "id": "maize"
   },
   {
+   "input": "bhutta",
+   "kind": "entity",
+   "id": "maize"
+  },
+  {
    "input": "corn",
    "kind": "entity",
    "id": "maize"
   },
   {
    "input": "corn on the cob",
-   "kind": "entity",
-   "id": "maize"
-  },
-  {
-   "input": "maizes",
    "kind": "entity",
    "id": "maize"
   },
@@ -7375,12 +8222,12 @@
    "id": "mandarin"
   },
   {
-   "input": "mandarin orange",
+   "input": "kinnow",
    "kind": "entity",
    "id": "mandarin"
   },
   {
-   "input": "mandarins",
+   "input": "kinnu",
    "kind": "entity",
    "id": "mandarin"
   },
@@ -7391,6 +8238,11 @@
   },
   {
    "input": "Mango",
+   "kind": "entity",
+   "id": "mango"
+  },
+  {
+   "input": "aam",
    "kind": "entity",
    "id": "mango"
   },
@@ -7470,9 +8322,34 @@
    "id": "mint"
   },
   {
-   "input": "spearmint",
+   "input": "podina",
    "kind": "entity",
    "id": "mint"
+  },
+  {
+   "input": "Moringa",
+   "kind": "entity",
+   "id": "moringa"
+  },
+  {
+   "input": "drumstick",
+   "kind": "entity",
+   "id": "moringa"
+  },
+  {
+   "input": "drumsticks",
+   "kind": "entity",
+   "id": "moringa"
+  },
+  {
+   "input": "moringas",
+   "kind": "entity",
+   "id": "moringa"
+  },
+  {
+   "input": "moirnga",
+   "kind": "entity",
+   "id": "moringa"
   },
   {
    "input": "Mulberry",
@@ -7481,6 +8358,16 @@
   },
   {
    "input": "mulberries",
+   "kind": "entity",
+   "id": "mulberry"
+  },
+  {
+   "input": "shahtoot",
+   "kind": "entity",
+   "id": "mulberry"
+  },
+  {
+   "input": "shehtoot",
    "kind": "entity",
    "id": "mulberry"
   },
@@ -7540,6 +8427,31 @@
    "id": "mustard"
   },
   {
+   "input": "Mustard greens",
+   "kind": "entity",
+   "id": "mustard greens"
+  },
+  {
+   "input": "mustard greenses",
+   "kind": "entity",
+   "id": "mustard greens"
+  },
+  {
+   "input": "mustard leaves",
+   "kind": "entity",
+   "id": "mustard greens"
+  },
+  {
+   "input": "saag",
+   "kind": "entity",
+   "id": "mustard greens"
+  },
+  {
+   "input": "mutsardgreens",
+   "kind": "entity",
+   "id": "mustard greens"
+  },
+  {
    "input": "Nettle",
    "kind": "entity",
    "id": "nettle"
@@ -7560,7 +8472,37 @@
    "id": "nettle"
   },
   {
+   "input": "Nigella",
+   "kind": "entity",
+   "id": "nigella"
+  },
+  {
+   "input": "black cumin",
+   "kind": "entity",
+   "id": "nigella"
+  },
+  {
+   "input": "black seed",
+   "kind": "entity",
+   "id": "nigella"
+  },
+  {
+   "input": "kalaunji",
+   "kind": "entity",
+   "id": "nigella"
+  },
+  {
+   "input": "nieglla",
+   "kind": "entity",
+   "id": "nigella"
+  },
+  {
    "input": "Nutmeg",
+   "kind": "entity",
+   "id": "nutmeg"
+  },
+  {
+   "input": "jaiphal",
    "kind": "entity",
    "id": "nutmeg"
   },
@@ -7600,17 +8542,17 @@
    "id": "okra"
   },
   {
+   "input": "bhindi",
+   "kind": "entity",
+   "id": "okra"
+  },
+  {
    "input": "gumbo",
    "kind": "entity",
    "id": "okra"
   },
   {
    "input": "ladies fingers",
-   "kind": "entity",
-   "id": "okra"
-  },
-  {
-   "input": "okras",
    "kind": "entity",
    "id": "okra"
   },
@@ -7635,7 +8577,22 @@
    "id": "onion"
   },
   {
+   "input": "piaz",
+   "kind": "entity",
+   "id": "onion"
+  },
+  {
+   "input": "pyaaz",
+   "kind": "entity",
+   "id": "onion"
+  },
+  {
    "input": "Orange",
+   "kind": "entity",
+   "id": "orange"
+  },
+  {
+   "input": "malta",
    "kind": "entity",
    "id": "orange"
   },
@@ -7676,6 +8633,11 @@
   },
   {
    "input": "papayas",
+   "kind": "entity",
+   "id": "papaya"
+  },
+  {
+   "input": "papita",
    "kind": "entity",
    "id": "papaya"
   },
@@ -7785,12 +8747,17 @@
    "id": "peach"
   },
   {
-   "input": "nectarine",
+   "input": "aadu",
    "kind": "entity",
    "id": "peach"
   },
   {
-   "input": "peaches",
+   "input": "aaru",
+   "kind": "entity",
+   "id": "peach"
+  },
+  {
+   "input": "nectarine",
    "kind": "entity",
    "id": "peach"
   },
@@ -7810,7 +8777,7 @@
    "id": "peanut"
   },
   {
-   "input": "peanuts",
+   "input": "moongphali",
    "kind": "entity",
    "id": "peanut"
   },
@@ -7825,9 +8792,44 @@
    "id": "pear"
   },
   {
+   "input": "naashpati",
+   "kind": "entity",
+   "id": "pear"
+  },
+  {
+   "input": "nashpati",
+   "kind": "entity",
+   "id": "pear"
+  },
+  {
    "input": "pears",
    "kind": "entity",
    "id": "pear"
+  },
+  {
+   "input": "Pearl millet",
+   "kind": "entity",
+   "id": "pearl millet"
+  },
+  {
+   "input": "bajra",
+   "kind": "entity",
+   "id": "pearl millet"
+  },
+  {
+   "input": "bajri",
+   "kind": "entity",
+   "id": "pearl millet"
+  },
+  {
+   "input": "millet",
+   "kind": "entity",
+   "id": "pearl millet"
+  },
+  {
+   "input": "peralmillet",
+   "kind": "entity",
+   "id": "pearl millet"
   },
   {
    "input": "Pecan",
@@ -7845,17 +8847,17 @@
    "id": "persimmon"
   },
   {
+   "input": "amlok",
+   "kind": "entity",
+   "id": "persimmon"
+  },
+  {
+   "input": "japani phal",
+   "kind": "entity",
+   "id": "persimmon"
+  },
+  {
    "input": "kaki",
-   "kind": "entity",
-   "id": "persimmon"
-  },
-  {
-   "input": "persimmons",
-   "kind": "entity",
-   "id": "persimmon"
-  },
-  {
-   "input": "sharon fruit",
    "kind": "entity",
    "id": "persimmon"
   },
@@ -7930,6 +8932,11 @@
    "id": "pistachio"
   },
   {
+   "input": "pista",
+   "kind": "entity",
+   "id": "pistachio"
+  },
+  {
    "input": "pistachioes",
    "kind": "entity",
    "id": "pistachio"
@@ -7970,22 +8977,32 @@
    "id": "plum"
   },
   {
+   "input": "aloo bukhara",
+   "kind": "entity",
+   "id": "plum"
+  },
+  {
+   "input": "alubukhara",
+   "kind": "entity",
+   "id": "plum"
+  },
+  {
    "input": "damson",
    "kind": "entity",
    "id": "plum"
   },
   {
-   "input": "greengage",
-   "kind": "entity",
-   "id": "plum"
-  },
-  {
-   "input": "plums",
-   "kind": "entity",
-   "id": "plum"
-  },
-  {
    "input": "Pomegranate",
+   "kind": "entity",
+   "id": "pomegranate"
+  },
+  {
+   "input": "anaar",
+   "kind": "entity",
+   "id": "pomegranate"
+  },
+  {
+   "input": "anar",
    "kind": "entity",
    "id": "pomegranate"
   },
@@ -8025,17 +9042,47 @@
    "id": "pomelo"
   },
   {
+   "input": "Poppy seed",
+   "kind": "entity",
+   "id": "poppy seed"
+  },
+  {
+   "input": "khas khas",
+   "kind": "entity",
+   "id": "poppy seed"
+  },
+  {
+   "input": "khashkhash",
+   "kind": "entity",
+   "id": "poppy seed"
+  },
+  {
+   "input": "poppy",
+   "kind": "entity",
+   "id": "poppy seed"
+  },
+  {
+   "input": "poppyseed",
+   "kind": "entity",
+   "id": "poppy seed"
+  },
+  {
    "input": "Potato",
    "kind": "entity",
    "id": "potato"
   },
   {
-   "input": "potatoes",
+   "input": "aloo",
    "kind": "entity",
    "id": "potato"
   },
   {
-   "input": "potatos",
+   "input": "alu",
+   "kind": "entity",
+   "id": "potato"
+  },
+  {
+   "input": "potatoes",
    "kind": "entity",
    "id": "potato"
   },
@@ -8071,6 +9118,16 @@
   },
   {
    "input": "Pumpkin",
+   "kind": "entity",
+   "id": "pumpkin"
+  },
+  {
+   "input": "halwa kaddu",
+   "kind": "entity",
+   "id": "pumpkin"
+  },
+  {
+   "input": "kaddu",
    "kind": "entity",
    "id": "pumpkin"
   },
@@ -8145,7 +9202,12 @@
    "id": "radish"
   },
   {
-   "input": "radishes",
+   "input": "mooli",
+   "kind": "entity",
+   "id": "radish"
+  },
+  {
+   "input": "muli",
    "kind": "entity",
    "id": "radish"
   },
@@ -8250,9 +9312,39 @@
    "id": "rice"
   },
   {
+   "input": "chawal",
+   "kind": "entity",
+   "id": "rice"
+  },
+  {
    "input": "rices",
    "kind": "entity",
    "id": "rice"
+  },
+  {
+   "input": "Ridge gourd",
+   "kind": "entity",
+   "id": "ridge gourd"
+  },
+  {
+   "input": "angled luffa",
+   "kind": "entity",
+   "id": "ridge gourd"
+  },
+  {
+   "input": "ridge gourds",
+   "kind": "entity",
+   "id": "ridge gourd"
+  },
+  {
+   "input": "tori",
+   "kind": "entity",
+   "id": "ridge gourd"
+  },
+  {
+   "input": "rigdegourd",
+   "kind": "entity",
+   "id": "ridge gourd"
   },
   {
    "input": "Rocket",
@@ -8350,7 +9442,17 @@
    "id": "saffron"
   },
   {
+   "input": "kesar",
+   "kind": "entity",
+   "id": "saffron"
+  },
+  {
    "input": "saffrons",
+   "kind": "entity",
+   "id": "saffron"
+  },
+  {
+   "input": "zafran",
    "kind": "entity",
    "id": "saffron"
   },
@@ -8368,6 +9470,31 @@
    "input": "sages",
    "kind": "entity",
    "id": "sage"
+  },
+  {
+   "input": "Sapodilla",
+   "kind": "entity",
+   "id": "sapodilla"
+  },
+  {
+   "input": "chickoo",
+   "kind": "entity",
+   "id": "sapodilla"
+  },
+  {
+   "input": "chikoo",
+   "kind": "entity",
+   "id": "sapodilla"
+  },
+  {
+   "input": "chiku",
+   "kind": "entity",
+   "id": "sapodilla"
+  },
+  {
+   "input": "saopdilla",
+   "kind": "entity",
+   "id": "sapodilla"
   },
   {
    "input": "Sesame",
@@ -8515,6 +9642,11 @@
    "id": "spinach"
   },
   {
+   "input": "palak",
+   "kind": "entity",
+   "id": "spinach"
+  },
+  {
    "input": "spinaches",
    "kind": "entity",
    "id": "spinach"
@@ -8535,12 +9667,12 @@
    "id": "spring onion"
   },
   {
-   "input": "scallion",
+   "input": "hara pyaz",
    "kind": "entity",
    "id": "spring onion"
   },
   {
-   "input": "spring onions",
+   "input": "scallion",
    "kind": "entity",
    "id": "spring onion"
   },
@@ -8551,6 +9683,16 @@
   },
   {
    "input": "Star anise",
+   "kind": "entity",
+   "id": "star anise"
+  },
+  {
+   "input": "badian",
+   "kind": "entity",
+   "id": "star anise"
+  },
+  {
+   "input": "badiyan",
    "kind": "entity",
    "id": "star anise"
   },
@@ -8605,7 +9747,37 @@
    "id": "strawberry"
   },
   {
+   "input": "Sugar apple",
+   "kind": "entity",
+   "id": "sugar apple"
+  },
+  {
+   "input": "custard apple",
+   "kind": "entity",
+   "id": "sugar apple"
+  },
+  {
+   "input": "sharifa",
+   "kind": "entity",
+   "id": "sugar apple"
+  },
+  {
+   "input": "sitaphal",
+   "kind": "entity",
+   "id": "sugar apple"
+  },
+  {
+   "input": "suagrapple",
+   "kind": "entity",
+   "id": "sugar apple"
+  },
+  {
    "input": "Sugarcane",
+   "kind": "entity",
+   "id": "sugarcane"
+  },
+  {
+   "input": "ganna",
    "kind": "entity",
    "id": "sugarcane"
   },
@@ -8675,12 +9847,12 @@
    "id": "sweet potato"
   },
   {
-   "input": "sweet potatoes",
+   "input": "shakar kandi",
    "kind": "entity",
    "id": "sweet potato"
   },
   {
-   "input": "sweet potatos",
+   "input": "shakarkandi",
    "kind": "entity",
    "id": "sweet potato"
   },
@@ -8691,6 +9863,11 @@
   },
   {
    "input": "Tamarind",
+   "kind": "entity",
+   "id": "tamarind"
+  },
+  {
+   "input": "imli",
    "kind": "entity",
    "id": "tamarind"
   },
@@ -8710,17 +9887,17 @@
    "id": "taro"
   },
   {
+   "input": "arvi",
+   "kind": "entity",
+   "id": "taro"
+  },
+  {
    "input": "dasheen",
    "kind": "entity",
    "id": "taro"
   },
   {
    "input": "taroes",
-   "kind": "entity",
-   "id": "taro"
-  },
-  {
-   "input": "taros",
    "kind": "entity",
    "id": "taro"
   },
@@ -8745,17 +9922,17 @@
    "id": "tea"
   },
   {
+   "input": "chai",
+   "kind": "entity",
+   "id": "tea"
+  },
+  {
+   "input": "chaye",
+   "kind": "entity",
+   "id": "tea"
+  },
+  {
    "input": "tea leaves",
-   "kind": "entity",
-   "id": "tea"
-  },
-  {
-   "input": "tea plant",
-   "kind": "entity",
-   "id": "tea"
-  },
-  {
-   "input": "teas",
    "kind": "entity",
    "id": "tea"
   },
@@ -8768,6 +9945,26 @@
    "input": "thymes",
    "kind": "entity",
    "id": "thyme"
+  },
+  {
+   "input": "Tinda",
+   "kind": "entity",
+   "id": "tinda"
+  },
+  {
+   "input": "apple gourd",
+   "kind": "entity",
+   "id": "tinda"
+  },
+  {
+   "input": "indian round gourd",
+   "kind": "entity",
+   "id": "tinda"
+  },
+  {
+   "input": "indian squash",
+   "kind": "entity",
+   "id": "tinda"
   },
   {
    "input": "Tomatillo",
@@ -8795,12 +9992,17 @@
    "id": "tomato"
   },
   {
-   "input": "tomatoes",
+   "input": "tamatar",
    "kind": "entity",
    "id": "tomato"
   },
   {
-   "input": "tomatos",
+   "input": "timatar",
+   "kind": "entity",
+   "id": "tomato"
+  },
+  {
+   "input": "tomatoes",
    "kind": "entity",
    "id": "tomato"
   },
@@ -8811,6 +10013,11 @@
   },
   {
    "input": "Turmeric",
+   "kind": "entity",
+   "id": "turmeric"
+  },
+  {
+   "input": "haldi",
    "kind": "entity",
    "id": "turmeric"
   },
@@ -8826,6 +10033,16 @@
   },
   {
    "input": "Turnip",
+   "kind": "entity",
+   "id": "turnip"
+  },
+  {
+   "input": "shalgam",
+   "kind": "entity",
+   "id": "turnip"
+  },
+  {
+   "input": "shaljam",
    "kind": "entity",
    "id": "turnip"
   },
@@ -8856,6 +10073,11 @@
   },
   {
    "input": "Walnut",
+   "kind": "entity",
+   "id": "walnut"
+  },
+  {
+   "input": "akhrot",
    "kind": "entity",
    "id": "walnut"
   },
@@ -8925,6 +10147,16 @@
    "id": "watermelon"
   },
   {
+   "input": "tarbooz",
+   "kind": "entity",
+   "id": "watermelon"
+  },
+  {
+   "input": "tarbuz",
+   "kind": "entity",
+   "id": "watermelon"
+  },
+  {
    "input": "watermelons",
    "kind": "entity",
    "id": "watermelon"
@@ -8936,6 +10168,16 @@
   },
   {
    "input": "Wheat",
+   "kind": "entity",
+   "id": "wheat"
+  },
+  {
+   "input": "gandum",
+   "kind": "entity",
+   "id": "wheat"
+  },
+  {
+   "input": "gehun",
    "kind": "entity",
    "id": "wheat"
   },
@@ -9117,6 +10359,34 @@
    "id": "air conditioner"
   },
   {
+   "input": "Air cooler",
+   "kind": "entity",
+   "id": "air cooler"
+  },
+  {
+   "input": "air coolers",
+   "kind": "entity",
+   "id": "air cooler"
+  },
+  {
+   "input": "cooler",
+   "kind": "ambiguous",
+   "ids": [
+    "air cooler",
+    "cool box"
+   ]
+  },
+  {
+   "input": "desert cooler",
+   "kind": "entity",
+   "id": "air cooler"
+  },
+  {
+   "input": "aicrooler",
+   "kind": "entity",
+   "id": "air cooler"
+  },
+  {
    "input": "Air fryer",
    "kind": "entity",
    "id": "air fryer"
@@ -9130,6 +10400,26 @@
    "input": "aifrryer",
    "kind": "entity",
    "id": "air fryer"
+  },
+  {
+   "input": "Ajrak",
+   "kind": "entity",
+   "id": "ajrak"
+  },
+  {
+   "input": "ajrak shawl",
+   "kind": "entity",
+   "id": "ajrak"
+  },
+  {
+   "input": "ajrakh",
+   "kind": "entity",
+   "id": "ajrak"
+  },
+  {
+   "input": "ajraks",
+   "kind": "entity",
+   "id": "ajrak"
   },
   {
    "input": "Alarm clock",
@@ -9303,13 +10593,11 @@
   },
   {
    "input": "bat",
-   "kind": "entity",
-   "id": "baseball bat"
-  },
-  {
-   "input": "cricket bat",
-   "kind": "entity",
-   "id": "baseball bat"
+   "kind": "ambiguous",
+   "ids": [
+    "baseball bat",
+    "cricket bat"
+   ]
   },
   {
    "input": "baesballbat",
@@ -9383,6 +10671,11 @@
   },
   {
    "input": "beds",
+   "kind": "entity",
+   "id": "bed"
+  },
+  {
+   "input": "palang",
    "kind": "entity",
    "id": "bed"
   },
@@ -9502,6 +10795,11 @@
    "id": "blanket"
   },
   {
+   "input": "kambal",
+   "kind": "entity",
+   "id": "blanket"
+  },
+  {
    "input": "blnaket",
    "kind": "entity",
    "id": "blanket"
@@ -9562,6 +10860,16 @@
    "id": "book"
   },
   {
+   "input": "kitaab",
+   "kind": "entity",
+   "id": "book"
+  },
+  {
+   "input": "kitab",
+   "kind": "entity",
+   "id": "book"
+  },
+  {
    "input": "Bookcase",
    "kind": "entity",
    "id": "bookcase"
@@ -9607,6 +10915,11 @@
    "id": "bottle"
   },
   {
+   "input": "botal",
+   "kind": "entity",
+   "id": "bottle"
+  },
+  {
    "input": "bottles",
    "kind": "entity",
    "id": "bottle"
@@ -9643,6 +10956,11 @@
   },
   {
    "input": "bowls",
+   "kind": "entity",
+   "id": "bowl"
+  },
+  {
+   "input": "katori",
    "kind": "entity",
    "id": "bowl"
   },
@@ -9712,12 +11030,22 @@
    "id": "broom"
   },
   {
-   "input": "sweeping brush",
+   "input": "jhaadu",
+   "kind": "entity",
+   "id": "broom"
+  },
+  {
+   "input": "jharu",
    "kind": "entity",
    "id": "broom"
   },
   {
    "input": "Bucket",
+   "kind": "entity",
+   "id": "bucket"
+  },
+  {
+   "input": "balti",
    "kind": "entity",
    "id": "bucket"
   },
@@ -9892,6 +11220,31 @@
    "id": "candle"
   },
   {
+   "input": "Carrom",
+   "kind": "entity",
+   "id": "carrom"
+  },
+  {
+   "input": "carom board",
+   "kind": "entity",
+   "id": "carrom"
+  },
+  {
+   "input": "carrom board",
+   "kind": "entity",
+   "id": "carrom"
+  },
+  {
+   "input": "carroms",
+   "kind": "entity",
+   "id": "carrom"
+  },
+  {
+   "input": "carrom",
+   "kind": "entity",
+   "id": "carrom"
+  },
+  {
    "input": "Chainsaw",
    "kind": "entity",
    "id": "chainsaw"
@@ -9918,6 +11271,11 @@
   },
   {
    "input": "chairs",
+   "kind": "entity",
+   "id": "chair"
+  },
+  {
+   "input": "kursi",
    "kind": "entity",
    "id": "chair"
   },
@@ -9950,6 +11308,31 @@
    "input": "chrager",
    "kind": "entity",
    "id": "charger"
+  },
+  {
+   "input": "Charpai",
+   "kind": "entity",
+   "id": "charpai"
+  },
+  {
+   "input": "charpais",
+   "kind": "entity",
+   "id": "charpai"
+  },
+  {
+   "input": "charpoy",
+   "kind": "entity",
+   "id": "charpai"
+  },
+  {
+   "input": "khat",
+   "kind": "entity",
+   "id": "charpai"
+  },
+  {
+   "input": "chrapai",
+   "kind": "entity",
+   "id": "charpai"
   },
   {
    "input": "Cheese slicer",
@@ -10302,6 +11685,16 @@
    "id": "comb"
   },
   {
+   "input": "kanga",
+   "kind": "entity",
+   "id": "comb"
+  },
+  {
+   "input": "kanghi",
+   "kind": "entity",
+   "id": "comb"
+  },
+  {
    "input": "Compass",
    "kind": "entity",
    "id": "compass"
@@ -10462,6 +11855,59 @@
    "id": "crayon"
   },
   {
+   "input": "Cricket ball",
+   "kind": "entity",
+   "id": "cricket ball"
+  },
+  {
+   "input": "cricket balls",
+   "kind": "entity",
+   "id": "cricket ball"
+  },
+  {
+   "input": "hard ball",
+   "kind": "entity",
+   "id": "cricket ball"
+  },
+  {
+   "input": "hardball",
+   "kind": "entity",
+   "id": "cricket ball"
+  },
+  {
+   "input": "crciketball",
+   "kind": "entity",
+   "id": "cricket ball"
+  },
+  {
+   "input": "Cricket bat",
+   "kind": "entity",
+   "id": "cricket bat"
+  },
+  {
+   "input": "balla",
+   "kind": "entity",
+   "id": "cricket bat"
+  },
+  {
+   "input": "bat",
+   "kind": "ambiguous",
+   "ids": [
+    "baseball bat",
+    "cricket bat"
+   ]
+  },
+  {
+   "input": "cricket bats",
+   "kind": "entity",
+   "id": "cricket bat"
+  },
+  {
+   "input": "crciketbat",
+   "kind": "entity",
+   "id": "cricket bat"
+  },
+  {
    "input": "Cup",
    "kind": "entity",
    "id": "cup"
@@ -10472,7 +11918,12 @@
    "id": "cup"
   },
   {
-   "input": "teacup",
+   "input": "piyala",
+   "kind": "entity",
+   "id": "cup"
+  },
+  {
+   "input": "pyali",
    "kind": "entity",
    "id": "cup"
   },
@@ -10508,6 +11959,11 @@
   },
   {
    "input": "drapes",
+   "kind": "entity",
+   "id": "curtain"
+  },
+  {
+   "input": "parda",
    "kind": "entity",
    "id": "curtain"
   },
@@ -10715,6 +12171,31 @@
    "input": "drums",
    "kind": "entity",
    "id": "drum"
+  },
+  {
+   "input": "Dupatta",
+   "kind": "entity",
+   "id": "dupatta"
+  },
+  {
+   "input": "chunni",
+   "kind": "entity",
+   "id": "dupatta"
+  },
+  {
+   "input": "chunri",
+   "kind": "entity",
+   "id": "dupatta"
+  },
+  {
+   "input": "dupattas",
+   "kind": "entity",
+   "id": "dupatta"
+  },
+  {
+   "input": "duaptta",
+   "kind": "entity",
+   "id": "dupatta"
   },
   {
    "input": "Dustpan",
@@ -10947,17 +12428,17 @@
    "id": "fan"
   },
   {
+   "input": "ceiling fan",
+   "kind": "entity",
+   "id": "fan"
+  },
+  {
    "input": "desk fan",
    "kind": "entity",
    "id": "fan"
   },
   {
    "input": "electric fan",
-   "kind": "entity",
-   "id": "fan"
-  },
-  {
-   "input": "fans",
    "kind": "entity",
    "id": "fan"
   },
@@ -11545,6 +13026,11 @@
    "id": "hammer"
   },
   {
+   "input": "hathora",
+   "kind": "entity",
+   "id": "hammer"
+  },
+  {
    "input": "hammer",
    "kind": "entity",
    "id": "hammer"
@@ -11588,6 +13074,31 @@
    "input": "hadnblender",
    "kind": "entity",
    "id": "hand blender"
+  },
+  {
+   "input": "Hand fan",
+   "kind": "entity",
+   "id": "hand fan"
+  },
+  {
+   "input": "folding fan",
+   "kind": "entity",
+   "id": "hand fan"
+  },
+  {
+   "input": "hand fans",
+   "kind": "entity",
+   "id": "hand fan"
+  },
+  {
+   "input": "pakhi",
+   "kind": "entity",
+   "id": "hand fan"
+  },
+  {
+   "input": "hadnfan",
+   "kind": "entity",
+   "id": "hand fan"
   },
   {
    "input": "Hand mixer",
@@ -11980,7 +13491,7 @@
    "id": "iron"
   },
   {
-   "input": "steam iron",
+   "input": "istri",
    "kind": "entity",
    "id": "iron"
   },
@@ -12085,6 +13596,31 @@
    "id": "jumper"
   },
   {
+   "input": "Karahi",
+   "kind": "entity",
+   "id": "karahi"
+  },
+  {
+   "input": "kadai",
+   "kind": "entity",
+   "id": "karahi"
+  },
+  {
+   "input": "kadhai",
+   "kind": "entity",
+   "id": "karahi"
+  },
+  {
+   "input": "karahi pan",
+   "kind": "entity",
+   "id": "karahi"
+  },
+  {
+   "input": "kaarhi",
+   "kind": "entity",
+   "id": "karahi"
+  },
+  {
    "input": "Kettle",
    "kind": "entity",
    "id": "kettle"
@@ -12106,6 +13642,16 @@
   },
   {
    "input": "Key",
+   "kind": "entity",
+   "id": "key"
+  },
+  {
+   "input": "chaabi",
+   "kind": "entity",
+   "id": "key"
+  },
+  {
+   "input": "chabi",
    "kind": "entity",
    "id": "key"
   },
@@ -12133,6 +13679,31 @@
    "input": "kebyoard",
    "kind": "entity",
    "id": "keyboard"
+  },
+  {
+   "input": "Khussa",
+   "kind": "entity",
+   "id": "khussa"
+  },
+  {
+   "input": "jutti",
+   "kind": "entity",
+   "id": "khussa"
+  },
+  {
+   "input": "khussas",
+   "kind": "entity",
+   "id": "khussa"
+  },
+  {
+   "input": "khussay",
+   "kind": "entity",
+   "id": "khussa"
+  },
+  {
+   "input": "khsusa",
+   "kind": "entity",
+   "id": "khussa"
   },
   {
    "input": "Kitchen roll",
@@ -12165,7 +13736,17 @@
    "id": "kite"
   },
   {
+   "input": "guddi",
+   "kind": "entity",
+   "id": "kite"
+  },
+  {
    "input": "kites",
+   "kind": "entity",
+   "id": "kite"
+  },
+  {
+   "input": "patang",
    "kind": "entity",
    "id": "kite"
   },
@@ -12175,17 +13756,17 @@
    "id": "knife"
   },
   {
+   "input": "chhuri",
+   "kind": "entity",
+   "id": "knife"
+  },
+  {
+   "input": "churi",
+   "kind": "entity",
+   "id": "knife"
+  },
+  {
    "input": "kitchen knife",
-   "kind": "entity",
-   "id": "knife"
-  },
-  {
-   "input": "knifes",
-   "kind": "entity",
-   "id": "knife"
-  },
-  {
-   "input": "knives",
    "kind": "entity",
    "id": "knife"
   },
@@ -12420,6 +14001,46 @@
    "id": "lipstick"
   },
   {
+   "input": "Lota",
+   "kind": "entity",
+   "id": "lota"
+  },
+  {
+   "input": "lotah",
+   "kind": "entity",
+   "id": "lota"
+  },
+  {
+   "input": "lotas",
+   "kind": "entity",
+   "id": "lota"
+  },
+  {
+   "input": "lotta",
+   "kind": "entity",
+   "id": "lota"
+  },
+  {
+   "input": "Ludo",
+   "kind": "entity",
+   "id": "ludo"
+  },
+  {
+   "input": "ludo board",
+   "kind": "entity",
+   "id": "ludo"
+  },
+  {
+   "input": "ludoes",
+   "kind": "entity",
+   "id": "ludo"
+  },
+  {
+   "input": "ludos",
+   "kind": "entity",
+   "id": "ludo"
+  },
+  {
    "input": "Lunchbox",
    "kind": "entity",
    "id": "lunchbox"
@@ -12495,12 +14116,17 @@
    "id": "marbles"
   },
   {
-   "input": "marble",
+   "input": "bante",
    "kind": "entity",
    "id": "marbles"
   },
   {
-   "input": "marbleses",
+   "input": "kanche",
+   "kind": "entity",
+   "id": "marbles"
+  },
+  {
+   "input": "marble",
    "kind": "entity",
    "id": "marbles"
   },
@@ -12551,6 +14177,11 @@
   },
   {
    "input": "Mattress",
+   "kind": "entity",
+   "id": "mattress"
+  },
+  {
+   "input": "gadda",
    "kind": "entity",
    "id": "mattress"
   },
@@ -12635,6 +14266,16 @@
    "id": "mirror"
   },
   {
+   "input": "aaina",
+   "kind": "entity",
+   "id": "mirror"
+  },
+  {
+   "input": "aina",
+   "kind": "entity",
+   "id": "mirror"
+  },
+  {
    "input": "mirrors",
    "kind": "entity",
    "id": "mirror"
@@ -12678,6 +14319,31 @@
    "input": "mops",
    "kind": "entity",
    "id": "mop"
+  },
+  {
+   "input": "Mortar and pestle",
+   "kind": "entity",
+   "id": "mortar and pestle"
+  },
+  {
+   "input": "hamam dasta",
+   "kind": "entity",
+   "id": "mortar and pestle"
+  },
+  {
+   "input": "imam dasta",
+   "kind": "entity",
+   "id": "mortar and pestle"
+  },
+  {
+   "input": "kunda",
+   "kind": "entity",
+   "id": "mortar and pestle"
+  },
+  {
+   "input": "motrarandpestle",
+   "kind": "entity",
+   "id": "mortar and pestle"
   },
   {
    "input": "Mug",
@@ -12843,6 +14509,11 @@
    "id": "needle"
   },
   {
+   "input": "sui",
+   "kind": "entity",
+   "id": "needle"
+  },
+  {
    "input": "nedele",
    "kind": "entity",
    "id": "needle"
@@ -12989,6 +14660,11 @@
   },
   {
    "input": "padlocks",
+   "kind": "entity",
+   "id": "padlock"
+  },
+  {
+   "input": "taala",
    "kind": "entity",
    "id": "padlock"
   },
@@ -13288,6 +14964,11 @@
    "id": "pillow"
   },
   {
+   "input": "takiya",
+   "kind": "entity",
+   "id": "pillow"
+  },
+  {
    "input": "pillow",
    "kind": "entity",
    "id": "pillow"
@@ -13421,6 +15102,71 @@
    "input": "plnuger",
    "kind": "entity",
    "id": "plunger"
+  },
+  {
+   "input": "Prayer cap",
+   "kind": "entity",
+   "id": "prayer cap"
+  },
+  {
+   "input": "kufi",
+   "kind": "entity",
+   "id": "prayer cap"
+  },
+  {
+   "input": "namaz topi",
+   "kind": "entity",
+   "id": "prayer cap"
+  },
+  {
+   "input": "prayer caps",
+   "kind": "entity",
+   "id": "prayer cap"
+  },
+  {
+   "input": "pryaercap",
+   "kind": "entity",
+   "id": "prayer cap"
+  },
+  {
+   "input": "Prayer mat",
+   "kind": "entity",
+   "id": "prayer mat"
+  },
+  {
+   "input": "jaenamaz",
+   "kind": "entity",
+   "id": "prayer mat"
+  },
+  {
+   "input": "jai namaz",
+   "kind": "entity",
+   "id": "prayer mat"
+  },
+  {
+   "input": "janamaz",
+   "kind": "entity",
+   "id": "prayer mat"
+  },
+  {
+   "input": "pryaermat",
+   "kind": "entity",
+   "id": "prayer mat"
+  },
+  {
+   "input": "Pressure cooker",
+   "kind": "entity",
+   "id": "pressure cooker"
+  },
+  {
+   "input": "pressure cookers",
+   "kind": "entity",
+   "id": "pressure cooker"
+  },
+  {
+   "input": "prsesurecooker",
+   "kind": "entity",
+   "id": "pressure cooker"
   },
   {
    "input": "Printer",
@@ -13728,6 +15474,11 @@
    "id": "rolling pin"
   },
   {
+   "input": "belan",
+   "kind": "entity",
+   "id": "rolling pin"
+  },
+  {
    "input": "rolling pins",
    "kind": "entity",
    "id": "rolling pin"
@@ -13968,12 +15719,17 @@
    "id": "saucepan"
   },
   {
-   "input": "pot",
+   "input": "handi",
    "kind": "entity",
    "id": "saucepan"
   },
   {
-   "input": "saucepans",
+   "input": "patila",
+   "kind": "entity",
+   "id": "saucepan"
+  },
+  {
+   "input": "pot",
    "kind": "entity",
    "id": "saucepan"
   },
@@ -14039,6 +15795,16 @@
   },
   {
    "input": "Scissors",
+   "kind": "entity",
+   "id": "scissors"
+  },
+  {
+   "input": "kainchi",
+   "kind": "entity",
+   "id": "scissors"
+  },
+  {
+   "input": "qainchi",
    "kind": "entity",
    "id": "scissors"
   },
@@ -14161,6 +15927,31 @@
    "input": "seiwngmachine",
    "kind": "entity",
    "id": "sewing machine"
+  },
+  {
+   "input": "Shalwar kameez",
+   "kind": "entity",
+   "id": "shalwar kameez"
+  },
+  {
+   "input": "salwar kameez",
+   "kind": "entity",
+   "id": "shalwar kameez"
+  },
+  {
+   "input": "salwar kurta",
+   "kind": "entity",
+   "id": "shalwar kameez"
+  },
+  {
+   "input": "shalwar kameezes",
+   "kind": "entity",
+   "id": "shalwar kameez"
+  },
+  {
+   "input": "shlawarkameez",
+   "kind": "entity",
+   "id": "shalwar kameez"
   },
   {
    "input": "Shampoo",
@@ -14413,12 +16204,17 @@
    "id": "slippers"
   },
   {
-   "input": "slipper",
+   "input": "chappal",
    "kind": "entity",
    "id": "slippers"
   },
   {
-   "input": "slipperses",
+   "input": "chappals",
+   "kind": "entity",
+   "id": "slippers"
+  },
+  {
+   "input": "slipper",
    "kind": "entity",
    "id": "slippers"
   },
@@ -14503,7 +16299,12 @@
    "id": "soap"
   },
   {
-   "input": "soaps",
+   "input": "saabun",
+   "kind": "entity",
+   "id": "soap"
+  },
+  {
+   "input": "sabun",
    "kind": "entity",
    "id": "soap"
   },
@@ -14653,12 +16454,17 @@
    "id": "spinning top"
   },
   {
-   "input": "spinning tops",
+   "input": "latoo",
    "kind": "entity",
    "id": "spinning top"
   },
   {
-   "input": "top",
+   "input": "lattu",
+   "kind": "entity",
+   "id": "spinning top"
+  },
+  {
+   "input": "spinning tops",
    "kind": "entity",
    "id": "spinning top"
   },
@@ -14708,17 +16514,17 @@
    "id": "spoon"
   },
   {
+   "input": "chamach",
+   "kind": "entity",
+   "id": "spoon"
+  },
+  {
+   "input": "chamcha",
+   "kind": "entity",
+   "id": "spoon"
+  },
+  {
    "input": "spoons",
-   "kind": "entity",
-   "id": "spoon"
-  },
-  {
-   "input": "tablespoon",
-   "kind": "entity",
-   "id": "spoon"
-  },
-  {
-   "input": "teaspoon",
    "kind": "entity",
    "id": "spoon"
   },
@@ -14943,7 +16749,7 @@
    "id": "table"
   },
   {
-   "input": "tables",
+   "input": "maiz",
    "kind": "entity",
    "id": "table"
   },
@@ -14988,6 +16794,31 @@
    "id": "tambourine"
   },
   {
+   "input": "Tandoor",
+   "kind": "entity",
+   "id": "tandoor"
+  },
+  {
+   "input": "tandoors",
+   "kind": "entity",
+   "id": "tandoor"
+  },
+  {
+   "input": "tandur",
+   "kind": "entity",
+   "id": "tandoor"
+  },
+  {
+   "input": "tannur",
+   "kind": "entity",
+   "id": "tandoor"
+  },
+  {
+   "input": "tadnoor",
+   "kind": "entity",
+   "id": "tandoor"
+  },
+  {
    "input": "Tape measure",
    "kind": "entity",
    "id": "tape measure"
@@ -15006,6 +16837,51 @@
    "input": "taepmeasure",
    "kind": "entity",
    "id": "tape measure"
+  },
+  {
+   "input": "Tasbih",
+   "kind": "entity",
+   "id": "tasbih"
+  },
+  {
+   "input": "misbaha",
+   "kind": "entity",
+   "id": "tasbih"
+  },
+  {
+   "input": "prayer beads",
+   "kind": "entity",
+   "id": "tasbih"
+  },
+  {
+   "input": "subha",
+   "kind": "entity",
+   "id": "tasbih"
+  },
+  {
+   "input": "tabsih",
+   "kind": "entity",
+   "id": "tasbih"
+  },
+  {
+   "input": "Tawa",
+   "kind": "entity",
+   "id": "tawa"
+  },
+  {
+   "input": "griddle",
+   "kind": "entity",
+   "id": "tawa"
+  },
+  {
+   "input": "tava",
+   "kind": "entity",
+   "id": "tawa"
+  },
+  {
+   "input": "tawa pan",
+   "kind": "entity",
+   "id": "tawa"
   },
   {
    "input": "Tea towel",
@@ -15034,6 +16910,16 @@
   },
   {
    "input": "Teapot",
+   "kind": "entity",
+   "id": "teapot"
+  },
+  {
+   "input": "chaidani",
+   "kind": "entity",
+   "id": "teapot"
+  },
+  {
+   "input": "chaydani",
    "kind": "entity",
    "id": "teapot"
   },
@@ -15458,7 +17344,12 @@
    "id": "towel"
   },
   {
-   "input": "towels",
+   "input": "tauliya",
+   "kind": "entity",
+   "id": "towel"
+  },
+  {
+   "input": "tolia",
    "kind": "entity",
    "id": "towel"
   },
@@ -15678,7 +17569,12 @@
    "id": "umbrella"
   },
   {
-   "input": "umbrellas",
+   "input": "chatri",
+   "kind": "entity",
+   "id": "umbrella"
+  },
+  {
+   "input": "chhatri",
    "kind": "entity",
    "id": "umbrella"
   },
@@ -15833,17 +17729,17 @@
    "id": "wardrobe"
   },
   {
+   "input": "almari",
+   "kind": "entity",
+   "id": "wardrobe"
+  },
+  {
+   "input": "almirah",
+   "kind": "entity",
+   "id": "wardrobe"
+  },
+  {
    "input": "armoire",
-   "kind": "entity",
-   "id": "wardrobe"
-  },
-  {
-   "input": "closet",
-   "kind": "entity",
-   "id": "wardrobe"
-  },
-  {
-   "input": "wardrobes",
    "kind": "entity",
    "id": "wardrobe"
   },

@@ -1,104 +1,104 @@
 # id|name|enwiki|aliases(;)|tags  (tag = true, ?tag = uncertain/VOID, absent = false)
-apple|Apple|Apple||F bf ros oas tr cr cg cy alc
-pear|Pear|Pear||F bf ros oeu oas tr cg cy alc
+apple|Apple|Apple|seb;saib|F bf ros oas tr cr cg cy alc
+pear|Pear|Pear|nashpati;naashpati|F bf ros oeu oas tr cg cy alc
 quince|Quince|Quince||F bf ros oas tr cy ?rw
-peach|Peach|Peach|nectarine|F dr ros oas tr co cy
-plum|Plum|Plum|damson;greengage|F dr ros oeu oas tr cp cr alc
+peach|Peach|Peach|nectarine;aaru;aadu|F dr ros oas tr co cy
+plum|Plum|Plum|damson;greengage;aloo bukhara;alubukhara|F dr ros oeu oas tr cp cr alc
 cherry|Cherry|Cherry||F dr ros oeu oas tr cr alc
-apricot|Apricot|Apricot||F dr ros oas tr co
-almond|Almond|Almond||N dr ros oeu oas tr oil ?alc
+apricot|Apricot|Apricot|khubani;khurmani|F dr ros oas tr co
+almond|Almond|Almond|badam;badaam|N dr ros oeu oas tr oil ?alc
 strawberry|Strawberry|Strawberry||F bf ros oam cr
 raspberry|Raspberry|Raspberry||F bf ros oeu oas cr
 blackberry|Blackberry|Blackberry|bramble|F bf ros oeu oam cp
-loquat|Loquat|Loquat||F bf ros oas tr co
+loquat|Loquat|Loquat|lokat|F bf ros oas tr co
 rosehip|Rosehip|Rose hip|rose hip;rose hips|F bf ros oeu cr
 sloe|Sloe|Prunus spinosa|blackthorn;sloes|F dr ros oeu cp alc
 blueberry|Blueberry|Blueberry||F be oam cp bf
 cranberry|Cranberry|Cranberry||F be oam cr bf
 bilberry|Bilberry|Bilberry|whortleberry|F be oeu cp bf
 lingonberry|Lingonberry|Lingonberry|cowberry|F be oeu cr bf
-grape|Grape|Grape||F be oeu vi cg cp alc oil bf
-banana|Banana|Banana||F be oas tro cy bf
+grape|Grape|Grape|angoor;angur|F be oeu vi cg cp alc oil bf
+banana|Banana|Banana|kela|F be oas tro cy bf
 plantain|Plantain|Cooking banana|cooking banana|V be oas tro cg cy bf
-mango|Mango|Mango||F dr oas tr tro co cy
+mango|Mango|Mango|aam|F dr oas tr tro co cy
 pineapple|Pineapple|Pineapple||F bf oam tro cy sk
-papaya|Papaya|Papaya|pawpaw|F be oam tro co bf
-coconut|Coconut|Coconut||?N dr oas tr tro oil sk ?alc
+papaya|Papaya|Papaya|pawpaw;papita|F be oam tro co bf
+coconut|Coconut|Coconut|nariyal;khopra|?N dr oas tr tro oil sk ?alc
 avocado|Avocado|Avocado||V be oam tr cg oil bf
-pomegranate|Pomegranate|Pomegranate||F bf oas ?tr cr
-fig|Fig|Common fig|figs|F bf oeu tr cp cg
-date|Date|Date palm|dates|F be oeu tr bf
+pomegranate|Pomegranate|Pomegranate|anar;anaar|F bf oas ?tr cr
+fig|Fig|Common fig|figs;anjeer;anjir|F bf oeu tr cp cg
+date|Date|Date palm|dates;khajoor;khajur|F be oeu tr bf
 olive|Olive|Olive||dr oeu tr cg cp oil rw
-lemon|Lemon|Lemon||F be cit oas tr cy bf
-lime|Lime|Lime (fruit)||F be cit oas tr cg bf
-orange|Orange|Orange (fruit)||F be cit oas tr co bf
+lemon|Lemon|Lemon|nimbu;nimboo|F be cit oas tr cy bf
+lime|Lime|Lime (fruit)|nimbu;nimboo|F be cit oas tr cg bf
+orange|Orange|Orange (fruit)|malta|F be cit oas tr co bf
 grapefruit|Grapefruit|Grapefruit||F be cit ?oam tr cy cr bf
-mandarin|Mandarin|Mandarin orange|tangerine;satsuma;clementine;mandarin orange|F be cit oas tr co bf
+mandarin|Mandarin|Mandarin orange|tangerine;satsuma;clementine;mandarin orange;kinnow;kinnu;kino|F be cit oas tr co bf
 kumquat|Kumquat|Kumquat||F be cit oas tr co bf
 pomelo|Pomelo|Pomelo|pummelo|F be cit oas tr cg cy bf
 yuzu|Yuzu|Yuzu||F be cit oas tr cy bf
 kiwi fruit|Kiwi fruit|Kiwifruit|kiwi;kiwifruit;chinese gooseberry|F be oas vi cg sk bf
-watermelon|Watermelon|Watermelon||F be gou oaf vi cr cg bf
-melon|Melon|Melon|cantaloupe;honeydew;honeydew melon;muskmelon|F be gou ?oaf ?oas vi cg co cy bf
+watermelon|Watermelon|Watermelon|tarbooz;tarbuz|F be gou oaf vi cr cg bf
+melon|Melon|Melon|cantaloupe;honeydew;honeydew melon;muskmelon;kharbooza;kharbuza|F be gou ?oaf ?oas vi cg co cy bf
 kiwano|Kiwano|Horned melon|horned melon|F be gou oaf vi co sk bf
 passion fruit|Passion fruit|Passiflora edulis|passionfruit;maracuja|F be oam vi tro cp cy bf
-guava|Guava|Guava||F be oam tr tro cg bf
-lychee|Lychee|Lychee|litchi;lichee|F bf oas tr cr sk
+guava|Guava|Guava|amrood;amrud|F be oam tr tro cg bf
+lychee|Lychee|Lychee|litchi;lichee;lichi|F bf oas tr cr sk
 rambutan|Rambutan|Rambutan||F bf oas tr tro cr sk
 longan|Longan|Longan||F bf oas tr
 durian|Durian|Durian||F bf oas tr tro cg cy sk
-jackfruit|Jackfruit|Jackfruit||F bf oas tr tro cg cy sk
+jackfruit|Jackfruit|Jackfruit|kathal|F bf oas tr tro cg cy sk
 breadfruit|Breadfruit|Breadfruit||V bf oas tr tro cg rw
 dragon fruit|Dragon fruit|Pitaya|pitaya;pitahaya|F be oam vi tro cr cy sk bf
 star fruit|Star fruit|Carambola|carambola;starfruit|F be oas tr tro cy bf
-persimmon|Persimmon|Persimmon|sharon fruit;kaki|F be oas tr co bf
+persimmon|Persimmon|Persimmon|sharon fruit;kaki;japani phal;amlok|F be oas tr co bf
 gooseberry|Gooseberry|Gooseberry||F be oeu cg cr bf
 blackcurrant|Blackcurrant|Blackcurrant|black currant|F be oeu cp bf
 redcurrant|Redcurrant|Redcurrant|red currant|F be oeu cr bf
 elderberry|Elderberry|Sambucus|elder;elderberries|F dr oeu cp rw
-mulberry|Mulberry|Mulberry||F bf oas tr cp cr
+mulberry|Mulberry|Mulberry|shahtoot;shehtoot|F bf oas tr cp cr
 mangosteen|Mangosteen|Purple mangosteen||F be oas tr tro cp bf
-jujube|Jujube|Jujube|chinese date;red date|F dr oas tr cr
+jujube|Jujube|Jujube|chinese date;red date;ber|F dr oas tr cr
 acai|Acai|Açaí palm|açaí;acai berry|F dr oam tr tro cp
 goji berry|Goji berry|Goji|goji;wolfberry|F be nig oas cr bf
 physalis|Physalis|Physalis peruviana|cape gooseberry;goldenberry|F be nig oam co bf
 prickly pear|Prickly pear|Opuntia ficus-indica|cactus pear;nopal|F be oam cr cg sk bf
 soursop|Soursop|Soursop|graviola;guanabana|F bf oam tro tr cg sk
 rhubarb|Rhubarb|Rhubarb||F st oas cr cg
-cucumber|Cucumber|Cucumber|gherkin|V be gou oas vi cg bf
+cucumber|Cucumber|Cucumber|gherkin;kheera;khira|V be gou oas vi cg bf
 courgette|Courgette|Zucchini|zucchini|V be gou oam vi cg cy bf
-pumpkin|Pumpkin|Pumpkin||V be gou oam vi co bf
+pumpkin|Pumpkin|Pumpkin|kaddu;halwa kaddu|V be gou oam vi co bf
 butternut squash|Butternut squash|Butternut squash|butternut|V be gou oam vi co bf
 chayote|Chayote|Chayote|christophine;mirliton|V be gou oam vi cg bf
 bitter melon|Bitter melon|Momordica charantia|bitter gourd;karela|V be gou oas vi cg bf
-tomato|Tomato|Tomato||V be nig oam cr bf
-aubergine|Aubergine|Eggplant|eggplant;brinjal|V be nig oas cp bf
-bell pepper|Bell pepper|Bell pepper|capsicum;sweet pepper;red pepper;green pepper|V be nig oam cr cy cg co bf
-chilli|Chilli|Chili pepper|chili;chilli pepper;chili pepper;jalapeno;jalapeño|H be nig oam cr cg bf
+tomato|Tomato|Tomato|tamatar;timatar|V be nig oam cr bf
+aubergine|Aubergine|Eggplant|eggplant;brinjal;baingan;bengan|V be nig oas cp bf
+bell pepper|Bell pepper|Bell pepper|capsicum;sweet pepper;red pepper;green pepper;shimla mirch|V be nig oam cr cy cg co bf
+chilli|Chilli|Chili pepper|chili;chilli pepper;chili pepper;jalapeno;jalapeño;mirch;hari mirch;lal mirch|H be nig oam cr cg bf
 tomatillo|Tomatillo|Tomatillo||V be nig oam cg bf
-okra|Okra|Okra|ladies' fingers;gumbo|V bf oaf cg
+okra|Okra|Okra|ladies' fingers;gumbo;bhindi;ladyfinger;lady finger;lady fingers|V bf oaf cg
 green bean|Green bean|Green bean|french bean;string bean|V bf leg oam cg
 runner bean|Runner bean|Phaseolus coccineus||V bf leg oam vi cg
-pea|Pea|Pea|garden pea;green pea;mangetout;snow pea|V P sd leg oeu vi cg
+pea|Pea|Pea|garden pea;green pea;mangetout;snow pea;matar;mattar|V P sd leg oeu vi cg
 broad bean|Broad bean|Vicia faba|fava bean;fava|V P sd leg oeu cg
-chickpea|Chickpea|Chickpea|garbanzo;garbanzo bean|P sd leg oeu rw
-lentil|Lentil|Lentil||P sd leg oeu rw
+chickpea|Chickpea|Chickpea|garbanzo;garbanzo bean;chana;channa;chanay;cholay;chole|P sd leg oeu rw
+lentil|Lentil|Lentil|masoor|P sd leg oeu rw
 soybean|Soybean|Soybean|soya;soy;soya bean;edamame|P sd leg oas oil rw
-kidney bean|Kidney bean|Kidney bean|red kidney bean|P sd leg oam cr rw
+kidney bean|Kidney bean|Kidney bean|red kidney bean;rajma|P sd leg oam cr rw
 mung bean|Mung bean|Mung bean|moong;green gram|P sd leg oas cg
 black-eyed pea|Black-eyed pea|Black-eyed pea|black-eyed bean;cowpea|P sd leg oaf rw
-peanut|Peanut|Peanut|groundnut;monkey nut|N ug leg oam oil
-tamarind|Tamarind|Tamarind||bf leg oaf tr tro
-potato|Potato|Potato||V ug nig oam ?rw alc
-sweet potato|Sweet potato|Sweet potato|kumara|V ug oam vi co
+peanut|Peanut|Peanut|groundnut;monkey nut;moongphali;mungphali|N ug leg oam oil
+tamarind|Tamarind|Tamarind|imli|bf leg oaf tr tro
+potato|Potato|Potato|aloo;alu|V ug nig oam ?rw alc
+sweet potato|Sweet potato|Sweet potato|kumara;shakarkandi;shakar kandi|V ug oam vi co
 cassava|Cassava|Cassava|manioc;yuca;tapioca|V ug oam tro rw
 yam|Yam|Yam (vegetable)||V ug oaf oas vi tro rw ?sk
-taro|Taro|Taro|dasheen|V ug oas tro rw ?sk
-carrot|Carrot|Carrot||V ug api oas co
+taro|Taro|Taro|dasheen;arvi|V ug oas tro rw ?sk
+carrot|Carrot|Carrot|gajar|V ug api oas co
 parsnip|Parsnip|Parsnip||V ug api oeu
-beetroot|Beetroot|Beetroot|beet|V ug oeu cr cp
-radish|Radish|Radish|daikon|V ug bra oas cr
-turnip|Turnip|Turnip||V ug bra oeu
+beetroot|Beetroot|Beetroot|beet;chukandar|V ug oeu cr cp
+radish|Radish|Radish|daikon;mooli;muli|V ug bra oas cr
+turnip|Turnip|Turnip|shaljam;shalgam|V ug bra oeu
 swede|Swede|Rutabaga|rutabaga|V ug bra oeu cy
 celeriac|Celeriac|Celeriac|celery root|V ug api oeu
 horseradish|Horseradish|Horseradish||H ug bra oeu
@@ -106,21 +106,21 @@ wasabi|Wasabi|Wasabi||H ug bra oas cg
 jerusalem artichoke|Jerusalem artichoke|Jerusalem artichoke|sunchoke|V ug oam
 jicama|Jicama|Jícama|yam bean|V ug leg oam vi
 water chestnut|Water chestnut|Eleocharis dulcis||V ug oas
-ginger|Ginger|Ginger||H ug oas
-turmeric|Turmeric|Turmeric||H ug oas cy co
-onion|Onion|Onion||V ug all oas
-garlic|Garlic|Garlic||H ?V ug all oas
+ginger|Ginger|Ginger|adrak|H ug oas
+turmeric|Turmeric|Turmeric|haldi|H ug oas cy co
+onion|Onion|Onion|pyaz;piaz;pyaaz|V ug all oas
+garlic|Garlic|Garlic|lehsan;lehsun;lahsun|H ?V ug all oas
 leek|Leek|Leek||V ?lf all oeu cg
 shallot|Shallot|Shallot||V ug all oas
-spring onion|Spring onion|Scallion|scallion;green onion|V lf all oas cg
+spring onion|Spring onion|Scallion|scallion;green onion;hara pyaz|V lf all oas cg
 chive|Chive|Chives|chives|H lf all oeu oas cg
 asparagus|Asparagus|Asparagus||V st oeu cg
 celery|Celery|Celery||V st api oeu cg
-fennel|Fennel|Fennel|florence fennel|V api oeu cg
+fennel|Fennel|Fennel|florence fennel;saunf|V api oeu cg
 artichoke|Artichoke|Artichoke|globe artichoke|V fl oeu cg sk
 broccoli|Broccoli|Broccoli||V fl bra oeu cg
-cauliflower|Cauliflower|Cauliflower||V fl bra oeu
-cabbage|Cabbage|Cabbage|red cabbage|V lf bra oeu cg cp
+cauliflower|Cauliflower|Cauliflower|gobi;phool gobi;gobhi|V fl bra oeu
+cabbage|Cabbage|Cabbage|red cabbage;band gobi;bandh gobi|V lf bra oeu cg cp
 kale|Kale|Kale|cavolo nero|V lf bra oeu cg
 brussels sprout|Brussels sprout|Brussels sprout|sprout;sprouts|V lf bra oeu cg
 kohlrabi|Kohlrabi|Kohlrabi||V st bra oeu cg cp
@@ -128,16 +128,16 @@ bok choy|Bok choy|Bok choy|pak choi;pak choy|V lf bra oas cg
 rocket|Rocket|Eruca vesicaria|arugula;roquette|V lf bra oeu cg
 watercress|Watercress|Watercress|cress|V lf bra oeu cg
 lettuce|Lettuce|Lettuce|iceberg;romaine;cos lettuce|V lf oeu cg
-spinach|Spinach|Spinach||V lf oas cg
+spinach|Spinach|Spinach|palak|V lf oas cg
 chard|Chard|Chard|swiss chard;silverbeet|V lf oeu cg cr cy
 radicchio|Radicchio|Radicchio||V lf oeu cr cp
 nettle|Nettle|Urtica dioica|stinging nettle;nettles|lf oeu cg rw
 sorrel|Sorrel|Sorrel||H lf oeu cg
 dandelion|Dandelion|Taraxacum officinale|dandelion leaves|lf oeu cg
-maize|Maize|Maize|corn;sweetcorn;sweet corn;corn on the cob|G V sd bf gra oam cy oil alc
+maize|Maize|Maize|corn;sweetcorn;sweet corn;corn on the cob;makai;makki;bhutta|G V sd bf gra oam cy oil alc
 bamboo shoot|Bamboo shoot|Bamboo shoot|bamboo;bamboo shoots|V st gra oas rw
 basil|Basil|Basil||H lf min oas cg
-mint|Mint|Mentha|peppermint;spearmint|H lf min oeu cg
+mint|Mint|Mentha|peppermint;spearmint;pudina;podina|H lf min oeu cg
 oregano|Oregano|Oregano||H lf min oeu cg
 thyme|Thyme|Thyme||H lf min oeu cg
 rosemary|Rosemary|Rosemary||H lf min oeu cg
@@ -145,22 +145,22 @@ sage|Sage|Salvia officinalis||H lf min oeu cg
 marjoram|Marjoram|Marjoram||H lf min oeu cg
 lavender|Lavender|Lavandula||H fl min oeu cp
 parsley|Parsley|Parsley||H lf api oeu cg
-coriander|Coriander|Coriander|cilantro|H lf api oeu cg
+coriander|Coriander|Coriander|cilantro;dhania;dhaniya|H lf api oeu cg
 dill|Dill|Dill||H lf api oeu cg
-cumin|Cumin|Cumin||H sd bf api oeu
+cumin|Cumin|Cumin|zeera;jeera;zira|H sd bf api oeu
 caraway|Caraway|Caraway||H sd bf api oeu
 anise|Anise|Anise|aniseed|H sd bf api oeu
-star anise|Star anise|Illicium verum||H bf oas tr
-black pepper|Black pepper|Black pepper|pepper;peppercorn;peppercorns|H dr bf oas vi tro cp
+star anise|Star anise|Illicium verum|badiyan;badian|H bf oas tr
+black pepper|Black pepper|Black pepper|pepper;peppercorn;peppercorns;kali mirch|H dr bf oas vi tro cp
 paprika|Paprika|Paprika||H bf nig oam cr
-cinnamon|Cinnamon|Cinnamon||H st oas tr tro
-clove|Clove|Clove|cloves|H fl oas tr tro
-nutmeg|Nutmeg|Nutmeg||H sd oas tr tro
-cardamom|Cardamom|Cardamom|cardamon|H sd oas tro cg
+cinnamon|Cinnamon|Cinnamon|dalchini|H st oas tr tro
+clove|Clove|Clove|cloves;laung|H fl oas tr tro
+nutmeg|Nutmeg|Nutmeg|jaiphal|H sd oas tr tro
+cardamom|Cardamom|Cardamom|cardamon;elaichi;ilaichi|H sd oas tro cg
 vanilla|Vanilla|Vanilla||H bf oam vi tro
-saffron|Saffron|Saffron||H fl oeu cr
-mustard|Mustard|Mustard seed|mustard seed;mustard seeds|H sd bra oeu cy
-bay leaf|Bay leaf|Bay leaf|bay;bay leaves;laurel|H lf oeu tr cg
+saffron|Saffron|Saffron|zafran;kesar|H fl oeu cr
+mustard|Mustard|Mustard seed|mustard seed;mustard seeds;sarson|H sd bra oeu cy
+bay leaf|Bay leaf|Bay leaf|bay;bay leaves;laurel;tez patta;tej patta|H lf oeu tr cg
 lemongrass|Lemongrass|Cymbopogon|lemon grass|H st gra oas tro
 juniper|Juniper|Juniper berry|juniper berry;juniper berries|H oeu oas oam alc cp
 hops|Hops|Hops|hop|fl oeu vi alc cg
@@ -168,30 +168,47 @@ allspice|Allspice|Allspice|pimento|H be oam tr tro bf
 fenugreek|Fenugreek|Fenugreek|methi|H sd leg oeu
 tarragon|Tarragon|Tarragon||H lf oeu oas cg
 caper|Caper|Caper|capers|H fl oeu cg
-sesame|Sesame|Sesame|sesame seed;sesame seeds|sd oas oil
-walnut|Walnut|Walnut||N oas oeu tr oil ?dr
+sesame|Sesame|Sesame|sesame seed;sesame seeds;til|sd oas oil
+walnut|Walnut|Walnut|akhrot|N oas oeu tr oil ?dr
 hazelnut|Hazelnut|Hazelnut|cobnut;filbert|N bf oeu tr
 chestnut|Chestnut|Chestnut|sweet chestnut|N bf oeu oas tr sk
 pecan|Pecan|Pecan||N oam tr ?dr
-cashew|Cashew|Cashew||N dr oam tr tro rw
-pistachio|Pistachio|Pistachio||N dr oeu tr cg
+cashew|Cashew|Cashew|kaju|N dr oam tr tro rw
+pistachio|Pistachio|Pistachio|pista|N dr oeu tr cg
 macadamia|Macadamia|Macadamia|macadamia nut;queensland nut|N tr
 brazil nut|Brazil nut|Brazil nut||N oam tr tro
 pine nut|Pine nut|Pine nut|pine nuts;pignoli|N tr
-wheat|Wheat|Wheat||G sd bf gra oeu alc ?cy
-rice|Rice|Rice||G sd bf gra oas alc rw
-barley|Barley|Barley||G sd bf gra oeu alc ?cy
+wheat|Wheat|Wheat|gandum;gehun|G sd bf gra oeu alc ?cy
+rice|Rice|Rice|chawal|G sd bf gra oas alc rw
+barley|Barley|Barley|jau|G sd bf gra oeu alc ?cy
 oats|Oats|Oat|oat;porridge oats|G sd bf gra oeu
 rye|Rye|Rye||G sd bf gra oeu alc
 sorghum|Sorghum|Sorghum|jowar|G sd bf gra oaf alc
 quinoa|Quinoa|Quinoa||G sd ?bf oam
 buckwheat|Buckwheat|Buckwheat||G sd bf oas
-sugarcane|Sugarcane|Sugarcane|sugar cane|st gra oas tro alc
+sugarcane|Sugarcane|Sugarcane|sugar cane;ganna|st gra oas tro alc
 cocoa|Cocoa|Cocoa bean|cacao;cocoa bean;cocoa beans;cacao bean|sd oam tr tro caf
 coffee|Coffee|Coffee bean|coffee bean;coffee beans|sd oaf ?tr tro caf
-tea|Tea|Camellia sinensis|tea leaves;tea plant|lf oas caf cg
+tea|Tea|Camellia sinensis|tea leaves;tea plant;chai;chaye|lf oas caf cg
 sunflower|Sunflower|Sunflower seed|sunflower seed;sunflower seeds|sd oam oil
 rapeseed|Rapeseed|Rapeseed|canola;rape|sd bra oeu oil
-flax|Flax|Flax|linseed;flaxseed|sd oeu oil
+flax|Flax|Flax|linseed;flaxseed;alsi|sd oeu oil
 chia|Chia|Chia seed|chia seed;chia seeds|sd min oam
 agave|Agave|Agave tequilana|blue agave|oam alc
+bottle gourd|Bottle gourd|Calabash|lauki;ghiya;ghia;calabash;doodhi|V bf be gou oaf vi cg
+ridge gourd|Ridge gourd|Luffa acutangula|tori;turai;tori;angled luffa|V bf be gou oas vi cg
+tinda|Tinda|Praecitrullus fistulosus|round gourd;indian round gourd;apple gourd;indian squash|V bf be gou oas vi cg
+jamun|Jamun|Syzygium cumini|jaman;java plum;black plum;jambolan|F bf be oas tr cp
+falsa|Falsa|Grewia asiatica|phalsa;phalsa berry|F bf dr oas ?tr cp
+sapodilla|Sapodilla|Sapodilla|chiku;chikoo;chickoo;sapota;naseberry|F bf be oam tr tro
+sugar apple|Sugar apple|Sugar-apple|sharifa;custard apple;sitaphal;sweetsop;sugar-apple|F bf oam tr tro cg sk
+amla|Amla|Phyllanthus emblica|aamla;indian gooseberry;emblic|F bf dr oas tr cg
+moringa|Moringa|Moringa oleifera|sohanjna;suhanjna;sohanjna phali;drumstick;drumsticks|V bf lf oas tr cg
+ajwain|Ajwain|Ajwain|carom;carom seeds;ajowan;ajwain seeds|H sd bf api oas oeu
+nigella|Nigella|Nigella sativa|kalonji;kalaunji;black seed;black cumin;nigella seeds|H sd oeu cp
+poppy seed|Poppy seed|Poppy seed|khashkhash;khas khas;poppy;poppy seeds|H sd oeu cp
+asafoetida|Asafoetida|Asafoetida|hing;heeng;asafetida|H ug api oas oeu
+pearl millet|Pearl millet|Pearl millet|bajra;bajri;millet|G sd bf gra oaf rw
+cluster bean|Cluster bean|Guar|guar;gawar;gwar phali;guar phali;cluster beans|V bf leg oas cg
+lotus root|Lotus root|Nelumbo nucifera|kamal kakri;bhein;bhe;lotus stem;lotus|V ug oas
+mustard greens|Mustard greens|Brassica juncea|saag;sarson ka saag;mustard leaves;sarson saag|V lf bra oas cg

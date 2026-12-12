@@ -22,6 +22,25 @@ export function coreChallenges(pack: ContentPack): Challenge[] {
   return pack.challenges.filter((c) => (c.collection ?? 'core') === 'core');
 }
 
+/**
+ * Clues that lean on Western knowledge or customs: EU, euro, NATO, OECD, Baltic, Caribbean and
+ * Western Europe for countries, alcoholic drinks for food, garden sheds and garages for objects.
+ * Experiments that use them are still valid and stay playable from the Archive, but PLAY and the
+ * daily experiment leave them out, so the main rotation suits players outside Europe and North
+ * America (the owner's audience starts with Pakistan).
+ */
+export const FAR_CLUES: Record<string, string[]> = {
+  countries: ['eu', 'euro', 'nato', 'oecd', 'sea_baltic', 'caribbean', 'western_europe'],
+  food: ['alc'],
+  objects: ['rg'],
+};
+
+/** Core experiments that PLAY and the daily experiment draw from. */
+export function playChallenges(pack: ContentPack): Challenge[] {
+  const far = new Set(FAR_CLUES[pack.packId] ?? []);
+  return coreChallenges(pack).filter((c) => !c.reagents.some((r) => far.has(r.id)));
+}
+
 export function isActive(pack: ContentPack, min = ACTIVE_MIN): boolean {
   return coreChallenges(pack).length >= min;
 }

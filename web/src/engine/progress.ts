@@ -3,7 +3,7 @@
  * experiment and share text. Pure functions only; nothing here changes how a round is scored.
  */
 import { ChallengeView } from './challenge';
-import { activePacks, coreChallenges, type ChallengeRef } from './pack';
+import { activePacks, playChallenges, type ChallengeRef } from './pack';
 import { answerPoints } from './scoring';
 import { REGIONS, type Challenge, type ContentPack, type Entity, type Region } from './types';
 
@@ -109,7 +109,7 @@ function fnv1a(s: string): number {
 /** The daily experiment: the same core experiment for everyone on a given date, from the active pools. */
 export function dailyRef(packs: ContentPack[], day: string): ChallengeRef | null {
   const pools = activePacks(packs);
-  const all: ChallengeRef[] = pools.flatMap((pack) => coreChallenges(pack).map((challenge) => ({ pack, challenge })));
+  const all: ChallengeRef[] = pools.flatMap((pack) => playChallenges(pack).map((challenge) => ({ pack, challenge })));
   if (!all.length) return null;
   all.sort((a, b) => (a.challenge.id < b.challenge.id ? -1 : a.challenge.id > b.challenge.id ? 1 : 0));
   return all[fnv1a(`rarity-labs-daily:${day}`) % all.length];

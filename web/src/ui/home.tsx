@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { ACTIVE_MIN, coreChallenges, isActive, poolTitle, type ChallengeRef } from '../engine/pack';
 import type { Challenge, ContentPack } from '../engine/types';
-import { dailyRef, dayKey, liveStreak, rankFor, rankProgress, starsText } from '../engine/progress';
+import { dayKey, liveStreak, rankFor, rankProgress, starsText } from '../engine/progress';
 import type { SaveData } from './storage';
 import { TierBadge } from './screens';
 
@@ -24,23 +24,21 @@ interface HomeProps {
   packs: ContentPack[];
   save: SaveData;
   onPlay: () => void;
+  onClassic: () => void;
   onDaily: () => void;
   onArchive: () => void;
   onStats: () => void;
   onSettings: () => void;
 }
 
-export function Home({ packs, save, onPlay, onDaily, onArchive, onStats, onSettings }: HomeProps) {
+export function Home({ packs, save, onPlay, onClassic, onDaily, onArchive, onStats, onSettings }: HomeProps) {
   const [howTo, setHowTo] = useState(false);
   const today = dayKey();
-  const daily = useMemo(() => dailyRef(packs, today), [packs, today]);
   const dailyScore = save.daily.scores[today];
   const dayStreak = liveStreak(save.daily, today);
   const rank = rankFor(save.records.lifetimePoints);
   const starTotal = Object.values(save.records.stars).reduce((n, v) => n + v, 0);
   const starMax = packs.reduce((n, p) => n + p.challenges.length * 3, 0);
-  const active = packs.filter((p) => isActive(p));
-  const lab = packs.filter((p) => !isActive(p));
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Enter' && !(e.target instanceof HTMLButtonElement) && !(e.target instanceof HTMLInputElement)) onPlay();
@@ -56,28 +54,23 @@ export function Home({ packs, save, onPlay, onDaily, onArchive, onStats, onSetti
         <span className="orb c" />
       </div>
       <div className="title-copy">
-        <p className="eyebrow glow-cyan">Night shift · {active.length} active pools · five experiments a shift</p>
         <h1 className="logo">
           RARITY<span>LABS</span>
         </h1>
-        <p className="tagline">
-          Three conditions. Seven regions. Sixty seconds.
-          <br />
-          Name what fits, and hunt the rare ones in the overlaps.
-        </p>
+        <p className="tagline">Seven quick prompts. Thirty seconds each. Rare answers win.</p>
         <div className="title-actions">
           <button className="btn primary big play-btn" onClick={onPlay} autoFocus>
             PLAY <kbd>Enter</kbd>
           </button>
         </div>
-        {daily && (
-          <button className={`daily-card ${dailyScore !== undefined ? 'done' : ''}`} onClick={onDaily} aria-label="Daily experiment">
+        {(
+          <button className={`daily-card ${dailyScore !== undefined ? 'done' : ''}`} onClick={onDaily} aria-label="Daily challenge">
             <span className="daily-icon" aria-hidden="true">
               {dailyScore !== undefined ? '✓' : '◷'}
             </span>
             <span className="daily-text">
-              <strong>Daily experiment</strong>
-              <small>{dailyScore !== undefined ? `Done today: ${dailyScore} pts. Play again for fun.` : `${daily.challenge.title}. Same for everyone today.`}</small>
+              <strong>Daily challenge</strong>
+              <small>{dailyScore !== undefined ? `Done today: ${dailyScore} pts. Play again for fun.` : 'Seven prompts, the same for everyone today.'}</small>
             </span>
             <span className="daily-streak" title="Days in a row">
               <b className="mono">{dayStreak}</b>
@@ -98,18 +91,16 @@ export function Home({ packs, save, onPlay, onDaily, onArchive, onStats, onSetti
           </div>
         </div>
         <ul className="pool-chips" aria-label="Pools in today's rotation">
-          {active.map((p) => (
+          {packs.map((p) => (
             <li key={p.packId}>
               <PoolBadge pack={p} />
             </li>
           ))}
-          {lab.map((p) => (
-            <li key={p.packId} className="in-lab" title={`${coreChallenges(p).length} of ${ACTIVE_MIN} validated experiments: not yet in PLAY rotation`}>
-              <PoolBadge pack={p} small /> <small>in the lab · {coreChallenges(p).length}/{ACTIVE_MIN}</small>
-            </li>
-          ))}
         </ul>
         <nav className="home-nav" aria-label="More">
+          <button className="btn ghost classic-btn" onClick={onClassic}>
+            Classic
+          </button>
           <button className="btn ghost" onClick={onArchive}>
             Archive
           </button>
@@ -152,35 +143,16 @@ export function HowTo() {
     <div className="howto panel">
       <ol>
         <li>
-          Each experiment shows <b className="ca">three conditions</b>, <b className="cb">one per</b> <b className="cc">circle</b>. Type any answer from the pool shown
-          (a country, an animal, a food…) and press <kbd>Enter</kbd>: it lands in the region where it belongs.
+          <b>Quickfire</b> (PLAY): seven prompts such as <em>Name foods: Often green + Originally from Asia</em>. You get thirty seconds for each. Type as many
+          answers as you can, pressing <kbd>Enter</kbd> after each.
         </li>
+        <li>Rare answers win: common 10, uncommon 20, rare 40, exotic 70, legendary 100. At the end you see the rare ones you missed.</li>
+        <li>Wrong answers are free. Only answers from outside the category (Texas for countries) cost 3 seconds.</li>
         <li>
-          Deeper is richer: one circle 10, two circles 30, all three 80 points, multiplied by estimated rarity (×1 to ×5). In one-circle regions answers after the 3rd
-          score half; in two-circle regions after the 4th.
-        </li>
-        <li>Fill every region that has members for a +100 Full Spectrum bonus.</li>
-        <li>
-          <b>Null claim</b> (<kbd>Shift</kbd>+<kbd>Enter</kbd>, then <kbd>1</kbd>–<kbd>7</kbd>): bet that a region is empty. +60 if it is certified empty, −60 if
-          not.
-        </li>
-        <li>
-          Beat the simulated novice, regular and expert players for <b>1–3 stars</b>. Answers in a row build a <b>streak</b> (just for fun: it does not change the
-          score). End early with <kbd>Ctrl</kbd>+<kbd>Enter</kbd>.
-        </li>
-        <li>
-          The <b>Daily experiment</b> is the same for everyone each day. Play it on consecutive days to grow your day streak. Every point you score raises your
-          lab rank.
-        </li>
-        <li>
-          Only things that are definitely outside the pool (Texas for countries, a unicorn for animals) cost 3 seconds. Typos, unknowns, VOID (uncertain facts) and
-          excluded items are free.
+          <b>Classic</b>: three conditions on a Venn diagram, sixty seconds. Overlaps score more.
         </li>
       </ol>
-      <p className="fine">
-        Rarity is <em>estimated</em>: for countries from English Wikipedia pageviews, for the curated pools from pageviews and the number of Wikipedia language
-        editions. It is a familiarity proxy, not a measure of how often players recall an answer. Every pool's definition is shown in the Archive.
-      </p>
+      <p className="fine">Rarity is estimated from Wikipedia readership: a familiarity guess, not a measure of how often players recall an answer.</p>
     </div>
   );
 }

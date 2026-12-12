@@ -1,4 +1,4 @@
-import { ACTIVE_MIN, activePacks, coreChallenges, type ChallengeRef } from './pack';
+import { ACTIVE_MIN, activePacks, playChallenges, type ChallengeRef } from './pack';
 import type { Challenge, ContentPack } from './types';
 
 export const SESSION_LENGTH = 5;
@@ -98,9 +98,9 @@ export function pickMixedSession(
   config: Partial<SelectorConfig> = {},
 ): ChallengeRef[] {
   const cfg = { ...DEFAULT_SELECTOR, ...config };
-  let pools = activePacks(packs, cfg.activeMin).filter((p) => coreChallenges(p).length > 0);
+  let pools = activePacks(packs, cfg.activeMin).filter((p) => playChallenges(p).length > 0);
   // No pool is complete yet (development builds, tests): fall back to pools that can fill a session.
-  if (pools.length === 0) pools = packs.filter((p) => coreChallenges(p).length >= cfg.sessionLength);
+  if (pools.length === 0) pools = packs.filter((p) => playChallenges(p).length >= cfg.sessionLength);
   if (pools.length === 0) return [];
   const rand = rng(seed);
   const poolOf = new Map<string, string>();
@@ -119,7 +119,7 @@ export function pickMixedSession(
     const pid = poolOf.get(id);
     if (pid) poolHeat.set(pid, (poolHeat.get(pid) ?? 0) + 1 / (1 + Math.floor(i / cfg.sessionLength)));
   });
-  const length = Math.min(cfg.sessionLength, pools.reduce((s, p) => s + coreChallenges(p).length, 0));
+  const length = Math.min(cfg.sessionLength, pools.reduce((s, p) => s + playChallenges(p).length, 0));
   const maxPer = Math.max(cfg.maxPerPool, Math.ceil(length / pools.length));
   const wantPools = Math.min(cfg.minPools, pools.length);
 
@@ -145,7 +145,7 @@ export function pickMixedSession(
       const options = order.filter((p) => (count.get(p.packId) ?? 0) < maxPer && (!mustNew || !count.has(p.packId)));
       const pick =
         weighted(options, (p) => (1 / (1 + (poolHeat.get(p.packId) ?? 0))) * (count.has(p.packId) ? 0.35 : 1), rand) ??
-        order.find((p) => (count.get(p.packId) ?? 0) < coreChallenges(p).length)!;
+        order.find((p) => (count.get(p.packId) ?? 0) < playChallenges(p).length)!;
       slots.push(pick);
       count.set(pick.packId, (count.get(pick.packId) ?? 0) + 1);
     }
@@ -156,7 +156,7 @@ export function pickMixedSession(
     let penalty = 0;
     for (let i = 0; i < slots.length; i++) {
       const pack = slots[i];
-      const pool = coreChallenges(pack).filter((c) => !used.has(c.id));
+      const pool = playChallenges(pack).filter((c) => !used.has(c.id));
       const clueIds = new Set(chosen.filter((r) => r.pack === pack).flatMap((r) => r.challenge.reagents.map((x) => x.id)));
       const w = (c: Challenge) => {
         const shared = c.reagents.filter((x) => clueIds.has(x.id)).length;

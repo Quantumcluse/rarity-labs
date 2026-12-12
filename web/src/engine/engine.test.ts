@@ -6,7 +6,7 @@ import resolverCases from '@content/fixtures/resolver_cases.json';
 import scoringCases from '@content/fixtures/scoring_cases.json';
 import { ChallengeView, factText } from './challenge';
 import { damerauLevenshtein, fuzzyBudget, normalize } from './normalize';
-import { ACTIVE_MIN, PACK, PACKS, activePacks, findChallenge, validatePack, validatePacks } from './pack';
+import { ACTIVE_MIN, PACK, PACKS, activePacks, findChallenge, playChallenges, FAR_CLUES, validatePack, validatePacks } from './pack';
 import poolResolverCases from '@content/fixtures/pool_resolver_cases.json';
 import { Resolver } from './resolver';
 import { RoundEngine } from './round';
@@ -262,9 +262,9 @@ describe('global session selector', () => {
     for (const r of s) expect(r.challenge.collection ?? 'core').toBe('core');
   });
 
-  it('with the shipped packs: three active pools, Objects and Specialist never drawn, history respected over 30 shifts', () => {
+  it('with the shipped packs: Geography and Animals active, Food, Objects and Specialist never drawn, history respected over 30 shifts', () => {
     const active = activePacks(PACKS).map((p) => p.packId).sort();
-    expect(active).toEqual(['animals', 'countries', 'food']);
+    expect(active).toEqual(['animals', 'countries']);
     let recent: string[] = [];
     const seen = new Set<string>();
     for (let seed = 500; seed < 530; seed++) {
@@ -273,22 +273,39 @@ describe('global session selector', () => {
       expect(new Set(s.map((r) => r.challenge.id)).size).toBe(5);
       const pools = new Map<string, number>();
       for (const r of s) {
-        expect(r.pack.packId).not.toBe('objects');
+        expect(['animals', 'countries']).toContain(r.pack.packId);
         expect(r.challenge.collection ?? 'core').toBe('core');
+        // Western-leaning clues (EU, NATO, alcohol, garden sheds) are left out of PLAY
+        expect(playChallenges(r.pack).map((c) => c.id)).toContain(r.challenge.id);
         pools.set(r.pack.packId, (pools.get(r.pack.packId) ?? 0) + 1);
         seen.add(r.challenge.id);
       }
-      expect(pools.size).toBe(3);
-      for (const n of pools.values()) expect(n).toBeLessThanOrEqual(2);
+      expect(pools.size).toBe(2);
+      for (const n of pools.values()) expect(n).toBeLessThanOrEqual(3);
       expect(new Set(s.map((r) => r.challenge.difficulty)).size).toBeGreaterThanOrEqual(2);
-      // nothing from the last 20 plays of its own pool comes back
+      // nothing from the recent plays of its own pool comes back (20, or 60% of a smaller rotation)
       for (const r of s) {
         const ownPool = new Set(r.pack.challenges.map((c) => c.id));
-        expect(recent.filter((id) => ownPool.has(id)).slice(0, 20)).not.toContain(r.challenge.id);
+        const window = Math.min(20, Math.floor(playChallenges(r.pack).length * 0.6));
+        expect(recent.filter((id) => ownPool.has(id)).slice(0, window)).not.toContain(r.challenge.id);
       }
       recent = [...s.map((r) => r.challenge.id), ...recent].slice(0, 150);
     }
-    // 150 plays over 153 core experiments: fresh combinations, few repeats
-    expect(seen.size).toBeGreaterThanOrEqual(130);
+    // 150 plays over the PLAY rotation (127 experiments): most of it gets played
+    const rotation = activePacks(PACKS).reduce((n, p) => n + playChallenges(p).length, 0);
+    expect(seen.size).toBeGreaterThanOrEqual(Math.floor(rotation * 0.85));
+  });
+});
+
+describe('PLAY rotation for players outside Europe and North America', () => {
+  it('leaves out experiments with Western-leaning clues but keeps them in the Archive', () => {
+    for (const pack of PACKS) {
+      const far = new Set(FAR_CLUES[pack.packId] ?? []);
+      const play = playChallenges(pack);
+      for (const c of play) expect(c.reagents.some((r) => far.has(r.id))).toBe(false);
+      // nothing is deleted: the Archive still lists every validated experiment
+      expect(pack.challenges.length).toBeGreaterThanOrEqual(play.length);
+    }
+    expect(playChallenges(PACK).length).toBeGreaterThanOrEqual(20);
   });
 });

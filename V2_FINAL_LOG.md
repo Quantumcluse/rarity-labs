@@ -377,3 +377,89 @@ Screenshots in `docs/screenshots/` were refreshed.
 **Limitations:** star thresholds come from simulated players, not real ones, and may need calibration
 after playtesting. The daily experiment is chosen on the device from the local date, so players in
 different time zones change over at different moments. There is no server-side leaderboard.
+
+## 23. M15: calmer play screen and a rotation for Pakistani players (12 December 2026)
+
+Requested by the owner: no screen between experiments, the conditions in big readable text, answers
+that show where they belong and then move out of the way, much less text, one How to play, and
+questions a player in Pakistan can enjoy (too many felt American or European).
+
+**Play screen**
+- The 3-second "Reagents loaded" intro is gone: PLAY and Next go straight into the experiment.
+- The three conditions sit in a large clue bar above the diagram; the circles carry only A, B, C.
+- The diagram shows counts only. Each correct answer leaves the input, flies to its region with the
+  conditions it meets (for example "Kenya B+C"), pauses, then drops into an answer tray at the bottom,
+  so the diagram never fills up. Reduced motion skips the flight.
+- Shorter feedback ("Not in the list. No penalty."), whole-second timer, no log or eyebrow labels, and
+  the diagram is sized so the whole round, tray included, fits on a 1440x900 screen.
+- How to play is four lines; Home has one tagline and no "in the lab" list (the Archive still has it).
+
+**Content for Pakistani players** (no experiment, fact or validation rule changed)
+- 251 Roman Urdu / Pakistani names are now accepted answers: 137 food (aloo, bhindi, baingan, palak,
+  amrood, shimla mirch, haldi, chai...), 53 animal (sher, hathi, mor, bhains...), 61 object (almirah,
+  chappal, belan, pankha...). Names shared by two answers ask which one (nimbu: lemon or lime).
+  Rebuilt with `build-pools`: every challenge is byte-identical; only `keys` and pack hashes changed.
+- PLAY and the daily experiment skip experiments that use Western-leaning clues (`FAR_CLUES` in
+  `web/src/engine/pack.ts`): EU, euro, NATO, OECD, Baltic, Caribbean, Western Europe; the alcoholic
+  drink clue for food; garden shed or garage for objects. They remain in the Archive. The PLAY
+  rotation is now Geography 28, Animals 53, Food 46 (Objects still in the lab with 40 of 45).
+
+**Tests:** Vitest **49/49** (new: rotation filter, Urdu names), typecheck clean, production build OK.
+Edge QA `scripts/qa.mjs` **115/115** checks, no console errors, including the 360x340 keyboard-open
+phone (conditions and input visible). pytest was not re-run (only aliases changed; the build passed
+its own alias validation).
+
+**Limitations / for the owner:** typo tolerance can link a word from another pool to a new name
+(in a food round "chair" reads as chai and gives Tea). The pools still lack some South Asian staples
+(cricket bat, pressure cooker, markhor, bottle gourd); adding them needs new curated entities with
+familiarity data. OIC and Commonwealth clues suit this audience; OIC is still Specialist only.
+
+## 24. M16: Pakistani answers as their own entries (12 December 2026)
+
+51 new curated answers with fresh Wikipedia familiarity data (fetched 12 December 2026):
+- Food (17): bottle gourd (lauki), ridge gourd (tori), tinda, jamun, falsa, sapodilla (chiku), sugar apple
+  (sharifa), amla, moringa (sohanjna), ajwain, nigella (kalonji), poppy seed (khashkhash), asafoetida (hing),
+  pearl millet (bajra), cluster bean (guar), lotus root (kamal kakri), mustard greens (saag).
+- Animals (14): markhor, chukar, myna, bulbul, koel, hoopoe (hud hud), blackbuck, nilgai, Indus river
+  dolphin (bhulan), mahseer, rohu, hilsa (palla), krait, urial.
+- Objects (20): cricket bat, cricket ball, pressure cooker, tawa, karahi, charpai, prayer mat (janamaz),
+  tasbih, shalwar kameez, dupatta, khussa, lota, mortar and pestle (kunda), carrom, ludo, air cooler,
+  hand fan (pakhi), tandoor, prayer cap (topi), ajrak. "Cricket bat" is no longer an alias of baseball bat;
+  "bat" asks which one. Surahi was dropped: no English Wikipedia article.
+
+Uncertain facts were checked against Wikipedia and floras before the build (bottle gourd native to
+tropical Africa; asafoetida from the Ferula taproot, carrot family; ajwain indigenous from Iran to India);
+what stays unclear is VOID (falsa tree or shrub, koel mostly black, charpai outdoors, air cooler material).
+
+The owner chose to rebuild without pinning (option 1): the experiment sets were re-selected under the
+unchanged validation rules. Animals 53 -> 50, Food 50 -> 45, Objects 45 -> 35. Food falls below the
+50-experiment PLAY minimum (several regions such as "from Asia", 85 foods, exceed the 60-answer cap), so
+the classic PLAY rotation is Geography and Animals until the next mode lands. Saved stars and best scores
+for pool experiments may now point at different experiments.
+
+Tests: Vitest 51/51 (new: Pakistani entries resolve; "bat" is ambiguous). pytest not re-run.
+
+## 25. M17: Quickfire becomes PLAY (12 December 2026)
+
+Requested by the owner: make the game as fun as a fast rare-answer trivia game, redesigning if needed.
+
+**Quickfire** (new main mode, `web/src/engine/quickfire.ts`, `web/src/ui/Quickfire.tsx`)
+- Seven prompts back to back, no screen between them: "Name foods: Often green + Originally from Asia".
+  Thirty seconds each; type as many answers as you can. Ctrl+Enter or Next skips ahead.
+- Points by estimated rarity: common 10, uncommon 20, rare 40, exotic 70, anomaly ("Legendary") 100.
+  Wrong answers are free; only out-of-pool decoys cost 3 seconds.
+- The end screen reveals, per prompt, your answers and the three rarest ones you missed, with a
+  spoiler-free "Copy result" line of coloured squares.
+- Prompts are one or two conditions of an existing validated experiment (answers read straight from its
+  cells, no new facts), from all four pools, without Western-leaning clues, and only when fair:
+  6-45 answers, at least 2 common/uncommon and 3 rare-or-rarer. 45-63 fair prompts per pool.
+- A game takes one pool after another, never repeats a condition, avoids recently played prompts and runs
+  from easier to harder. The Daily challenge is a Quickfire game seeded by the date (same for everyone).
+- The Venn game stays as **Classic** (Home button); Archive and Stats are unchanged.
+
+**Save data** gains `records.quickBest`, `records.quickGames` and `recentPrompts` (merged into old saves).
+
+**Tests:** Vitest 59/59 (new: prompt fairness and facts, game picking, daily determinism, scoring,
+Pakistani names in prompts, Quickfire flow and timeout). Edge QA 125/125 including Quickfire on four
+viewports and the keyboard-open phone. Fixed: the Ctrl+Enter that ends a game no longer also triggers
+"Play again".

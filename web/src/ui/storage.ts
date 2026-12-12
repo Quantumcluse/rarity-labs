@@ -49,7 +49,12 @@ export interface SaveData {
     lifetimePoints: number;
     /** Longest run of correct answers in one experiment. */
     bestStreak: number;
+    /** Quickfire: best game score and games played. */
+    quickBest: number;
+    quickGames: number;
   };
+  /** Quickfire prompts played recently (most recent first), so new games avoid repeats. */
+  recentPrompts: string[];
   daily: DailyRecord;
   recent: string[];
   flags: Flag[];
@@ -64,7 +69,8 @@ export function defaultSave(): SaveData {
   return {
     v: 1,
     settings: { ...DEFAULT_SETTINGS },
-    records: { sessions: 0, bestSession: 0, bestRound: {}, rarest: null, poolRounds: {}, rarestByPool: {}, stars: {}, lifetimePoints: 0, bestStreak: 0 },
+    records: { sessions: 0, bestSession: 0, bestRound: {}, rarest: null, poolRounds: {}, rarestByPool: {}, stars: {}, lifetimePoints: 0, bestStreak: 0, quickBest: 0, quickGames: 0 },
+    recentPrompts: [],
     daily: emptyDaily(),
     recent: [],
     flags: [],
@@ -98,6 +104,7 @@ export function loadSave(): SaveData {
       records: { ...d.records, ...data.records },
       daily: { ...d.daily, ...data.daily },
       recent: Array.isArray(data.recent) ? data.recent.slice(0, HISTORY_LENGTH) : [],
+      recentPrompts: Array.isArray(data.recentPrompts) ? data.recentPrompts.slice(0, HISTORY_LENGTH) : [],
       flags: Array.isArray(data.flags) ? data.flags : [],
     };
   } catch {
