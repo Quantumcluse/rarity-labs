@@ -16,7 +16,7 @@ coyote,Coyote,Q44299,103,365,2082
 hyena,Hyena,Q42046,135,365,1724
 brown bear,Brown bear,Q36341,132,365,1914
 polar bear,Polar bear,Q33609,151,365,2409
-giant panda,Giant panda,Q33602,142,365,2768
+giant panda,Giant panda,Q33602,143,365,2768
 red panda,Red panda,Q41960,112,365,1923
 raccoon,Raccoon,Q121439,106,365,2562
 skunk,Skunk,Q43604020,17,365,1146
@@ -312,6 +312,20 @@ hornet,Hornet,Q334422,63,365,846
 black widow,Latrodectus,Q385932,47,365,1150
 pike,Northern pike,Q165278,87,365,599
 perch,Perch,Q600262,56,365,248
-ocean sunfish,Ocean sunfish,Q192285,67,365,1406
+ocean sunfish,Ocean sunfish,Q192285,68,365,1406
 anchovy,Anchovy,Q192662,67,365,507
 tilapia,Tilapia,Q47793,40,365,921
+markhor,Markhor,Q187927,66,365,386
+chukar,Chukar partridge,Q194043,58,365,256
+myna,Common myna,Q116667,72,365,404
+bulbul,Bulbul,Q188854,71,365,187
+koel,Asian koel,Q798401,53,365,277
+hoopoe,Hoopoe,Q20977,63,365,552
+blackbuck,Blackbuck,Q183339,72,365,419
+nilgai,Nilgai,Q200444,68,365,635
+indus river dolphin,Indus river dolphin,Q260018,34,365,115
+mahseer,Tor putitora,Q2741221,29,365,64
+rohu,Rohu,Q311727,42,365,177
+hilsa,Ilish,Q1709642,36,365,268
+krait,Bungarus,Q752389,46,365,240
+urial,Urial,Q839513,44,365,106

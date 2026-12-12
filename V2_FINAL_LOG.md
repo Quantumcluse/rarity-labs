@@ -413,3 +413,28 @@ its own alias validation).
 (in a food round "chair" reads as chai and gives Tea). The pools still lack some South Asian staples
 (cricket bat, pressure cooker, markhor, bottle gourd); adding them needs new curated entities with
 familiarity data. OIC and Commonwealth clues suit this audience; OIC is still Specialist only.
+
+## 24. M16: Pakistani answers as their own entries (12 December 2026)
+
+51 new curated answers with fresh Wikipedia familiarity data (fetched 12 December 2026):
+- Food (17): bottle gourd (lauki), ridge gourd (tori), tinda, jamun, falsa, sapodilla (chiku), sugar apple
+  (sharifa), amla, moringa (sohanjna), ajwain, nigella (kalonji), poppy seed (khashkhash), asafoetida (hing),
+  pearl millet (bajra), cluster bean (guar), lotus root (kamal kakri), mustard greens (saag).
+- Animals (14): markhor, chukar, myna, bulbul, koel, hoopoe (hud hud), blackbuck, nilgai, Indus river
+  dolphin (bhulan), mahseer, rohu, hilsa (palla), krait, urial.
+- Objects (20): cricket bat, cricket ball, pressure cooker, tawa, karahi, charpai, prayer mat (janamaz),
+  tasbih, shalwar kameez, dupatta, khussa, lota, mortar and pestle (kunda), carrom, ludo, air cooler,
+  hand fan (pakhi), tandoor, prayer cap (topi), ajrak. "Cricket bat" is no longer an alias of baseball bat;
+  "bat" asks which one. Surahi was dropped: no English Wikipedia article.
+
+Uncertain facts were checked against Wikipedia and floras before the build (bottle gourd native to
+tropical Africa; asafoetida from the Ferula taproot, carrot family; ajwain indigenous from Iran to India);
+what stays unclear is VOID (falsa tree or shrub, koel mostly black, charpai outdoors, air cooler material).
+
+The owner chose to rebuild without pinning (option 1): the experiment sets were re-selected under the
+unchanged validation rules. Animals 53 -> 50, Food 50 -> 45, Objects 45 -> 35. Food falls below the
+50-experiment PLAY minimum (several regions such as "from Asia", 85 foods, exceed the 60-answer cap), so
+the classic PLAY rotation is Geography and Animals until the next mode lands. Saved stars and best scores
+for pool experiments may now point at different experiments.
+
+Tests: Vitest 51/51 (new: Pakistani entries resolve; "bat" is ambiguous). pytest not re-run.

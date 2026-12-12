@@ -262,9 +262,9 @@ describe('global session selector', () => {
     for (const r of s) expect(r.challenge.collection ?? 'core').toBe('core');
   });
 
-  it('with the shipped packs: three active pools, Objects and Specialist never drawn, history respected over 30 shifts', () => {
+  it('with the shipped packs: Geography and Animals active, Food, Objects and Specialist never drawn, history respected over 30 shifts', () => {
     const active = activePacks(PACKS).map((p) => p.packId).sort();
-    expect(active).toEqual(['animals', 'countries', 'food']);
+    expect(active).toEqual(['animals', 'countries']);
     let recent: string[] = [];
     const seen = new Set<string>();
     for (let seed = 500; seed < 530; seed++) {
@@ -273,15 +273,15 @@ describe('global session selector', () => {
       expect(new Set(s.map((r) => r.challenge.id)).size).toBe(5);
       const pools = new Map<string, number>();
       for (const r of s) {
-        expect(r.pack.packId).not.toBe('objects');
+        expect(['animals', 'countries']).toContain(r.pack.packId);
         expect(r.challenge.collection ?? 'core').toBe('core');
         // Western-leaning clues (EU, NATO, alcohol, garden sheds) are left out of PLAY
         expect(playChallenges(r.pack).map((c) => c.id)).toContain(r.challenge.id);
         pools.set(r.pack.packId, (pools.get(r.pack.packId) ?? 0) + 1);
         seen.add(r.challenge.id);
       }
-      expect(pools.size).toBe(3);
-      for (const n of pools.values()) expect(n).toBeLessThanOrEqual(2);
+      expect(pools.size).toBe(2);
+      for (const n of pools.values()) expect(n).toBeLessThanOrEqual(3);
       expect(new Set(s.map((r) => r.challenge.difficulty)).size).toBeGreaterThanOrEqual(2);
       // nothing from the recent plays of its own pool comes back (20, or 60% of a smaller rotation)
       for (const r of s) {

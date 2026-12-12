@@ -380,7 +380,8 @@ def build_pool(pid: str, write: bool = True) -> dict:
 
     passed, rejected, reagent_report = generate(entities, info, cfg, reagents)
     chosen = select(passed, cfg)
-    assign_difficulty(chosen)
+    # pinned experiments ([selection] approved in pool.toml) set the difficulty scale for new ones
+    assign_difficulty(chosen, len(cfg["selection"].get("approved", [])))
     result = {"pool": pool, "cfg": cfg, "entities": entities, "reagents": reagents, "info": info, "keys": keys,
               "per_entity": per_entity, "key_notes": key_notes, "passed": passed, "rejected": rejected,
               "reagent_report": reagent_report, "chosen": chosen}

@@ -288,7 +288,7 @@ ice skates|Ice skates|Ice skate|ice skate;skates|toy wear blade pair outdoor
 skis|Skis|Ski|ski|toy pair outdoor
 goggles|Goggles|Goggles|swimming goggles;ski goggles|toy wear lens pair
 boxing gloves|Boxing gloves|Boxing glove|boxing glove|toy wear mfab pair
-baseball bat|Baseball bat|Baseball bat|bat;cricket bat|toy mwood handle outdoor
+baseball bat|Baseball bat|Baseball bat|bat|toy mwood handle outdoor
 golf club|Golf club|Golf club||toy mmet handle outdoor
 board game|Board game|Board game|boardgame|toy mpaper fold
 rubik's cube|Rubik's cube|Rubik's Cube|rubiks cube;magic cube|toy mplast
@@ -372,3 +372,23 @@ barbecue|Barbecue|Barbecue grill|bbq;barbecue grill;grill|rg outdoor heat mmet l
 camping stove|Camping stove|Portable stove|portable stove;camp stove|outdoor heat mmet
 cool box|Cool box|Cooler|cooler;coolbox;cool bag|outdoor lid mplast handle
 flask|Hip flask|Hip flask|hip flask|liq mmet pocket lid
+cricket bat|Cricket bat|Cricket bat|bat;balla|toy mwood handle outdoor
+cricket ball|Cricket ball|Cricket ball|hard ball;hardball|toy ?mfab outdoor
+pressure cooker|Pressure cooker|Pressure cooker|pressure cookers|kit rk mmet heat lid liq handle
+tawa|Tawa|Tava|tava;griddle;tawa pan|kit rk mmet heat ?handle
+karahi|Karahi|Karahi|kadai;kadhai;karhai;karahi pan|kit rk mmet heat handle
+charpai|Charpai|Charpai|charpoy;manji;khat;charpais|fur mwood seat legs ?outdoor
+prayer mat|Prayer mat|Prayer rug|jai namaz;janamaz;jaye namaz;jaenamaz;prayer rug;musalla|mfab ?fold
+tasbih|Tasbih|Misbaha|tasbeeh;misbaha;subha;prayer beads|?pocket
+shalwar kameez|Shalwar kameez|Shalwar kameez|salwar kameez;shalwar qameez;salwar kurta;shalwar suit|wear mfab rbd
+dupatta|Dupatta|Dupatta|chunni;chunri;orhni|wear mfab rbd
+khussa|Khussa|Khussa (footwear)|khussay;khusse;mojari;jutti|wear mfab pair
+lota|Lota|Lota (vessel)|lotta;lotah|liq rb ?handle clean
+mortar and pestle|Mortar and pestle|Mortar and pestle|kunda;hamam dasta;imam dasta;pestle;mortar|kit rk
+carrom|Carrom|Carrom|carrom board;carom board|toy mwood
+ludo|Ludo|Ludo|ludo board|toy mpaper ?fold
+air cooler|Air cooler|Evaporative cooler|room cooler;desert cooler;cooler;evaporative cooler|mains elec motor liq wheel ?mplast ?btn
+hand fan|Hand fan|Hand fan|pakhi;pankhi;folding fan|?fold
+tandoor|Tandoor|Tandoor|tandur;tanoor;tannur|?kit heat mcer heavy outdoor
+prayer cap|Prayer cap|Taqiyah (cap)|topi;taqiyah;kufi;namaz topi|wear mfab
+ajrak|Ajrak|Ajrak|ajrakh;ajrak shawl|wear mfab rbd
