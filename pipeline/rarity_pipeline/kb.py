@@ -27,6 +27,27 @@ CONTINENTS = {
 }
 
 
+GEO_V2_FACTS = ("sea_med", "sea_baltic", "sea_black", "sea_caspian", "sea_red", "line_equator", "line_cancer",
+                "line_capricorn", "lang_english", "lang_french", "lang_spanish", "lang_portuguese")
+
+
+def _letters(name: str) -> str:
+    return re.sub(r"[^a-z]", "", unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower())
+
+
+def _words(name: str) -> list[str]:
+    return [w for w in re.split(r"[\s]+", name.strip()) if w]
+
+
+# Name clues, derived from the pool's English short name (pipeline/curated/pool.csv).
+NAME_FACTS = {
+    "name_multiword": lambda n: len(_words(n)) >= 2,
+    "name_short": lambda n: len(_words(n)) == 1 and len(_letters(n)) <= 4,
+    "name_ia": lambda n: _letters(n).endswith("ia"),
+    "name_land": lambda n: "land" in _letters(n),
+}
+
+
 INCOME_GROUPS = {"HIC": "high", "UMC": "upper_middle", "LMC": "lower_middle", "LIC": "low"}
 
 
@@ -127,6 +148,10 @@ def load_kb(config: dict) -> KnowledgeBase:
         )
     }
     crosscheck = json.loads((SNAPSHOT / "wikidata_crosscheck.json").read_text(encoding="utf-8"))
+    geo_v2 = {(r["iso3"], r["fact"]): r for r in _read_csv(CURATED / "geography_v2.csv")}
+    unknown = {f for _, f in geo_v2} - set(GEO_V2_FACTS)
+    if unknown:
+        raise ValueError(f"geography_v2.csv: unknown facts {sorted(unknown)}")
 
     reports: dict[str, object] = {"low_reliability": [], "missing": []}
     entities: list[Entity] = []
@@ -216,6 +241,14 @@ def load_kb(config: dict) -> KnowledgeBase:
         for fact, rows in curated_sets.items():
             row = rows.get(iso)
             e.facts[fact] = Fact(iso in rows, f"curated/{fact}", note=row.get("basis", "") if row else "")
+
+        # --- pack 2.0: curated geography (seas, lines of latitude, official languages) and name facts
+        for fact in GEO_V2_FACTS:
+            row = geo_v2.get((iso, fact))
+            value = None if row and row["value"] == "uncertain" else bool(row)
+            e.facts[fact] = Fact(value, "curated/geography_v2.csv", note=row["basis"] if row else "")
+        for fact, fn in NAME_FACTS.items():
+            e.facts[fact] = Fact(fn(prow["name"]), "derived from the pool's English short name")
 
         e.article = article_override.get(iso, wd[iso]["enwiki_title"])
         e.median_daily_views = float(views[iso]["median_daily_views"])

@@ -179,6 +179,51 @@ REAGENTS += [
     Reagent("oic", "oic", "OIC member", "OIC", "bool", "oic_member", "==", True,
             detail="Member state of the Organisation of Islamic Cooperation (57)."),
 ]
+
+# --- pack 2.0: accessible geography for ordinary play (curated lists in pipeline/curated/geography_v2.csv)
+def _b(rid, fam, label, short, field, yes, no, detail):
+    return Reagent(rid, fam, label, short, "bool", field, "==", True, detail=detail, yes=yes, no=no)
+
+
+REAGENTS += [
+    _b("sea_med", "sea", "Mediterranean coast", "MEDITERRANEAN", "sea_med", "on the Mediterranean", "not on the Mediterranean",
+       "Has a coast on the Mediterranean Sea or one of its arms (the Adriatic and Aegean count)."),
+    _b("sea_baltic", "sea", "Baltic Sea coast", "BALTIC SEA", "sea_baltic", "on the Baltic Sea", "not on the Baltic Sea",
+       "Has a coast on the Baltic Sea."),
+    _b("sea_black", "sea", "Black Sea coast", "BLACK SEA", "sea_black", "on the Black Sea", "not on the Black Sea",
+       "Has a coast on the Black Sea."),
+    _b("sea_caspian", "sea", "Caspian Sea coast", "CASPIAN SEA", "sea_caspian", "on the Caspian Sea", "not on the Caspian Sea",
+       "Has a shore on the Caspian Sea."),
+    _b("sea_red", "sea", "Red Sea coast", "RED SEA", "sea_red", "on the Red Sea", "not on the Red Sea",
+       "Has a coast on the Red Sea. Israel and Jordan, whose coasts are only on the Gulf of Aqaba, are VOID."),
+    _b("line_equator", "line", "Crossed by the Equator", "EQUATOR", "line_equator", "crossed by the Equator",
+       "not crossed by the Equator", "The Equator passes through its land territory (13 countries)."),
+    _b("line_cancer", "line", "Crossed by the Tropic of Cancer", "TROPIC OF CANCER", "line_cancer",
+       "crossed by the Tropic of Cancer", "not crossed by the Tropic of Cancer", "The Tropic of Cancer passes through its land territory."),
+    _b("line_capricorn", "line", "Crossed by the Tropic of Capricorn", "TROPIC OF CAPRICORN", "line_capricorn",
+       "crossed by the Tropic of Capricorn", "not crossed by the Tropic of Capricorn",
+       "The Tropic of Capricorn passes through its land territory."),
+    _b("lang_english", "language", "English is an official language", "ENGLISH", "lang_english", "English is official",
+       "English is not official", "English is an official or national language, de jure or de facto (as in the UK and USA)."),
+    _b("lang_french", "language", "French is an official language", "FRENCH", "lang_french", "French is official",
+       "French is not official", "French is an official language. Burkina Faso, Mali and Niger made it a working language only (2023-25), so they do not count."),
+    _b("lang_spanish", "language", "Spanish is an official language", "SPANISH", "lang_spanish", "Spanish is official",
+       "Spanish is not official", "Spanish is an official language, de jure or de facto."),
+    _b("lang_portuguese", "language", "Portuguese is an official language", "PORTUGUESE", "lang_portuguese",
+       "Portuguese is official", "Portuguese is not official", "Portuguese is an official language."),
+    _b("name_multiword", "name", "Name of two or more words", "2+ WORD NAME", "name_multiword", "name of 2+ words",
+       "one-word name", "Its usual English short name has two or more words (South Africa, Costa Rica)."),
+    _b("name_short", "name", "Name of 4 letters or fewer", "SHORT NAME", "name_short", "name of 4 letters or fewer",
+       "longer name", "Its usual English short name is one word of at most four letters (Cuba, Peru)."),
+    _b("name_ia", "name", "Name ends in -ia", "ENDS IN -IA", "name_ia", "name ends in -ia", "name does not end in -ia",
+       "Its usual English short name ends with the letters 'ia' (Australia, Saudi Arabia)."),
+    _b("name_land", "name", "Name contains 'land'", "CONTAINS 'LAND'", "name_land", "name contains 'land'",
+       "name lacks 'land'", "Its usual English short name contains the letters 'land' (Finland, Ireland, Solomon Islands)."),
+]
+
+# Families kept out of ordinary PLAY: they ship only in the optional Specialist collection.
+SPECIALIST_FAMILIES = {"income", "oecd", "oic", "arab_league", "fertility", "life_expectancy", "sex_ratio", "growth", "age"}
+
 BY_ID = {r.id: r for r in REAGENTS}
 
 

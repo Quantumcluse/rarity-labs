@@ -1,6 +1,6 @@
 # Provenance: countries content pack v1
 
-Pack sha256 `b4a121cf0afe48afb0012d67e7500d942fc110a5c892e68e5a135fbe23b58457` · snapshot set sha256 `b38650fb32668937dfba8bc1faafd4d723449b37b28abe08ac5cdbf339225cfe`
+Pack sha256 `a75c8bad5427b04729066a2647e8833a14c8c0d09a2a8f72fced4215318b2bcc` · snapshot set sha256 `b38650fb32668937dfba8bc1faafd4d723449b37b28abe08ac5cdbf339225cfe`
 
 ## Sources
 
@@ -81,6 +81,47 @@ Eritrea: WPP 2024 estimate 3.47M (2023); no census on record → low reliability
 - Monarchies (`pipeline/curated/monarchies.csv`, head of state is a monarch, hereditary or elective): 43. Listed but without a monarchy value in Wikidata P122: AND, BEL, GRD, JAM, JOR, PNG, SLB, TON, TUV. Tagged in Wikidata but not listed: none.
 - Wikidata records no current OIC memberships and places Denmark's and the Netherlands' memberships on items other than
   the ISO-coded kingdom items, so these lists come from the organisations' own member pages (see the `source` column).
+
+## Curated geography added in pack 2.0 (`pipeline/curated/geography_v2.csv`)
+
+Accessible clues for ordinary play: coasts on five seas, the three main lines of latitude, and four official languages.
+Each row names its source; uncertain rows are VOID in play (no answer is ever counted as a guess).
+
+| Fact | Yes | Uncertain (VOID) |
+|---|---|---|
+| sea_med | 22 | none |
+| sea_baltic | 9 | none |
+| sea_black | 6 | none |
+| sea_caspian | 5 | none |
+| sea_red | 6 | ISR (coast only on the Gulf of Aqaba, an arm of the Red Sea); JOR (coast only on the Gulf of Aqaba, an arm of the Red Sea) |
+| line_equator | 13 | none |
+| line_cancer | 15 | TCD (the Tropic runs along Chad's northern border region; too close to call) |
+| line_capricorn | 10 | TON (only outlying reefs reach the Tropic; too close to call) |
+| lang_english | 58 | ERI (English is a working language; Eritrea has no de jure official language) |
+| lang_french | 26 | MUS (no de jure official language; French may be used in parliament alongside English); VAT (Italian is the working language; French is used in diplomacy) |
+| lang_spanish | 20 | none |
+| lang_portuguese | 9 | none |
+
+Notes on individual yes rows:
+
+- AUS lang_english: de facto
+- BIH sea_med: about 20 km of Adriatic coast at Neum
+- DJI sea_red: coast on the Bab-el-Mandeb strait at the southern end of the Red Sea
+- GBR lang_english: de facto
+- MDV line_equator: the Equator runs through the Equatorial Channel between atolls
+- NZL lang_english: de facto
+- PSE sea_med: Gaza Strip coast
+- STP line_equator: the Equator crosses the islet of Ilhéu das Rolas
+- SVN sea_med: Adriatic coast (Gulf of Trieste)
+- URY lang_spanish: de facto (no constitutional official language)
+- USA lang_english: designated the official language by executive order in 2025; de facto national language
+
+Name clues (`name_multiword`, `name_short`, `name_ia`, `name_land`) are derived from the English short name in `pipeline/curated/pool.csv`; they are facts about the displayed name, not about the country.
+
+## Specialist collection
+
+Experiments using age, arab_league, fertility, growth, income, life_expectancy, oecd, oic, sex_ratio facts are marked `collection: specialist`.
+They stay playable from the Archive but never appear in PLAY. No new experiment may use these families.
 
 ## Overrides
 

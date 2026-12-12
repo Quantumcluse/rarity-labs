@@ -7,6 +7,7 @@ import tomllib
 
 from . import export
 from .aliases import build_alias_index, validate_alias_index
+from .conditions import SPECIALIST_FAMILIES
 from .generator import assign_difficulty, generate, select
 from .kb import load_kb
 from .paths import CONFIG, CONTENT, FIXTURES, SNAPSHOT
@@ -72,6 +73,18 @@ def validate_pool(kb) -> dict:
     }
 
 
+def ship(passed, cfg) -> list:
+    """Choose the shipped challenges among the validated ones and label their difficulty.
+
+    Specialist families (income, OECD, OIC, demographics) are kept out of ordinary play: only the
+    already-shipped challenges that use them remain, in the optional Specialist collection."""
+    approved = set(cfg["selection"].get("approved", []))
+    eligible = [c for c in passed if c.key in approved or not ({r.family for r in c.reagents} & SPECIALIST_FAMILIES)]
+    chosen = select(eligible, cfg)
+    assign_difficulty(chosen, cfg["selection"].get("difficulty_scale", len(approved)))
+    return chosen
+
+
 def build_all() -> int:
     cfg = load_config()
     kb = load_kb(cfg)
@@ -86,10 +99,9 @@ def build_all() -> int:
         raise BuildError("alias validation failed:\n  " + "\n  ".join(errs))
 
     passed, rejected, reagent_report = generate(kb.entities, info, cfg)
-    chosen = select(passed, cfg)
+    chosen = ship(passed, cfg)
     if not chosen:
         raise BuildError("no challenge passed validation")
-    assign_difficulty(chosen, len(cfg["selection"].get("approved", [])))
 
     CONTENT.mkdir(exist_ok=True)
     FIXTURES.mkdir(parents=True, exist_ok=True)

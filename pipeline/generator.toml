@@ -79,15 +79,22 @@ recall_slope = 12.0
 [selection]
 # Variety rules for the shipped shortlist. These choose AMONG validated challenges; they never
 # admit a challenge that failed a [constraints] check.
-target = 20
+# Pack 2.0 (Rarity Labs V2): the Geography set grows from 20 to 60 challenges. The per-shortlist caps
+# were 5 reagent uses and 10 family uses for a 20-challenge set (25% and 50% of the set); for 60 they
+# are 8 and 22 (13% and 37%), proportionally stricter, plus two new variety rules shared by every pool.
+target = 60
 max_shared_reagents = 1       # two shipped challenges share at most one reagent (stricter than v2's "at most 2")
 max_pair_uses = 1             # consequently, a pair of reagents is used at most once
-max_reagent_uses = 5          # a reagent appears in at most this many shipped challenges
-max_family_uses = 10          # a fact family (e.g. geography) appears in at most this many shipped challenges
+max_reagent_uses = 8          # a reagent appears in at most this many shipped challenges (pack 1.x: 5 of 20)
+max_family_uses = 22          # a fact family appears in at most this many shipped challenges (pack 1.x: 10 of 20)
+max_answer_overlap = 0.5      # two challenges share at most half of their high-value answers (the pack 1.0 maximum)
+family_caps = { name = 8 }    # word-play clues stay a seasoning
 max_null_centre_share = 0.40  # at most 40% of the target size may be certified-empty-centre (Null) designs
 restarts = 400                # seeded multi-start greedy search over the validated candidates
-# Owner-approved challenges (pack 1.0, EXP-01..EXP-11). They ship first, keep their ids and difficulty,
-# and must still pass every [constraints] check; new challenges are chosen around them by the same rules.
+# Shipped challenges (pack 1.0 EXP-01..EXP-11, owner-approved; pack 1.1 EXP-12..EXP-20). They ship first,
+# keep their ids and difficulty, and must still pass every [constraints] check; new challenges are chosen
+# around them by the same rules. The first `difficulty_scale` of them define the difficulty scale.
+difficulty_scale = 11
 approved = [
   "landlocked+drives_left+eastern_africa",
   "landlocked+euro+pop_lt_1m",
@@ -100,4 +107,13 @@ approved = [
   "africa+island+eu",
   "drives_left+caribbean+pop_lt_1m",
   "nato+commonwealth+western_africa",
+  "commonwealth+income_lower_middle+oic",
+  "income_upper_middle+monarchy+oic",
+  "island+monarchy+oecd",
+  "drives_left+income_high+oic",
+  "euro+area_lt_1000+monarchy",
+  "commonwealth+area_lt_10000+monarchy",
+  "pop_lt_1m+income_lower_middle+monarchy",
+  "income_low+area_ge_1000000+oic",
+  "commonwealth+sparse_lt_10+income_high",
 ]

@@ -6,7 +6,7 @@ import resolverCases from '@content/fixtures/resolver_cases.json';
 import scoringCases from '@content/fixtures/scoring_cases.json';
 import { ChallengeView, factText } from './challenge';
 import { damerauLevenshtein, fuzzyBudget, normalize } from './normalize';
-import { ACTIVE_MIN, PACK, PACKS, findChallenge, validatePack, validatePacks } from './pack';
+import { ACTIVE_MIN, PACK, PACKS, activePacks, findChallenge, validatePack, validatePacks } from './pack';
 import poolResolverCases from '@content/fixtures/pool_resolver_cases.json';
 import { Resolver } from './resolver';
 import { RoundEngine } from './round';
@@ -176,7 +176,7 @@ describe('fact explanations', () => {
   });
 
   it('keeps the approved pack 1.0 challenges and reaches 20', () => {
-    expect(PACK.version).toBe('1.1.0');
+    expect(PACK.version).toBe('2.0.0');
     expect(PACK.challenges.length).toBeGreaterThanOrEqual(20);
     expect(PACK.challenges.slice(0, 11).map((c) => c.id)).toEqual(Array.from({ length: 11 }, (_, i) => `EXP-${String(i + 1).padStart(2, '0')}`));
   });
@@ -260,5 +260,35 @@ describe('global session selector', () => {
     const active = PACKS.filter((p) => p.challenges.filter((c) => (c.collection ?? 'core') === 'core').length >= ACTIVE_MIN);
     if (active.length) for (const r of s) expect(active).toContain(r.pack);
     for (const r of s) expect(r.challenge.collection ?? 'core').toBe('core');
+  });
+
+  it('with the shipped packs: three active pools, Objects and Specialist never drawn, history respected over 30 shifts', () => {
+    const active = activePacks(PACKS).map((p) => p.packId).sort();
+    expect(active).toEqual(['animals', 'countries', 'food']);
+    let recent: string[] = [];
+    const seen = new Set<string>();
+    for (let seed = 500; seed < 530; seed++) {
+      const s = pickMixedSession(PACKS, seed, { recent });
+      expect(s).toHaveLength(5);
+      expect(new Set(s.map((r) => r.challenge.id)).size).toBe(5);
+      const pools = new Map<string, number>();
+      for (const r of s) {
+        expect(r.pack.packId).not.toBe('objects');
+        expect(r.challenge.collection ?? 'core').toBe('core');
+        pools.set(r.pack.packId, (pools.get(r.pack.packId) ?? 0) + 1);
+        seen.add(r.challenge.id);
+      }
+      expect(pools.size).toBe(3);
+      for (const n of pools.values()) expect(n).toBeLessThanOrEqual(2);
+      expect(new Set(s.map((r) => r.challenge.difficulty)).size).toBeGreaterThanOrEqual(2);
+      // nothing from the last 20 plays of its own pool comes back
+      for (const r of s) {
+        const ownPool = new Set(r.pack.challenges.map((c) => c.id));
+        expect(recent.filter((id) => ownPool.has(id)).slice(0, 20)).not.toContain(r.challenge.id);
+      }
+      recent = [...s.map((r) => r.challenge.id), ...recent].slice(0, 150);
+    }
+    // 150 plays over 153 core experiments: fresh combinations, few repeats
+    expect(seen.size).toBeGreaterThanOrEqual(130);
   });
 });

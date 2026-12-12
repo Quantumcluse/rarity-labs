@@ -7,11 +7,12 @@ import hashlib
 import json
 
 from . import resolver_ref, scoring_ref
-from .conditions import evaluate
+from .conditions import SPECIALIST_FAMILIES, evaluate
+from .kb import GEO_V2_FACTS, NAME_FACTS
 from .normalize import damerau_levenshtein, normalize
 from .paths import CONTENT, CURATED, DOCS, FIXTURES, SNAPSHOT
 
-PACK_VERSION = "1.1.0"
+PACK_VERSION = "2.0.0"
 REGION_NAMES = {
     "A": "A only", "B": "B only", "C": "C only",
     "AB": "A·B", "AC": "A·C", "BC": "B·C", "ABC": "A·B·C (centre)",
@@ -58,7 +59,9 @@ def _entity_json(e, info, keys) -> dict:
             "arabLeague": f["arab_league_member"].value,
             "oic": f["oic_member"].value,
             "reliability": f["population"].reliability,
-        },
+        }
+        # pack 2.0 boolean facts are keyed by their reagent field, so the app explains them generically
+        | {k: f[k].value for k in (*GEO_V2_FACTS, *NAME_FACTS)},
     }
 
 
@@ -74,6 +77,7 @@ def write_pack(kb, info, idx, chosen, cfg) -> dict:
                 "key": c.key,
                 "title": " · ".join(r.label for r in c.reagents),
                 "difficulty": c.stats["difficulty"],
+                "collection": "specialist" if {r.family for r in c.reagents} & SPECIALIST_FAMILIES else "core",
                 "reagents": [r.as_json() for r in c.reagents],
                 "cells": cells,
                 "voids": {iso: c.voids[iso] for iso in sorted(c.voids)},
@@ -299,7 +303,8 @@ def distinctness_section(chosen, pack, n_approved: int) -> list[str]:
              "Besides the variety rules (two challenges share at most one reagent), each new challenge is compared with every",
              "other shipped challenge on its high-value answers, the countries in two or three circles, where most points are.",
              f"The overlap is the Jaccard index of those answer sets. The largest overlap between two approved pack 1.0 challenges is **{base:.2f}**,",
-             "and no new challenge may exceed it (checked by `tests/test_pack.py`).", "",
+             "and no later challenge may exceed it (checked by `tests/test_pack_v11.py` and enforced in selection by `max_answer_overlap`).",
+             "The last column lists fact families that pack 1.0 did not use.", "",
              "| New challenge | Most similar shipped challenge | Overlap of 2+-circle answers | New fact family used |", "|---|---|---|---|"]
     by_key = {c.key: c for c in chosen}
     old_fams = {r.family for c in chosen[:n_approved] for r in c.reagents}
@@ -319,6 +324,14 @@ FAMILY_NOTES = [
     ("oecd", "OECD member", "Curated from the OECD member list (38); cross-checked with Wikidata P463", "195 of 195", "Membership is a matter of record. No accession since 2021."),
     ("arab_league", "Arab League member", "Curated (22; Syria readmitted 2023); cross-checked with Wikidata P463", "195 of 195", "Membership is a matter of record."),
     ("oic", "OIC member", "Curated from oic-oci.org/en/members (57)", "195 of 195", "Membership is a matter of record. Wikidata has no current OIC memberships to compare."),
+    ("sea", "Coast on the Mediterranean, Baltic, Black, Caspian or Red Sea", "Curated (`curated/geography_v2.csv`) from standard references; cross-checked with Wikidata P206",
+     "195 of 195", "Coastline is a matter of record. Disputed or occupied coasts (Israel and Jordan on the Red Sea via the Gulf of Aqaba) are VOID."),
+    ("line", "Crossed by the Equator, the Tropic of Cancer or the Tropic of Capricorn (mainland or islands)", "Curated (`curated/geography_v2.csv`) from standard references",
+     "195 of 195", "Near-miss cases where the line runs along a border or just offshore (Chad, Tonga) are VOID."),
+    ("language", "English, French, Spanish or Portuguese is an official (de jure) language at national level", "Curated (`curated/geography_v2.csv`); Wikidata P37 used as a cross-check with documented corrections",
+     "195 of 195", "De facto-only languages do not count (French in Mali, Burkina Faso, Niger and Mauritania after constitutional changes). Unsettled cases are VOID."),
+    ("name", "Facts about the English short name (two or more words, four letters or fewer, ends in -ia, contains 'land')", "Derived from `curated/pool.csv`",
+     "195 of 195", "Exact by construction. Players see the same name the rule is computed from; capped at 8 challenges."),
     ("fertility", "Total fertility rate thresholds", "UN WPP 2024, 2023 estimate; CC BY 3.0 IGO", "195 of 195",
      "VOID within ±0.1 children of a threshold (±0.3 without a recent census). Unusable at every tested threshold: too many countries sit near them."),
     ("life_expectancy", "Life expectancy thresholds", "UN WPP 2024, 2023 estimate", "195 of 195", "VOID within ±1 year (±3 without a recent census). Unusable at every tested threshold."),
@@ -342,7 +355,10 @@ def families_section(kb, reagent_report, chosen, n_approved: int) -> list[str]:
     for c in chosen[n_approved:]:
         for r in c.reagents:
             shipped[r.family] = shipped.get(r.family, 0) + 1
-    lines = ["", "## Fact families added in pack 1.1", "",
+    lines = ["", "## Fact families added in packs 1.1 and 2.0", "",
+             "Pack 2.0 adds accessible families (seas, lines of latitude, official languages, name facts). The economic, membership and",
+             "demographic families (" + ", ".join(sorted(SPECIALIST_FAMILIES)) + ") are Specialist: only the already approved",
+             "challenges that use them remain, in the Archive-only Specialist collection.", "",
              "Each candidate family was checked for definition, coverage, provenance, licence and uncertainty before use.",
              "Families whose thresholds are too uncertain stay in the knowledge base, but the existing usability rule keeps them out of challenges.", "",
              "| Family | Fact | Source and licence | Coverage of the 195-country pool | Uncertainty handling | Usable reagents | Used in new challenges |",
@@ -350,7 +366,8 @@ def families_section(kb, reagent_report, chosen, n_approved: int) -> list[str]:
     for fam, fact, source, cov, unc in FAMILY_NOTES:
         u = usable.get(fam, [0, 0])
         lines.append(f"| {fam} | {fact} | {source} | {cov} | {unc} | {u[1]} of {u[0]} | {shipped.get(fam, 0)} |")
-    lines += ["", "Considered and not added: official languages (Wikidata P37 mixes de jure and de facto status), highest elevation",
+    lines += ["", "Official languages were not added in pack 1.1 because Wikidata P37 mixes de jure and de facto status; pack 2.0 adds them",
+              "from a curated de jure list instead, with Wikidata only as a cross-check. Considered and not added: highest elevation",
               "(Wikidata coverage and summit disputes vary), ASEAN and OPEC (too small and too close to a single region, and Wikidata",
               "lists Australia in ASEAN and Angola in OPEC), and the African Union (almost identical to 'In Africa').", ""]
     return lines
@@ -404,9 +421,12 @@ def write_docs(pack, kb, info, idx, chosen, passed, rejected, cfg, pool_report, 
         f"- Candidate triples evaluated (three reagents from three different fact families): **{len(passed) + len(rejected)}**",
         f"- Passed every validation check: **{len(passed)}** (of which {sum(1 for c in passed if c.stats['region_counts']['ABC'] > 0)} have a non-empty centre)",
         f"- Shipped after the variety rules: **{len(chosen)}** (target {cfg['selection']['target']})",
+        f"- Core collection (eligible for PLAY): **{sum(1 for ch in pack['challenges'] if ch.get('collection') == 'core')}**; "
+        f"Specialist collection (Archive only): **{sum(1 for ch in pack['challenges'] if ch.get('collection') == 'specialist')}**",
         "",
     ]
     n_approved = len(cfg["selection"].get("approved", []))
+    n_v10 = cfg["selection"].get("difficulty_scale", n_approved)
     n_full = sum(1 for c in passed if c.stats["region_counts"]["ABC"] > 0)
     if len(chosen) >= cfg["selection"]["target"]:
         lines += [
@@ -447,17 +467,17 @@ def write_docs(pack, kb, info, idx, chosen, passed, rejected, cfg, pool_report, 
     lines += ["", "## Shipped challenges", "",
               "Farming check: the 'farm one' strategy dumps the largest two-circle region, then easy single-circle answers;",
               f"it must earn less than {k['farm_ratio_max']:.0%} of the best strategy for regular and expert player models.", "",
-              "| ID | Status | Reagents | Difficulty | Region counts A/B/C/AB/AC/BC/ABC | VOID | Empty (certified) | Evenness | Rare+ | Farm ratio reg/exp |",
-              "|---|---|---|---|---|---|---|---|---|---|"]
+              "| ID | Status | Collection | Reagents | Difficulty | Region counts A/B/C/AB/AC/BC/ABC | VOID | Empty (certified) | Evenness | Rare+ | Farm ratio reg/exp |",
+              "|---|---|---|---|---|---|---|---|---|---|---|"]
     for n_, (ch, c) in enumerate(zip(pack["challenges"], chosen)):
         rc = c.stats["region_counts"]
         fr = c.stats["simulation"]["farm_ratio"]
         lines.append(
-            f"| {ch['id']} | {'approved (1.0)' if n_ < n_approved else 'new (1.1)'} | {ch['title']} | {ch['difficulty']} | {'/'.join(str(rc[r]) for r in scoring_ref.REGIONS)} | "
+            f"| {ch['id']} | {'approved (1.0)' if n_ < n_v10 else 'approved (1.1)' if n_ < n_approved else 'new (2.0)'} | {ch.get('collection', 'core')} | {ch['title']} | {ch['difficulty']} | {'/'.join(str(rc[r]) for r in scoring_ref.REGIONS)} | "
             f"{c.stats['void_count']} | {', '.join(c.certified_empty) or '-'} | {c.stats['evenness']} | {c.stats['rare_plus']} | "
             f"{fr['regular']:.2f} / {fr['expert']:.2f} |"
         )
-    lines += distinctness_section(chosen, pack, n_approved)
+    lines += distinctness_section(chosen, pack, n_v10)
     lines += families_section(kb, reagent_report, chosen, n_approved)
     lines += ["", "## Simulated average scores (player model, not a prediction)", "",
               "| ID | Skill | single_spam | farm_one | hunter | balanced |", "|---|---|---|---|---|---|"]
@@ -471,8 +491,9 @@ def write_docs(pack, kb, info, idx, chosen, passed, rejected, cfg, pool_report, 
     lines += ["```", "", "## Review", "",
               "Reviewed during the build by the developer for correctness of reagent wording, region membership",
               "(spot-checked against REGION_REPORT.md) and VOID reasons.",
-              f"Owner sign-off: pending for the whole set. EXP-01 to EXP-{n_approved:02d} are unchanged from pack 1.0; "
-              f"EXP-{n_approved + 1:02d} to EXP-{len(chosen):02d} are new in pack 1.1.", ""]
+              f"Owner sign-off: pending for the whole set. EXP-01 to EXP-{n_v10:02d} are unchanged from pack 1.0 and "
+              f"EXP-{n_v10 + 1:02d} to EXP-{n_approved:02d} from pack 1.1 (same ids, regions and difficulty labels); "
+              f"EXP-{n_approved + 1:02d} to EXP-{len(chosen):02d} are new in pack 2.0.", ""]
     (DOCS / "CHALLENGE_REVIEW.md").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
     # PROVENANCE.md ------------------------------------------------------------
@@ -539,6 +560,22 @@ def write_docs(pack, kb, info, idx, chosen, passed, rejected, cfg, pool_report, 
               f"Tagged in Wikidata but not listed: {', '.join(mx['wikidata_tagged_not_curated']) or 'none'}.",
               "- Wikidata records no current OIC memberships and places Denmark's and the Netherlands' memberships on items other than",
               "  the ISO-coded kingdom items, so these lists come from the organisations' own member pages (see the `source` column).",
+              "", "## Curated geography added in pack 2.0 (`pipeline/curated/geography_v2.csv`)", "",
+              "Accessible clues for ordinary play: coasts on five seas, the three main lines of latitude, and four official languages.",
+              "Each row names its source; uncertain rows are VOID in play (no answer is ever counted as a guess).", "",
+              "| Fact | Yes | Uncertain (VOID) |", "|---|---|---|"]
+    for fact in GEO_V2_FACTS:
+        yes = sorted(e.iso3 for e in kb.entities if e.facts[fact].value is True)
+        unc = [f"{e.iso3} ({e.facts[fact].note})" if e.facts[fact].note else e.iso3 for e in kb.entities if e.facts[fact].value is None]
+        lines.append(f"| {fact} | {len(yes)} | {'; '.join(unc) or 'none'} |")
+    notes = sorted({(e.iso3, f, e.facts[f].note) for e in kb.entities for f in GEO_V2_FACTS if e.facts[f].value is True and e.facts[f].note})
+    if notes:
+        lines += ["", "Notes on individual yes rows:", ""] + [f"- {i} {f}: {n}" for i, f, n in notes]
+    lines += ["", "Name clues (" + ", ".join(f"`{f}`" for f in NAME_FACTS) + ") are derived from the English short name in `pipeline/curated/pool.csv`; "
+              "they are facts about the displayed name, not about the country.",
+              "", "## Specialist collection", "",
+              "Experiments using " + ", ".join(sorted(SPECIALIST_FAMILIES)) + " facts are marked `collection: specialist`.",
+              "They stay playable from the Archive but never appear in PLAY. No new experiment may use these families.",
               "", "## Overrides", "", "| Country | Fact | From | To | Reason |", "|---|---|---|---|---|"]
     lines += [f"| {o['iso3']} | {o['fact']} | {o['from']} | {o['to']} | {o['reason']} |" for o in rep["overrides"]]
     lines += ["", "## Aliases", "",

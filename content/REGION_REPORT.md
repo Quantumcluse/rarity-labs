@@ -353,3 +353,671 @@ VOID (not scored, no penalty):
 - Gabon: DENSITY < 10: too close to the threshold to call
 - Vatican City: HIGH INCOME: not classified by the World Bank
 
+## EXP-21: In the Americas · Monarchy · Name of two or more words
+
+Difficulty: **medium** · valid answers: 87 · VOID: 0 · certified empty: none
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 21 | Argentina (common), Barbados (rare), Bolivia (rare), Brazil (common), Chile (uncommon), Colombia (common), Cuba (uncommon), Dominica (exotic), Ecuador (rare), Guatemala (rare), Guyana (common), Haiti (uncommon), Honduras (exotic), Mexico (common), Nicaragua (rare), Panama (rare), Paraguay (exotic), Peru (rare), Suriname (uncommon), Uruguay (rare), Venezuela (uncommon) |
+| B only | 27 | Andorra (uncommon), Australia (common), Bahrain (uncommon), Belgium (common), Bhutan (uncommon), Brunei (uncommon), Cambodia (uncommon), Denmark (common), Eswatini (uncommon), Japan (common), Jordan (uncommon), Kuwait (rare), Lesotho (exotic), Liechtenstein (uncommon), Luxembourg (uncommon), Malaysia (common), Monaco (common), Morocco (common), Netherlands (common), Norway (common), Oman (uncommon), Qatar (uncommon), Spain (common), Sweden (common), Thailand (common), Tonga (exotic), Tuvalu (exotic) |
+| C only | 18 | Bosnia and Herzegovina (common), Burkina Faso (uncommon), Cabo Verde (uncommon), Central African Republic (exotic), Côte d'Ivoire (rare), DR Congo (common), Equatorial Guinea (rare), Marshall Islands (exotic), North Korea (common), North Macedonia (uncommon), Republic of the Congo (exotic), San Marino (rare), Sierra Leone (rare), South Africa (common), South Korea (common), South Sudan (rare), Sri Lanka (common), São Tomé and Príncipe (anomaly) |
+| A·B | 5 | Bahamas (rare), Belize (uncommon), Canada (common), Grenada (exotic), Jamaica (uncommon) |
+| A·C | 5 | Costa Rica (rare), Dominican Republic (uncommon), El Salvador (uncommon), Trinidad and Tobago (rare), United States (common) |
+| B·C | 7 | New Zealand (common), Papua New Guinea (uncommon), Saudi Arabia (common), Solomon Islands (anomaly), United Arab Emirates (common), United Kingdom (common), Vatican City (uncommon) |
+| A·B·C (centre) | 4 | Antigua and Barbuda (anomaly), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly) |
+
+## EXP-22: In Europe · Landlocked · Monarchy
+
+Difficulty: **easy** · valid answers: 102 · VOID: 0 · certified empty: none
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 22 | Albania (common), Bosnia and Herzegovina (common), Bulgaria (uncommon), Croatia (common), Estonia (uncommon), Finland (common), France (common), Germany (common), Greece (common), Iceland (common), Ireland (uncommon), Italy (common), Latvia (uncommon), Lithuania (uncommon), Malta (common), Montenegro (common), Poland (common), Portugal (common), Romania (common), Russia (common), Slovenia (uncommon), Ukraine (common) |
+| B only | 27 | Afghanistan (common), Armenia (common), Azerbaijan (common), Bolivia (rare), Botswana (rare), Burkina Faso (uncommon), Burundi (exotic), Central African Republic (exotic), Chad (exotic), Ethiopia (common), Kazakhstan (common), Kyrgyzstan (uncommon), Laos (rare), Malawi (anomaly), Mali (rare), Mongolia (uncommon), Nepal (common), Niger (rare), Paraguay (exotic), Rwanda (rare), South Sudan (rare), Tajikistan (rare), Turkmenistan (uncommon), Uganda (rare), Uzbekistan (common), Zambia (exotic), Zimbabwe (uncommon) |
+| C only | 28 | Antigua and Barbuda (anomaly), Australia (common), Bahamas (rare), Bahrain (uncommon), Belize (uncommon), Brunei (uncommon), Cambodia (uncommon), Canada (common), Grenada (exotic), Jamaica (uncommon), Japan (common), Jordan (uncommon), Kuwait (rare), Malaysia (common), Morocco (common), New Zealand (common), Oman (uncommon), Papua New Guinea (uncommon), Qatar (uncommon), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Saudi Arabia (common), Solomon Islands (anomaly), Thailand (common), Tonga (exotic), Tuvalu (exotic), United Arab Emirates (common) |
+| A·B | 10 | Austria (common), Belarus (common), Czechia (common), Hungary (uncommon), Moldova (uncommon), North Macedonia (uncommon), San Marino (rare), Serbia (common), Slovakia (uncommon), Switzerland (common) |
+| A·C | 8 | Belgium (common), Denmark (common), Monaco (common), Netherlands (common), Norway (common), Spain (common), Sweden (common), United Kingdom (common) |
+| B·C | 3 | Bhutan (uncommon), Eswatini (uncommon), Lesotho (exotic) |
+| A·B·C (centre) | 4 | Andorra (uncommon), Liechtenstein (uncommon), Luxembourg (uncommon), Vatican City (uncommon) |
+
+## EXP-23: Landlocked · NATO member · Name ends in -ia
+
+Difficulty: **easy** · valid answers: 92 · VOID: 0 · certified empty: none
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 32 | Afghanistan (common), Andorra (uncommon), Azerbaijan (common), Belarus (common), Bhutan (uncommon), Botswana (rare), Burkina Faso (uncommon), Burundi (exotic), Central African Republic (exotic), Chad (exotic), Eswatini (uncommon), Kazakhstan (common), Kyrgyzstan (uncommon), Laos (rare), Lesotho (exotic), Liechtenstein (uncommon), Malawi (anomaly), Mali (rare), Moldova (uncommon), Nepal (common), Niger (rare), Paraguay (exotic), Rwanda (rare), San Marino (rare), South Sudan (rare), Switzerland (common), Tajikistan (rare), Turkmenistan (uncommon), Uganda (rare), Uzbekistan (common), Vatican City (uncommon), Zimbabwe (uncommon) |
+| B only | 19 | Belgium (common), Canada (common), Denmark (common), Finland (common), France (common), Germany (common), Greece (common), Iceland (common), Italy (common), Montenegro (common), Netherlands (common), Norway (common), Poland (common), Portugal (common), Spain (common), Sweden (common), Türkiye (common), United Kingdom (common), United States (common) |
+| C only | 21 | Algeria (common), Australia (common), Cambodia (uncommon), Colombia (common), Gambia (exotic), Georgia (common), India (common), Indonesia (common), Liberia (rare), Malaysia (common), Mauritania (rare), Micronesia (anomaly), Namibia (rare), Nigeria (common), Russia (common), Saint Lucia (exotic), Saudi Arabia (common), Somalia (uncommon), Syria (common), Tanzania (uncommon), Tunisia (rare) |
+| A·B | 2 | Hungary (uncommon), Luxembourg (uncommon) |
+| A·C | 7 | Armenia (common), Austria (common), Bolivia (rare), Ethiopia (common), Mongolia (uncommon), Serbia (common), Zambia (exotic) |
+| B·C | 8 | Albania (common), Bulgaria (uncommon), Croatia (common), Estonia (uncommon), Latvia (uncommon), Lithuania (uncommon), Romania (common), Slovenia (uncommon) |
+| A·B·C (centre) | 3 | Czechia (common), North Macedonia (uncommon), Slovakia (uncommon) |
+
+## EXP-24: Drives on the left · Area under 1,000 km² · Name of two or more words
+
+Difficulty: **medium** · valid answers: 82 · VOID: 1 · certified empty: none
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 32 | Australia (common), Bahamas (rare), Bangladesh (common), Bhutan (uncommon), Botswana (rare), Brunei (uncommon), Cyprus (common), Eswatini (uncommon), Fiji (uncommon), Guyana (common), India (common), Indonesia (common), Ireland (uncommon), Jamaica (uncommon), Japan (common), Kenya (rare), Lesotho (exotic), Malawi (anomaly), Malaysia (common), Mauritius (common), Mozambique (rare), Namibia (rare), Nepal (common), Pakistan (common), Samoa (exotic), Suriname (uncommon), Tanzania (uncommon), Thailand (common), Timor-Leste (rare), Uganda (rare), Zambia (exotic), Zimbabwe (uncommon) |
+| B only | 6 | Andorra (uncommon), Bahrain (uncommon), Liechtenstein (uncommon), Micronesia (anomaly), Monaco (common), Palau (exotic) |
+| C only | 19 | Bosnia and Herzegovina (common), Burkina Faso (uncommon), Cabo Verde (uncommon), Central African Republic (exotic), Costa Rica (rare), Côte d'Ivoire (rare), DR Congo (common), Dominican Republic (uncommon), El Salvador (uncommon), Equatorial Guinea (rare), North Korea (common), North Macedonia (uncommon), Republic of the Congo (exotic), Saudi Arabia (common), Sierra Leone (rare), South Korea (common), South Sudan (rare), United Arab Emirates (common), United States (common) |
+| A·B | 11 | Barbados (rare), Dominica (exotic), Grenada (exotic), Kiribati (rare), Maldives (common), Malta (common), Nauru (rare), Seychelles (uncommon), Singapore (common), Tonga (exotic), Tuvalu (exotic) |
+| A·C | 7 | New Zealand (common), Papua New Guinea (uncommon), Solomon Islands (anomaly), South Africa (common), Sri Lanka (common), Trinidad and Tobago (rare), United Kingdom (common) |
+| B·C | 3 | Marshall Islands (exotic), San Marino (rare), Vatican City (uncommon) |
+| A·B·C (centre) | 4 | Antigua and Barbuda (anomaly), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly) |
+
+VOID (not scored, no penalty):
+
+- São Tomé and Príncipe: AREA < 1K KM²: too close to the threshold to call
+
+## EXP-25: Commonwealth member · In Eastern Africa · Name ends in -ia
+
+Difficulty: **medium** · valid answers: 93 · VOID: 0 · certified empty: none
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 40 | Antigua and Barbuda (anomaly), Bahamas (rare), Bangladesh (common), Barbados (rare), Belize (uncommon), Botswana (rare), Brunei (uncommon), Cameroon (rare), Canada (common), Cyprus (common), Dominica (exotic), Eswatini (uncommon), Fiji (uncommon), Gabon (anomaly), Ghana (uncommon), Grenada (exotic), Guyana (common), Jamaica (uncommon), Kiribati (rare), Lesotho (exotic), Maldives (common), Malta (common), Nauru (rare), New Zealand (common), Pakistan (common), Papua New Guinea (uncommon), Saint Kitts and Nevis (exotic), Saint Vincent and the Grenadines (anomaly), Samoa (exotic), Sierra Leone (rare), Singapore (common), Solomon Islands (anomaly), South Africa (common), Sri Lanka (common), Togo (anomaly), Tonga (exotic), Trinidad and Tobago (rare), Tuvalu (exotic), United Kingdom (common), Vanuatu (rare) |
+| B only | 7 | Burundi (exotic), Comoros (anomaly), Djibouti (exotic), Eritrea (uncommon), Madagascar (uncommon), South Sudan (rare), Zimbabwe (uncommon) |
+| C only | 28 | Albania (common), Algeria (common), Armenia (common), Austria (common), Bolivia (rare), Bulgaria (uncommon), Cambodia (uncommon), Colombia (common), Croatia (common), Czechia (common), Estonia (uncommon), Georgia (common), Indonesia (common), Latvia (uncommon), Liberia (rare), Lithuania (uncommon), Mauritania (rare), Micronesia (anomaly), Mongolia (uncommon), North Macedonia (uncommon), Romania (common), Russia (common), Saudi Arabia (common), Serbia (common), Slovakia (uncommon), Slovenia (uncommon), Syria (common), Tunisia (rare) |
+| A·B | 7 | Kenya (rare), Malawi (anomaly), Mauritius (common), Mozambique (rare), Rwanda (rare), Seychelles (uncommon), Uganda (rare) |
+| A·C | 7 | Australia (common), Gambia (exotic), India (common), Malaysia (common), Namibia (rare), Nigeria (common), Saint Lucia (exotic) |
+| B·C | 2 | Ethiopia (common), Somalia (uncommon) |
+| A·B·C (centre) | 2 | Tanzania (uncommon), Zambia (exotic) |
+
+## EXP-26: Uses the euro · Mediterranean coast · Name ends in -ia
+
+Difficulty: **easy** · valid answers: 65 · VOID: 0 · certified empty: none
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 10 | Andorra (uncommon), Belgium (common), Finland (common), Germany (common), Ireland (uncommon), Luxembourg (uncommon), Netherlands (common), Portugal (common), San Marino (rare), Vatican City (uncommon) |
+| B only | 8 | Bosnia and Herzegovina (common), Egypt (common), Israel (common), Lebanon (common), Libya (uncommon), Morocco (common), Palestine (common), Türkiye (common) |
+| C only | 27 | Armenia (common), Australia (common), Bolivia (rare), Cambodia (uncommon), Colombia (common), Czechia (common), Ethiopia (common), Gambia (exotic), Georgia (common), India (common), Indonesia (common), Liberia (rare), Malaysia (common), Mauritania (rare), Micronesia (anomaly), Mongolia (uncommon), Namibia (rare), Nigeria (common), North Macedonia (uncommon), Romania (common), Russia (common), Saint Lucia (exotic), Saudi Arabia (common), Serbia (common), Somalia (uncommon), Tanzania (uncommon), Zambia (exotic) |
+| A·B | 8 | Cyprus (common), France (common), Greece (common), Italy (common), Malta (common), Monaco (common), Montenegro (common), Spain (common) |
+| A·C | 6 | Austria (common), Bulgaria (uncommon), Estonia (uncommon), Latvia (uncommon), Lithuania (uncommon), Slovakia (uncommon) |
+| B·C | 4 | Albania (common), Algeria (common), Syria (common), Tunisia (rare) |
+| A·B·C (centre) | 2 | Croatia (common), Slovenia (uncommon) |
+
+## EXP-27: Uses the euro · Area under 10,000 km² · Name of two or more words
+
+Difficulty: **medium** · valid answers: 77 · VOID: 1 · certified empty: AC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 19 | Austria (common), Belgium (common), Bulgaria (uncommon), Croatia (common), Estonia (uncommon), Finland (common), France (common), Germany (common), Greece (common), Ireland (uncommon), Italy (common), Latvia (uncommon), Lithuania (uncommon), Montenegro (common), Netherlands (common), Portugal (common), Slovakia (uncommon), Slovenia (uncommon), Spain (common) |
+| B only | 19 | Bahrain (uncommon), Barbados (rare), Brunei (uncommon), Comoros (anomaly), Dominica (exotic), Grenada (exotic), Kiribati (rare), Liechtenstein (uncommon), Maldives (common), Mauritius (common), Micronesia (anomaly), Nauru (rare), Palau (exotic), Palestine (common), Samoa (exotic), Seychelles (uncommon), Singapore (common), Tonga (exotic), Tuvalu (exotic) |
+| C only | 24 | Bosnia and Herzegovina (common), Burkina Faso (uncommon), Central African Republic (exotic), Costa Rica (rare), Côte d'Ivoire (rare), DR Congo (common), Dominican Republic (uncommon), El Salvador (uncommon), Equatorial Guinea (rare), New Zealand (common), North Korea (common), North Macedonia (uncommon), Papua New Guinea (uncommon), Republic of the Congo (exotic), Saudi Arabia (common), Sierra Leone (rare), Solomon Islands (anomaly), South Africa (common), South Korea (common), South Sudan (rare), Sri Lanka (common), United Arab Emirates (common), United Kingdom (common), United States (common) |
+| A·B | 5 | Andorra (uncommon), Cyprus (common), Luxembourg (uncommon), Malta (common), Monaco (common) |
+| A·C | 0 | *certified empty* |
+| B·C | 8 | Antigua and Barbuda (anomaly), Cabo Verde (uncommon), Marshall Islands (exotic), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), São Tomé and Príncipe (anomaly), Trinidad and Tobago (rare) |
+| A·B·C (centre) | 2 | San Marino (rare), Vatican City (uncommon) |
+
+VOID (not scored, no penalty):
+
+- Lebanon: AREA < 10K KM²: too close to the threshold to call
+
+## EXP-28: In Asia · Area under 10,000 km² · Mediterranean coast
+
+Difficulty: **medium** · valid answers: 89 · VOID: 1 · certified empty: none
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 38 | Afghanistan (common), Armenia (common), Azerbaijan (common), Bangladesh (common), Bhutan (uncommon), Cambodia (uncommon), China (common), Georgia (common), India (common), Indonesia (common), Iran (common), Iraq (uncommon), Japan (common), Jordan (uncommon), Kazakhstan (common), Kuwait (rare), Kyrgyzstan (uncommon), Laos (rare), Malaysia (common), Mongolia (uncommon), Myanmar (common), Nepal (common), North Korea (common), Oman (uncommon), Pakistan (common), Philippines (common), Qatar (uncommon), Saudi Arabia (common), South Korea (common), Sri Lanka (common), Tajikistan (rare), Thailand (common), Timor-Leste (rare), Turkmenistan (uncommon), United Arab Emirates (common), Uzbekistan (common), Vietnam (common), Yemen (uncommon) |
+| B only | 26 | Andorra (uncommon), Antigua and Barbuda (anomaly), Barbados (rare), Cabo Verde (uncommon), Comoros (anomaly), Dominica (exotic), Grenada (exotic), Kiribati (rare), Liechtenstein (uncommon), Luxembourg (uncommon), Marshall Islands (exotic), Mauritius (common), Micronesia (anomaly), Nauru (rare), Palau (exotic), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Samoa (exotic), San Marino (rare), Seychelles (uncommon), São Tomé and Príncipe (anomaly), Tonga (exotic), Trinidad and Tobago (rare), Tuvalu (exotic), Vatican City (uncommon) |
+| C only | 14 | Albania (common), Algeria (common), Bosnia and Herzegovina (common), Croatia (common), Egypt (common), France (common), Greece (common), Italy (common), Libya (uncommon), Montenegro (common), Morocco (common), Slovenia (uncommon), Spain (common), Tunisia (rare) |
+| A·B | 4 | Bahrain (uncommon), Brunei (uncommon), Maldives (common), Singapore (common) |
+| A·C | 3 | Israel (common), Syria (common), Türkiye (common) |
+| B·C | 2 | Malta (common), Monaco (common) |
+| A·B·C (centre) | 2 | Cyprus (common), Palestine (common) |
+
+VOID (not scored, no penalty):
+
+- Lebanon: AREA < 10K KM²: too close to the threshold to call
+
+## EXP-29: Landlocked · Area under 50,000 km² · Name of two or more words
+
+Difficulty: **easy** · valid answers: 111 · VOID: 3 · certified empty: none
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 26 | Afghanistan (common), Austria (common), Azerbaijan (common), Belarus (common), Bolivia (rare), Botswana (rare), Chad (exotic), Czechia (common), Ethiopia (common), Hungary (uncommon), Kazakhstan (common), Kyrgyzstan (uncommon), Laos (rare), Malawi (anomaly), Mali (rare), Mongolia (uncommon), Nepal (common), Niger (rare), Paraguay (exotic), Serbia (common), Tajikistan (rare), Turkmenistan (uncommon), Uganda (rare), Uzbekistan (common), Zambia (exotic), Zimbabwe (uncommon) |
+| B only | 42 | Albania (common), Bahamas (rare), Bahrain (uncommon), Barbados (rare), Belgium (common), Belize (uncommon), Brunei (uncommon), Comoros (anomaly), Cyprus (common), Denmark (common), Djibouti (exotic), Dominica (exotic), Estonia (uncommon), Fiji (uncommon), Gambia (exotic), Grenada (exotic), Guinea-Bissau (anomaly), Haiti (uncommon), Israel (common), Jamaica (uncommon), Kiribati (rare), Kuwait (rare), Lebanon (common), Maldives (common), Malta (common), Mauritius (common), Micronesia (anomaly), Monaco (common), Montenegro (common), Nauru (rare), Netherlands (common), Palau (exotic), Palestine (common), Qatar (uncommon), Samoa (exotic), Seychelles (uncommon), Singapore (common), Slovenia (uncommon), Timor-Leste (rare), Tonga (exotic), Tuvalu (exotic), Vanuatu (rare) |
+| C only | 15 | Côte d'Ivoire (rare), DR Congo (common), Dominican Republic (uncommon), New Zealand (common), North Korea (common), Papua New Guinea (uncommon), Republic of the Congo (exotic), Saudi Arabia (common), Sierra Leone (rare), South Africa (common), South Korea (common), Sri Lanka (common), United Arab Emirates (common), United Kingdom (common), United States (common) |
+| A·B | 11 | Andorra (uncommon), Armenia (common), Bhutan (uncommon), Burundi (exotic), Eswatini (uncommon), Lesotho (exotic), Liechtenstein (uncommon), Luxembourg (uncommon), Moldova (uncommon), Rwanda (rare), Switzerland (common) |
+| A·C | 3 | Burkina Faso (uncommon), Central African Republic (exotic), South Sudan (rare) |
+| B·C | 11 | Antigua and Barbuda (anomaly), Cabo Verde (uncommon), El Salvador (uncommon), Equatorial Guinea (rare), Marshall Islands (exotic), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Solomon Islands (anomaly), São Tomé and Príncipe (anomaly), Trinidad and Tobago (rare) |
+| A·B·C (centre) | 3 | North Macedonia (uncommon), San Marino (rare), Vatican City (uncommon) |
+
+VOID (not scored, no penalty):
+
+- Bosnia and Herzegovina: AREA < 50K KM²: too close to the threshold to call
+- Costa Rica: AREA < 50K KM²: too close to the threshold to call
+- Slovakia: AREA < 50K KM²: too close to the threshold to call
+
+## EXP-30: In Europe · Area under 1,000 km² · Mediterranean coast
+
+Difficulty: **medium** · valid answers: 73 · VOID: 1 · certified empty: BC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 29 | Austria (common), Belarus (common), Belgium (common), Bulgaria (uncommon), Czechia (common), Denmark (common), Estonia (uncommon), Finland (common), Germany (common), Hungary (uncommon), Iceland (common), Ireland (uncommon), Latvia (uncommon), Lithuania (uncommon), Luxembourg (uncommon), Moldova (uncommon), Netherlands (common), North Macedonia (uncommon), Norway (common), Poland (common), Portugal (common), Romania (common), Russia (common), Serbia (common), Slovakia (uncommon), Sweden (common), Switzerland (common), Ukraine (common), United Kingdom (common) |
+| B only | 18 | Antigua and Barbuda (anomaly), Bahrain (uncommon), Barbados (rare), Dominica (exotic), Grenada (exotic), Kiribati (rare), Maldives (common), Marshall Islands (exotic), Micronesia (anomaly), Nauru (rare), Palau (exotic), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Seychelles (uncommon), Singapore (common), Tonga (exotic), Tuvalu (exotic) |
+| C only | 11 | Algeria (common), Cyprus (common), Egypt (common), Israel (common), Lebanon (common), Libya (uncommon), Morocco (common), Palestine (common), Syria (common), Tunisia (rare), Türkiye (common) |
+| A·B | 4 | Andorra (uncommon), Liechtenstein (uncommon), San Marino (rare), Vatican City (uncommon) |
+| A·C | 9 | Albania (common), Bosnia and Herzegovina (common), Croatia (common), France (common), Greece (common), Italy (common), Montenegro (common), Slovenia (uncommon), Spain (common) |
+| B·C | 0 | *certified empty* |
+| A·B·C (centre) | 2 | Malta (common), Monaco (common) |
+
+VOID (not scored, no penalty):
+
+- São Tomé and Príncipe: AREA < 1K KM²: too close to the threshold to call
+
+## EXP-31: Area under 1,000 km² · English is an official language · Name ends in -ia
+
+Difficulty: **hard** · valid answers: 94 · VOID: 2 · certified empty: AC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 7 | Andorra (uncommon), Bahrain (uncommon), Liechtenstein (uncommon), Maldives (common), Monaco (common), San Marino (rare), Vatican City (uncommon) |
+| B only | 33 | Bahamas (rare), Belize (uncommon), Botswana (rare), Burundi (exotic), Cameroon (rare), Canada (common), Eswatini (uncommon), Fiji (uncommon), Ghana (uncommon), Guyana (common), Ireland (uncommon), Jamaica (uncommon), Kenya (rare), Lesotho (exotic), Malawi (anomaly), Mauritius (common), New Zealand (common), Pakistan (common), Papua New Guinea (uncommon), Philippines (common), Rwanda (rare), Samoa (exotic), Sierra Leone (rare), Solomon Islands (anomaly), South Africa (common), South Sudan (rare), Sudan (uncommon), Trinidad and Tobago (rare), Uganda (rare), United Kingdom (common), United States (common), Vanuatu (rare), Zimbabwe (uncommon) |
+| C only | 29 | Albania (common), Algeria (common), Armenia (common), Austria (common), Bolivia (rare), Bulgaria (uncommon), Cambodia (uncommon), Colombia (common), Croatia (common), Czechia (common), Estonia (uncommon), Ethiopia (common), Georgia (common), Indonesia (common), Latvia (uncommon), Lithuania (uncommon), Malaysia (common), Mauritania (rare), Mongolia (uncommon), North Macedonia (uncommon), Romania (common), Russia (common), Saudi Arabia (common), Serbia (common), Slovakia (uncommon), Slovenia (uncommon), Somalia (uncommon), Syria (common), Tunisia (rare) |
+| A·B | 15 | Antigua and Barbuda (anomaly), Barbados (rare), Dominica (exotic), Grenada (exotic), Kiribati (rare), Malta (common), Marshall Islands (exotic), Nauru (rare), Palau (exotic), Saint Kitts and Nevis (exotic), Saint Vincent and the Grenadines (anomaly), Seychelles (uncommon), Singapore (common), Tonga (exotic), Tuvalu (exotic) |
+| A·C | 0 | *certified empty* |
+| B·C | 8 | Australia (common), Gambia (exotic), India (common), Liberia (rare), Namibia (rare), Nigeria (common), Tanzania (uncommon), Zambia (exotic) |
+| A·B·C (centre) | 2 | Micronesia (anomaly), Saint Lucia (exotic) |
+
+VOID (not scored, no penalty):
+
+- Eritrea: ENGLISH: fact unknown or contested in the source
+- São Tomé and Príncipe: AREA < 1K KM²: too close to the threshold to call
+
+## EXP-32: In Africa · Crossed by the Equator · French is an official language
+
+Difficulty: **medium** · valid answers: 67 · VOID: 2 · certified empty: BC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 31 | Algeria (common), Angola (rare), Botswana (rare), Burkina Faso (uncommon), Cabo Verde (uncommon), Egypt (common), Eritrea (uncommon), Eswatini (uncommon), Ethiopia (common), Gambia (exotic), Ghana (uncommon), Guinea-Bissau (anomaly), Lesotho (exotic), Liberia (rare), Libya (uncommon), Malawi (anomaly), Mali (rare), Mauritania (rare), Morocco (common), Mozambique (rare), Namibia (rare), Niger (rare), Nigeria (common), Sierra Leone (rare), South Africa (common), South Sudan (rare), Sudan (uncommon), Tanzania (uncommon), Tunisia (rare), Zambia (exotic), Zimbabwe (uncommon) |
+| B only | 6 | Brazil (common), Colombia (common), Ecuador (rare), Indonesia (common), Kiribati (rare), Maldives (common) |
+| C only | 8 | Belgium (common), Canada (common), France (common), Haiti (uncommon), Luxembourg (uncommon), Monaco (common), Switzerland (common), Vanuatu (rare) |
+| A·B | 4 | Kenya (rare), Somalia (uncommon), São Tomé and Príncipe (anomaly), Uganda (rare) |
+| A·C | 15 | Benin (rare), Burundi (exotic), Cameroon (rare), Central African Republic (exotic), Chad (exotic), Comoros (anomaly), Côte d'Ivoire (rare), Djibouti (exotic), Equatorial Guinea (rare), Guinea (exotic), Madagascar (uncommon), Rwanda (rare), Senegal (rare), Seychelles (uncommon), Togo (anomaly) |
+| B·C | 0 | *certified empty* |
+| A·B·C (centre) | 3 | DR Congo (common), Gabon (anomaly), Republic of the Congo (exotic) |
+
+VOID (not scored, no penalty):
+
+- Mauritius: FRENCH: fact unknown or contested in the source
+- Vatican City: FRENCH: fact unknown or contested in the source
+
+## EXP-33: In Oceania · Drives on the left · Monarchy
+
+Difficulty: **easy** · valid answers: 80 · VOID: 0 · certified empty: AC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 4 | Marshall Islands (exotic), Micronesia (anomaly), Palau (exotic), Vanuatu (rare) |
+| B only | 29 | Bangladesh (common), Barbados (rare), Botswana (rare), Cyprus (common), Dominica (exotic), Guyana (common), India (common), Indonesia (common), Ireland (uncommon), Kenya (rare), Malawi (anomaly), Maldives (common), Malta (common), Mauritius (common), Mozambique (rare), Namibia (rare), Nepal (common), Pakistan (common), Seychelles (uncommon), Singapore (common), South Africa (common), Sri Lanka (common), Suriname (uncommon), Tanzania (uncommon), Timor-Leste (rare), Trinidad and Tobago (rare), Uganda (rare), Zambia (exotic), Zimbabwe (uncommon) |
+| C only | 22 | Andorra (uncommon), Bahrain (uncommon), Belgium (common), Belize (uncommon), Cambodia (uncommon), Canada (common), Denmark (common), Jordan (uncommon), Kuwait (rare), Liechtenstein (uncommon), Luxembourg (uncommon), Monaco (common), Morocco (common), Netherlands (common), Norway (common), Oman (uncommon), Qatar (uncommon), Saudi Arabia (common), Spain (common), Sweden (common), United Arab Emirates (common), Vatican City (uncommon) |
+| A·B | 4 | Fiji (uncommon), Kiribati (rare), Nauru (rare), Samoa (exotic) |
+| A·C | 0 | *certified empty* |
+| B·C | 15 | Antigua and Barbuda (anomaly), Bahamas (rare), Bhutan (uncommon), Brunei (uncommon), Eswatini (uncommon), Grenada (exotic), Jamaica (uncommon), Japan (common), Lesotho (exotic), Malaysia (common), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Thailand (common), United Kingdom (common) |
+| A·B·C (centre) | 6 | Australia (common), New Zealand (common), Papua New Guinea (uncommon), Solomon Islands (anomaly), Tonga (exotic), Tuvalu (exotic) |
+
+## EXP-34: In Asia · Island country · Crossed by the Equator
+
+Difficulty: **hard** · valid answers: 93 · VOID: 1 · certified empty: AC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 38 | Afghanistan (common), Armenia (common), Azerbaijan (common), Bangladesh (common), Bhutan (uncommon), Cambodia (uncommon), China (common), Georgia (common), India (common), Iran (common), Iraq (uncommon), Israel (common), Jordan (uncommon), Kazakhstan (common), Kuwait (rare), Kyrgyzstan (uncommon), Laos (rare), Lebanon (common), Malaysia (common), Mongolia (uncommon), Myanmar (common), Nepal (common), North Korea (common), Oman (uncommon), Pakistan (common), Palestine (common), Qatar (uncommon), Saudi Arabia (common), South Korea (common), Syria (common), Tajikistan (rare), Thailand (common), Turkmenistan (uncommon), Türkiye (common), United Arab Emirates (common), Uzbekistan (common), Vietnam (common), Yemen (uncommon) |
+| B only | 34 | Antigua and Barbuda (anomaly), Bahamas (rare), Barbados (rare), Cabo Verde (uncommon), Comoros (anomaly), Cuba (uncommon), Dominica (exotic), Dominican Republic (uncommon), Fiji (uncommon), Grenada (exotic), Haiti (uncommon), Iceland (common), Ireland (uncommon), Jamaica (uncommon), Madagascar (uncommon), Malta (common), Marshall Islands (exotic), Mauritius (common), Micronesia (anomaly), Nauru (rare), New Zealand (common), Palau (exotic), Papua New Guinea (uncommon), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Samoa (exotic), Seychelles (uncommon), Solomon Islands (anomaly), Tonga (exotic), Trinidad and Tobago (rare), Tuvalu (exotic), United Kingdom (common), Vanuatu (rare) |
+| C only | 9 | Brazil (common), Colombia (common), DR Congo (common), Ecuador (rare), Gabon (anomaly), Kenya (rare), Republic of the Congo (exotic), Somalia (uncommon), Uganda (rare) |
+| A·B | 8 | Bahrain (uncommon), Brunei (uncommon), Cyprus (common), Japan (common), Philippines (common), Singapore (common), Sri Lanka (common), Timor-Leste (rare) |
+| A·C | 0 | *certified empty* |
+| B·C | 2 | Kiribati (rare), São Tomé and Príncipe (anomaly) |
+| A·B·C (centre) | 2 | Indonesia (common), Maldives (common) |
+
+VOID (not scored, no penalty):
+
+- Australia: ISLAND: fact unknown or contested in the source
+
+## EXP-35: In Africa · Area 1 million km² or more · Mediterranean coast
+
+Difficulty: **medium** · valid answers: 86 · VOID: 2 · certified empty: BC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 40 | Benin (rare), Botswana (rare), Burkina Faso (uncommon), Burundi (exotic), Cabo Verde (uncommon), Cameroon (rare), Central African Republic (exotic), Comoros (anomaly), Côte d'Ivoire (rare), Djibouti (exotic), Equatorial Guinea (rare), Eritrea (uncommon), Eswatini (uncommon), Gabon (anomaly), Gambia (exotic), Ghana (uncommon), Guinea (exotic), Guinea-Bissau (anomaly), Kenya (rare), Lesotho (exotic), Liberia (rare), Madagascar (uncommon), Malawi (anomaly), Mauritius (common), Mozambique (rare), Namibia (rare), Nigeria (common), Republic of the Congo (exotic), Rwanda (rare), Senegal (rare), Seychelles (uncommon), Sierra Leone (rare), Somalia (uncommon), South Sudan (rare), São Tomé and Príncipe (anomaly), Tanzania (uncommon), Togo (anomaly), Uganda (rare), Zambia (exotic), Zimbabwe (uncommon) |
+| B only | 17 | Argentina (common), Australia (common), Bolivia (rare), Brazil (common), Canada (common), China (common), Colombia (common), India (common), Indonesia (common), Iran (common), Kazakhstan (common), Mexico (common), Mongolia (uncommon), Peru (rare), Russia (common), Saudi Arabia (common), United States (common) |
+| C only | 17 | Albania (common), Bosnia and Herzegovina (common), Croatia (common), Cyprus (common), France (common), Greece (common), Israel (common), Italy (common), Lebanon (common), Malta (common), Monaco (common), Montenegro (common), Palestine (common), Slovenia (uncommon), Spain (common), Syria (common), Türkiye (common) |
+| A·B | 8 | Angola (rare), Chad (exotic), DR Congo (common), Ethiopia (common), Mali (rare), Niger (rare), South Africa (common), Sudan (uncommon) |
+| A·C | 2 | Morocco (common), Tunisia (rare) |
+| B·C | 0 | *certified empty* |
+| A·B·C (centre) | 2 | Algeria (common), Libya (uncommon) |
+
+VOID (not scored, no penalty):
+
+- Egypt: AREA 1M KM²+: too close to the threshold to call
+- Mauritania: AREA 1M KM²+: too close to the threshold to call
+
+## EXP-36: In Europe · Area under 10,000 km² · French is an official language
+
+Difficulty: **medium** · valid answers: 88 · VOID: 3 · certified empty: none
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 34 | Albania (common), Austria (common), Belarus (common), Bosnia and Herzegovina (common), Bulgaria (uncommon), Croatia (common), Czechia (common), Denmark (common), Estonia (uncommon), Finland (common), Germany (common), Greece (common), Hungary (uncommon), Iceland (common), Ireland (uncommon), Italy (common), Latvia (uncommon), Lithuania (uncommon), Moldova (uncommon), Montenegro (common), Netherlands (common), North Macedonia (uncommon), Norway (common), Poland (common), Portugal (common), Romania (common), Russia (common), Serbia (common), Slovakia (uncommon), Slovenia (uncommon), Spain (common), Sweden (common), Ukraine (common), United Kingdom (common) |
+| B only | 24 | Antigua and Barbuda (anomaly), Bahrain (uncommon), Barbados (rare), Brunei (uncommon), Cabo Verde (uncommon), Cyprus (common), Dominica (exotic), Grenada (exotic), Kiribati (rare), Maldives (common), Marshall Islands (exotic), Micronesia (anomaly), Nauru (rare), Palau (exotic), Palestine (common), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Samoa (exotic), Singapore (common), São Tomé and Príncipe (anomaly), Tonga (exotic), Trinidad and Tobago (rare), Tuvalu (exotic) |
+| C only | 19 | Benin (rare), Burundi (exotic), Cameroon (rare), Canada (common), Central African Republic (exotic), Chad (exotic), Côte d'Ivoire (rare), DR Congo (common), Djibouti (exotic), Equatorial Guinea (rare), Gabon (anomaly), Guinea (exotic), Haiti (uncommon), Madagascar (uncommon), Republic of the Congo (exotic), Rwanda (rare), Senegal (rare), Togo (anomaly), Vanuatu (rare) |
+| A·B | 4 | Andorra (uncommon), Liechtenstein (uncommon), Malta (common), San Marino (rare) |
+| A·C | 3 | Belgium (common), France (common), Switzerland (common) |
+| B·C | 2 | Comoros (anomaly), Seychelles (uncommon) |
+| A·B·C (centre) | 2 | Luxembourg (uncommon), Monaco (common) |
+
+VOID (not scored, no penalty):
+
+- Lebanon: AREA < 10K KM²: too close to the threshold to call
+- Mauritius: FRENCH: fact unknown or contested in the source
+- Vatican City: FRENCH: fact unknown or contested in the source
+
+## EXP-37: EU member · Commonwealth member · Mediterranean coast
+
+Difficulty: **medium** · valid answers: 95 · VOID: 0 · certified empty: AB, BC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 19 | Austria (common), Belgium (common), Bulgaria (uncommon), Czechia (common), Denmark (common), Estonia (uncommon), Finland (common), Germany (common), Hungary (uncommon), Ireland (uncommon), Latvia (uncommon), Lithuania (uncommon), Luxembourg (uncommon), Netherlands (common), Poland (common), Portugal (common), Romania (common), Slovakia (uncommon), Sweden (common) |
+| B only | 54 | Antigua and Barbuda (anomaly), Australia (common), Bahamas (rare), Bangladesh (common), Barbados (rare), Belize (uncommon), Botswana (rare), Brunei (uncommon), Cameroon (rare), Canada (common), Dominica (exotic), Eswatini (uncommon), Fiji (uncommon), Gabon (anomaly), Gambia (exotic), Ghana (uncommon), Grenada (exotic), Guyana (common), India (common), Jamaica (uncommon), Kenya (rare), Kiribati (rare), Lesotho (exotic), Malawi (anomaly), Malaysia (common), Maldives (common), Mauritius (common), Mozambique (rare), Namibia (rare), Nauru (rare), New Zealand (common), Nigeria (common), Pakistan (common), Papua New Guinea (uncommon), Rwanda (rare), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Samoa (exotic), Seychelles (uncommon), Sierra Leone (rare), Singapore (common), Solomon Islands (anomaly), South Africa (common), Sri Lanka (common), Tanzania (uncommon), Togo (anomaly), Tonga (exotic), Trinidad and Tobago (rare), Tuvalu (exotic), Uganda (rare), United Kingdom (common), Vanuatu (rare), Zambia (exotic) |
+| C only | 14 | Albania (common), Algeria (common), Bosnia and Herzegovina (common), Egypt (common), Israel (common), Lebanon (common), Libya (uncommon), Monaco (common), Montenegro (common), Morocco (common), Palestine (common), Syria (common), Tunisia (rare), Türkiye (common) |
+| A·B | 0 | *certified empty* |
+| A·C | 6 | Croatia (common), France (common), Greece (common), Italy (common), Slovenia (uncommon), Spain (common) |
+| B·C | 0 | *certified empty* |
+| A·B·C (centre) | 2 | Cyprus (common), Malta (common) |
+
+## EXP-38: NATO member · Area under 50,000 km² · Mediterranean coast
+
+Difficulty: **medium** · valid answers: 95 · VOID: 3 · certified empty: none
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 16 | Bulgaria (uncommon), Canada (common), Czechia (common), Finland (common), Germany (common), Hungary (uncommon), Iceland (common), Latvia (uncommon), Lithuania (uncommon), Norway (common), Poland (common), Portugal (common), Romania (common), Sweden (common), United Kingdom (common), United States (common) |
+| B only | 52 | Andorra (uncommon), Antigua and Barbuda (anomaly), Armenia (common), Bahamas (rare), Bahrain (uncommon), Barbados (rare), Belize (uncommon), Bhutan (uncommon), Brunei (uncommon), Burundi (exotic), Cabo Verde (uncommon), Comoros (anomaly), Djibouti (exotic), Dominica (exotic), El Salvador (uncommon), Equatorial Guinea (rare), Eswatini (uncommon), Fiji (uncommon), Gambia (exotic), Grenada (exotic), Guinea-Bissau (anomaly), Haiti (uncommon), Jamaica (uncommon), Kiribati (rare), Kuwait (rare), Lesotho (exotic), Liechtenstein (uncommon), Maldives (common), Marshall Islands (exotic), Mauritius (common), Micronesia (anomaly), Moldova (uncommon), Nauru (rare), Palau (exotic), Qatar (uncommon), Rwanda (rare), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Samoa (exotic), San Marino (rare), Seychelles (uncommon), Singapore (common), Solomon Islands (anomaly), Switzerland (common), São Tomé and Príncipe (anomaly), Timor-Leste (rare), Tonga (exotic), Trinidad and Tobago (rare), Tuvalu (exotic), Vanuatu (rare), Vatican City (uncommon) |
+| C only | 6 | Algeria (common), Egypt (common), Libya (uncommon), Morocco (common), Syria (common), Tunisia (rare) |
+| A·B | 6 | Belgium (common), Denmark (common), Estonia (uncommon), Luxembourg (uncommon), Netherlands (common), North Macedonia (uncommon) |
+| A·C | 6 | Croatia (common), France (common), Greece (common), Italy (common), Spain (common), Türkiye (common) |
+| B·C | 6 | Cyprus (common), Israel (common), Lebanon (common), Malta (common), Monaco (common), Palestine (common) |
+| A·B·C (centre) | 3 | Albania (common), Montenegro (common), Slovenia (uncommon) |
+
+VOID (not scored, no penalty):
+
+- Bosnia and Herzegovina: AREA < 50K KM²: too close to the threshold to call
+- Costa Rica: AREA < 50K KM²: too close to the threshold to call
+- Slovakia: AREA < 50K KM²: too close to the threshold to call
+
+## EXP-39: EU member · Area under 10,000 km² · Crossed by the Equator
+
+Difficulty: **hard** · valid answers: 68 · VOID: 1 · certified empty: AC, ABC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 24 | Austria (common), Belgium (common), Bulgaria (uncommon), Croatia (common), Czechia (common), Denmark (common), Estonia (uncommon), Finland (common), France (common), Germany (common), Greece (common), Hungary (uncommon), Ireland (uncommon), Italy (common), Latvia (uncommon), Lithuania (uncommon), Netherlands (common), Poland (common), Portugal (common), Romania (common), Slovakia (uncommon), Slovenia (uncommon), Spain (common), Sweden (common) |
+| B only | 28 | Andorra (uncommon), Antigua and Barbuda (anomaly), Bahrain (uncommon), Barbados (rare), Brunei (uncommon), Cabo Verde (uncommon), Comoros (anomaly), Dominica (exotic), Grenada (exotic), Liechtenstein (uncommon), Marshall Islands (exotic), Mauritius (common), Micronesia (anomaly), Monaco (common), Nauru (rare), Palau (exotic), Palestine (common), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Samoa (exotic), San Marino (rare), Seychelles (uncommon), Singapore (common), Tonga (exotic), Trinidad and Tobago (rare), Tuvalu (exotic), Vatican City (uncommon) |
+| C only | 10 | Brazil (common), Colombia (common), DR Congo (common), Ecuador (rare), Gabon (anomaly), Indonesia (common), Kenya (rare), Republic of the Congo (exotic), Somalia (uncommon), Uganda (rare) |
+| A·B | 3 | Cyprus (common), Luxembourg (uncommon), Malta (common) |
+| A·C | 0 | *certified empty* |
+| B·C | 3 | Kiribati (rare), Maldives (common), São Tomé and Príncipe (anomaly) |
+| A·B·C (centre) | 0 | *certified empty* |
+
+VOID (not scored, no penalty):
+
+- Lebanon: AREA < 10K KM²: too close to the threshold to call
+
+## EXP-40: Commonwealth member · Uses the euro · French is an official language
+
+Difficulty: **hard** · valid answers: 93 · VOID: 2 · certified empty: ABC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 46 | Antigua and Barbuda (anomaly), Australia (common), Bahamas (rare), Bangladesh (common), Barbados (rare), Belize (uncommon), Botswana (rare), Brunei (uncommon), Dominica (exotic), Eswatini (uncommon), Fiji (uncommon), Gambia (exotic), Ghana (uncommon), Grenada (exotic), Guyana (common), India (common), Jamaica (uncommon), Kenya (rare), Kiribati (rare), Lesotho (exotic), Malawi (anomaly), Malaysia (common), Maldives (common), Mozambique (rare), Namibia (rare), Nauru (rare), New Zealand (common), Nigeria (common), Pakistan (common), Papua New Guinea (uncommon), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Samoa (exotic), Sierra Leone (rare), Singapore (common), Solomon Islands (anomaly), South Africa (common), Sri Lanka (common), Tanzania (uncommon), Tonga (exotic), Trinidad and Tobago (rare), Tuvalu (exotic), Uganda (rare), United Kingdom (common), Zambia (exotic) |
+| B only | 19 | Andorra (uncommon), Austria (common), Bulgaria (uncommon), Croatia (common), Estonia (uncommon), Finland (common), Germany (common), Greece (common), Ireland (uncommon), Italy (common), Latvia (uncommon), Lithuania (uncommon), Montenegro (common), Netherlands (common), Portugal (common), San Marino (rare), Slovakia (uncommon), Slovenia (uncommon), Spain (common) |
+| C only | 15 | Benin (rare), Burundi (exotic), Central African Republic (exotic), Chad (exotic), Comoros (anomaly), Côte d'Ivoire (rare), DR Congo (common), Djibouti (exotic), Equatorial Guinea (rare), Guinea (exotic), Haiti (uncommon), Madagascar (uncommon), Republic of the Congo (exotic), Senegal (rare), Switzerland (common) |
+| A·B | 2 | Cyprus (common), Malta (common) |
+| A·C | 7 | Cameroon (rare), Canada (common), Gabon (anomaly), Rwanda (rare), Seychelles (uncommon), Togo (anomaly), Vanuatu (rare) |
+| B·C | 4 | Belgium (common), France (common), Luxembourg (uncommon), Monaco (common) |
+| A·B·C (centre) | 0 | *certified empty* |
+
+VOID (not scored, no penalty):
+
+- Mauritius: FRENCH: fact unknown or contested in the source
+- Vatican City: FRENCH: fact unknown or contested in the source
+
+## EXP-41: Area under 1,000 km² · Crossed by the Equator · Spanish is an official language
+
+Difficulty: **hard** · valid answers: 52 · VOID: 1 · certified empty: AC, ABC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 22 | Andorra (uncommon), Antigua and Barbuda (anomaly), Bahrain (uncommon), Barbados (rare), Dominica (exotic), Grenada (exotic), Liechtenstein (uncommon), Malta (common), Marshall Islands (exotic), Micronesia (anomaly), Monaco (common), Nauru (rare), Palau (exotic), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), San Marino (rare), Seychelles (uncommon), Singapore (common), Tonga (exotic), Tuvalu (exotic), Vatican City (uncommon) |
+| B only | 8 | Brazil (common), DR Congo (common), Gabon (anomaly), Indonesia (common), Kenya (rare), Republic of the Congo (exotic), Somalia (uncommon), Uganda (rare) |
+| C only | 18 | Argentina (common), Bolivia (rare), Chile (uncommon), Costa Rica (rare), Cuba (uncommon), Dominican Republic (uncommon), El Salvador (uncommon), Equatorial Guinea (rare), Guatemala (rare), Honduras (exotic), Mexico (common), Nicaragua (rare), Panama (rare), Paraguay (exotic), Peru (rare), Spain (common), Uruguay (rare), Venezuela (uncommon) |
+| A·B | 2 | Kiribati (rare), Maldives (common) |
+| A·C | 0 | *certified empty* |
+| B·C | 2 | Colombia (common), Ecuador (rare) |
+| A·B·C (centre) | 0 | *certified empty* |
+
+VOID (not scored, no penalty):
+
+- São Tomé and Príncipe: AREA < 1K KM²: too close to the threshold to call
+
+## EXP-42: In Africa · Area under 10,000 km² · Portuguese is an official language
+
+Difficulty: **hard** · valid answers: 86 · VOID: 1 · certified empty: BC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 45 | Algeria (common), Benin (rare), Botswana (rare), Burkina Faso (uncommon), Burundi (exotic), Cameroon (rare), Central African Republic (exotic), Chad (exotic), Côte d'Ivoire (rare), DR Congo (common), Djibouti (exotic), Egypt (common), Eritrea (uncommon), Eswatini (uncommon), Ethiopia (common), Gabon (anomaly), Gambia (exotic), Ghana (uncommon), Guinea (exotic), Kenya (rare), Lesotho (exotic), Liberia (rare), Libya (uncommon), Madagascar (uncommon), Malawi (anomaly), Mali (rare), Mauritania (rare), Morocco (common), Namibia (rare), Niger (rare), Nigeria (common), Republic of the Congo (exotic), Rwanda (rare), Senegal (rare), Sierra Leone (rare), Somalia (uncommon), South Africa (common), South Sudan (rare), Sudan (uncommon), Tanzania (uncommon), Togo (anomaly), Tunisia (rare), Uganda (rare), Zambia (exotic), Zimbabwe (uncommon) |
+| B only | 29 | Andorra (uncommon), Antigua and Barbuda (anomaly), Bahrain (uncommon), Barbados (rare), Brunei (uncommon), Cyprus (common), Dominica (exotic), Grenada (exotic), Kiribati (rare), Liechtenstein (uncommon), Luxembourg (uncommon), Maldives (common), Malta (common), Marshall Islands (exotic), Micronesia (anomaly), Monaco (common), Nauru (rare), Palau (exotic), Palestine (common), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Samoa (exotic), San Marino (rare), Singapore (common), Tonga (exotic), Trinidad and Tobago (rare), Tuvalu (exotic), Vatican City (uncommon) |
+| C only | 3 | Brazil (common), Portugal (common), Timor-Leste (rare) |
+| A·B | 3 | Comoros (anomaly), Mauritius (common), Seychelles (uncommon) |
+| A·C | 4 | Angola (rare), Equatorial Guinea (rare), Guinea-Bissau (anomaly), Mozambique (rare) |
+| B·C | 0 | *certified empty* |
+| A·B·C (centre) | 2 | Cabo Verde (uncommon), São Tomé and Príncipe (anomaly) |
+
+VOID (not scored, no penalty):
+
+- Lebanon: AREA < 10K KM²: too close to the threshold to call
+
+## EXP-43: Fewer than 10 people per km² · Area 1 million km² or more · Spanish is an official language
+
+Difficulty: **hard** · valid answers: 48 · VOID: 3 · certified empty: AC, ABC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 6 | Botswana (rare), Central African Republic (exotic), Guyana (common), Iceland (common), Namibia (rare), Suriname (uncommon) |
+| B only | 16 | Algeria (common), Angola (rare), Brazil (common), Chad (exotic), China (common), DR Congo (common), Ethiopia (common), India (common), Indonesia (common), Iran (common), Mali (rare), Niger (rare), Saudi Arabia (common), South Africa (common), Sudan (uncommon), United States (common) |
+| C only | 15 | Chile (uncommon), Costa Rica (rare), Cuba (uncommon), Dominican Republic (uncommon), Ecuador (rare), El Salvador (uncommon), Equatorial Guinea (rare), Guatemala (rare), Honduras (exotic), Nicaragua (rare), Panama (rare), Paraguay (exotic), Spain (common), Uruguay (rare), Venezuela (uncommon) |
+| A·B | 6 | Australia (common), Canada (common), Kazakhstan (common), Libya (uncommon), Mongolia (uncommon), Russia (common) |
+| A·C | 0 | *certified empty* |
+| B·C | 5 | Argentina (common), Bolivia (rare), Colombia (common), Mexico (common), Peru (rare) |
+| A·B·C (centre) | 0 | *certified empty* |
+
+VOID (not scored, no penalty):
+
+- Egypt: AREA 1M KM²+: too close to the threshold to call
+- Gabon: DENSITY < 10: too close to the threshold to call
+- Mauritania: AREA 1M KM²+: too close to the threshold to call
+
+## EXP-44: Island country · NATO member · French is an official language
+
+Difficulty: **hard** · valid answers: 92 · VOID: 3 · certified empty: ABC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 38 | Antigua and Barbuda (anomaly), Bahamas (rare), Bahrain (uncommon), Barbados (rare), Brunei (uncommon), Cabo Verde (uncommon), Cuba (uncommon), Cyprus (common), Dominica (exotic), Dominican Republic (uncommon), Fiji (uncommon), Grenada (exotic), Indonesia (common), Ireland (uncommon), Jamaica (uncommon), Japan (common), Kiribati (rare), Maldives (common), Malta (common), Marshall Islands (exotic), Micronesia (anomaly), Nauru (rare), New Zealand (common), Palau (exotic), Papua New Guinea (uncommon), Philippines (common), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Samoa (exotic), Singapore (common), Solomon Islands (anomaly), Sri Lanka (common), São Tomé and Príncipe (anomaly), Timor-Leste (rare), Tonga (exotic), Trinidad and Tobago (rare), Tuvalu (exotic) |
+| B only | 26 | Albania (common), Bulgaria (uncommon), Croatia (common), Czechia (common), Denmark (common), Estonia (uncommon), Finland (common), Germany (common), Greece (common), Hungary (uncommon), Italy (common), Latvia (uncommon), Lithuania (uncommon), Montenegro (common), Netherlands (common), North Macedonia (uncommon), Norway (common), Poland (common), Portugal (common), Romania (common), Slovakia (uncommon), Slovenia (uncommon), Spain (common), Sweden (common), Türkiye (common), United States (common) |
+| C only | 17 | Benin (rare), Burundi (exotic), Cameroon (rare), Central African Republic (exotic), Chad (exotic), Côte d'Ivoire (rare), DR Congo (common), Djibouti (exotic), Equatorial Guinea (rare), Gabon (anomaly), Guinea (exotic), Monaco (common), Republic of the Congo (exotic), Rwanda (rare), Senegal (rare), Switzerland (common), Togo (anomaly) |
+| A·B | 2 | Iceland (common), United Kingdom (common) |
+| A·C | 5 | Comoros (anomaly), Haiti (uncommon), Madagascar (uncommon), Seychelles (uncommon), Vanuatu (rare) |
+| B·C | 4 | Belgium (common), Canada (common), France (common), Luxembourg (uncommon) |
+| A·B·C (centre) | 0 | *certified empty* |
+
+VOID (not scored, no penalty):
+
+- Australia: ISLAND: fact unknown or contested in the source
+- Mauritius: FRENCH: fact unknown or contested in the source
+- Vatican City: FRENCH: fact unknown or contested in the source
+
+## EXP-45: In Western Europe · Mediterranean coast · French is an official language
+
+Difficulty: **medium** · valid answers: 50 · VOID: 2 · certified empty: AB, BC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 4 | Austria (common), Germany (common), Liechtenstein (uncommon), Netherlands (common) |
+| B only | 20 | Albania (common), Algeria (common), Bosnia and Herzegovina (common), Croatia (common), Cyprus (common), Egypt (common), Greece (common), Israel (common), Italy (common), Lebanon (common), Libya (uncommon), Malta (common), Montenegro (common), Morocco (common), Palestine (common), Slovenia (uncommon), Spain (common), Syria (common), Tunisia (rare), Türkiye (common) |
+| C only | 21 | Benin (rare), Burundi (exotic), Cameroon (rare), Canada (common), Central African Republic (exotic), Chad (exotic), Comoros (anomaly), Côte d'Ivoire (rare), DR Congo (common), Djibouti (exotic), Equatorial Guinea (rare), Gabon (anomaly), Guinea (exotic), Haiti (uncommon), Madagascar (uncommon), Republic of the Congo (exotic), Rwanda (rare), Senegal (rare), Seychelles (uncommon), Togo (anomaly), Vanuatu (rare) |
+| A·B | 0 | *certified empty* |
+| A·C | 3 | Belgium (common), Luxembourg (uncommon), Switzerland (common) |
+| B·C | 0 | *certified empty* |
+| A·B·C (centre) | 2 | France (common), Monaco (common) |
+
+VOID (not scored, no penalty):
+
+- Mauritius: FRENCH: fact unknown or contested in the source
+- Vatican City: FRENCH: fact unknown or contested in the source
+
+## EXP-46: NATO member · Crossed by the Equator · English is an official language
+
+Difficulty: **hard** · valid answers: 97 · VOID: 1 · certified empty: AB, ABC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 29 | Albania (common), Belgium (common), Bulgaria (uncommon), Croatia (common), Czechia (common), Denmark (common), Estonia (uncommon), Finland (common), France (common), Germany (common), Greece (common), Hungary (uncommon), Iceland (common), Italy (common), Latvia (uncommon), Lithuania (uncommon), Luxembourg (uncommon), Montenegro (common), Netherlands (common), North Macedonia (uncommon), Norway (common), Poland (common), Portugal (common), Romania (common), Slovakia (uncommon), Slovenia (uncommon), Spain (common), Sweden (common), Türkiye (common) |
+| B only | 10 | Brazil (common), Colombia (common), DR Congo (common), Ecuador (rare), Gabon (anomaly), Indonesia (common), Maldives (common), Republic of the Congo (exotic), Somalia (uncommon), São Tomé and Príncipe (anomaly) |
+| C only | 52 | Antigua and Barbuda (anomaly), Australia (common), Bahamas (rare), Barbados (rare), Belize (uncommon), Botswana (rare), Burundi (exotic), Cameroon (rare), Dominica (exotic), Eswatini (uncommon), Fiji (uncommon), Gambia (exotic), Ghana (uncommon), Grenada (exotic), Guyana (common), India (common), Ireland (uncommon), Jamaica (uncommon), Lesotho (exotic), Liberia (rare), Malawi (anomaly), Malta (common), Marshall Islands (exotic), Mauritius (common), Micronesia (anomaly), Namibia (rare), Nauru (rare), New Zealand (common), Nigeria (common), Pakistan (common), Palau (exotic), Papua New Guinea (uncommon), Philippines (common), Rwanda (rare), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Samoa (exotic), Seychelles (uncommon), Sierra Leone (rare), Singapore (common), Solomon Islands (anomaly), South Africa (common), South Sudan (rare), Sudan (uncommon), Tanzania (uncommon), Tonga (exotic), Trinidad and Tobago (rare), Tuvalu (exotic), Vanuatu (rare), Zambia (exotic), Zimbabwe (uncommon) |
+| A·B | 0 | *certified empty* |
+| A·C | 3 | Canada (common), United Kingdom (common), United States (common) |
+| B·C | 3 | Kenya (rare), Kiribati (rare), Uganda (rare) |
+| A·B·C (centre) | 0 | *certified empty* |
+
+VOID (not scored, no penalty):
+
+- Eritrea: ENGLISH: fact unknown or contested in the source
+
+## EXP-47: Island country · Uses the euro · Baltic Sea coast
+
+Difficulty: **hard** · valid answers: 73 · VOID: 1 · certified empty: AC, ABC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 43 | Antigua and Barbuda (anomaly), Bahamas (rare), Bahrain (uncommon), Barbados (rare), Brunei (uncommon), Cabo Verde (uncommon), Comoros (anomaly), Cuba (uncommon), Dominica (exotic), Dominican Republic (uncommon), Fiji (uncommon), Grenada (exotic), Haiti (uncommon), Iceland (common), Indonesia (common), Jamaica (uncommon), Japan (common), Kiribati (rare), Madagascar (uncommon), Maldives (common), Marshall Islands (exotic), Mauritius (common), Micronesia (anomaly), Nauru (rare), New Zealand (common), Palau (exotic), Papua New Guinea (uncommon), Philippines (common), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Samoa (exotic), Seychelles (uncommon), Singapore (common), Solomon Islands (anomaly), Sri Lanka (common), São Tomé and Príncipe (anomaly), Timor-Leste (rare), Tonga (exotic), Trinidad and Tobago (rare), Tuvalu (exotic), United Kingdom (common), Vanuatu (rare) |
+| B only | 18 | Andorra (uncommon), Austria (common), Belgium (common), Bulgaria (uncommon), Croatia (common), France (common), Greece (common), Italy (common), Luxembourg (uncommon), Monaco (common), Montenegro (common), Netherlands (common), Portugal (common), San Marino (rare), Slovakia (uncommon), Slovenia (uncommon), Spain (common), Vatican City (uncommon) |
+| C only | 4 | Denmark (common), Poland (common), Russia (common), Sweden (common) |
+| A·B | 3 | Cyprus (common), Ireland (uncommon), Malta (common) |
+| A·C | 0 | *certified empty* |
+| B·C | 5 | Estonia (uncommon), Finland (common), Germany (common), Latvia (uncommon), Lithuania (uncommon) |
+| A·B·C (centre) | 0 | *certified empty* |
+
+VOID (not scored, no penalty):
+
+- Australia: ISLAND: fact unknown or contested in the source
+
+## EXP-48: Island country · Mediterranean coast · Portuguese is an official language
+
+Difficulty: **hard** · valid answers: 72 · VOID: 1 · certified empty: BC, ABC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 41 | Antigua and Barbuda (anomaly), Bahamas (rare), Bahrain (uncommon), Barbados (rare), Brunei (uncommon), Comoros (anomaly), Cuba (uncommon), Dominica (exotic), Dominican Republic (uncommon), Fiji (uncommon), Grenada (exotic), Haiti (uncommon), Iceland (common), Indonesia (common), Ireland (uncommon), Jamaica (uncommon), Japan (common), Kiribati (rare), Madagascar (uncommon), Maldives (common), Marshall Islands (exotic), Mauritius (common), Micronesia (anomaly), Nauru (rare), New Zealand (common), Palau (exotic), Papua New Guinea (uncommon), Philippines (common), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Samoa (exotic), Seychelles (uncommon), Singapore (common), Solomon Islands (anomaly), Sri Lanka (common), Tonga (exotic), Trinidad and Tobago (rare), Tuvalu (exotic), United Kingdom (common), Vanuatu (rare) |
+| B only | 20 | Albania (common), Algeria (common), Bosnia and Herzegovina (common), Croatia (common), Egypt (common), France (common), Greece (common), Israel (common), Italy (common), Lebanon (common), Libya (uncommon), Monaco (common), Montenegro (common), Morocco (common), Palestine (common), Slovenia (uncommon), Spain (common), Syria (common), Tunisia (rare), Türkiye (common) |
+| C only | 6 | Angola (rare), Brazil (common), Equatorial Guinea (rare), Guinea-Bissau (anomaly), Mozambique (rare), Portugal (common) |
+| A·B | 2 | Cyprus (common), Malta (common) |
+| A·C | 3 | Cabo Verde (uncommon), São Tomé and Príncipe (anomaly), Timor-Leste (rare) |
+| B·C | 0 | *certified empty* |
+| A·B·C (centre) | 0 | *certified empty* |
+
+VOID (not scored, no penalty):
+
+- Australia: ISLAND: fact unknown or contested in the source
+
+## EXP-49: Drives on the left · Area 1 million km² or more · Crossed by the Tropic of Capricorn
+
+Difficulty: **medium** · valid answers: 79 · VOID: 3 · certified empty: none
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 46 | Antigua and Barbuda (anomaly), Bahamas (rare), Bangladesh (common), Barbados (rare), Bhutan (uncommon), Brunei (uncommon), Cyprus (common), Dominica (exotic), Eswatini (uncommon), Fiji (uncommon), Grenada (exotic), Guyana (common), Ireland (uncommon), Jamaica (uncommon), Japan (common), Kenya (rare), Kiribati (rare), Lesotho (exotic), Malawi (anomaly), Malaysia (common), Maldives (common), Malta (common), Mauritius (common), Nauru (rare), Nepal (common), New Zealand (common), Pakistan (common), Papua New Guinea (uncommon), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Samoa (exotic), Seychelles (uncommon), Singapore (common), Solomon Islands (anomaly), Sri Lanka (common), Suriname (uncommon), Tanzania (uncommon), Thailand (common), Timor-Leste (rare), Trinidad and Tobago (rare), Tuvalu (exotic), Uganda (rare), United Kingdom (common), Zambia (exotic), Zimbabwe (uncommon) |
+| B only | 21 | Algeria (common), Angola (rare), Bolivia (rare), Canada (common), Chad (exotic), China (common), Colombia (common), DR Congo (common), Ethiopia (common), Iran (common), Kazakhstan (common), Libya (uncommon), Mali (rare), Mexico (common), Mongolia (uncommon), Niger (rare), Peru (rare), Russia (common), Saudi Arabia (common), Sudan (uncommon), United States (common) |
+| C only | 3 | Chile (uncommon), Madagascar (uncommon), Paraguay (exotic) |
+| A·B | 2 | India (common), Indonesia (common) |
+| A·C | 3 | Botswana (rare), Mozambique (rare), Namibia (rare) |
+| B·C | 2 | Argentina (common), Brazil (common) |
+| A·B·C (centre) | 2 | Australia (common), South Africa (common) |
+
+VOID (not scored, no penalty):
+
+- Egypt: AREA 1M KM²+: too close to the threshold to call
+- Mauritania: AREA 1M KM²+: too close to the threshold to call
+- Tonga: TROPIC OF CAPRICORN: fact unknown or contested in the source
+
+## EXP-50: EU member · Fewer than 10 people per km² · French is an official language
+
+Difficulty: **hard** · valid answers: 60 · VOID: 3 · certified empty: AB, ABC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 24 | Austria (common), Bulgaria (uncommon), Croatia (common), Cyprus (common), Czechia (common), Denmark (common), Estonia (uncommon), Finland (common), Germany (common), Greece (common), Hungary (uncommon), Ireland (uncommon), Italy (common), Latvia (uncommon), Lithuania (uncommon), Malta (common), Netherlands (common), Poland (common), Portugal (common), Romania (common), Slovakia (uncommon), Slovenia (uncommon), Spain (common), Sweden (common) |
+| B only | 11 | Australia (common), Botswana (rare), Guyana (common), Iceland (common), Kazakhstan (common), Libya (uncommon), Mauritania (rare), Mongolia (uncommon), Namibia (rare), Russia (common), Suriname (uncommon) |
+| C only | 20 | Benin (rare), Burundi (exotic), Cameroon (rare), Chad (exotic), Comoros (anomaly), Côte d'Ivoire (rare), DR Congo (common), Djibouti (exotic), Equatorial Guinea (rare), Guinea (exotic), Haiti (uncommon), Madagascar (uncommon), Monaco (common), Republic of the Congo (exotic), Rwanda (rare), Senegal (rare), Seychelles (uncommon), Switzerland (common), Togo (anomaly), Vanuatu (rare) |
+| A·B | 0 | *certified empty* |
+| A·C | 3 | Belgium (common), France (common), Luxembourg (uncommon) |
+| B·C | 2 | Canada (common), Central African Republic (exotic) |
+| A·B·C (centre) | 0 | *certified empty* |
+
+VOID (not scored, no penalty):
+
+- Gabon: DENSITY < 10: too close to the threshold to call
+- Mauritius: FRENCH: fact unknown or contested in the source
+- Vatican City: FRENCH: fact unknown or contested in the source
+
+## EXP-51: Population under 1 million · Fewer than 10 people per km² · Portuguese is an official language
+
+Difficulty: **hard** · valid answers: 54 · VOID: 2 · certified empty: BC, ABC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 32 | Andorra (uncommon), Antigua and Barbuda (anomaly), Bahamas (rare), Barbados (rare), Belize (uncommon), Bhutan (uncommon), Brunei (uncommon), Comoros (anomaly), Dominica (exotic), Grenada (exotic), Kiribati (rare), Liechtenstein (uncommon), Luxembourg (uncommon), Maldives (common), Malta (common), Marshall Islands (exotic), Micronesia (anomaly), Monaco (common), Montenegro (common), Nauru (rare), Palau (exotic), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Samoa (exotic), San Marino (rare), Seychelles (uncommon), Solomon Islands (anomaly), Tonga (exotic), Tuvalu (exotic), Vanuatu (rare), Vatican City (uncommon) |
+| B only | 10 | Australia (common), Botswana (rare), Canada (common), Central African Republic (exotic), Kazakhstan (common), Libya (uncommon), Mauritania (rare), Mongolia (uncommon), Namibia (rare), Russia (common) |
+| C only | 7 | Angola (rare), Brazil (common), Equatorial Guinea (rare), Guinea-Bissau (anomaly), Mozambique (rare), Portugal (common), Timor-Leste (rare) |
+| A·B | 3 | Guyana (common), Iceland (common), Suriname (uncommon) |
+| A·C | 2 | Cabo Verde (uncommon), São Tomé and Príncipe (anomaly) |
+| B·C | 0 | *certified empty* |
+| A·B·C (centre) | 0 | *certified empty* |
+
+VOID (not scored, no penalty):
+
+- Fiji: POP < 1M: too close to the threshold to call
+- Gabon: DENSITY < 10: too close to the threshold to call
+
+## EXP-52: Uses the euro · Area 1 million km² or more · English is an official language
+
+Difficulty: **hard** · valid answers: 103 · VOID: 3 · certified empty: AB, ABC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 24 | Andorra (uncommon), Austria (common), Belgium (common), Bulgaria (uncommon), Croatia (common), Cyprus (common), Estonia (uncommon), Finland (common), France (common), Germany (common), Greece (common), Italy (common), Latvia (uncommon), Lithuania (uncommon), Luxembourg (uncommon), Monaco (common), Montenegro (common), Netherlands (common), Portugal (common), San Marino (rare), Slovakia (uncommon), Slovenia (uncommon), Spain (common), Vatican City (uncommon) |
+| B only | 21 | Algeria (common), Angola (rare), Argentina (common), Bolivia (rare), Brazil (common), Chad (exotic), China (common), Colombia (common), DR Congo (common), Ethiopia (common), Indonesia (common), Iran (common), Kazakhstan (common), Libya (uncommon), Mali (rare), Mexico (common), Mongolia (uncommon), Niger (rare), Peru (rare), Russia (common), Saudi Arabia (common) |
+| C only | 50 | Antigua and Barbuda (anomaly), Bahamas (rare), Barbados (rare), Belize (uncommon), Botswana (rare), Burundi (exotic), Cameroon (rare), Dominica (exotic), Eswatini (uncommon), Fiji (uncommon), Gambia (exotic), Ghana (uncommon), Grenada (exotic), Guyana (common), Jamaica (uncommon), Kenya (rare), Kiribati (rare), Lesotho (exotic), Liberia (rare), Malawi (anomaly), Marshall Islands (exotic), Mauritius (common), Micronesia (anomaly), Namibia (rare), Nauru (rare), New Zealand (common), Nigeria (common), Pakistan (common), Palau (exotic), Papua New Guinea (uncommon), Philippines (common), Rwanda (rare), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Samoa (exotic), Seychelles (uncommon), Sierra Leone (rare), Singapore (common), Solomon Islands (anomaly), South Sudan (rare), Tanzania (uncommon), Tonga (exotic), Trinidad and Tobago (rare), Tuvalu (exotic), Uganda (rare), United Kingdom (common), Vanuatu (rare), Zambia (exotic), Zimbabwe (uncommon) |
+| A·B | 0 | *certified empty* |
+| A·C | 2 | Ireland (uncommon), Malta (common) |
+| B·C | 6 | Australia (common), Canada (common), India (common), South Africa (common), Sudan (uncommon), United States (common) |
+| A·B·C (centre) | 0 | *certified empty* |
+
+VOID (not scored, no penalty):
+
+- Egypt: AREA 1M KM²+: too close to the threshold to call
+- Eritrea: ENGLISH: fact unknown or contested in the source
+- Mauritania: AREA 1M KM²+: too close to the threshold to call
+
+## EXP-53: Area 1 million km² or more · Crossed by the Tropic of Cancer · Portuguese is an official language
+
+Difficulty: **hard** · valid answers: 38 · VOID: 3 · certified empty: BC, ABC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 16 | Argentina (common), Australia (common), Bolivia (rare), Canada (common), Colombia (common), DR Congo (common), Ethiopia (common), Indonesia (common), Iran (common), Kazakhstan (common), Mongolia (uncommon), Peru (rare), Russia (common), South Africa (common), Sudan (uncommon), United States (common) |
+| B only | 5 | Bahamas (rare), Bangladesh (common), Myanmar (common), Oman (uncommon), United Arab Emirates (common) |
+| C only | 7 | Cabo Verde (uncommon), Equatorial Guinea (rare), Guinea-Bissau (anomaly), Mozambique (rare), Portugal (common), São Tomé and Príncipe (anomaly), Timor-Leste (rare) |
+| A·B | 8 | Algeria (common), China (common), India (common), Libya (uncommon), Mali (rare), Mexico (common), Niger (rare), Saudi Arabia (common) |
+| A·C | 2 | Angola (rare), Brazil (common) |
+| B·C | 0 | *certified empty* |
+| A·B·C (centre) | 0 | *certified empty* |
+
+VOID (not scored, no penalty):
+
+- Chad: TROPIC OF CANCER: fact unknown or contested in the source
+- Egypt: AREA 1M KM²+: too close to the threshold to call
+- Mauritania: AREA 1M KM²+: too close to the threshold to call
+
+## EXP-54: Population under 1 million · Area 1 million km² or more · Crossed by the Equator
+
+Difficulty: **hard** · valid answers: 70 · VOID: 3 · certified empty: AB, ABC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 34 | Andorra (uncommon), Antigua and Barbuda (anomaly), Bahamas (rare), Barbados (rare), Belize (uncommon), Bhutan (uncommon), Brunei (uncommon), Cabo Verde (uncommon), Comoros (anomaly), Dominica (exotic), Grenada (exotic), Guyana (common), Iceland (common), Liechtenstein (uncommon), Luxembourg (uncommon), Malta (common), Marshall Islands (exotic), Micronesia (anomaly), Monaco (common), Montenegro (common), Nauru (rare), Palau (exotic), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Samoa (exotic), San Marino (rare), Seychelles (uncommon), Solomon Islands (anomaly), Suriname (uncommon), Tonga (exotic), Tuvalu (exotic), Vanuatu (rare), Vatican City (uncommon) |
+| B only | 23 | Algeria (common), Angola (rare), Argentina (common), Australia (common), Bolivia (rare), Canada (common), Chad (exotic), China (common), Ethiopia (common), India (common), Iran (common), Kazakhstan (common), Libya (uncommon), Mali (rare), Mexico (common), Mongolia (uncommon), Niger (rare), Peru (rare), Russia (common), Saudi Arabia (common), South Africa (common), Sudan (uncommon), United States (common) |
+| C only | 6 | Ecuador (rare), Gabon (anomaly), Kenya (rare), Republic of the Congo (exotic), Somalia (uncommon), Uganda (rare) |
+| A·B | 0 | *certified empty* |
+| A·C | 3 | Kiribati (rare), Maldives (common), São Tomé and Príncipe (anomaly) |
+| B·C | 4 | Brazil (common), Colombia (common), DR Congo (common), Indonesia (common) |
+| A·B·C (centre) | 0 | *certified empty* |
+
+VOID (not scored, no penalty):
+
+- Egypt: AREA 1M KM²+: too close to the threshold to call
+- Fiji: POP < 1M: too close to the threshold to call
+- Mauritania: AREA 1M KM²+: too close to the threshold to call
+
+## EXP-55: EU member · Crossed by the Tropic of Capricorn · English is an official language
+
+Difficulty: **hard** · valid answers: 88 · VOID: 2 · certified empty: AB, ABC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 25 | Austria (common), Belgium (common), Bulgaria (uncommon), Croatia (common), Cyprus (common), Czechia (common), Denmark (common), Estonia (uncommon), Finland (common), France (common), Germany (common), Greece (common), Hungary (uncommon), Italy (common), Latvia (uncommon), Lithuania (uncommon), Luxembourg (uncommon), Netherlands (common), Poland (common), Portugal (common), Romania (common), Slovakia (uncommon), Slovenia (uncommon), Spain (common), Sweden (common) |
+| B only | 6 | Argentina (common), Brazil (common), Chile (uncommon), Madagascar (uncommon), Mozambique (rare), Paraguay (exotic) |
+| C only | 51 | Antigua and Barbuda (anomaly), Bahamas (rare), Barbados (rare), Belize (uncommon), Burundi (exotic), Cameroon (rare), Canada (common), Dominica (exotic), Eswatini (uncommon), Fiji (uncommon), Gambia (exotic), Ghana (uncommon), Grenada (exotic), Guyana (common), India (common), Jamaica (uncommon), Kenya (rare), Kiribati (rare), Lesotho (exotic), Liberia (rare), Malawi (anomaly), Marshall Islands (exotic), Mauritius (common), Micronesia (anomaly), Nauru (rare), New Zealand (common), Nigeria (common), Pakistan (common), Palau (exotic), Papua New Guinea (uncommon), Philippines (common), Rwanda (rare), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Samoa (exotic), Seychelles (uncommon), Sierra Leone (rare), Singapore (common), Solomon Islands (anomaly), South Sudan (rare), Sudan (uncommon), Tanzania (uncommon), Trinidad and Tobago (rare), Tuvalu (exotic), Uganda (rare), United Kingdom (common), United States (common), Vanuatu (rare), Zambia (exotic), Zimbabwe (uncommon) |
+| A·B | 0 | *certified empty* |
+| A·C | 2 | Ireland (uncommon), Malta (common) |
+| B·C | 4 | Australia (common), Botswana (rare), Namibia (rare), South Africa (common) |
+| A·B·C (centre) | 0 | *certified empty* |
+
+VOID (not scored, no penalty):
+
+- Eritrea: ENGLISH: fact unknown or contested in the source
+- Tonga: TROPIC OF CAPRICORN: fact unknown or contested in the source
+
+## EXP-56: Fewer than 10 people per km² · Crossed by the Tropic of Cancer · English is an official language
+
+Difficulty: **hard** · valid answers: 77 · VOID: 3 · certified empty: ABC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 6 | Central African Republic (exotic), Iceland (common), Kazakhstan (common), Mongolia (uncommon), Russia (common), Suriname (uncommon) |
+| B only | 11 | Algeria (common), Bangladesh (common), China (common), Egypt (common), Mali (rare), Mexico (common), Myanmar (common), Niger (rare), Oman (uncommon), Saudi Arabia (common), United Arab Emirates (common) |
+| C only | 51 | Antigua and Barbuda (anomaly), Barbados (rare), Belize (uncommon), Burundi (exotic), Cameroon (rare), Dominica (exotic), Eswatini (uncommon), Fiji (uncommon), Gambia (exotic), Ghana (uncommon), Grenada (exotic), Ireland (uncommon), Jamaica (uncommon), Kenya (rare), Kiribati (rare), Lesotho (exotic), Liberia (rare), Malawi (anomaly), Malta (common), Marshall Islands (exotic), Mauritius (common), Micronesia (anomaly), Nauru (rare), New Zealand (common), Nigeria (common), Pakistan (common), Palau (exotic), Papua New Guinea (uncommon), Philippines (common), Rwanda (rare), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Samoa (exotic), Seychelles (uncommon), Sierra Leone (rare), Singapore (common), Solomon Islands (anomaly), South Africa (common), South Sudan (rare), Sudan (uncommon), Tanzania (uncommon), Tonga (exotic), Trinidad and Tobago (rare), Tuvalu (exotic), Uganda (rare), United Kingdom (common), United States (common), Vanuatu (rare), Zambia (exotic), Zimbabwe (uncommon) |
+| A·B | 2 | Libya (uncommon), Mauritania (rare) |
+| A·C | 5 | Australia (common), Botswana (rare), Canada (common), Guyana (common), Namibia (rare) |
+| B·C | 2 | Bahamas (rare), India (common) |
+| A·B·C (centre) | 0 | *certified empty* |
+
+VOID (not scored, no penalty):
+
+- Chad: TROPIC OF CANCER: fact unknown or contested in the source
+- Eritrea: ENGLISH: fact unknown or contested in the source
+- Gabon: DENSITY < 10: too close to the threshold to call
+
+## EXP-57: NATO member · Fewer than 10 people per km² · Crossed by the Tropic of Capricorn
+
+Difficulty: **hard** · valid answers: 50 · VOID: 2 · certified empty: AC, ABC
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 30 | Albania (common), Belgium (common), Bulgaria (uncommon), Croatia (common), Czechia (common), Denmark (common), Estonia (uncommon), Finland (common), France (common), Germany (common), Greece (common), Hungary (uncommon), Italy (common), Latvia (uncommon), Lithuania (uncommon), Luxembourg (uncommon), Montenegro (common), Netherlands (common), North Macedonia (uncommon), Norway (common), Poland (common), Portugal (common), Romania (common), Slovakia (uncommon), Slovenia (uncommon), Spain (common), Sweden (common), Türkiye (common), United Kingdom (common), United States (common) |
+| B only | 8 | Central African Republic (exotic), Guyana (common), Kazakhstan (common), Libya (uncommon), Mauritania (rare), Mongolia (uncommon), Russia (common), Suriname (uncommon) |
+| C only | 7 | Argentina (common), Brazil (common), Chile (uncommon), Madagascar (uncommon), Mozambique (rare), Paraguay (exotic), South Africa (common) |
+| A·B | 2 | Canada (common), Iceland (common) |
+| A·C | 0 | *certified empty* |
+| B·C | 3 | Australia (common), Botswana (rare), Namibia (rare) |
+| A·B·C (centre) | 0 | *certified empty* |
+
+VOID (not scored, no penalty):
+
+- Gabon: DENSITY < 10: too close to the threshold to call
+- Tonga: TROPIC OF CAPRICORN: fact unknown or contested in the source
+
