@@ -5442,5 +5442,3652 @@
    "kind": "policy",
    "label": "Fish"
   }
+ ],
+ "food": [
+  {
+   "input": "Acai",
+   "kind": "entity",
+   "id": "acai"
+  },
+  {
+   "input": "acai berry",
+   "kind": "entity",
+   "id": "acai"
+  },
+  {
+   "input": "acais",
+   "kind": "entity",
+   "id": "acai"
+  },
+  {
+   "input": "Agave",
+   "kind": "entity",
+   "id": "agave"
+  },
+  {
+   "input": "agaves",
+   "kind": "entity",
+   "id": "agave"
+  },
+  {
+   "input": "blue agave",
+   "kind": "entity",
+   "id": "agave"
+  },
+  {
+   "input": "Allspice",
+   "kind": "entity",
+   "id": "allspice"
+  },
+  {
+   "input": "allspices",
+   "kind": "entity",
+   "id": "allspice"
+  },
+  {
+   "input": "pimento",
+   "kind": "entity",
+   "id": "allspice"
+  },
+  {
+   "input": "alslpice",
+   "kind": "entity",
+   "id": "allspice"
+  },
+  {
+   "input": "Almond",
+   "kind": "entity",
+   "id": "almond"
+  },
+  {
+   "input": "almonds",
+   "kind": "entity",
+   "id": "almond"
+  },
+  {
+   "input": "alomnd",
+   "kind": "entity",
+   "id": "almond"
+  },
+  {
+   "input": "Anise",
+   "kind": "entity",
+   "id": "anise"
+  },
+  {
+   "input": "aniseed",
+   "kind": "entity",
+   "id": "anise"
+  },
+  {
+   "input": "anises",
+   "kind": "entity",
+   "id": "anise"
+  },
+  {
+   "input": "Apple",
+   "kind": "entity",
+   "id": "apple"
+  },
+  {
+   "input": "apples",
+   "kind": "entity",
+   "id": "apple"
+  },
+  {
+   "input": "Apricot",
+   "kind": "entity",
+   "id": "apricot"
+  },
+  {
+   "input": "apricots",
+   "kind": "entity",
+   "id": "apricot"
+  },
+  {
+   "input": "apircot",
+   "kind": "entity",
+   "id": "apricot"
+  },
+  {
+   "input": "Artichoke",
+   "kind": "entity",
+   "id": "artichoke"
+  },
+  {
+   "input": "artichokes",
+   "kind": "entity",
+   "id": "artichoke"
+  },
+  {
+   "input": "globe artichoke",
+   "kind": "entity",
+   "id": "artichoke"
+  },
+  {
+   "input": "aritchoke",
+   "kind": "entity",
+   "id": "artichoke"
+  },
+  {
+   "input": "Asparagus",
+   "kind": "entity",
+   "id": "asparagus"
+  },
+  {
+   "input": "asparaguses",
+   "kind": "entity",
+   "id": "asparagus"
+  },
+  {
+   "input": "asapragus",
+   "kind": "entity",
+   "id": "asparagus"
+  },
+  {
+   "input": "Aubergine",
+   "kind": "entity",
+   "id": "aubergine"
+  },
+  {
+   "input": "aubergines",
+   "kind": "entity",
+   "id": "aubergine"
+  },
+  {
+   "input": "brinjal",
+   "kind": "entity",
+   "id": "aubergine"
+  },
+  {
+   "input": "eggplant",
+   "kind": "entity",
+   "id": "aubergine"
+  },
+  {
+   "input": "auebrgine",
+   "kind": "entity",
+   "id": "aubergine"
+  },
+  {
+   "input": "Avocado",
+   "kind": "entity",
+   "id": "avocado"
+  },
+  {
+   "input": "avocadoes",
+   "kind": "entity",
+   "id": "avocado"
+  },
+  {
+   "input": "avocados",
+   "kind": "entity",
+   "id": "avocado"
+  },
+  {
+   "input": "avcoado",
+   "kind": "entity",
+   "id": "avocado"
+  },
+  {
+   "input": "Bamboo shoot",
+   "kind": "entity",
+   "id": "bamboo shoot"
+  },
+  {
+   "input": "bamboo",
+   "kind": "entity",
+   "id": "bamboo shoot"
+  },
+  {
+   "input": "bamboo shoots",
+   "kind": "entity",
+   "id": "bamboo shoot"
+  },
+  {
+   "input": "babmooshoot",
+   "kind": "entity",
+   "id": "bamboo shoot"
+  },
+  {
+   "input": "Banana",
+   "kind": "entity",
+   "id": "banana"
+  },
+  {
+   "input": "bananas",
+   "kind": "entity",
+   "id": "banana"
+  },
+  {
+   "input": "baanna",
+   "kind": "entity",
+   "id": "banana"
+  },
+  {
+   "input": "Barley",
+   "kind": "entity",
+   "id": "barley"
+  },
+  {
+   "input": "barleys",
+   "kind": "entity",
+   "id": "barley"
+  },
+  {
+   "input": "balrey",
+   "kind": "entity",
+   "id": "barley"
+  },
+  {
+   "input": "Basil",
+   "kind": "entity",
+   "id": "basil"
+  },
+  {
+   "input": "basils",
+   "kind": "entity",
+   "id": "basil"
+  },
+  {
+   "input": "Bay leaf",
+   "kind": "entity",
+   "id": "bay leaf"
+  },
+  {
+   "input": "bay",
+   "kind": "entity",
+   "id": "bay leaf"
+  },
+  {
+   "input": "bay leafs",
+   "kind": "entity",
+   "id": "bay leaf"
+  },
+  {
+   "input": "bay leaves",
+   "kind": "entity",
+   "id": "bay leaf"
+  },
+  {
+   "input": "balyeaf",
+   "kind": "entity",
+   "id": "bay leaf"
+  },
+  {
+   "input": "Beetroot",
+   "kind": "entity",
+   "id": "beetroot"
+  },
+  {
+   "input": "beet",
+   "kind": "entity",
+   "id": "beetroot"
+  },
+  {
+   "input": "beetroots",
+   "kind": "entity",
+   "id": "beetroot"
+  },
+  {
+   "input": "beteroot",
+   "kind": "entity",
+   "id": "beetroot"
+  },
+  {
+   "input": "Bell pepper",
+   "kind": "entity",
+   "id": "bell pepper"
+  },
+  {
+   "input": "bell peppers",
+   "kind": "entity",
+   "id": "bell pepper"
+  },
+  {
+   "input": "capsicum",
+   "kind": "entity",
+   "id": "bell pepper"
+  },
+  {
+   "input": "green pepper",
+   "kind": "entity",
+   "id": "bell pepper"
+  },
+  {
+   "input": "bellpepper",
+   "kind": "entity",
+   "id": "bell pepper"
+  },
+  {
+   "input": "Bilberry",
+   "kind": "entity",
+   "id": "bilberry"
+  },
+  {
+   "input": "bilberries",
+   "kind": "entity",
+   "id": "bilberry"
+  },
+  {
+   "input": "whortleberry",
+   "kind": "entity",
+   "id": "bilberry"
+  },
+  {
+   "input": "biblerry",
+   "kind": "entity",
+   "id": "bilberry"
+  },
+  {
+   "input": "Bitter melon",
+   "kind": "entity",
+   "id": "bitter melon"
+  },
+  {
+   "input": "bitter gourd",
+   "kind": "entity",
+   "id": "bitter melon"
+  },
+  {
+   "input": "bitter melons",
+   "kind": "entity",
+   "id": "bitter melon"
+  },
+  {
+   "input": "karela",
+   "kind": "entity",
+   "id": "bitter melon"
+  },
+  {
+   "input": "bittermelon",
+   "kind": "entity",
+   "id": "bitter melon"
+  },
+  {
+   "input": "Black pepper",
+   "kind": "entity",
+   "id": "black pepper"
+  },
+  {
+   "input": "black peppers",
+   "kind": "entity",
+   "id": "black pepper"
+  },
+  {
+   "input": "pepper",
+   "kind": "entity",
+   "id": "black pepper"
+  },
+  {
+   "input": "peppercorn",
+   "kind": "entity",
+   "id": "black pepper"
+  },
+  {
+   "input": "blcakpepper",
+   "kind": "entity",
+   "id": "black pepper"
+  },
+  {
+   "input": "Black-eyed pea",
+   "kind": "entity",
+   "id": "black-eyed pea"
+  },
+  {
+   "input": "black eyed bean",
+   "kind": "entity",
+   "id": "black-eyed pea"
+  },
+  {
+   "input": "black eyed peas",
+   "kind": "entity",
+   "id": "black-eyed pea"
+  },
+  {
+   "input": "cowpea",
+   "kind": "entity",
+   "id": "black-eyed pea"
+  },
+  {
+   "input": "blcakeyedpea",
+   "kind": "entity",
+   "id": "black-eyed pea"
+  },
+  {
+   "input": "Blackberry",
+   "kind": "entity",
+   "id": "blackberry"
+  },
+  {
+   "input": "blackberries",
+   "kind": "entity",
+   "id": "blackberry"
+  },
+  {
+   "input": "bramble",
+   "kind": "entity",
+   "id": "blackberry"
+  },
+  {
+   "input": "blcakberry",
+   "kind": "entity",
+   "id": "blackberry"
+  },
+  {
+   "input": "Blackcurrant",
+   "kind": "entity",
+   "id": "blackcurrant"
+  },
+  {
+   "input": "black currant",
+   "kind": "entity",
+   "id": "blackcurrant"
+  },
+  {
+   "input": "blackcurrants",
+   "kind": "entity",
+   "id": "blackcurrant"
+  },
+  {
+   "input": "blcakcurrant",
+   "kind": "entity",
+   "id": "blackcurrant"
+  },
+  {
+   "input": "Blueberry",
+   "kind": "entity",
+   "id": "blueberry"
+  },
+  {
+   "input": "blueberries",
+   "kind": "entity",
+   "id": "blueberry"
+  },
+  {
+   "input": "bleuberry",
+   "kind": "entity",
+   "id": "blueberry"
+  },
+  {
+   "input": "Bok choy",
+   "kind": "entity",
+   "id": "bok choy"
+  },
+  {
+   "input": "bok choys",
+   "kind": "entity",
+   "id": "bok choy"
+  },
+  {
+   "input": "pak choi",
+   "kind": "entity",
+   "id": "bok choy"
+  },
+  {
+   "input": "pak choy",
+   "kind": "entity",
+   "id": "bok choy"
+  },
+  {
+   "input": "bockhoy",
+   "kind": "entity",
+   "id": "bok choy"
+  },
+  {
+   "input": "Brazil nut",
+   "kind": "entity",
+   "id": "brazil nut"
+  },
+  {
+   "input": "brazil nuts",
+   "kind": "entity",
+   "id": "brazil nut"
+  },
+  {
+   "input": "brzailnut",
+   "kind": "entity",
+   "id": "brazil nut"
+  },
+  {
+   "input": "Breadfruit",
+   "kind": "entity",
+   "id": "breadfruit"
+  },
+  {
+   "input": "breadfruits",
+   "kind": "entity",
+   "id": "breadfruit"
+  },
+  {
+   "input": "braedfruit",
+   "kind": "entity",
+   "id": "breadfruit"
+  },
+  {
+   "input": "Broad bean",
+   "kind": "entity",
+   "id": "broad bean"
+  },
+  {
+   "input": "broad beans",
+   "kind": "entity",
+   "id": "broad bean"
+  },
+  {
+   "input": "fava",
+   "kind": "entity",
+   "id": "broad bean"
+  },
+  {
+   "input": "fava bean",
+   "kind": "entity",
+   "id": "broad bean"
+  },
+  {
+   "input": "braodbean",
+   "kind": "entity",
+   "id": "broad bean"
+  },
+  {
+   "input": "Broccoli",
+   "kind": "entity",
+   "id": "broccoli"
+  },
+  {
+   "input": "broccolis",
+   "kind": "entity",
+   "id": "broccoli"
+  },
+  {
+   "input": "brcocoli",
+   "kind": "entity",
+   "id": "broccoli"
+  },
+  {
+   "input": "Brussels sprout",
+   "kind": "entity",
+   "id": "brussels sprout"
+  },
+  {
+   "input": "brussels sprouts",
+   "kind": "entity",
+   "id": "brussels sprout"
+  },
+  {
+   "input": "sprout",
+   "kind": "entity",
+   "id": "brussels sprout"
+  },
+  {
+   "input": "sprouts",
+   "kind": "entity",
+   "id": "brussels sprout"
+  },
+  {
+   "input": "brsuselssprout",
+   "kind": "entity",
+   "id": "brussels sprout"
+  },
+  {
+   "input": "Buckwheat",
+   "kind": "entity",
+   "id": "buckwheat"
+  },
+  {
+   "input": "buckwheats",
+   "kind": "entity",
+   "id": "buckwheat"
+  },
+  {
+   "input": "bukcwheat",
+   "kind": "entity",
+   "id": "buckwheat"
+  },
+  {
+   "input": "Butternut squash",
+   "kind": "entity",
+   "id": "butternut squash"
+  },
+  {
+   "input": "butternut",
+   "kind": "entity",
+   "id": "butternut squash"
+  },
+  {
+   "input": "butternut squashes",
+   "kind": "entity",
+   "id": "butternut squash"
+  },
+  {
+   "input": "butternutsquash",
+   "kind": "entity",
+   "id": "butternut squash"
+  },
+  {
+   "input": "Cabbage",
+   "kind": "entity",
+   "id": "cabbage"
+  },
+  {
+   "input": "cabbages",
+   "kind": "entity",
+   "id": "cabbage"
+  },
+  {
+   "input": "red cabbage",
+   "kind": "entity",
+   "id": "cabbage"
+  },
+  {
+   "input": "cabbage",
+   "kind": "entity",
+   "id": "cabbage"
+  },
+  {
+   "input": "Caper",
+   "kind": "entity",
+   "id": "caper"
+  },
+  {
+   "input": "capers",
+   "kind": "entity",
+   "id": "caper"
+  },
+  {
+   "input": "Caraway",
+   "kind": "entity",
+   "id": "caraway"
+  },
+  {
+   "input": "caraways",
+   "kind": "entity",
+   "id": "caraway"
+  },
+  {
+   "input": "caarway",
+   "kind": "entity",
+   "id": "caraway"
+  },
+  {
+   "input": "Cardamom",
+   "kind": "entity",
+   "id": "cardamom"
+  },
+  {
+   "input": "cardamoms",
+   "kind": "entity",
+   "id": "cardamom"
+  },
+  {
+   "input": "cardamon",
+   "kind": "entity",
+   "id": "cardamom"
+  },
+  {
+   "input": "cadramom",
+   "kind": "entity",
+   "id": "cardamom"
+  },
+  {
+   "input": "Carrot",
+   "kind": "entity",
+   "id": "carrot"
+  },
+  {
+   "input": "carrots",
+   "kind": "entity",
+   "id": "carrot"
+  },
+  {
+   "input": "carrot",
+   "kind": "entity",
+   "id": "carrot"
+  },
+  {
+   "input": "Cashew",
+   "kind": "entity",
+   "id": "cashew"
+  },
+  {
+   "input": "cashews",
+   "kind": "entity",
+   "id": "cashew"
+  },
+  {
+   "input": "cahsew",
+   "kind": "entity",
+   "id": "cashew"
+  },
+  {
+   "input": "Cassava",
+   "kind": "entity",
+   "id": "cassava"
+  },
+  {
+   "input": "cassavas",
+   "kind": "entity",
+   "id": "cassava"
+  },
+  {
+   "input": "manioc",
+   "kind": "entity",
+   "id": "cassava"
+  },
+  {
+   "input": "tapioca",
+   "kind": "entity",
+   "id": "cassava"
+  },
+  {
+   "input": "cassava",
+   "kind": "entity",
+   "id": "cassava"
+  },
+  {
+   "input": "Cauliflower",
+   "kind": "entity",
+   "id": "cauliflower"
+  },
+  {
+   "input": "cauliflowers",
+   "kind": "entity",
+   "id": "cauliflower"
+  },
+  {
+   "input": "caluiflower",
+   "kind": "entity",
+   "id": "cauliflower"
+  },
+  {
+   "input": "Celeriac",
+   "kind": "entity",
+   "id": "celeriac"
+  },
+  {
+   "input": "celeriacs",
+   "kind": "entity",
+   "id": "celeriac"
+  },
+  {
+   "input": "celery root",
+   "kind": "entity",
+   "id": "celeriac"
+  },
+  {
+   "input": "ceelriac",
+   "kind": "entity",
+   "id": "celeriac"
+  },
+  {
+   "input": "Celery",
+   "kind": "entity",
+   "id": "celery"
+  },
+  {
+   "input": "celeries",
+   "kind": "entity",
+   "id": "celery"
+  },
+  {
+   "input": "ceelry",
+   "kind": "entity",
+   "id": "celery"
+  },
+  {
+   "input": "Chard",
+   "kind": "entity",
+   "id": "chard"
+  },
+  {
+   "input": "chards",
+   "kind": "entity",
+   "id": "chard"
+  },
+  {
+   "input": "silverbeet",
+   "kind": "entity",
+   "id": "chard"
+  },
+  {
+   "input": "swiss chard",
+   "kind": "entity",
+   "id": "chard"
+  },
+  {
+   "input": "Chayote",
+   "kind": "entity",
+   "id": "chayote"
+  },
+  {
+   "input": "chayotes",
+   "kind": "entity",
+   "id": "chayote"
+  },
+  {
+   "input": "christophine",
+   "kind": "entity",
+   "id": "chayote"
+  },
+  {
+   "input": "mirliton",
+   "kind": "entity",
+   "id": "chayote"
+  },
+  {
+   "input": "chyaote",
+   "kind": "entity",
+   "id": "chayote"
+  },
+  {
+   "input": "Cherry",
+   "kind": "entity",
+   "id": "cherry"
+  },
+  {
+   "input": "cherries",
+   "kind": "entity",
+   "id": "cherry"
+  },
+  {
+   "input": "chrery",
+   "kind": "entity",
+   "id": "cherry"
+  },
+  {
+   "input": "Chestnut",
+   "kind": "entity",
+   "id": "chestnut"
+  },
+  {
+   "input": "chestnuts",
+   "kind": "entity",
+   "id": "chestnut"
+  },
+  {
+   "input": "sweet chestnut",
+   "kind": "entity",
+   "id": "chestnut"
+  },
+  {
+   "input": "chsetnut",
+   "kind": "entity",
+   "id": "chestnut"
+  },
+  {
+   "input": "Chia",
+   "kind": "entity",
+   "id": "chia"
+  },
+  {
+   "input": "chia seed",
+   "kind": "entity",
+   "id": "chia"
+  },
+  {
+   "input": "chia seeds",
+   "kind": "entity",
+   "id": "chia"
+  },
+  {
+   "input": "chias",
+   "kind": "entity",
+   "id": "chia"
+  },
+  {
+   "input": "Chickpea",
+   "kind": "entity",
+   "id": "chickpea"
+  },
+  {
+   "input": "chickpeas",
+   "kind": "entity",
+   "id": "chickpea"
+  },
+  {
+   "input": "garbanzo",
+   "kind": "entity",
+   "id": "chickpea"
+  },
+  {
+   "input": "garbanzo bean",
+   "kind": "entity",
+   "id": "chickpea"
+  },
+  {
+   "input": "chcikpea",
+   "kind": "entity",
+   "id": "chickpea"
+  },
+  {
+   "input": "Chilli",
+   "kind": "entity",
+   "id": "chilli"
+  },
+  {
+   "input": "chili",
+   "kind": "entity",
+   "id": "chilli"
+  },
+  {
+   "input": "chili pepper",
+   "kind": "entity",
+   "id": "chilli"
+  },
+  {
+   "input": "chilli pepper",
+   "kind": "entity",
+   "id": "chilli"
+  },
+  {
+   "input": "chlili",
+   "kind": "entity",
+   "id": "chilli"
+  },
+  {
+   "input": "Chive",
+   "kind": "entity",
+   "id": "chive"
+  },
+  {
+   "input": "chives",
+   "kind": "entity",
+   "id": "chive"
+  },
+  {
+   "input": "Cinnamon",
+   "kind": "entity",
+   "id": "cinnamon"
+  },
+  {
+   "input": "cinnamons",
+   "kind": "entity",
+   "id": "cinnamon"
+  },
+  {
+   "input": "cinnamon",
+   "kind": "entity",
+   "id": "cinnamon"
+  },
+  {
+   "input": "Clove",
+   "kind": "entity",
+   "id": "clove"
+  },
+  {
+   "input": "cloves",
+   "kind": "entity",
+   "id": "clove"
+  },
+  {
+   "input": "Cocoa",
+   "kind": "entity",
+   "id": "cocoa"
+  },
+  {
+   "input": "cacao",
+   "kind": "entity",
+   "id": "cocoa"
+  },
+  {
+   "input": "cacao bean",
+   "kind": "entity",
+   "id": "cocoa"
+  },
+  {
+   "input": "cocoa bean",
+   "kind": "entity",
+   "id": "cocoa"
+  },
+  {
+   "input": "Coconut",
+   "kind": "entity",
+   "id": "coconut"
+  },
+  {
+   "input": "coconuts",
+   "kind": "entity",
+   "id": "coconut"
+  },
+  {
+   "input": "coocnut",
+   "kind": "entity",
+   "id": "coconut"
+  },
+  {
+   "input": "Coffee",
+   "kind": "entity",
+   "id": "coffee"
+  },
+  {
+   "input": "coffee bean",
+   "kind": "entity",
+   "id": "coffee"
+  },
+  {
+   "input": "coffee beans",
+   "kind": "entity",
+   "id": "coffee"
+  },
+  {
+   "input": "coffees",
+   "kind": "entity",
+   "id": "coffee"
+  },
+  {
+   "input": "coffee",
+   "kind": "entity",
+   "id": "coffee"
+  },
+  {
+   "input": "Coriander",
+   "kind": "entity",
+   "id": "coriander"
+  },
+  {
+   "input": "cilantro",
+   "kind": "entity",
+   "id": "coriander"
+  },
+  {
+   "input": "corianders",
+   "kind": "entity",
+   "id": "coriander"
+  },
+  {
+   "input": "coirander",
+   "kind": "entity",
+   "id": "coriander"
+  },
+  {
+   "input": "Courgette",
+   "kind": "entity",
+   "id": "courgette"
+  },
+  {
+   "input": "courgettes",
+   "kind": "entity",
+   "id": "courgette"
+  },
+  {
+   "input": "zucchini",
+   "kind": "entity",
+   "id": "courgette"
+  },
+  {
+   "input": "corugette",
+   "kind": "entity",
+   "id": "courgette"
+  },
+  {
+   "input": "Cranberry",
+   "kind": "entity",
+   "id": "cranberry"
+  },
+  {
+   "input": "cranberries",
+   "kind": "entity",
+   "id": "cranberry"
+  },
+  {
+   "input": "crnaberry",
+   "kind": "entity",
+   "id": "cranberry"
+  },
+  {
+   "input": "Cucumber",
+   "kind": "entity",
+   "id": "cucumber"
+  },
+  {
+   "input": "cucumbers",
+   "kind": "entity",
+   "id": "cucumber"
+  },
+  {
+   "input": "gherkin",
+   "kind": "entity",
+   "id": "cucumber"
+  },
+  {
+   "input": "cuucmber",
+   "kind": "entity",
+   "id": "cucumber"
+  },
+  {
+   "input": "Cumin",
+   "kind": "entity",
+   "id": "cumin"
+  },
+  {
+   "input": "cumins",
+   "kind": "entity",
+   "id": "cumin"
+  },
+  {
+   "input": "Dandelion",
+   "kind": "entity",
+   "id": "dandelion"
+  },
+  {
+   "input": "dandelion leaves",
+   "kind": "entity",
+   "id": "dandelion"
+  },
+  {
+   "input": "dandelions",
+   "kind": "entity",
+   "id": "dandelion"
+  },
+  {
+   "input": "dadnelion",
+   "kind": "entity",
+   "id": "dandelion"
+  },
+  {
+   "input": "Date",
+   "kind": "entity",
+   "id": "date"
+  },
+  {
+   "input": "dates",
+   "kind": "entity",
+   "id": "date"
+  },
+  {
+   "input": "Dill",
+   "kind": "entity",
+   "id": "dill"
+  },
+  {
+   "input": "dills",
+   "kind": "entity",
+   "id": "dill"
+  },
+  {
+   "input": "Dragon fruit",
+   "kind": "entity",
+   "id": "dragon fruit"
+  },
+  {
+   "input": "dragon fruits",
+   "kind": "entity",
+   "id": "dragon fruit"
+  },
+  {
+   "input": "pitahaya",
+   "kind": "entity",
+   "id": "dragon fruit"
+  },
+  {
+   "input": "pitaya",
+   "kind": "entity",
+   "id": "dragon fruit"
+  },
+  {
+   "input": "drgaonfruit",
+   "kind": "entity",
+   "id": "dragon fruit"
+  },
+  {
+   "input": "Durian",
+   "kind": "entity",
+   "id": "durian"
+  },
+  {
+   "input": "durians",
+   "kind": "entity",
+   "id": "durian"
+  },
+  {
+   "input": "duiran",
+   "kind": "entity",
+   "id": "durian"
+  },
+  {
+   "input": "Elderberry",
+   "kind": "entity",
+   "id": "elderberry"
+  },
+  {
+   "input": "elder",
+   "kind": "entity",
+   "id": "elderberry"
+  },
+  {
+   "input": "elderberries",
+   "kind": "entity",
+   "id": "elderberry"
+  },
+  {
+   "input": "eledrberry",
+   "kind": "entity",
+   "id": "elderberry"
+  },
+  {
+   "input": "Fennel",
+   "kind": "entity",
+   "id": "fennel"
+  },
+  {
+   "input": "fennels",
+   "kind": "entity",
+   "id": "fennel"
+  },
+  {
+   "input": "florence fennel",
+   "kind": "entity",
+   "id": "fennel"
+  },
+  {
+   "input": "fennel",
+   "kind": "entity",
+   "id": "fennel"
+  },
+  {
+   "input": "Fenugreek",
+   "kind": "entity",
+   "id": "fenugreek"
+  },
+  {
+   "input": "fenugreeks",
+   "kind": "entity",
+   "id": "fenugreek"
+  },
+  {
+   "input": "methi",
+   "kind": "entity",
+   "id": "fenugreek"
+  },
+  {
+   "input": "feungreek",
+   "kind": "entity",
+   "id": "fenugreek"
+  },
+  {
+   "input": "Fig",
+   "kind": "entity",
+   "id": "fig"
+  },
+  {
+   "input": "figs",
+   "kind": "entity",
+   "id": "fig"
+  },
+  {
+   "input": "Flax",
+   "kind": "entity",
+   "id": "flax"
+  },
+  {
+   "input": "flaxes",
+   "kind": "entity",
+   "id": "flax"
+  },
+  {
+   "input": "flaxseed",
+   "kind": "entity",
+   "id": "flax"
+  },
+  {
+   "input": "linseed",
+   "kind": "entity",
+   "id": "flax"
+  },
+  {
+   "input": "Garlic",
+   "kind": "entity",
+   "id": "garlic"
+  },
+  {
+   "input": "garlics",
+   "kind": "entity",
+   "id": "garlic"
+  },
+  {
+   "input": "galric",
+   "kind": "entity",
+   "id": "garlic"
+  },
+  {
+   "input": "Ginger",
+   "kind": "entity",
+   "id": "ginger"
+  },
+  {
+   "input": "gingers",
+   "kind": "entity",
+   "id": "ginger"
+  },
+  {
+   "input": "gigner",
+   "kind": "entity",
+   "id": "ginger"
+  },
+  {
+   "input": "Goji berry",
+   "kind": "entity",
+   "id": "goji berry"
+  },
+  {
+   "input": "goji",
+   "kind": "entity",
+   "id": "goji berry"
+  },
+  {
+   "input": "goji berries",
+   "kind": "entity",
+   "id": "goji berry"
+  },
+  {
+   "input": "wolfberry",
+   "kind": "entity",
+   "id": "goji berry"
+  },
+  {
+   "input": "goijberry",
+   "kind": "entity",
+   "id": "goji berry"
+  },
+  {
+   "input": "Gooseberry",
+   "kind": "entity",
+   "id": "gooseberry"
+  },
+  {
+   "input": "gooseberries",
+   "kind": "entity",
+   "id": "gooseberry"
+  },
+  {
+   "input": "gosoeberry",
+   "kind": "entity",
+   "id": "gooseberry"
+  },
+  {
+   "input": "Grape",
+   "kind": "entity",
+   "id": "grape"
+  },
+  {
+   "input": "grapes",
+   "kind": "entity",
+   "id": "grape"
+  },
+  {
+   "input": "Grapefruit",
+   "kind": "entity",
+   "id": "grapefruit"
+  },
+  {
+   "input": "grapefruits",
+   "kind": "entity",
+   "id": "grapefruit"
+  },
+  {
+   "input": "grpaefruit",
+   "kind": "entity",
+   "id": "grapefruit"
+  },
+  {
+   "input": "Green bean",
+   "kind": "entity",
+   "id": "green bean"
+  },
+  {
+   "input": "french bean",
+   "kind": "entity",
+   "id": "green bean"
+  },
+  {
+   "input": "green beans",
+   "kind": "entity",
+   "id": "green bean"
+  },
+  {
+   "input": "string bean",
+   "kind": "entity",
+   "id": "green bean"
+  },
+  {
+   "input": "greenbean",
+   "kind": "entity",
+   "id": "green bean"
+  },
+  {
+   "input": "Guava",
+   "kind": "entity",
+   "id": "guava"
+  },
+  {
+   "input": "guavas",
+   "kind": "entity",
+   "id": "guava"
+  },
+  {
+   "input": "Hazelnut",
+   "kind": "entity",
+   "id": "hazelnut"
+  },
+  {
+   "input": "cobnut",
+   "kind": "entity",
+   "id": "hazelnut"
+  },
+  {
+   "input": "filbert",
+   "kind": "entity",
+   "id": "hazelnut"
+  },
+  {
+   "input": "hazelnuts",
+   "kind": "entity",
+   "id": "hazelnut"
+  },
+  {
+   "input": "haezlnut",
+   "kind": "entity",
+   "id": "hazelnut"
+  },
+  {
+   "input": "Hops",
+   "kind": "entity",
+   "id": "hops"
+  },
+  {
+   "input": "hop",
+   "kind": "entity",
+   "id": "hops"
+  },
+  {
+   "input": "hopses",
+   "kind": "entity",
+   "id": "hops"
+  },
+  {
+   "input": "Horseradish",
+   "kind": "entity",
+   "id": "horseradish"
+  },
+  {
+   "input": "horseradishes",
+   "kind": "entity",
+   "id": "horseradish"
+  },
+  {
+   "input": "hosreradish",
+   "kind": "entity",
+   "id": "horseradish"
+  },
+  {
+   "input": "Jackfruit",
+   "kind": "entity",
+   "id": "jackfruit"
+  },
+  {
+   "input": "jackfruits",
+   "kind": "entity",
+   "id": "jackfruit"
+  },
+  {
+   "input": "jakcfruit",
+   "kind": "entity",
+   "id": "jackfruit"
+  },
+  {
+   "input": "Jerusalem artichoke",
+   "kind": "entity",
+   "id": "jerusalem artichoke"
+  },
+  {
+   "input": "jerusalem artichokes",
+   "kind": "entity",
+   "id": "jerusalem artichoke"
+  },
+  {
+   "input": "sunchoke",
+   "kind": "entity",
+   "id": "jerusalem artichoke"
+  },
+  {
+   "input": "jeursalemartichoke",
+   "kind": "entity",
+   "id": "jerusalem artichoke"
+  },
+  {
+   "input": "Jicama",
+   "kind": "entity",
+   "id": "jicama"
+  },
+  {
+   "input": "jicamas",
+   "kind": "entity",
+   "id": "jicama"
+  },
+  {
+   "input": "yam bean",
+   "kind": "entity",
+   "id": "jicama"
+  },
+  {
+   "input": "jiacma",
+   "kind": "entity",
+   "id": "jicama"
+  },
+  {
+   "input": "Jujube",
+   "kind": "entity",
+   "id": "jujube"
+  },
+  {
+   "input": "chinese date",
+   "kind": "entity",
+   "id": "jujube"
+  },
+  {
+   "input": "jujubes",
+   "kind": "entity",
+   "id": "jujube"
+  },
+  {
+   "input": "red date",
+   "kind": "entity",
+   "id": "jujube"
+  },
+  {
+   "input": "juujbe",
+   "kind": "entity",
+   "id": "jujube"
+  },
+  {
+   "input": "Juniper",
+   "kind": "entity",
+   "id": "juniper"
+  },
+  {
+   "input": "juniper berries",
+   "kind": "entity",
+   "id": "juniper"
+  },
+  {
+   "input": "juniper berry",
+   "kind": "entity",
+   "id": "juniper"
+  },
+  {
+   "input": "junipers",
+   "kind": "entity",
+   "id": "juniper"
+  },
+  {
+   "input": "juinper",
+   "kind": "entity",
+   "id": "juniper"
+  },
+  {
+   "input": "Kale",
+   "kind": "entity",
+   "id": "kale"
+  },
+  {
+   "input": "cavolo nero",
+   "kind": "entity",
+   "id": "kale"
+  },
+  {
+   "input": "kales",
+   "kind": "entity",
+   "id": "kale"
+  },
+  {
+   "input": "Kidney bean",
+   "kind": "entity",
+   "id": "kidney bean"
+  },
+  {
+   "input": "kidney beans",
+   "kind": "entity",
+   "id": "kidney bean"
+  },
+  {
+   "input": "red kidney bean",
+   "kind": "entity",
+   "id": "kidney bean"
+  },
+  {
+   "input": "kindeybean",
+   "kind": "entity",
+   "id": "kidney bean"
+  },
+  {
+   "input": "Kiwano",
+   "kind": "entity",
+   "id": "kiwano"
+  },
+  {
+   "input": "horned melon",
+   "kind": "entity",
+   "id": "kiwano"
+  },
+  {
+   "input": "kiwanoes",
+   "kind": "entity",
+   "id": "kiwano"
+  },
+  {
+   "input": "kiwanos",
+   "kind": "entity",
+   "id": "kiwano"
+  },
+  {
+   "input": "kiawno",
+   "kind": "entity",
+   "id": "kiwano"
+  },
+  {
+   "input": "Kiwi fruit",
+   "kind": "entity",
+   "id": "kiwi fruit"
+  },
+  {
+   "input": "chinese gooseberry",
+   "kind": "entity",
+   "id": "kiwi fruit"
+  },
+  {
+   "input": "kiwi",
+   "kind": "entity",
+   "id": "kiwi fruit"
+  },
+  {
+   "input": "kiwi fruits",
+   "kind": "entity",
+   "id": "kiwi fruit"
+  },
+  {
+   "input": "kiiwfruit",
+   "kind": "entity",
+   "id": "kiwi fruit"
+  },
+  {
+   "input": "Kohlrabi",
+   "kind": "entity",
+   "id": "kohlrabi"
+  },
+  {
+   "input": "kohlrabis",
+   "kind": "entity",
+   "id": "kohlrabi"
+  },
+  {
+   "input": "kolhrabi",
+   "kind": "entity",
+   "id": "kohlrabi"
+  },
+  {
+   "input": "Kumquat",
+   "kind": "entity",
+   "id": "kumquat"
+  },
+  {
+   "input": "kumquats",
+   "kind": "entity",
+   "id": "kumquat"
+  },
+  {
+   "input": "kuqmuat",
+   "kind": "entity",
+   "id": "kumquat"
+  },
+  {
+   "input": "Lavender",
+   "kind": "entity",
+   "id": "lavender"
+  },
+  {
+   "input": "lavenders",
+   "kind": "entity",
+   "id": "lavender"
+  },
+  {
+   "input": "laevnder",
+   "kind": "entity",
+   "id": "lavender"
+  },
+  {
+   "input": "Leek",
+   "kind": "entity",
+   "id": "leek"
+  },
+  {
+   "input": "leeks",
+   "kind": "entity",
+   "id": "leek"
+  },
+  {
+   "input": "Lemon",
+   "kind": "entity",
+   "id": "lemon"
+  },
+  {
+   "input": "lemons",
+   "kind": "entity",
+   "id": "lemon"
+  },
+  {
+   "input": "Lemongrass",
+   "kind": "entity",
+   "id": "lemongrass"
+  },
+  {
+   "input": "lemon grass",
+   "kind": "entity",
+   "id": "lemongrass"
+  },
+  {
+   "input": "lemongrasses",
+   "kind": "entity",
+   "id": "lemongrass"
+  },
+  {
+   "input": "leomngrass",
+   "kind": "entity",
+   "id": "lemongrass"
+  },
+  {
+   "input": "Lentil",
+   "kind": "entity",
+   "id": "lentil"
+  },
+  {
+   "input": "lentils",
+   "kind": "entity",
+   "id": "lentil"
+  },
+  {
+   "input": "letnil",
+   "kind": "entity",
+   "id": "lentil"
+  },
+  {
+   "input": "Lettuce",
+   "kind": "entity",
+   "id": "lettuce"
+  },
+  {
+   "input": "cos lettuce",
+   "kind": "entity",
+   "id": "lettuce"
+  },
+  {
+   "input": "iceberg",
+   "kind": "entity",
+   "id": "lettuce"
+  },
+  {
+   "input": "lettuces",
+   "kind": "entity",
+   "id": "lettuce"
+  },
+  {
+   "input": "lettuce",
+   "kind": "entity",
+   "id": "lettuce"
+  },
+  {
+   "input": "Lime",
+   "kind": "entity",
+   "id": "lime"
+  },
+  {
+   "input": "limes",
+   "kind": "entity",
+   "id": "lime"
+  },
+  {
+   "input": "Lingonberry",
+   "kind": "entity",
+   "id": "lingonberry"
+  },
+  {
+   "input": "cowberry",
+   "kind": "entity",
+   "id": "lingonberry"
+  },
+  {
+   "input": "lingonberries",
+   "kind": "entity",
+   "id": "lingonberry"
+  },
+  {
+   "input": "lignonberry",
+   "kind": "entity",
+   "id": "lingonberry"
+  },
+  {
+   "input": "Longan",
+   "kind": "entity",
+   "id": "longan"
+  },
+  {
+   "input": "longans",
+   "kind": "entity",
+   "id": "longan"
+  },
+  {
+   "input": "lognan",
+   "kind": "entity",
+   "id": "longan"
+  },
+  {
+   "input": "Loquat",
+   "kind": "entity",
+   "id": "loquat"
+  },
+  {
+   "input": "loquats",
+   "kind": "entity",
+   "id": "loquat"
+  },
+  {
+   "input": "louqat",
+   "kind": "entity",
+   "id": "loquat"
+  },
+  {
+   "input": "Lychee",
+   "kind": "entity",
+   "id": "lychee"
+  },
+  {
+   "input": "lichee",
+   "kind": "entity",
+   "id": "lychee"
+  },
+  {
+   "input": "litchi",
+   "kind": "entity",
+   "id": "lychee"
+  },
+  {
+   "input": "lychees",
+   "kind": "entity",
+   "id": "lychee"
+  },
+  {
+   "input": "lyhcee",
+   "kind": "entity",
+   "id": "lychee"
+  },
+  {
+   "input": "Macadamia",
+   "kind": "entity",
+   "id": "macadamia"
+  },
+  {
+   "input": "macadamia nut",
+   "kind": "entity",
+   "id": "macadamia"
+  },
+  {
+   "input": "macadamias",
+   "kind": "entity",
+   "id": "macadamia"
+  },
+  {
+   "input": "queensland nut",
+   "kind": "entity",
+   "id": "macadamia"
+  },
+  {
+   "input": "maacdamia",
+   "kind": "entity",
+   "id": "macadamia"
+  },
+  {
+   "input": "Maize",
+   "kind": "entity",
+   "id": "maize"
+  },
+  {
+   "input": "corn",
+   "kind": "entity",
+   "id": "maize"
+  },
+  {
+   "input": "corn on the cob",
+   "kind": "entity",
+   "id": "maize"
+  },
+  {
+   "input": "maizes",
+   "kind": "entity",
+   "id": "maize"
+  },
+  {
+   "input": "Mandarin",
+   "kind": "entity",
+   "id": "mandarin"
+  },
+  {
+   "input": "clementine",
+   "kind": "entity",
+   "id": "mandarin"
+  },
+  {
+   "input": "mandarin orange",
+   "kind": "entity",
+   "id": "mandarin"
+  },
+  {
+   "input": "mandarins",
+   "kind": "entity",
+   "id": "mandarin"
+  },
+  {
+   "input": "madnarin",
+   "kind": "entity",
+   "id": "mandarin"
+  },
+  {
+   "input": "Mango",
+   "kind": "entity",
+   "id": "mango"
+  },
+  {
+   "input": "mangoes",
+   "kind": "entity",
+   "id": "mango"
+  },
+  {
+   "input": "mangos",
+   "kind": "entity",
+   "id": "mango"
+  },
+  {
+   "input": "Mangosteen",
+   "kind": "entity",
+   "id": "mangosteen"
+  },
+  {
+   "input": "mangosteens",
+   "kind": "entity",
+   "id": "mangosteen"
+  },
+  {
+   "input": "magnosteen",
+   "kind": "entity",
+   "id": "mangosteen"
+  },
+  {
+   "input": "Marjoram",
+   "kind": "entity",
+   "id": "marjoram"
+  },
+  {
+   "input": "marjorams",
+   "kind": "entity",
+   "id": "marjoram"
+  },
+  {
+   "input": "majroram",
+   "kind": "entity",
+   "id": "marjoram"
+  },
+  {
+   "input": "Melon",
+   "kind": "entity",
+   "id": "melon"
+  },
+  {
+   "input": "cantaloupe",
+   "kind": "entity",
+   "id": "melon"
+  },
+  {
+   "input": "honeydew",
+   "kind": "entity",
+   "id": "melon"
+  },
+  {
+   "input": "honeydew melon",
+   "kind": "entity",
+   "id": "melon"
+  },
+  {
+   "input": "Mint",
+   "kind": "entity",
+   "id": "mint"
+  },
+  {
+   "input": "mints",
+   "kind": "entity",
+   "id": "mint"
+  },
+  {
+   "input": "peppermint",
+   "kind": "entity",
+   "id": "mint"
+  },
+  {
+   "input": "spearmint",
+   "kind": "entity",
+   "id": "mint"
+  },
+  {
+   "input": "Mulberry",
+   "kind": "entity",
+   "id": "mulberry"
+  },
+  {
+   "input": "mulberries",
+   "kind": "entity",
+   "id": "mulberry"
+  },
+  {
+   "input": "mublerry",
+   "kind": "entity",
+   "id": "mulberry"
+  },
+  {
+   "input": "Mung bean",
+   "kind": "entity",
+   "id": "mung bean"
+  },
+  {
+   "input": "green gram",
+   "kind": "entity",
+   "id": "mung bean"
+  },
+  {
+   "input": "moong",
+   "kind": "entity",
+   "id": "mung bean"
+  },
+  {
+   "input": "mung beans",
+   "kind": "entity",
+   "id": "mung bean"
+  },
+  {
+   "input": "mugnbean",
+   "kind": "entity",
+   "id": "mung bean"
+  },
+  {
+   "input": "Mustard",
+   "kind": "entity",
+   "id": "mustard"
+  },
+  {
+   "input": "mustard seed",
+   "kind": "entity",
+   "id": "mustard"
+  },
+  {
+   "input": "mustard seeds",
+   "kind": "entity",
+   "id": "mustard"
+  },
+  {
+   "input": "mustards",
+   "kind": "entity",
+   "id": "mustard"
+  },
+  {
+   "input": "mutsard",
+   "kind": "entity",
+   "id": "mustard"
+  },
+  {
+   "input": "Nettle",
+   "kind": "entity",
+   "id": "nettle"
+  },
+  {
+   "input": "nettles",
+   "kind": "entity",
+   "id": "nettle"
+  },
+  {
+   "input": "stinging nettle",
+   "kind": "entity",
+   "id": "nettle"
+  },
+  {
+   "input": "nettle",
+   "kind": "entity",
+   "id": "nettle"
+  },
+  {
+   "input": "Nutmeg",
+   "kind": "entity",
+   "id": "nutmeg"
+  },
+  {
+   "input": "nutmegs",
+   "kind": "entity",
+   "id": "nutmeg"
+  },
+  {
+   "input": "numteg",
+   "kind": "entity",
+   "id": "nutmeg"
+  },
+  {
+   "input": "Oats",
+   "kind": "entity",
+   "id": "oats"
+  },
+  {
+   "input": "oat",
+   "kind": "entity",
+   "id": "oats"
+  },
+  {
+   "input": "oatses",
+   "kind": "entity",
+   "id": "oats"
+  },
+  {
+   "input": "porridge oats",
+   "kind": "entity",
+   "id": "oats"
+  },
+  {
+   "input": "Okra",
+   "kind": "entity",
+   "id": "okra"
+  },
+  {
+   "input": "gumbo",
+   "kind": "entity",
+   "id": "okra"
+  },
+  {
+   "input": "ladies fingers",
+   "kind": "entity",
+   "id": "okra"
+  },
+  {
+   "input": "okras",
+   "kind": "entity",
+   "id": "okra"
+  },
+  {
+   "input": "Olive",
+   "kind": "entity",
+   "id": "olive"
+  },
+  {
+   "input": "olives",
+   "kind": "entity",
+   "id": "olive"
+  },
+  {
+   "input": "Onion",
+   "kind": "entity",
+   "id": "onion"
+  },
+  {
+   "input": "onions",
+   "kind": "entity",
+   "id": "onion"
+  },
+  {
+   "input": "Orange",
+   "kind": "entity",
+   "id": "orange"
+  },
+  {
+   "input": "oranges",
+   "kind": "entity",
+   "id": "orange"
+  },
+  {
+   "input": "ornage",
+   "kind": "entity",
+   "id": "orange"
+  },
+  {
+   "input": "Oregano",
+   "kind": "entity",
+   "id": "oregano"
+  },
+  {
+   "input": "oreganoes",
+   "kind": "entity",
+   "id": "oregano"
+  },
+  {
+   "input": "oreganos",
+   "kind": "entity",
+   "id": "oregano"
+  },
+  {
+   "input": "orgeano",
+   "kind": "entity",
+   "id": "oregano"
+  },
+  {
+   "input": "Papaya",
+   "kind": "entity",
+   "id": "papaya"
+  },
+  {
+   "input": "papayas",
+   "kind": "entity",
+   "id": "papaya"
+  },
+  {
+   "input": "pawpaw",
+   "kind": "entity",
+   "id": "papaya"
+  },
+  {
+   "input": "paapya",
+   "kind": "entity",
+   "id": "papaya"
+  },
+  {
+   "input": "Paprika",
+   "kind": "entity",
+   "id": "paprika"
+  },
+  {
+   "input": "paprikas",
+   "kind": "entity",
+   "id": "paprika"
+  },
+  {
+   "input": "parpika",
+   "kind": "entity",
+   "id": "paprika"
+  },
+  {
+   "input": "Parsley",
+   "kind": "entity",
+   "id": "parsley"
+  },
+  {
+   "input": "parsleys",
+   "kind": "entity",
+   "id": "parsley"
+  },
+  {
+   "input": "pasrley",
+   "kind": "entity",
+   "id": "parsley"
+  },
+  {
+   "input": "Parsnip",
+   "kind": "entity",
+   "id": "parsnip"
+  },
+  {
+   "input": "parsnips",
+   "kind": "entity",
+   "id": "parsnip"
+  },
+  {
+   "input": "pasrnip",
+   "kind": "entity",
+   "id": "parsnip"
+  },
+  {
+   "input": "Passion fruit",
+   "kind": "entity",
+   "id": "passion fruit"
+  },
+  {
+   "input": "maracuja",
+   "kind": "entity",
+   "id": "passion fruit"
+  },
+  {
+   "input": "passion fruits",
+   "kind": "entity",
+   "id": "passion fruit"
+  },
+  {
+   "input": "passionfruit",
+   "kind": "entity",
+   "id": "passion fruit"
+  },
+  {
+   "input": "passionfruit",
+   "kind": "entity",
+   "id": "passion fruit"
+  },
+  {
+   "input": "Pea",
+   "kind": "entity",
+   "id": "pea"
+  },
+  {
+   "input": "garden pea",
+   "kind": "entity",
+   "id": "pea"
+  },
+  {
+   "input": "green pea",
+   "kind": "entity",
+   "id": "pea"
+  },
+  {
+   "input": "mangetout",
+   "kind": "entity",
+   "id": "pea"
+  },
+  {
+   "input": "Peach",
+   "kind": "entity",
+   "id": "peach"
+  },
+  {
+   "input": "nectarine",
+   "kind": "entity",
+   "id": "peach"
+  },
+  {
+   "input": "peaches",
+   "kind": "entity",
+   "id": "peach"
+  },
+  {
+   "input": "Peanut",
+   "kind": "entity",
+   "id": "peanut"
+  },
+  {
+   "input": "groundnut",
+   "kind": "entity",
+   "id": "peanut"
+  },
+  {
+   "input": "monkey nut",
+   "kind": "entity",
+   "id": "peanut"
+  },
+  {
+   "input": "peanuts",
+   "kind": "entity",
+   "id": "peanut"
+  },
+  {
+   "input": "penaut",
+   "kind": "entity",
+   "id": "peanut"
+  },
+  {
+   "input": "Pear",
+   "kind": "entity",
+   "id": "pear"
+  },
+  {
+   "input": "pears",
+   "kind": "entity",
+   "id": "pear"
+  },
+  {
+   "input": "Pecan",
+   "kind": "entity",
+   "id": "pecan"
+  },
+  {
+   "input": "pecans",
+   "kind": "entity",
+   "id": "pecan"
+  },
+  {
+   "input": "Persimmon",
+   "kind": "entity",
+   "id": "persimmon"
+  },
+  {
+   "input": "kaki",
+   "kind": "entity",
+   "id": "persimmon"
+  },
+  {
+   "input": "persimmons",
+   "kind": "entity",
+   "id": "persimmon"
+  },
+  {
+   "input": "sharon fruit",
+   "kind": "entity",
+   "id": "persimmon"
+  },
+  {
+   "input": "pesrimmon",
+   "kind": "entity",
+   "id": "persimmon"
+  },
+  {
+   "input": "Physalis",
+   "kind": "entity",
+   "id": "physalis"
+  },
+  {
+   "input": "cape gooseberry",
+   "kind": "entity",
+   "id": "physalis"
+  },
+  {
+   "input": "goldenberry",
+   "kind": "entity",
+   "id": "physalis"
+  },
+  {
+   "input": "physalises",
+   "kind": "entity",
+   "id": "physalis"
+  },
+  {
+   "input": "phsyalis",
+   "kind": "entity",
+   "id": "physalis"
+  },
+  {
+   "input": "Pine nut",
+   "kind": "entity",
+   "id": "pine nut"
+  },
+  {
+   "input": "pignoli",
+   "kind": "entity",
+   "id": "pine nut"
+  },
+  {
+   "input": "pine nuts",
+   "kind": "entity",
+   "id": "pine nut"
+  },
+  {
+   "input": "piennut",
+   "kind": "entity",
+   "id": "pine nut"
+  },
+  {
+   "input": "Pineapple",
+   "kind": "entity",
+   "id": "pineapple"
+  },
+  {
+   "input": "pineapples",
+   "kind": "entity",
+   "id": "pineapple"
+  },
+  {
+   "input": "pienapple",
+   "kind": "entity",
+   "id": "pineapple"
+  },
+  {
+   "input": "Pistachio",
+   "kind": "entity",
+   "id": "pistachio"
+  },
+  {
+   "input": "pistachioes",
+   "kind": "entity",
+   "id": "pistachio"
+  },
+  {
+   "input": "pistachios",
+   "kind": "entity",
+   "id": "pistachio"
+  },
+  {
+   "input": "pitsachio",
+   "kind": "entity",
+   "id": "pistachio"
+  },
+  {
+   "input": "Plantain",
+   "kind": "entity",
+   "id": "plantain"
+  },
+  {
+   "input": "cooking banana",
+   "kind": "entity",
+   "id": "plantain"
+  },
+  {
+   "input": "plantains",
+   "kind": "entity",
+   "id": "plantain"
+  },
+  {
+   "input": "plnatain",
+   "kind": "entity",
+   "id": "plantain"
+  },
+  {
+   "input": "Plum",
+   "kind": "entity",
+   "id": "plum"
+  },
+  {
+   "input": "damson",
+   "kind": "entity",
+   "id": "plum"
+  },
+  {
+   "input": "greengage",
+   "kind": "entity",
+   "id": "plum"
+  },
+  {
+   "input": "plums",
+   "kind": "entity",
+   "id": "plum"
+  },
+  {
+   "input": "Pomegranate",
+   "kind": "entity",
+   "id": "pomegranate"
+  },
+  {
+   "input": "pomegranates",
+   "kind": "entity",
+   "id": "pomegranate"
+  },
+  {
+   "input": "poemgranate",
+   "kind": "entity",
+   "id": "pomegranate"
+  },
+  {
+   "input": "Pomelo",
+   "kind": "entity",
+   "id": "pomelo"
+  },
+  {
+   "input": "pomeloes",
+   "kind": "entity",
+   "id": "pomelo"
+  },
+  {
+   "input": "pomelos",
+   "kind": "entity",
+   "id": "pomelo"
+  },
+  {
+   "input": "pummelo",
+   "kind": "entity",
+   "id": "pomelo"
+  },
+  {
+   "input": "poemlo",
+   "kind": "entity",
+   "id": "pomelo"
+  },
+  {
+   "input": "Potato",
+   "kind": "entity",
+   "id": "potato"
+  },
+  {
+   "input": "potatoes",
+   "kind": "entity",
+   "id": "potato"
+  },
+  {
+   "input": "potatos",
+   "kind": "entity",
+   "id": "potato"
+  },
+  {
+   "input": "poatto",
+   "kind": "entity",
+   "id": "potato"
+  },
+  {
+   "input": "Prickly pear",
+   "kind": "entity",
+   "id": "prickly pear"
+  },
+  {
+   "input": "cactus pear",
+   "kind": "entity",
+   "id": "prickly pear"
+  },
+  {
+   "input": "nopal",
+   "kind": "entity",
+   "id": "prickly pear"
+  },
+  {
+   "input": "prickly pears",
+   "kind": "entity",
+   "id": "prickly pear"
+  },
+  {
+   "input": "prciklypear",
+   "kind": "entity",
+   "id": "prickly pear"
+  },
+  {
+   "input": "Pumpkin",
+   "kind": "entity",
+   "id": "pumpkin"
+  },
+  {
+   "input": "pumpkins",
+   "kind": "entity",
+   "id": "pumpkin"
+  },
+  {
+   "input": "pupmkin",
+   "kind": "entity",
+   "id": "pumpkin"
+  },
+  {
+   "input": "Quince",
+   "kind": "entity",
+   "id": "quince"
+  },
+  {
+   "input": "quinces",
+   "kind": "entity",
+   "id": "quince"
+  },
+  {
+   "input": "qunice",
+   "kind": "entity",
+   "id": "quince"
+  },
+  {
+   "input": "Quinoa",
+   "kind": "entity",
+   "id": "quinoa"
+  },
+  {
+   "input": "quinoas",
+   "kind": "entity",
+   "id": "quinoa"
+  },
+  {
+   "input": "qunioa",
+   "kind": "entity",
+   "id": "quinoa"
+  },
+  {
+   "input": "Radicchio",
+   "kind": "entity",
+   "id": "radicchio"
+  },
+  {
+   "input": "radicchioes",
+   "kind": "entity",
+   "id": "radicchio"
+  },
+  {
+   "input": "radicchios",
+   "kind": "entity",
+   "id": "radicchio"
+  },
+  {
+   "input": "raidcchio",
+   "kind": "entity",
+   "id": "radicchio"
+  },
+  {
+   "input": "Radish",
+   "kind": "entity",
+   "id": "radish"
+  },
+  {
+   "input": "daikon",
+   "kind": "entity",
+   "id": "radish"
+  },
+  {
+   "input": "radishes",
+   "kind": "entity",
+   "id": "radish"
+  },
+  {
+   "input": "raidsh",
+   "kind": "entity",
+   "id": "radish"
+  },
+  {
+   "input": "Rambutan",
+   "kind": "entity",
+   "id": "rambutan"
+  },
+  {
+   "input": "rambutans",
+   "kind": "entity",
+   "id": "rambutan"
+  },
+  {
+   "input": "rabmutan",
+   "kind": "entity",
+   "id": "rambutan"
+  },
+  {
+   "input": "Rapeseed",
+   "kind": "entity",
+   "id": "rapeseed"
+  },
+  {
+   "input": "canola",
+   "kind": "entity",
+   "id": "rapeseed"
+  },
+  {
+   "input": "rape",
+   "kind": "entity",
+   "id": "rapeseed"
+  },
+  {
+   "input": "rapeseeds",
+   "kind": "entity",
+   "id": "rapeseed"
+  },
+  {
+   "input": "raepseed",
+   "kind": "entity",
+   "id": "rapeseed"
+  },
+  {
+   "input": "Raspberry",
+   "kind": "entity",
+   "id": "raspberry"
+  },
+  {
+   "input": "raspberries",
+   "kind": "entity",
+   "id": "raspberry"
+  },
+  {
+   "input": "rapsberry",
+   "kind": "entity",
+   "id": "raspberry"
+  },
+  {
+   "input": "Redcurrant",
+   "kind": "entity",
+   "id": "redcurrant"
+  },
+  {
+   "input": "red currant",
+   "kind": "entity",
+   "id": "redcurrant"
+  },
+  {
+   "input": "redcurrants",
+   "kind": "entity",
+   "id": "redcurrant"
+  },
+  {
+   "input": "recdurrant",
+   "kind": "entity",
+   "id": "redcurrant"
+  },
+  {
+   "input": "Rhubarb",
+   "kind": "entity",
+   "id": "rhubarb"
+  },
+  {
+   "input": "rhubarbs",
+   "kind": "entity",
+   "id": "rhubarb"
+  },
+  {
+   "input": "rhbuarb",
+   "kind": "entity",
+   "id": "rhubarb"
+  },
+  {
+   "input": "Rice",
+   "kind": "entity",
+   "id": "rice"
+  },
+  {
+   "input": "rices",
+   "kind": "entity",
+   "id": "rice"
+  },
+  {
+   "input": "Rocket",
+   "kind": "entity",
+   "id": "rocket"
+  },
+  {
+   "input": "arugula",
+   "kind": "entity",
+   "id": "rocket"
+  },
+  {
+   "input": "rockets",
+   "kind": "entity",
+   "id": "rocket"
+  },
+  {
+   "input": "roquette",
+   "kind": "entity",
+   "id": "rocket"
+  },
+  {
+   "input": "rokcet",
+   "kind": "entity",
+   "id": "rocket"
+  },
+  {
+   "input": "Rosehip",
+   "kind": "entity",
+   "id": "rosehip"
+  },
+  {
+   "input": "rose hip",
+   "kind": "entity",
+   "id": "rosehip"
+  },
+  {
+   "input": "rose hips",
+   "kind": "entity",
+   "id": "rosehip"
+  },
+  {
+   "input": "rosehips",
+   "kind": "entity",
+   "id": "rosehip"
+  },
+  {
+   "input": "roeship",
+   "kind": "entity",
+   "id": "rosehip"
+  },
+  {
+   "input": "Rosemary",
+   "kind": "entity",
+   "id": "rosemary"
+  },
+  {
+   "input": "rosemaries",
+   "kind": "entity",
+   "id": "rosemary"
+  },
+  {
+   "input": "roesmary",
+   "kind": "entity",
+   "id": "rosemary"
+  },
+  {
+   "input": "Runner bean",
+   "kind": "entity",
+   "id": "runner bean"
+  },
+  {
+   "input": "runner beans",
+   "kind": "entity",
+   "id": "runner bean"
+  },
+  {
+   "input": "runnerbean",
+   "kind": "entity",
+   "id": "runner bean"
+  },
+  {
+   "input": "Rye",
+   "kind": "entity",
+   "id": "rye"
+  },
+  {
+   "input": "ryes",
+   "kind": "entity",
+   "id": "rye"
+  },
+  {
+   "input": "Saffron",
+   "kind": "entity",
+   "id": "saffron"
+  },
+  {
+   "input": "saffrons",
+   "kind": "entity",
+   "id": "saffron"
+  },
+  {
+   "input": "saffron",
+   "kind": "entity",
+   "id": "saffron"
+  },
+  {
+   "input": "Sage",
+   "kind": "entity",
+   "id": "sage"
+  },
+  {
+   "input": "sages",
+   "kind": "entity",
+   "id": "sage"
+  },
+  {
+   "input": "Sesame",
+   "kind": "entity",
+   "id": "sesame"
+  },
+  {
+   "input": "sesame seed",
+   "kind": "entity",
+   "id": "sesame"
+  },
+  {
+   "input": "sesame seeds",
+   "kind": "entity",
+   "id": "sesame"
+  },
+  {
+   "input": "sesames",
+   "kind": "entity",
+   "id": "sesame"
+  },
+  {
+   "input": "seasme",
+   "kind": "entity",
+   "id": "sesame"
+  },
+  {
+   "input": "Shallot",
+   "kind": "entity",
+   "id": "shallot"
+  },
+  {
+   "input": "shallots",
+   "kind": "entity",
+   "id": "shallot"
+  },
+  {
+   "input": "shlalot",
+   "kind": "entity",
+   "id": "shallot"
+  },
+  {
+   "input": "Sloe",
+   "kind": "entity",
+   "id": "sloe"
+  },
+  {
+   "input": "blackthorn",
+   "kind": "entity",
+   "id": "sloe"
+  },
+  {
+   "input": "sloes",
+   "kind": "entity",
+   "id": "sloe"
+  },
+  {
+   "input": "Sorghum",
+   "kind": "entity",
+   "id": "sorghum"
+  },
+  {
+   "input": "jowar",
+   "kind": "entity",
+   "id": "sorghum"
+  },
+  {
+   "input": "sorghums",
+   "kind": "entity",
+   "id": "sorghum"
+  },
+  {
+   "input": "sogrhum",
+   "kind": "entity",
+   "id": "sorghum"
+  },
+  {
+   "input": "Sorrel",
+   "kind": "entity",
+   "id": "sorrel"
+  },
+  {
+   "input": "sorrels",
+   "kind": "entity",
+   "id": "sorrel"
+  },
+  {
+   "input": "sorrel",
+   "kind": "entity",
+   "id": "sorrel"
+  },
+  {
+   "input": "Soursop",
+   "kind": "entity",
+   "id": "soursop"
+  },
+  {
+   "input": "graviola",
+   "kind": "entity",
+   "id": "soursop"
+  },
+  {
+   "input": "guanabana",
+   "kind": "entity",
+   "id": "soursop"
+  },
+  {
+   "input": "soursops",
+   "kind": "entity",
+   "id": "soursop"
+  },
+  {
+   "input": "sorusop",
+   "kind": "entity",
+   "id": "soursop"
+  },
+  {
+   "input": "Soybean",
+   "kind": "entity",
+   "id": "soybean"
+  },
+  {
+   "input": "edamame",
+   "kind": "entity",
+   "id": "soybean"
+  },
+  {
+   "input": "soy",
+   "kind": "entity",
+   "id": "soybean"
+  },
+  {
+   "input": "soya",
+   "kind": "entity",
+   "id": "soybean"
+  },
+  {
+   "input": "sobyean",
+   "kind": "entity",
+   "id": "soybean"
+  },
+  {
+   "input": "Spinach",
+   "kind": "entity",
+   "id": "spinach"
+  },
+  {
+   "input": "spinaches",
+   "kind": "entity",
+   "id": "spinach"
+  },
+  {
+   "input": "spniach",
+   "kind": "entity",
+   "id": "spinach"
+  },
+  {
+   "input": "Spring onion",
+   "kind": "entity",
+   "id": "spring onion"
+  },
+  {
+   "input": "green onion",
+   "kind": "entity",
+   "id": "spring onion"
+  },
+  {
+   "input": "scallion",
+   "kind": "entity",
+   "id": "spring onion"
+  },
+  {
+   "input": "spring onions",
+   "kind": "entity",
+   "id": "spring onion"
+  },
+  {
+   "input": "spirngonion",
+   "kind": "entity",
+   "id": "spring onion"
+  },
+  {
+   "input": "Star anise",
+   "kind": "entity",
+   "id": "star anise"
+  },
+  {
+   "input": "star anises",
+   "kind": "entity",
+   "id": "star anise"
+  },
+  {
+   "input": "straanise",
+   "kind": "entity",
+   "id": "star anise"
+  },
+  {
+   "input": "Star fruit",
+   "kind": "entity",
+   "id": "star fruit"
+  },
+  {
+   "input": "carambola",
+   "kind": "entity",
+   "id": "star fruit"
+  },
+  {
+   "input": "star fruits",
+   "kind": "entity",
+   "id": "star fruit"
+  },
+  {
+   "input": "starfruit",
+   "kind": "entity",
+   "id": "star fruit"
+  },
+  {
+   "input": "strafruit",
+   "kind": "entity",
+   "id": "star fruit"
+  },
+  {
+   "input": "Strawberry",
+   "kind": "entity",
+   "id": "strawberry"
+  },
+  {
+   "input": "strawberries",
+   "kind": "entity",
+   "id": "strawberry"
+  },
+  {
+   "input": "starwberry",
+   "kind": "entity",
+   "id": "strawberry"
+  },
+  {
+   "input": "Sugarcane",
+   "kind": "entity",
+   "id": "sugarcane"
+  },
+  {
+   "input": "sugar cane",
+   "kind": "entity",
+   "id": "sugarcane"
+  },
+  {
+   "input": "sugarcanes",
+   "kind": "entity",
+   "id": "sugarcane"
+  },
+  {
+   "input": "suagrcane",
+   "kind": "entity",
+   "id": "sugarcane"
+  },
+  {
+   "input": "Sunflower",
+   "kind": "entity",
+   "id": "sunflower"
+  },
+  {
+   "input": "sunflower seed",
+   "kind": "entity",
+   "id": "sunflower"
+  },
+  {
+   "input": "sunflower seeds",
+   "kind": "entity",
+   "id": "sunflower"
+  },
+  {
+   "input": "sunflowers",
+   "kind": "entity",
+   "id": "sunflower"
+  },
+  {
+   "input": "sufnlower",
+   "kind": "entity",
+   "id": "sunflower"
+  },
+  {
+   "input": "Swede",
+   "kind": "entity",
+   "id": "swede"
+  },
+  {
+   "input": "rutabaga",
+   "kind": "entity",
+   "id": "swede"
+  },
+  {
+   "input": "swedes",
+   "kind": "entity",
+   "id": "swede"
+  },
+  {
+   "input": "Sweet potato",
+   "kind": "entity",
+   "id": "sweet potato"
+  },
+  {
+   "input": "kumara",
+   "kind": "entity",
+   "id": "sweet potato"
+  },
+  {
+   "input": "sweet potatoes",
+   "kind": "entity",
+   "id": "sweet potato"
+  },
+  {
+   "input": "sweet potatos",
+   "kind": "entity",
+   "id": "sweet potato"
+  },
+  {
+   "input": "sweetpotato",
+   "kind": "entity",
+   "id": "sweet potato"
+  },
+  {
+   "input": "Tamarind",
+   "kind": "entity",
+   "id": "tamarind"
+  },
+  {
+   "input": "tamarinds",
+   "kind": "entity",
+   "id": "tamarind"
+  },
+  {
+   "input": "taamrind",
+   "kind": "entity",
+   "id": "tamarind"
+  },
+  {
+   "input": "Taro",
+   "kind": "entity",
+   "id": "taro"
+  },
+  {
+   "input": "dasheen",
+   "kind": "entity",
+   "id": "taro"
+  },
+  {
+   "input": "taroes",
+   "kind": "entity",
+   "id": "taro"
+  },
+  {
+   "input": "taros",
+   "kind": "entity",
+   "id": "taro"
+  },
+  {
+   "input": "Tarragon",
+   "kind": "entity",
+   "id": "tarragon"
+  },
+  {
+   "input": "tarragons",
+   "kind": "entity",
+   "id": "tarragon"
+  },
+  {
+   "input": "tarragon",
+   "kind": "entity",
+   "id": "tarragon"
+  },
+  {
+   "input": "Tea",
+   "kind": "entity",
+   "id": "tea"
+  },
+  {
+   "input": "tea leaves",
+   "kind": "entity",
+   "id": "tea"
+  },
+  {
+   "input": "tea plant",
+   "kind": "entity",
+   "id": "tea"
+  },
+  {
+   "input": "teas",
+   "kind": "entity",
+   "id": "tea"
+  },
+  {
+   "input": "Thyme",
+   "kind": "entity",
+   "id": "thyme"
+  },
+  {
+   "input": "thymes",
+   "kind": "entity",
+   "id": "thyme"
+  },
+  {
+   "input": "Tomatillo",
+   "kind": "entity",
+   "id": "tomatillo"
+  },
+  {
+   "input": "tomatilloes",
+   "kind": "entity",
+   "id": "tomatillo"
+  },
+  {
+   "input": "tomatillos",
+   "kind": "entity",
+   "id": "tomatillo"
+  },
+  {
+   "input": "toamtillo",
+   "kind": "entity",
+   "id": "tomatillo"
+  },
+  {
+   "input": "Tomato",
+   "kind": "entity",
+   "id": "tomato"
+  },
+  {
+   "input": "tomatoes",
+   "kind": "entity",
+   "id": "tomato"
+  },
+  {
+   "input": "tomatos",
+   "kind": "entity",
+   "id": "tomato"
+  },
+  {
+   "input": "toamto",
+   "kind": "entity",
+   "id": "tomato"
+  },
+  {
+   "input": "Turmeric",
+   "kind": "entity",
+   "id": "turmeric"
+  },
+  {
+   "input": "turmerics",
+   "kind": "entity",
+   "id": "turmeric"
+  },
+  {
+   "input": "tumreric",
+   "kind": "entity",
+   "id": "turmeric"
+  },
+  {
+   "input": "Turnip",
+   "kind": "entity",
+   "id": "turnip"
+  },
+  {
+   "input": "turnips",
+   "kind": "entity",
+   "id": "turnip"
+  },
+  {
+   "input": "tunrip",
+   "kind": "entity",
+   "id": "turnip"
+  },
+  {
+   "input": "Vanilla",
+   "kind": "entity",
+   "id": "vanilla"
+  },
+  {
+   "input": "vanillas",
+   "kind": "entity",
+   "id": "vanilla"
+  },
+  {
+   "input": "vainlla",
+   "kind": "entity",
+   "id": "vanilla"
+  },
+  {
+   "input": "Walnut",
+   "kind": "entity",
+   "id": "walnut"
+  },
+  {
+   "input": "walnuts",
+   "kind": "entity",
+   "id": "walnut"
+  },
+  {
+   "input": "wanlut",
+   "kind": "entity",
+   "id": "walnut"
+  },
+  {
+   "input": "Wasabi",
+   "kind": "entity",
+   "id": "wasabi"
+  },
+  {
+   "input": "wasabis",
+   "kind": "entity",
+   "id": "wasabi"
+  },
+  {
+   "input": "waasbi",
+   "kind": "entity",
+   "id": "wasabi"
+  },
+  {
+   "input": "Water chestnut",
+   "kind": "entity",
+   "id": "water chestnut"
+  },
+  {
+   "input": "water chestnuts",
+   "kind": "entity",
+   "id": "water chestnut"
+  },
+  {
+   "input": "waetrchestnut",
+   "kind": "entity",
+   "id": "water chestnut"
+  },
+  {
+   "input": "Watercress",
+   "kind": "entity",
+   "id": "watercress"
+  },
+  {
+   "input": "cress",
+   "kind": "entity",
+   "id": "watercress"
+  },
+  {
+   "input": "watercresses",
+   "kind": "entity",
+   "id": "watercress"
+  },
+  {
+   "input": "waetrcress",
+   "kind": "entity",
+   "id": "watercress"
+  },
+  {
+   "input": "Watermelon",
+   "kind": "entity",
+   "id": "watermelon"
+  },
+  {
+   "input": "watermelons",
+   "kind": "entity",
+   "id": "watermelon"
+  },
+  {
+   "input": "waetrmelon",
+   "kind": "entity",
+   "id": "watermelon"
+  },
+  {
+   "input": "Wheat",
+   "kind": "entity",
+   "id": "wheat"
+  },
+  {
+   "input": "wheats",
+   "kind": "entity",
+   "id": "wheat"
+  },
+  {
+   "input": "Yam",
+   "kind": "entity",
+   "id": "yam"
+  },
+  {
+   "input": "yams",
+   "kind": "entity",
+   "id": "yam"
+  },
+  {
+   "input": "Yuzu",
+   "kind": "entity",
+   "id": "yuzu"
+  },
+  {
+   "input": "yuzus",
+   "kind": "entity",
+   "id": "yuzu"
+  },
+  {
+   "input": "digitalis",
+   "kind": "decoy",
+   "label": "Foxglove"
+  },
+  {
+   "input": "foxglove",
+   "kind": "decoy",
+   "label": "Foxglove"
+  },
+  {
+   "input": "belladonna",
+   "kind": "decoy",
+   "label": "Deadly nightshade"
+  },
+  {
+   "input": "deadly nightshade",
+   "kind": "decoy",
+   "label": "Deadly nightshade"
+  },
+  {
+   "input": "hemlock",
+   "kind": "decoy",
+   "label": "Hemlock"
+  },
+  {
+   "input": "poison ivy",
+   "kind": "decoy",
+   "label": "Poison ivy"
+  },
+  {
+   "input": "holly",
+   "kind": "decoy",
+   "label": "Holly"
+  },
+  {
+   "input": "daffodil",
+   "kind": "decoy",
+   "label": "Daffodil"
+  },
+  {
+   "input": "daffodils",
+   "kind": "decoy",
+   "label": "Daffodil"
+  },
+  {
+   "input": "rose",
+   "kind": "decoy",
+   "label": "Rose"
+  },
+  {
+   "input": "roses",
+   "kind": "decoy",
+   "label": "Rose"
+  },
+  {
+   "input": "oak",
+   "kind": "decoy",
+   "label": "Oak"
+  },
+  {
+   "input": "oak tree",
+   "kind": "decoy",
+   "label": "Oak"
+  },
+  {
+   "input": "cacti",
+   "kind": "decoy",
+   "label": "Cactus"
+  },
+  {
+   "input": "cactus",
+   "kind": "decoy",
+   "label": "Cactus"
+  },
+  {
+   "input": "fungi",
+   "kind": "policy",
+   "label": "Mushrooms and fungi"
+  },
+  {
+   "input": "fungus",
+   "kind": "policy",
+   "label": "Mushrooms and fungi"
+  },
+  {
+   "input": "algae",
+   "kind": "policy",
+   "label": "Seaweed"
+  },
+  {
+   "input": "kelp",
+   "kind": "policy",
+   "label": "Seaweed"
+  },
+  {
+   "input": "bacon",
+   "kind": "policy",
+   "label": "Animal products"
+  },
+  {
+   "input": "beef",
+   "kind": "policy",
+   "label": "Animal products"
+  },
+  {
+   "input": "beer",
+   "kind": "policy",
+   "label": "Dishes and processed foods"
+  },
+  {
+   "input": "bread",
+   "kind": "policy",
+   "label": "Dishes and processed foods"
+  },
+  {
+   "input": "bean",
+   "kind": "policy",
+   "label": "Too general"
+  },
+  {
+   "input": "beans",
+   "kind": "policy",
+   "label": "Too general"
+  }
  ]
 }

@@ -1,0 +1,16 @@
+[pool]
+id = "food"
+name = "Food"
+noun = "food"
+noun_plural = "foods"
+id_prefix = "FOOD"
+definition = "Plant foods, curated: fruits, vegetables, nuts, grains, pulses, herbs and spices, as cooks and shoppers name them. Dishes, animal products and fungi are outside the pool (typing them costs nothing)."
+accent = "#7ddc6f"
+
+# Pool-specific overrides of generator.toml (the validation framework is shared).
+[selection]
+target = 60
+max_reagent_uses = 8
+max_family_uses = 22
+max_answer_overlap = 0.5
+family_caps = { name = 8 }

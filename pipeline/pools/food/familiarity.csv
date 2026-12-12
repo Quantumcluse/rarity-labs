@@ -1,0 +1,197 @@
+id,article,qid,sitelinks,days,median_daily_views
+apple,Apple,Q89,210,365,2490
+pear,Pear,Q434,142,365,583
+quince,Quince,Q43300,111,365,1703
+peach,Peach,Q13189,152,365,741
+plum,Plum,Q12372598,82,365,576
+cherry,Cherry,Q196,91,365,792
+apricot,Apricot,Q3733836,74,365,621
+almond,Almond,Q15545507,128,365,897
+strawberry,Strawberry,Q13158,129,365,1258
+raspberry,Raspberry,Q13179,75,365,561
+blackberry,Blackberry,Q19842373,58,365,559
+loquat,Loquat,Q41505,85,365,802
+rosehip,Rose hip,Q46740,40,365,382
+sloe,Prunus spinosa,Q129018,88,365,461
+blueberry,Blueberry,Q13178,47,365,904
+cranberry,Cranberry,Q13181,81,365,657
+bilberry,Bilberry,Q60708120,14,365,388
+lingonberry,Vaccinium vitis-idaea,Q93235,93,365,414
+grape,Grape,Q10978,180,365,638
+banana,Banana,Q503,216,365,2090
+plantain,Cooking banana,Q165449,55,365,380
+mango,Mango,Q169,146,365,1182
+pineapple,Pineapple,Q1493,148,365,1323
+papaya,Papaya,Q34887,162,365,807
+coconut,Coconut,Q3342808,35,365,1142
+avocado,Avocado,Q37153,143,365,1728
+pomegranate,Pomegranate,Q13188,132,365,1282
+fig,Fig,Q36146,146,365,963
+date,Date palm,Q25292,123,365,1145
+olive,Olive,Q1621080,40,365,985
+lemon,Lemon,Q500,174,365,1052
+lime,Lime (fruit),Q13195,69,365,475
+orange,Orange (fruit),Q13191,152,365,1268
+grapefruit,Grapefruit,Q41350,102,365,720
+mandarin,Mandarin orange,Q125337,110,365,720
+kumquat,Kumquat,Q5122903,66,365,783
+pomelo,Pomelo,Q80024,109,365,1151
+yuzu,Yuzu,Q867776,41,365,974
+kiwi fruit,Kiwifruit,Q13194,97,365,1018
+watermelon,Watermelon,Q17507129,173,365,1080
+melon,Melon,Q5881191,37,365,351
+kiwano,Cucumis metuliferus,Q41318,48,365,178
+passion fruit,Passiflora edulis,Q156790,78,365,317
+guava,Guava,Q3181909,68,365,1056
+lychee,Lychee,Q13182,106,365,1058
+rambutan,Rambutan,Q476864,89,365,664
+longan,Longan,Q193449,68,365,577
+durian,Durian,Q134185,70,365,1228
+jackfruit,Jackfruit,Q45757,116,365,1169
+breadfruit,Breadfruit,Q14677,97,365,824
+dragon fruit,Dragon fruit,Q232755,81,365,31
+star fruit,Carambola,Q181560,30,365,448
+persimmon,Persimmon,Q29526,51,365,1566
+gooseberry,Gooseberry,Q17638951,3,365,582
+blackcurrant,Blackcurrant,Q146604,86,365,667
+redcurrant,Redcurrant,Q146661,80,365,241
+elderberry,Sambucus,Q131448,85,365,656
+mulberry,Morus (plant),Q44789,113,365,703
+mangosteen,Mangosteen,Q170662,86,365,1106
+jujube,Jujube,Q11181633,86,365,673
+acai,Açaí palm,Q33943,54,365,821
+goji berry,Goji,Q2617260,34,365,522
+physalis,Physalis peruviana,Q165227,58,365,530
+prickly pear,Opuntia ficus-indica,Q144412,62,365,181
+soursop,Soursop,Q1709343,81,365,1230
+rhubarb,Rhubarb,Q7535,50,365,804
+cucumber,Cucumber,Q23425,175,365,834
+courgette,Zucchini,Q7533,56,365,803
+pumpkin,Pumpkin,Q165308,122,365,575
+butternut squash,Butternut squash,Q4169287,15,365,397
+chayote,Chayote,Q38646266,74,365,1110
+bitter melon,Momordica charantia,Q428750,95,365,509
+tomato,Tomato,Q23501,202,365,1680
+aubergine,Eggplant,Q7540,161,365,1148
+bell pepper,Bell pepper,Q1548030,64,365,718
+chilli,Chili pepper,Q165199,120,365,921
+tomatillo,Tomatillo,Q622525,36,365,457
+okra,Okra,Q80531,115,365,1316
+green bean,Green bean,Q2987371,45,365,494
+runner bean,Phaseolus coccineus,Q159753,39,365,118
+pea,Pea,Q25237,138,365,618
+broad bean,Vicia faba,Q131342,96,365,651
+chickpea,Chickpea,Q81375,114,365,1082
+lentil,Lentil,Q131226,99,365,991
+soybean,Soybean,Q11006,143,365,1007
+kidney bean,Kidney bean,Q18175531,25,365,348
+mung bean,Mung bean,Q484447,84,365,634
+black-eyed pea,Black-eyed pea,Q3246973,24,365,303
+peanut,Peanut,Q37383,134,365,1344
+tamarind,Tamarind,Q80235,115,365,1168
+potato,Potato,Q10998,193,365,1818
+sweet potato,Sweet potato,Q37937,148,365,1141
+cassava,Cassava,Q83124,116,365,1640
+yam,Yam (vegetable),Q8047551,71,365,854
+taro,Taro,Q227997,110,365,1389
+carrot,Carrot,Q81,138,365,722
+parsnip,Parsnip,Q188614,81,365,477
+beetroot,Beetroot,Q165437,64,365,795
+radish,Radish,Q7224565,126,365,488
+turnip,Turnip,Q3916957,89,365,666
+swede,Rutabaga,Q158464,75,365,820
+celeriac,Celeriac,Q575174,26,365,354
+horseradish,Horseradish,Q26545,79,365,668
+wasabi,Wasabi,Q49855,61,365,925
+jerusalem artichoke,Jerusalem artichoke,Q146190,89,365,839
+jicama,Pachyrhizus erosus,Q517283,47,365,273
+water chestnut,Eleocharis dulcis,Q932664,53,365,438
+ginger,Ginger,Q35625,163,365,814
+turmeric,Turmeric,Q42562,124,365,1078
+onion,Onion,Q23485,184,365,927
+garlic,Garlic,Q23400,179,365,748
+leek,Leek,Q1807269,94,365,582
+shallot,Shallot,Q193498,71,365,404
+spring onion,Scallion,Q774278,42,365,655
+chive,Chives,Q51148,86,365,476
+asparagus,Asparagus,Q28367,111,365,521
+celery,Celery,Q23012379,38,365,460
+fennel,Fennel,Q43511,120,365,824
+artichoke,Artichoke,Q23041430,76,365,823
+broccoli,Broccoli,Q47722,99,365,1054
+cauliflower,Cauliflower,Q7537,99,365,483
+cabbage,Cabbage,Q35051,114,365,577
+kale,Kale,Q45989,52,365,686
+brussels sprout,Brussels sprout,Q150463,70,365,677
+kohlrabi,Kohlrabi,Q147202,77,365,668
+bok choy,Bok choy,Q165178,45,365,835
+rocket,Eruca vesicaria,Q5395935,28,365,27
+watercress,Watercress,Q150452,77,365,451
+lettuce,Lettuce,Q83193,115,365,516
+spinach,Spinach,Q81464,132,365,495
+chard,Chard,Q157954,57,365,440
+radicchio,Radicchio,Q767765,21,365,223
+nettle,Urtica dioica,Q155909,89,365,813
+sorrel,Sorrel,Q26297,84,365,511
+dandelion,Taraxacum officinale,Q131219,93,365,204
+maize,Maize,Q11575,232,365,1625
+bamboo shoot,Bamboo shoot,Q2157176,54,365,198
+basil,Basil,Q38859,117,365,678
+mint,Mentha,Q47859,114,365,403
+oregano,Oregano,Q134283,98,365,542
+thyme,Thyme,Q3215980,24,365,532
+rosemary,Rosemary,Q102240169,107,365,866
+sage,Salvia officinalis,Q1111359,74,365,435
+marjoram,Marjoram,Q22694,87,365,524
+lavender,Lavandula,Q171892,89,365,557
+parsley,Parsley,Q25284,114,365,554
+coriander,Coriander,Q41611,125,365,1289
+dill,Dill,Q26686,107,365,500
+cumin,Cumin,Q132624,98,365,693
+caraway,Caraway,Q26811,101,365,555
+anise,Anise,Q28692,101,365,702
+star anise,Illicium verum,Q2878644,72,365,394
+black pepper,Black pepper,Q43084,134,365,1079
+paprika,Paprika,Q3127593,54,365,863
+cinnamon,Cinnamon,Q28165,116,365,1086
+clove,Clove,Q26736,129,365,1039
+nutmeg,Nutmeg,Q83165,83,365,1076
+cardamom,Cardamom,Q14625808,71,365,978
+vanilla,Vanilla,Q13241,58,365,765
+saffron,Saffron,Q25434,86,365,1272
+mustard,Mustard seed,Q1937700,20,365,308
+bay leaf,Bay leaf,Q2370943,36,365,556
+lemongrass,Cymbopogon,Q5727732,70,365,399
+juniper,Juniper berry,Q3251025,27,365,333
+hops,Hops,Q3214940,16,365,624
+allspice,Allspice,Q1963621,10,365,528
+fenugreek,Fenugreek,Q133205,91,365,875
+tarragon,Tarragon,Q155814,73,365,480
+caper,Caper,Q156251,78,365,881
+sesame,Sesame,Q2763698,121,365,774
+walnut,Walnut,Q208021,69,365,594
+hazelnut,Hazelnut,Q578307,59,365,637
+chestnut,Chestnut,Q129324,95,365,544
+pecan,Pecan,Q333877,53,365,582
+cashew,Cashew,Q34007,115,365,1467
+pistachio,Pistachio,Q36071,87,365,1009
+macadamia,Macadamia,Q310041,53,365,759
+brazil nut,Brazil nut,Q81671,53,365,1013
+pine nut,Pine nut,Q212933,48,365,527
+wheat,Wheat,Q15645384,176,365,1007
+rice,Rice,Q5090,204,365,1174
+barley,Barley,Q11577,166,365,1094
+oats,Oat,Q12104,144,365,1007
+rye,Rye,Q12099,141,365,658
+sorghum,Sorghum,Q332062,93,365,1075
+quinoa,Quinoa,Q139925,72,365,1357
+buckwheat,Buckwheat,Q132734,100,365,1016
+sugarcane,Sugarcane,Q36940,75,365,742
+cocoa,Cocoa bean,Q208008,49,365,766
+coffee,Coffee bean,Q153697,36,365,446
+tea,Camellia sinensis,Q101815,92,365,832
+sunflower,Sunflower seed,Q1076906,37,365,273
+rapeseed,Rapeseed,Q177932,91,365,862
+flax,Flax,Q45108,109,365,857
+chia,Chia seed,Q27688832,29,365,1152
+agave,Blue agave,Q311065,35,365,276

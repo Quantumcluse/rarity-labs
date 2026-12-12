@@ -1,0 +1,13 @@
+{
+ "pageviews": {
+  "endpoint": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/{title}/daily/{start}/{end}",
+  "window": [
+   "20251201",
+   "20261130"
+  ],
+  "agent": "user"
+ },
+ "sitelinks": "https://www.wikidata.org/w/api.php?action=wbgetentities&props=sitelinks",
+ "retrieved_at": "2026-12-12T05:26:16Z",
+ "sha256": "4a1ca4e933e0b5b3e66bfbf5a3066028900db98569f1d99efcd529ff26049f45"
+}

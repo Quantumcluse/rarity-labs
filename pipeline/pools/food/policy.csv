@@ -1,0 +1,6 @@
+label,reason,keys
+Mushrooms and fungi,"Mushrooms and truffles are fungi, not plants (no penalty).",mushroom;mushrooms;truffle;truffles;fungus;fungi;yeast;shiitake
+Seaweed,"Seaweeds are algae, not plants (no penalty).",seaweed;nori;kelp;algae;spirulina
+Animal products,"Animal products are not in this pool (no penalty).",meat;beef;pork;chicken;fish;egg;eggs;milk;cheese;butter;honey;yoghurt;yogurt;bacon;ham
+Dishes and processed foods,"Dishes and processed foods are not in this pool: name the plant (no penalty).",bread;pizza;pasta;chocolate;sugar;flour;tofu;jam;juice;wine;beer;salad;soup;chips;fries;crisps;popcorn;cereal;muesli;raisin;raisins;prune;prunes;sultana;sultanas;ketchup;vinegar;oil;olive oil;peanut butter;marzipan
+Too general,"Name a specific food rather than a whole group (no penalty).",fruit;fruits;vegetable;vegetables;veg;berry;berries;nut;nuts;bean;beans;herb;herbs;spice;spices;grain;grains;seed;seeds;citrus;squash;greens;salad leaves;lettuce leaves;root vegetable;cereals

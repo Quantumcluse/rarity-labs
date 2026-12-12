@@ -14,7 +14,8 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("build", help="build the content pack offline from snapshots")
     fp = sub.add_parser("fetch-pool", help="fetch familiarity signals for curated pools (network)")
     fp.add_argument("pools", nargs="*")
-    sub.add_parser("build-pools", help="build every curated pool pack offline")
+    bp = sub.add_parser("build-pools", help="build curated pool packs offline (all, or the named pools)")
+    bp.add_argument("pools", nargs="*")
     sub.add_parser("simulate", help="print the strategy simulation report for the built pack")
     args = parser.parse_args(argv)
 
@@ -30,7 +31,7 @@ def main(argv: list[str] | None = None) -> int:
     elif args.command == "build-pools":
         from .pools import build_all_pools
 
-        build_all_pools()
+        build_all_pools(args.pools or None)
     elif args.command == "build":
         from .build import build_all
 

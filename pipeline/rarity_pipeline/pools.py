@@ -582,10 +582,13 @@ def write_pool_review(res: dict) -> None:
     (out / f"{pool.id}.md").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
 
-def build_all_pools() -> dict[str, dict]:
+def build_all_pools(only: list[str] | None = None) -> dict[str, dict]:
+    """Build every pool (or only the named ones; the resolver fixture keeps the other pools' cases)."""
     results = {}
-    cases = {}
-    for pid in pool_ids():
+    fx = FIXTURES / "pool_resolver_cases.json"
+    cases = json.loads(fx.read_text(encoding="utf-8")) if only and fx.exists() else {}
+    cases = {k: v for k, v in cases.items() if k in pool_ids()}
+    for pid in (only or pool_ids()):
         res = build_pool(pid)
         results[pid] = res
         cases[pid] = resolver_cases(res["pack"], res["pool"])
@@ -593,6 +596,7 @@ def build_all_pools() -> dict[str, dict]:
         print(f"[build-pools] {pid}: entities {len(res['entities'])} | candidates {len(res['passed']) + len(res['rejected'])} "
               f"| passed {len(res['passed'])} | shipped {n} | sha256 {res['pack']['hash'][:12]}")
     FIXTURES.mkdir(parents=True, exist_ok=True)
+    cases = {k: cases[k] for k in sorted(cases)}
     (FIXTURES / "pool_resolver_cases.json").write_text(json.dumps(cases, ensure_ascii=False, indent=1) + "\n", encoding="utf-8",
                                                        newline="\n")
     return results
