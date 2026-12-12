@@ -51,6 +51,46 @@
    "articles": 195,
    "failures": [],
    "retrieved_at": "2026-12-11T19:48:57+00:00"
+  },
+  "wpp_indicators_extra": {
+   "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz",
+   "file": "WPP2024_Demographic_Indicators_Medium.csv.gz",
+   "sha256": "286ac36bb1415e2e1ade03acfef0a29f0e4c087e2f78e38c48f50c5df89082bc",
+   "bytes": 16557272,
+   "columns": [
+    "TFR",
+    "LEx",
+    "PopSexRatio"
+   ],
+   "year": 2023,
+   "retrieved_at": "2026-12-12T01:58:37+00:00"
+  },
+  "worldbank_countries": {
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "file": "wb_countries.json",
+   "sha256": "c9acf3932785191a649cbc04c3056af4cf64a236e5c3b49d49be25ddb0440bce",
+   "bytes": 113954,
+   "retrieved_at": "2026-12-12T01:58:38+00:00"
+  },
+  "worldbank_AG.SRF.TOTL.K2": {
+   "url": "https://api.worldbank.org/v2/country/all/indicator/AG.SRF.TOTL.K2?format=json&per_page=20000&mrnev=1",
+   "file": "wb_AG.SRF.TOTL.K2.json",
+   "sha256": "3e02256bc3424f7463d0df726a5cdf7c2dd518c1e1b2c0367578ad0a6c617781",
+   "bytes": 52103,
+   "retrieved_at": "2026-12-12T01:58:38+00:00"
+  },
+  "worldbank_AG.LND.FRST.ZS": {
+   "url": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.FRST.ZS?format=json&per_page=20000&mrnev=1",
+   "file": "wb_AG.LND.FRST.ZS.json",
+   "sha256": "255c7a54f4eac6c14cd2105a83e6c4fe98583a66d012f79db61aaa4099125d06",
+   "bytes": 55948,
+   "retrieved_at": "2026-12-12T01:58:38+00:00"
+  },
+  "wikidata_crosscheck": {
+   "url": "https://query.wikidata.org/sparql",
+   "file": "wikidata_crosscheck.json",
+   "sha256": "78906f5e16b3cad445315bedc564cd8e4be4bdc8aab7d0fe0d0b95b83b844b75",
+   "retrieved_at": "2026-12-12T01:58:40+00:00"
   }
  },
  "snapshot_files": {
@@ -58,8 +98,11 @@
   "un_member_states.txt": "3e57999615eb6ea9eb33c5e5a64fd3fbbf4b6a71cf604ad0b4743e62103acec1",
   "unsd_census_dates.csv": "f612c931d64ed5233796d1ed1baeac2579d5ebdcbf47d74d1ed9ceba160ace47",
   "wikidata_countries.json": "4eccb45cfd9d34faff24137fdc2c3873b9f54ba99783d814e6abf8d8a26576bd",
+  "wikidata_crosscheck.json": "78906f5e16b3cad445315bedc564cd8e4be4bdc8aab7d0fe0d0b95b83b844b75",
   "wikidata_un_members.json": "b8bb9032a83658328231cf897362f4f1cd9a7da88bfc23b855d843533253bd01",
+  "worldbank_countries.csv": "6b6c1ee92603a9dbeecad26c6d1b8f1ee0dc228812a3762164e72a0b30ce21eb",
   "wpp2024_indicators_2023.csv": "5fcb7a8f0d8efc822f27f8a45b636b9a1509d54233f6f878d997b456487fd489",
+  "wpp2024_indicators_extra_2023.csv": "0aac4d1c2afbd943e976fdd6950b62cd86c56c57bbb646bf1a7e8c3a8e246295",
   "wpp2024_locations_2023.csv": "f107b77d3279a340baa15131685d2bca1c892663f8453df131b5dae65d2c9454"
  }
 }

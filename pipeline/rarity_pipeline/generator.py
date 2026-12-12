@@ -193,15 +193,31 @@ def quality(c: Candidate) -> float:
     return s["evenness"] + 0.01 * min(s["rare_plus"], 20) + centre_bonus - 0.05 * s["void_count"]
 
 
+def approved_set(passed: list[Candidate], cfg: dict) -> list[Candidate]:
+    """The owner-approved challenges, in their shipped order. Each must still pass validation."""
+    by_key = {c.key: c for c in passed}
+    keys = cfg["selection"].get("approved", [])
+    missing = [k for k in keys if k not in by_key]
+    if missing:
+        raise ValueError(f"approved challenges no longer pass validation: {missing}")
+    return [by_key[k] for k in keys]
+
+
 def select(passed: list[Candidate], cfg: dict) -> list[Candidate]:
     """Seeded multi-start greedy: maximise the number of shipped challenges under the variety rules,
-    then their total quality. The variety rules themselves are never relaxed."""
+    then their total quality. The variety rules themselves are never relaxed.
+
+    The approved challenges ([selection] approved) ship first, in their order, and new challenges are
+    added around them under the same variety rules, so earlier challenges keep their ids."""
     import random
 
     sel_cfg = cfg["selection"]
     rng = random.Random(cfg["simulation"]["seed"])
-    full = sorted((c for c in passed if c.stats["region_counts"]["ABC"] > 0), key=lambda c: (-quality(c), c.key))
-    nulls = sorted((c for c in passed if c.stats["region_counts"]["ABC"] == 0), key=lambda c: (-quality(c), c.key))
+    approved = approved_set(passed, cfg)
+    pinned = {c.key for c in approved}
+    rest = [c for c in passed if c.key not in pinned]
+    full = sorted((c for c in rest if c.stats["region_counts"]["ABC"] > 0), key=lambda c: (-quality(c), c.key))
+    nulls = sorted((c for c in rest if c.stats["region_counts"]["ABC"] == 0), key=lambda c: (-quality(c), c.key))
 
     def search(pool: list[Candidate], start: list[Candidate], limit) -> list[Candidate]:
         best, best_score = list(start), (-1, -1.0)
@@ -217,17 +233,18 @@ def select(passed: list[Candidate], cfg: dict) -> list[Candidate]:
                 best, best_score = chosen, score
         return best
 
-    # Phase 1: as many non-empty-centre challenges as the variety rules allow.
-    phase1 = search(full, [], lambda chosen: len(chosen) >= sel_cfg["target"])
-    # Phase 2: Null-centre designs, while they remain at most max_null_centre_share of the shipped set.
     share = sel_cfg["max_null_centre_share"]
 
     def null_limit(chosen):
         n_null = sum(1 for c in chosen if c.stats["region_counts"]["ABC"] == 0)
         return len(chosen) >= sel_cfg["target"] or (n_null + 1) > share * (len(chosen) + 1)
 
+    # Phase 1: as many non-empty-centre challenges as the variety rules allow.
+    phase1 = search(full, approved, lambda chosen: len(chosen) >= sel_cfg["target"])
+    # Phase 2: Null-centre designs, while they remain at most max_null_centre_share of the shipped set.
     best = search(nulls, phase1, null_limit)
-    return sorted(best, key=lambda c: (-quality(c), c.key))
+    new = sorted(best[len(approved):], key=lambda c: (-quality(c), c.key))
+    return approved + new
 
 
 def _greedy(ranked: list[Candidate], sel_cfg: dict, start: list[Candidate], stop) -> list[Candidate]:
@@ -266,9 +283,28 @@ def _greedy(ranked: list[Candidate], sel_cfg: dict, start: list[Candidate], stop
     return chosen
 
 
-def assign_difficulty(chosen: list[Candidate]) -> None:
-    """Difficulty from the simulated regular player's best-strategy score: lower score = harder."""
-    scored = sorted(chosen, key=lambda c: -max(c.stats["simulation"]["regular"].values()))
+def _regular_best(c: Candidate) -> float:
+    return max(c.stats["simulation"]["regular"].values())
+
+
+def assign_difficulty(chosen: list[Candidate], n_approved: int = 0) -> None:
+    """Difficulty from the simulated regular player's best-strategy score: lower score = harder.
+
+    Without approved challenges the set is split into thirds. With approved challenges, those keep
+    the labels the thirds rule gives within the approved set, and every new challenge is placed on
+    the same scale using the approved set's score boundaries."""
+    base = chosen[:n_approved] if n_approved else chosen
+    scored = sorted(base, key=lambda c: -_regular_best(c))
     n = len(scored)
     for i, c in enumerate(scored):
         c.stats["difficulty"] = "easy" if i < n / 3 else ("medium" if i < 2 * n / 3 else "hard")
+    if not n_approved:
+        return
+    easy = [_regular_best(c) for c in base if c.stats["difficulty"] == "easy"]
+    medium = [_regular_best(c) for c in base if c.stats["difficulty"] == "medium"]
+    hard = [_regular_best(c) for c in base if c.stats["difficulty"] == "hard"]
+    easy_cut = (min(easy) + max(medium)) / 2
+    hard_cut = (min(medium) + max(hard)) / 2
+    for c in chosen[n_approved:]:
+        v = _regular_best(c)
+        c.stats["difficulty"] = "easy" if v >= easy_cut else ("medium" if v >= hard_cut else "hard")

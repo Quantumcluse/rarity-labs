@@ -10,7 +10,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="rarity_pipeline")
     sub = parser.add_subparsers(dest="command", required=True)
     fetch = sub.add_parser("fetch", help="download source data and refresh committed snapshots (network)")
-    fetch.add_argument("steps", nargs="*", choices=["wpp", "un", "census", "wikidata", "pageviews"])
+    fetch.add_argument("steps", nargs="*", choices=["wpp", "un", "census", "wikidata", "pageviews", "wpp_extra", "worldbank", "wikidata_extra"])
     sub.add_parser("build", help="build the content pack offline from snapshots")
     sub.add_parser("simulate", help="print the strategy simulation report for the built pack")
     args = parser.parse_args(argv)

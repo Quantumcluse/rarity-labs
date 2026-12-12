@@ -118,6 +118,64 @@ for _a in (35, 40, 45):
 for _a in (18, 20, 25):
     REAGENTS.append(Reagent(f"median_age_lt_{_a}", "age", f"Median age under {_a}", f"MEDIAN AGE < {_a}", "numeric",
                             "median_age", "<", float(_a), "years", WPP))
+
+# --- pack 1.1 fact families ------------------------------------------------------------------------
+WB_INCOME = "World Bank country income classification (current fiscal year), via the World Bank API."
+for _id, _val, _label, _short in (
+    ("income_high", "high", "High-income economy", "HIGH INCOME"),
+    ("income_upper_middle", "upper_middle", "Upper-middle-income economy", "UPPER-MID INCOME"),
+    ("income_lower_middle", "lower_middle", "Lower-middle-income economy", "LOWER-MID INCOME"),
+    ("income_low", "low", "Low-income economy", "LOW INCOME"),
+):
+    REAGENTS.append(Reagent(_id, "income", _label, _short, "category", "income_group", "==", _val, detail=WB_INCOME))
+
+for _t, _op, _label, _short in (
+    (1.5, "<", "Fertility rate under 1.5", "FERTILITY < 1.5"),
+    (2.1, "<", "Fertility below replacement (under 2.1)", "FERTILITY < 2.1"),
+    (3.0, ">=", "Fertility rate 3 or more", "FERTILITY 3+"),
+    (4.0, ">=", "Fertility rate 4 or more", "FERTILITY 4+"),
+):
+    REAGENTS.append(Reagent(f"tfr_{'lt' if _op == '<' else 'ge'}_{str(_t).replace('.', '_')}", "fertility", _label, _short,
+                            "numeric", "tfr", _op, _t, "children per woman", WPP + " Total fertility rate."))
+for _t, _op in ((80, ">="), (75, ">="), (70, "<"), (65, "<")):
+    REAGENTS.append(Reagent(f"life_{'ge' if _op == '>=' else 'lt'}_{_t}", "life_expectancy",
+                            f"Life expectancy {_t} or more" if _op == ">=" else f"Life expectancy under {_t}",
+                            f"LIFE EXP. {_t}+" if _op == ">=" else f"LIFE EXP. < {_t}", "numeric", "life_expectancy",
+                            _op, float(_t), "years", WPP + " Life expectancy at birth, both sexes."))
+for _t in (100, 105):
+    REAGENTS.append(Reagent(f"males_ge_{_t}", "sex_ratio",
+                            "More men than women" if _t == 100 else f"{_t}+ men per 100 women",
+                            "MORE MEN" if _t == 100 else f"{_t}+ MEN/100 WOMEN", "numeric", "sex_ratio", ">=", float(_t),
+                            "men per 100 women", WPP + " Sex ratio of the total population."))
+
+WB_AREA = "Surface area including inland water: World Bank AG.SRF.TOTL.K2 (FAO)."
+for _a, _op, _label, _short in (
+    (1_000_000, ">=", "Area 1 million km² or more", "AREA 1M KM²+"),
+    (500_000, ">=", "Area 500,000 km² or more", "AREA 500K KM²+"),
+    (100_000, "<", "Area under 100,000 km²", "AREA < 100K KM²"),
+    (50_000, "<", "Area under 50,000 km²", "AREA < 50K KM²"),
+    (10_000, "<", "Area under 10,000 km²", "AREA < 10K KM²"),
+    (1_000, "<", "Area under 1,000 km²", "AREA < 1K KM²"),
+):
+    REAGENTS.append(Reagent(f"area_{'ge' if _op == '>=' else 'lt'}_{_a}", "area", _label, _short, "numeric",
+                            "surface_area", _op, float(_a), "km²", WB_AREA))
+WB_FOREST = "Forest area as a share of land area: World Bank AG.LND.FRST.ZS (FAO Global Forest Resources Assessment)."
+for _f, _op in ((60, ">="), (50, ">="), (30, ">="), (10, "<"), (5, "<")):
+    REAGENTS.append(Reagent(f"forest_{'ge' if _op == '>=' else 'lt'}_{_f}", "forest",
+                            f"Forest covers {_f}%+ of the land" if _op == ">=" else f"Forest covers under {_f}% of the land",
+                            f"FOREST {_f}%+" if _op == ">=" else f"FOREST < {_f}%", "numeric", "forest_pct", _op, float(_f),
+                            "% of land", WB_FOREST))
+
+REAGENTS += [
+    Reagent("monarchy", "monarchy", "Monarchy", "MONARCHY", "bool", "monarchy", "==", True,
+            detail="The head of state is a monarch, hereditary or elective (43 states, including the Commonwealth realms, Andorra and Vatican City)."),
+    Reagent("oecd", "oecd", "OECD member", "OECD", "bool", "oecd_member", "==", True,
+            detail="Member of the Organisation for Economic Co-operation and Development (38)."),
+    Reagent("arab_league", "arab_league", "Arab League member", "ARAB LEAGUE", "bool", "arab_league_member", "==", True,
+            detail="Member state of the League of Arab States (22)."),
+    Reagent("oic", "oic", "OIC member", "OIC", "bool", "oic_member", "==", True,
+            detail="Member state of the Organisation of Islamic Cooperation (57)."),
+]
 BY_ID = {r.id: r for r in REAGENTS}
 
 
@@ -131,6 +189,16 @@ def _margin(reagent: Reagent, reliability: str, margins: dict) -> tuple[str, flo
         return "abs", margins["median_age_abs_low" if low else "median_age_abs"]
     if reagent.field == "growth_rate":
         return "abs", margins["growth_abs_low" if low else "growth_abs"]
+    if reagent.field == "tfr":
+        return "abs", margins["tfr_abs_low" if low else "tfr_abs"]
+    if reagent.field == "life_expectancy":
+        return "abs", margins["life_expectancy_abs_low" if low else "life_expectancy_abs"]
+    if reagent.field == "sex_ratio":
+        return "abs", margins["sex_ratio_abs_low" if low else "sex_ratio_abs"]
+    if reagent.field == "surface_area":
+        return "rel", margins["area_rel"]
+    if reagent.field == "forest_pct":
+        return "abs", margins["forest_abs"]
     raise KeyError(reagent.field)
 
 
@@ -138,7 +206,7 @@ def evaluate(reagent: Reagent, entity: Entity, margins: dict) -> tuple[bool | No
     fact = entity.facts[reagent.field]
     if reagent.kind == "category":
         if fact.value is None:
-            return None, "region unknown"
+            return None, fact.note or "category unknown"
         return fact.value == reagent.value, None
     if reagent.kind == "bool":
         if fact.value is None:
@@ -157,6 +225,8 @@ def evaluate(reagent: Reagent, entity: Entity, margins: dict) -> tuple[bool | No
             return False, None
         return None, "official capitals lie in different hemispheres"
     if reagent.kind == "numeric":
+        if fact.value is None:
+            return None, "no data in the source"
         v = float(fact.value)
         t = float(reagent.value)
         mode, m = _margin(reagent, fact.reliability, margins)

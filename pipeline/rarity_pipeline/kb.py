@@ -27,6 +27,9 @@ CONTINENTS = {
 }
 
 
+INCOME_GROUPS = {"HIC": "high", "UMC": "upper_middle", "LMC": "lower_middle", "LIC": "low"}
+
+
 @dataclass
 class Fact:
     value: object
@@ -111,6 +114,19 @@ def load_kb(config: dict) -> KnowledgeBase:
     overrides = _read_csv(CURATED / "fact_overrides.csv")
     article_override = {r["iso3"]: r["enwiki_title"] for r in _read_csv(CURATED / "article_overrides.csv")}
     census = _census_by_iso(pool_rows, {k: v["location"] for k, v in wpp.items()})
+    # pack 1.1 fact families
+    wpp_extra = {r["iso3"]: r for r in _read_csv(SNAPSHOT / "wpp2024_indicators_extra_2023.csv")}
+    wb = {r["iso3"]: r for r in _read_csv(SNAPSHOT / "worldbank_countries.csv")}
+    curated_sets = {
+        fact: {r["iso3"]: r for r in _read_csv(CURATED / fn)}
+        for fact, fn in (
+            ("oecd_member", "oecd_members.csv"),
+            ("arab_league_member", "arab_league_members.csv"),
+            ("oic_member", "oic_members.csv"),
+            ("monarchy", "monarchies.csv"),
+        )
+    }
+    crosscheck = json.loads((SNAPSHOT / "wikidata_crosscheck.json").read_text(encoding="utf-8"))
 
     reports: dict[str, object] = {"low_reliability": [], "missing": []}
     entities: list[Entity] = []
@@ -175,6 +191,32 @@ def load_kb(config: dict) -> KnowledgeBase:
         e.facts["commonwealth_member"] = Fact("Q7785" in member_of, "Wikidata P463 member of: Commonwealth of Nations (current)")
         e.facts["uses_euro"] = Fact("euro" in wd[iso].get("currencies", []), "Wikidata P38 currency (current)")
 
+        # --- pack 1.1: further WPP 2024 indicators (same estimate year and reliability rule)
+        x = wpp_extra[iso]
+        e.facts["tfr"] = Fact(float(x["tfr"]), wpp_src, reliability, census_note)
+        e.facts["life_expectancy"] = Fact(float(x["life_expectancy"]), wpp_src, reliability, census_note)
+        e.facts["sex_ratio"] = Fact(float(x["sex_ratio"]), wpp_src, reliability, census_note)
+
+        # --- pack 1.1: World Bank classification and FAO-based indicators
+        b = wb[iso]
+        e.facts["income_group"] = Fact(
+            INCOME_GROUPS.get(b["income_group"]), "World Bank country income classification (current, via WB API)",
+            note="" if b["income_group"] in INCOME_GROUPS else "not classified by the World Bank",
+        )
+        e.facts["surface_area"] = Fact(
+            float(b["surface_area_km2"]) if b["surface_area_km2"] else None,
+            f"World Bank AG.SRF.TOTL.K2 (FAO), {b['surface_area_year']}".rstrip(", "),
+        )
+        e.facts["forest_pct"] = Fact(
+            float(b["forest_pct"]) if b["forest_pct"] else None,
+            f"World Bank AG.LND.FRST.ZS (FAO FRA), {b['forest_year']}".rstrip(", "),
+        )
+
+        # --- pack 1.1: curated official lists (Wikidata is only a cross-check)
+        for fact, rows in curated_sets.items():
+            row = rows.get(iso)
+            e.facts[fact] = Fact(iso in rows, f"curated/{fact}", note=row.get("basis", "") if row else "")
+
         e.article = article_override.get(iso, wd[iso]["enwiki_title"])
         e.median_daily_views = float(views[iso]["median_daily_views"])
 
@@ -193,6 +235,8 @@ def load_kb(config: dict) -> KnowledgeBase:
         ent = by_iso[o["iso3"]]
         raw = o["value"]
         value = {"true": True, "false": False}.get(raw, raw)
+        if isinstance(value, str) and re.fullmatch(r"-?[0-9]+(\.[0-9]+)?", value):
+            value = float(value)
         old = ent.facts[o["fact"]].value
         ent.facts[o["fact"]] = Fact(value, f"override: {o['source']}", note=o["reason"])
         applied.append({"iso3": o["iso3"], "fact": o["fact"], "from": old, "to": value, "reason": o["reason"]})
@@ -208,6 +252,26 @@ def load_kb(config: dict) -> KnowledgeBase:
         "curated_unknown": sorted(k for k, v in islands.items() if v["island_country"] == "unknown"),
         "curated_not_tagged_in_wikidata": sorted(k for k in island_yes if not wd[k].get("island_instance")),
         "wikidata_tagged_not_curated": sorted(k for k in wd if wd[k].get("island_instance") and k not in island_yes),
+    }
+    wd_members = crosscheck["members"]
+    reports["membership_crosscheck"] = {
+        fact: {
+            "curated_count": len(rows),
+            "curated_not_in_wikidata": sorted(k for k in rows if k not in wd_members.get(key, [])),
+            "wikidata_not_curated": sorted(k for k in wd_members.get(key, []) if k not in rows),
+        }
+        for fact, key, rows in (
+            ("oecd_member", "oecd", curated_sets["oecd_member"]),
+            ("arab_league_member", "arab_league", curated_sets["arab_league_member"]),
+            ("oic_member", "oic", curated_sets["oic_member"]),
+        )
+    }
+    gov = crosscheck["form_of_government"]
+    wd_monarchy = {k for k, v in gov.items() if any("monarchy" in g.lower() for g in v)}
+    reports["monarchy_crosscheck"] = {
+        "curated_count": len(curated_sets["monarchy"]),
+        "curated_not_tagged_in_wikidata": sorted(k for k in curated_sets["monarchy"] if k not in wd_monarchy),
+        "wikidata_tagged_not_curated": sorted(k for k in wd_monarchy if k not in curated_sets["monarchy"]),
     }
     reports["census_matches"] = {iso: census[iso]["unsd_name"] for iso in sorted(census)}
     return KnowledgeBase(entities=entities, reference_year=ref_year, census_window=window, reports=reports)

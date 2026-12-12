@@ -380,6 +380,90 @@ def snapshot_pageviews(client: httpx.Client) -> dict:
     }
 
 
+# --------------------------------------------------------------------------- pack 1.1 fact families
+
+
+def snapshot_wpp_extra(client: httpx.Client) -> dict:
+    """Further WPP 2024 indicators (same raw file, same 2023 estimate year) in a separate snapshot,
+    so the v1.0 snapshot files stay byte-identical."""
+    ind_raw = _download(client, S.WPP_INDICATORS, RAW / "WPP2024_Demographic_Indicators_Medium.csv.gz")
+    year = str(S.WPP_REFERENCE_YEAR)
+    rows = []
+    with gzip.open(RAW / ind_raw["file"], "rt", encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            if r["Time"] == year and r["LocTypeName"] == "Country/Area" and r["ISO3_code"]:
+                rows.append(
+                    {
+                        "iso3": r["ISO3_code"],
+                        "location": r["Location"],
+                        "tfr": r["TFR"],
+                        "life_expectancy": r["LEx"],
+                        "sex_ratio": r["PopSexRatio"],
+                    }
+                )
+    rows.sort(key=lambda r: r["iso3"])
+    _write_csv(SNAPSHOT / "wpp2024_indicators_extra_2023.csv", rows)
+    return {"wpp_indicators_extra": dict(ind_raw, columns=["TFR", "LEx", "PopSexRatio"], year=int(year))}
+
+
+def snapshot_worldbank(client: httpx.Client) -> dict:
+    pool = set(pool_iso3())
+    meta_raw = _download(client, S.WB_COUNTRIES, RAW / "wb_countries.json", force=True)
+    countries = json.loads((RAW / meta_raw["file"]).read_text(encoding="utf-8"))[1]
+    income = {c["id"]: c["incomeLevel"]["id"] for c in countries}
+    out = {"worldbank_countries": meta_raw}
+    series = {}
+    for code in (S.WB_SURFACE_AREA, S.WB_FOREST):
+        raw = _download(client, S.WB_INDICATOR.format(code=code), RAW / f"wb_{code}.json", force=True)
+        out[f"worldbank_{code}"] = raw
+        data = json.loads((RAW / raw["file"]).read_text(encoding="utf-8"))[1]
+        series[code] = {d["countryiso3code"]: (d["value"], d["date"]) for d in data if d["value"] is not None}
+    rows = []
+    for iso in sorted(pool):
+        area = series[S.WB_SURFACE_AREA].get(iso, (None, ""))
+        forest = series[S.WB_FOREST].get(iso, (None, ""))
+        rows.append(
+            {
+                "iso3": iso,
+                "income_group": income.get(iso) or "",
+                "surface_area_km2": "" if area[0] is None else repr(float(area[0])),
+                "surface_area_year": area[1],
+                "forest_pct": "" if forest[0] is None else repr(float(forest[0])),
+                "forest_year": forest[1],
+            }
+        )
+    _write_csv(SNAPSHOT / "worldbank_countries.csv", rows)
+    return out
+
+
+def snapshot_wikidata_extra(client: httpx.Client) -> dict:
+    """Wikidata view of the curated membership lists and P122 form of government, kept only as a
+    cross-check: the curated lists in pipeline/curated are authoritative."""
+    orgs = {S.WD_OECD: "oecd", S.WD_ARAB_LEAGUE: "arab_league", S.WD_OIC: "oic"}
+    q = f"""SELECT ?iso3 ?org WHERE {{ VALUES ?org {{ {' '.join('wd:' + k for k in orgs)} }}
+      ?item p:P463 ?ms . ?ms ps:P463 ?org . FILTER NOT EXISTS {{ ?ms pq:P582 ?e }} ?item wdt:P298 ?iso3 . }}"""
+    pool = set(pool_iso3())
+    members: dict[str, set[str]] = {v: set() for v in orgs.values()}
+    for b in _sparql(client, q):
+        iso = b["iso3"]["value"]
+        if iso in pool:
+            members[orgs[b["org"]["value"].rsplit("/", 1)[1]]].add(iso)
+    q2 = """SELECT ?iso3 ?govLabel WHERE { ?item wdt:P298 ?iso3 . ?item wdt:P122 ?gov .
+      SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }"""
+    gov: dict[str, set[str]] = {}
+    for b in _sparql(client, q2):
+        iso = b["iso3"]["value"]
+        if iso in pool:
+            gov.setdefault(iso, set()).add(b["govLabel"]["value"])
+    out = {
+        "members": {k: sorted(v) for k, v in sorted(members.items())},
+        "form_of_government": {k: sorted(gov[k]) for k in sorted(gov)},
+    }
+    path = SNAPSHOT / "wikidata_crosscheck.json"
+    path.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    return {"wikidata_crosscheck": {"url": S.WIKIDATA_SPARQL, "file": path.name, "sha256": sha256_file(path)}}
+
+
 # --------------------------------------------------------------------------- helpers
 
 
@@ -398,7 +482,7 @@ def fetch_all(steps: list[str] | None = None) -> None:
     SNAPSHOT.mkdir(parents=True, exist_ok=True)
     manifest_path = SNAPSHOT / "MANIFEST.json"
     manifest = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {"sources": {}}
-    todo = steps or ["wpp", "un", "census", "wikidata", "pageviews"]
+    todo = steps or ["wpp", "un", "census", "wikidata", "pageviews", "wpp_extra", "worldbank", "wikidata_extra"]
     with _client() as client:
         for step in todo:
             fn = {
@@ -407,6 +491,9 @@ def fetch_all(steps: list[str] | None = None) -> None:
                 "census": snapshot_census,
                 "wikidata": snapshot_wikidata,
                 "pageviews": snapshot_pageviews,
+                "wpp_extra": snapshot_wpp_extra,
+                "worldbank": snapshot_worldbank,
+                "wikidata_extra": snapshot_wikidata_extra,
             }[step]
             print(f"[fetch] {step} ...", flush=True)
             result = fn(client)

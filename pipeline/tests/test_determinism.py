@@ -11,7 +11,7 @@ def test_generator_reproduces_shipped_challenges(kb, cfg, pack):
     assert validate_alias_index(build_alias_index(kb.entities)) == []
     passed, rejected, _ = generate(kb.entities, info, cfg)
     chosen = select(passed, cfg)
-    assign_difficulty(chosen)
+    assign_difficulty(chosen, len(cfg["selection"].get("approved", [])))
     assert [c.key for c in chosen] == [ch["key"] for ch in pack["challenges"]]
     assert [c.stats["difficulty"] for c in chosen] == [ch["difficulty"] for ch in pack["challenges"]]
     # every rejected candidate records at least one reason (rejections are logged, never silent)

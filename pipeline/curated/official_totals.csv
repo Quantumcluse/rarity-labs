@@ -5,3 +5,7 @@ commonwealth_member,56,https://thecommonwealth.org/our-member-countries
 uses_euro,26,"20 euro-area members in 2025 plus Bulgaria (joined 1 January 2026), plus Andorra, Monaco, San Marino, Vatican City (monetary agreements) and Montenegro (unilateral); Kosovo is outside the pool"
 landlocked,44,"curated/landlocked.csv under definition R3"
 island,46,curated/island_countries.csv (whole territory on islands); Wikidata Q112099 cross-check
+oecd_member,38,https://www.oecd.org/en/about/members-partners.html (38 members; last accession Costa Rica 2021)
+arab_league_member,22,League of Arab States: 22 member states (Syria readmitted 7 May 2023)
+oic_member,57,https://www.oic-oci.org/en/members
+monarchy,43,"List of current monarchies: 43 sovereign states with a monarch as head of state (en.wikipedia.org/wiki/List_of_current_monarchies, 2026-12-08)"

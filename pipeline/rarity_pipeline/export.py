@@ -11,7 +11,7 @@ from .conditions import evaluate
 from .normalize import damerau_levenshtein, normalize
 from .paths import CONTENT, CURATED, DOCS, FIXTURES, SNAPSHOT
 
-PACK_VERSION = "1.0.0"
+PACK_VERSION = "1.1.0"
 REGION_NAMES = {
     "A": "A only", "B": "B only", "C": "C only",
     "AB": "A·B", "AC": "A·C", "BC": "B·C", "ABC": "A·B·C (centre)",
@@ -47,6 +47,16 @@ def _entity_json(e, info, keys) -> dict:
             "nato": f["nato_member"].value,
             "commonwealth": f["commonwealth_member"].value,
             "euro": f["uses_euro"].value,
+            "fertility": round(f["tfr"].value, 2),
+            "lifeExpectancy": round(f["life_expectancy"].value, 1),
+            "sexRatio": round(f["sex_ratio"].value, 1),
+            "incomeGroup": f["income_group"].value,
+            "area": None if f["surface_area"].value is None else round(f["surface_area"].value, 2),
+            "forest": None if f["forest_pct"].value is None else round(f["forest_pct"].value, 1),
+            "monarchy": f["monarchy"].value,
+            "oecd": f["oecd_member"].value,
+            "arabLeague": f["arab_league_member"].value,
+            "oic": f["oic_member"].value,
             "reliability": f["population"].reliability,
         },
     }
@@ -258,6 +268,94 @@ def _fmt_pop(n: float) -> str:
     return f"{n / 1e6:.2f}M" if n >= 1e6 else f"{n / 1e3:.0f}k"
 
 
+def _multi_sets(chosen) -> dict[str, set[str]]:
+    return {c.key: {iso for r in ("AB", "AC", "BC", "ABC") for iso in c.regions[r]} for c in chosen}
+
+
+def _jaccard(a: set, b: set) -> float:
+    return len(a & b) / len(a | b) if a | b else 0.0
+
+
+def distinctness(chosen, n_approved: int) -> tuple[float, list[tuple[str, float, str]]]:
+    """Overlap of the high-value (two- and three-circle) answer sets. Returns the largest overlap
+    between two approved challenges (the accepted baseline) and, for every new challenge, its
+    largest overlap with any other shipped challenge."""
+    sets = _multi_sets(chosen)
+    keys = [c.key for c in chosen]
+    base = max((_jaccard(sets[a], sets[b]) for i, a in enumerate(keys[:n_approved]) for b in keys[i + 1:n_approved]), default=0.0)
+    rows = []
+    for k in keys[n_approved:]:
+        j, other = max((_jaccard(sets[k], sets[o]), o) for o in keys if o != k)
+        rows.append((k, j, other))
+    return base, rows
+
+
+def distinctness_section(chosen, pack, n_approved: int) -> list[str]:
+    if n_approved >= len(chosen):
+        return []
+    ids = {c.key: ch["id"] for c, ch in zip(chosen, pack["challenges"])}
+    base, rows = distinctness(chosen, n_approved)
+    lines = ["", "## Distinct gameplay of the new challenges", "",
+             "Besides the variety rules (two challenges share at most one reagent), each new challenge is compared with every",
+             "other shipped challenge on its high-value answers, the countries in two or three circles, where most points are.",
+             f"The overlap is the Jaccard index of those answer sets. The largest overlap between two approved pack 1.0 challenges is **{base:.2f}**,",
+             "and no new challenge may exceed it (checked by `tests/test_pack.py`).", "",
+             "| New challenge | Most similar shipped challenge | Overlap of 2+-circle answers | New fact family used |", "|---|---|---|---|"]
+    by_key = {c.key: c for c in chosen}
+    old_fams = {r.family for c in chosen[:n_approved] for r in c.reagents}
+    for k, j, other in rows:
+        fams = sorted({r.family for r in by_key[k].reagents} - old_fams)
+        lines.append(f"| {ids[k]} | {ids[other]} | {j:.2f} | {', '.join(fams) or '-'} |")
+    return lines
+
+
+FAMILY_NOTES = [
+    ("income", "World Bank income group (high, upper-middle, lower-middle, low)", "World Bank API country metadata, current fiscal-year classification; CC BY 4.0",
+     "194 of 195 (the Holy See is not classified, so it is VOID)", "An official classification, so exact by definition. It is revised every 1 July, so the pack records the snapshot date."),
+    ("area", "Surface area thresholds", "World Bank AG.SRF.TOTL.K2 (FAO), 2024; CC BY 4.0",
+     "194 of 195 plus a documented Holy See override", "VOID within ±5% of a threshold, which covers measurement differences and disputed territory."),
+    ("monarchy", "Head of state is a monarch", "Curated list of 43 states; cross-checked with Wikidata P122",
+     "195 of 195", "Includes elective monarchies (Vatican City, Malaysia, UAE, Cambodia) and Andorra's co-principality. The curated basis column records each case."),
+    ("oecd", "OECD member", "Curated from the OECD member list (38); cross-checked with Wikidata P463", "195 of 195", "Membership is a matter of record. No accession since 2021."),
+    ("arab_league", "Arab League member", "Curated (22; Syria readmitted 2023); cross-checked with Wikidata P463", "195 of 195", "Membership is a matter of record."),
+    ("oic", "OIC member", "Curated from oic-oci.org/en/members (57)", "195 of 195", "Membership is a matter of record. Wikidata has no current OIC memberships to compare."),
+    ("fertility", "Total fertility rate thresholds", "UN WPP 2024, 2023 estimate; CC BY 3.0 IGO", "195 of 195",
+     "VOID within ±0.1 children of a threshold (±0.3 without a recent census). Unusable at every tested threshold: too many countries sit near them."),
+    ("life_expectancy", "Life expectancy thresholds", "UN WPP 2024, 2023 estimate", "195 of 195", "VOID within ±1 year (±3 without a recent census). Unusable at every tested threshold."),
+    ("sex_ratio", "Men per 100 women", "UN WPP 2024, 2023 estimate", "195 of 195", "VOID within ±1 (±3 without a recent census). Unusable at every tested threshold."),
+    ("forest", "Forest cover thresholds", "World Bank AG.LND.FRST.ZS (FAO FRA), 2024; CC BY 4.0", "194 of 195 (the Holy See has no data, so it is VOID)",
+     "VOID within ±2 percentage points, because FAO revises estimates between assessments. Unusable at every tested threshold."),
+]
+
+
+def families_section(kb, reagent_report, chosen, n_approved: int) -> list[str]:
+    from .conditions import REAGENTS
+
+    fam_of = {r.label: r.family for r in REAGENTS}
+    usable = {}
+    for r in reagent_report:
+        fam = fam_of.get(r["label"])
+        t = usable.setdefault(fam, [0, 0])
+        t[0] += 1
+        t[1] += 1 if r["usable"] else 0
+    shipped = {}
+    for c in chosen[n_approved:]:
+        for r in c.reagents:
+            shipped[r.family] = shipped.get(r.family, 0) + 1
+    lines = ["", "## Fact families added in pack 1.1", "",
+             "Each candidate family was checked for definition, coverage, provenance, licence and uncertainty before use.",
+             "Families whose thresholds are too uncertain stay in the knowledge base, but the existing usability rule keeps them out of challenges.", "",
+             "| Family | Fact | Source and licence | Coverage of the 195-country pool | Uncertainty handling | Usable reagents | Used in new challenges |",
+             "|---|---|---|---|---|---|---|"]
+    for fam, fact, source, cov, unc in FAMILY_NOTES:
+        u = usable.get(fam, [0, 0])
+        lines.append(f"| {fam} | {fact} | {source} | {cov} | {unc} | {u[1]} of {u[0]} | {shipped.get(fam, 0)} |")
+    lines += ["", "Considered and not added: official languages (Wikidata P37 mixes de jure and de facto status), highest elevation",
+              "(Wikidata coverage and summit disputes vary), ASEAN and OPEC (too small and too close to a single region, and Wikidata",
+              "lists Australia in ASEAN and Angola in OPEC), and the African Union (almost identical to 'In Africa').", ""]
+    return lines
+
+
 def write_docs(pack, kb, info, idx, chosen, passed, rejected, cfg, pool_report, reagent_report) -> None:
     names = {e.iso3: e.name for e in kb.entities}
     by_iso = kb.by_iso()
@@ -295,7 +393,6 @@ def write_docs(pack, kb, info, idx, chosen, passed, rejected, cfg, pool_report, 
     for c in rejected:
         for f in c.failures:
             reasons[re.sub(r"\d+(\.\d+)?%?", "N", f.split(" (")[0])] += 1
-    only_centre_one = sum(1 for c in rejected if c.failures and all(f.startswith("centre holds 1 ") for f in c.failures))
     k = cfg["constraints"]
     lines = [
         "# Challenge review: countries content pack v1",
@@ -308,20 +405,34 @@ def write_docs(pack, kb, info, idx, chosen, passed, rejected, cfg, pool_report, 
         f"- Passed every validation check: **{len(passed)}** (of which {sum(1 for c in passed if c.stats['region_counts']['ABC'] > 0)} have a non-empty centre)",
         f"- Shipped after the variety rules: **{len(chosen)}** (target {cfg['selection']['target']})",
         "",
-        "### Why fewer than the target of 20",
-        "",
-        "Validation was not relaxed to reach 20. The binding rule is the approved centre size: the centre must",
-        f"hold {k['centre_min']}-{k['centre_max']} answers, or be certified empty (a Null design). Only "
-        f"{sum(1 for c in passed if c.stats['region_counts']['ABC'] > 0)} validated candidates have a non-empty centre.",
-        "Null-centre designs are capped at "
-        f"{int(cfg['selection']['max_null_centre_share'] * 100)}% of the shipped set, because if most centres were empty a blind",
-        "Null claim on the centre would have positive expected value (EV = 60 x (2p - 1)) and reward guessing over knowledge.",
-        "Together with the variety rules (two shipped challenges share at most one reagent; a reagent is used at most "
-        f"{cfg['selection']['max_reagent_uses']} times) this yields {len(chosen)} challenges.",
-        "",
-        f"Diagnostic only (not applied): {only_centre_one} further candidates fail *only* because their centre holds exactly one",
-        "answer. Allowing a one-answer centre would be a design change to the approved 2-8 rule and needs the owner's decision.",
-        "",
+    ]
+    n_approved = len(cfg["selection"].get("approved", []))
+    n_full = sum(1 for c in passed if c.stats["region_counts"]["ABC"] > 0)
+    if len(chosen) >= cfg["selection"]["target"]:
+        lines += [
+            "### How the target was reached",
+            "",
+            "Validation and the variety rules are unchanged from pack 1.0. The centre must hold "
+            f"{k['centre_min']}-{k['centre_max']} answers or be certified empty, and Null-centre designs stay capped at "
+            f"{int(cfg['selection']['max_null_centre_share'] * 100)}% of the target.",
+            "Pack 1.0 shipped 11 challenges because only 14 validated candidates had a non-empty centre. Pack 1.1 adds new",
+            "fact families (see *Fact families added in pack 1.1*). They create overlaps that cut across continents, so "
+            f"{n_full} validated candidates now have a non-empty centre.",
+            f"The {n_approved} approved challenges from pack 1.0 ship first and unchanged: same ids, regions and difficulty labels.",
+            "New challenges are chosen around them under the same variety rules.",
+            "",
+        ]
+    else:
+        lines += [
+            f"### Why fewer than the target of {cfg['selection']['target']}",
+            "",
+            "Validation was not relaxed to reach the target. The binding rule is the approved centre size: the centre must",
+            f"hold {k['centre_min']}-{k['centre_max']} answers, or be certified empty (a Null design). Only {n_full} validated candidates have a non-empty centre.",
+            f"Null-centre designs are capped at {int(cfg['selection']['max_null_centre_share'] * 100)}% of the shipped set, because if most centres were empty a blind",
+            "Null claim on the centre would have positive expected value (EV = 60 x (2p - 1)) and reward guessing over knowledge.",
+            "",
+        ]
+    lines += [
         "## Rejection reasons (a candidate can fail several checks)",
         "",
         "| Check | Candidates failing |",
@@ -336,16 +447,18 @@ def write_docs(pack, kb, info, idx, chosen, passed, rejected, cfg, pool_report, 
     lines += ["", "## Shipped challenges", "",
               "Farming check: the 'farm one' strategy dumps the largest two-circle region, then easy single-circle answers;",
               f"it must earn less than {k['farm_ratio_max']:.0%} of the best strategy for regular and expert player models.", "",
-              "| ID | Reagents | Difficulty | Region counts A/B/C/AB/AC/BC/ABC | VOID | Empty (certified) | Evenness | Rare+ | Farm ratio reg/exp |",
-              "|---|---|---|---|---|---|---|---|---|"]
-    for ch, c in zip(pack["challenges"], chosen):
+              "| ID | Status | Reagents | Difficulty | Region counts A/B/C/AB/AC/BC/ABC | VOID | Empty (certified) | Evenness | Rare+ | Farm ratio reg/exp |",
+              "|---|---|---|---|---|---|---|---|---|---|"]
+    for n_, (ch, c) in enumerate(zip(pack["challenges"], chosen)):
         rc = c.stats["region_counts"]
         fr = c.stats["simulation"]["farm_ratio"]
         lines.append(
-            f"| {ch['id']} | {ch['title']} | {ch['difficulty']} | {'/'.join(str(rc[r]) for r in scoring_ref.REGIONS)} | "
+            f"| {ch['id']} | {'approved (1.0)' if n_ < n_approved else 'new (1.1)'} | {ch['title']} | {ch['difficulty']} | {'/'.join(str(rc[r]) for r in scoring_ref.REGIONS)} | "
             f"{c.stats['void_count']} | {', '.join(c.certified_empty) or '-'} | {c.stats['evenness']} | {c.stats['rare_plus']} | "
             f"{fr['regular']:.2f} / {fr['expert']:.2f} |"
         )
+    lines += distinctness_section(chosen, pack, n_approved)
+    lines += families_section(kb, reagent_report, chosen, n_approved)
     lines += ["", "## Simulated average scores (player model, not a prediction)", "",
               "| ID | Skill | single_spam | farm_one | hunter | balanced |", "|---|---|---|---|---|---|"]
     for ch, c in zip(pack["challenges"], chosen):
@@ -357,7 +470,9 @@ def write_docs(pack, kb, info, idx, chosen, passed, rejected, cfg, pool_report, 
     lines += [f"[{sec}]\n" + "\n".join(f"{kk} = {vv}" for kk, vv in cfg[sec].items()) for sec in ("constraints", "selection", "margins", "rarity")]
     lines += ["```", "", "## Review", "",
               "Reviewed during the build by the developer for correctness of reagent wording, region membership",
-              "(spot-checked against REGION_REPORT.md) and VOID reasons. Owner sign-off: pending.", ""]
+              "(spot-checked against REGION_REPORT.md) and VOID reasons.",
+              f"Owner sign-off: pending for the whole set. EXP-01 to EXP-{n_approved:02d} are unchanged from pack 1.0; "
+              f"EXP-{n_approved + 1:02d} to EXP-{len(chosen):02d} are new in pack 1.1.", ""]
     (DOCS / "CHALLENGE_REVIEW.md").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
     # PROVENANCE.md ------------------------------------------------------------
@@ -381,6 +496,11 @@ def write_docs(pack, kb, info, idx, chosen, passed, rejected, cfg, pool_report, 
         "unsd_census_dates": ("Census dates for the reliability rule", "UN website terms of use; dates only"),
         "wikidata": ("Wikidata IDs, labels, aliases, capitals, driving side, memberships, currency", "CC0"),
         "pageviews": ("Estimated rarity (familiarity proxy)", "Wikimedia Analytics API; aggregate counts"),
+        "wpp_indicators_extra": ("UN WPP 2024: total fertility, life expectancy at birth, sex ratio, 2023 (pack 1.1)", "CC BY 3.0 IGO, as above"),
+        "worldbank_countries": ("World Bank income classification, current fiscal year (pack 1.1)", "CC BY 4.0; " + "World Bank Open Data"),
+        "worldbank_AG.SRF.TOTL.K2": ("Surface area, km² (FAO via World Bank, pack 1.1)", "CC BY 4.0"),
+        "worldbank_AG.LND.FRST.ZS": ("Forest area, % of land (FAO FRA via World Bank, pack 1.1)", "CC BY 4.0"),
+        "wikidata_crosscheck": ("Cross-check only: OECD, Arab League, OIC membership and form of government (pack 1.1)", "CC0"),
     }
     for key, (use, licence) in lic.items():
         s = src.get(key, {})
@@ -407,6 +527,18 @@ def write_docs(pack, kb, info, idx, chosen, passed, rejected, cfg, pool_report, 
               f"- Island countries (whole territory on islands): {rep['island_crosscheck']['curated_count']}; unknown: {', '.join(rep['island_crosscheck']['curated_unknown'])}. "
               f"Not tagged in Wikidata: {', '.join(rep['island_crosscheck']['curated_not_tagged_in_wikidata'])}. "
               f"Tagged but not listed: {', '.join(rep['island_crosscheck']['wikidata_tagged_not_curated']) or 'none'}.",
+              "", "## Curated lists added in pack 1.1 (authoritative; Wikidata is a cross-check only)", ""]
+    for fact, label, fn in (("oecd_member", "OECD members", "oecd_members.csv"), ("arab_league_member", "Arab League members", "arab_league_members.csv"),
+                            ("oic_member", "OIC members", "oic_members.csv")):
+        x = rep["membership_crosscheck"][fact]
+        lines.append(f"- {label} (`pipeline/curated/{fn}`): {x['curated_count']}. Listed but missing from Wikidata P463: "
+                     f"{', '.join(x['curated_not_in_wikidata']) or 'none'}. In Wikidata but not listed: {', '.join(x['wikidata_not_curated']) or 'none'}.")
+    mx = rep["monarchy_crosscheck"]
+    lines += [f"- Monarchies (`pipeline/curated/monarchies.csv`, head of state is a monarch, hereditary or elective): {mx['curated_count']}. "
+              f"Listed but without a monarchy value in Wikidata P122: {', '.join(mx['curated_not_tagged_in_wikidata']) or 'none'}. "
+              f"Tagged in Wikidata but not listed: {', '.join(mx['wikidata_tagged_not_curated']) or 'none'}.",
+              "- Wikidata records no current OIC memberships and places Denmark's and the Netherlands' memberships on items other than",
+              "  the ISO-coded kingdom items, so these lists come from the organisations' own member pages (see the `source` column).",
               "", "## Overrides", "", "| Country | Fact | From | To | Reason |", "|---|---|---|---|---|"]
     lines += [f"| {o['iso3']} | {o['fact']} | {o['from']} | {o['to']} | {o['reason']} |" for o in rep["overrides"]]
     lines += ["", "## Aliases", "",

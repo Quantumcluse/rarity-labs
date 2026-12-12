@@ -1,0 +1,646 @@
+{
+ "members": {
+  "arab_league": [
+   "ARE",
+   "BHR",
+   "COM",
+   "DJI",
+   "DZA",
+   "EGY",
+   "IRQ",
+   "JOR",
+   "KWT",
+   "LBN",
+   "LBY",
+   "MAR",
+   "MRT",
+   "OMN",
+   "PSE",
+   "QAT",
+   "SAU",
+   "SDN",
+   "SOM",
+   "SYR",
+   "TUN",
+   "YEM"
+  ],
+  "oecd": [
+   "AUS",
+   "AUT",
+   "BEL",
+   "CAN",
+   "CHE",
+   "CHL",
+   "COL",
+   "CRI",
+   "CZE",
+   "DEU",
+   "ESP",
+   "EST",
+   "FIN",
+   "FRA",
+   "GBR",
+   "GRC",
+   "HUN",
+   "IRL",
+   "ISL",
+   "ISR",
+   "ITA",
+   "JPN",
+   "KOR",
+   "LTU",
+   "LUX",
+   "LVA",
+   "MEX",
+   "NOR",
+   "NZL",
+   "POL",
+   "PRT",
+   "SVK",
+   "SVN",
+   "SWE",
+   "TUR",
+   "USA"
+  ],
+  "oic": []
+ },
+ "form_of_government": {
+  "AFG": [
+   "Emirate",
+   "islamic theocracy",
+   "unitary state"
+  ],
+  "AGO": [
+   "presidential system",
+   "republic"
+  ],
+  "ALB": [
+   "parliamentary system"
+  ],
+  "AND": [
+   "parliamentary coprincipality"
+  ],
+  "ARE": [
+   "absolute monarchy",
+   "constitutional monarchy",
+   "federal monarchy"
+  ],
+  "ARG": [
+   "federal republic"
+  ],
+  "ARM": [
+   "parliamentary system",
+   "republic",
+   "unitary state"
+  ],
+  "ATG": [
+   "constitutional monarchy"
+  ],
+  "AUS": [
+   "constitutional monarchy",
+   "federation",
+   "representative democracy"
+  ],
+  "AUT": [
+   "federal parliamentary republic",
+   "republic",
+   "semi-presidential system"
+  ],
+  "AZE": [
+   "republic",
+   "semi-presidential system",
+   "unitary state"
+  ],
+  "BDI": [
+   "presidential system",
+   "representative democracy"
+  ],
+  "BEL": [
+   "federation"
+  ],
+  "BEN": [
+   "republic"
+  ],
+  "BFA": [
+   "military junta",
+   "republic"
+  ],
+  "BGD": [
+   "Westminster system",
+   "parliamentary republic"
+  ],
+  "BGR": [
+   "parliamentary republic"
+  ],
+  "BHR": [
+   "constitutional monarchy"
+  ],
+  "BHS": [
+   "constitutional monarchy"
+  ],
+  "BIH": [
+   "federal parliamentary republic"
+  ],
+  "BLR": [
+   "presidential system",
+   "republic"
+  ],
+  "BLZ": [
+   "constitutional monarchy",
+   "parliamentary monarchy"
+  ],
+  "BOL": [
+   "parliamentary republic",
+   "republic"
+  ],
+  "BRA": [
+   "federal republic",
+   "presidential system",
+   "representative democracy"
+  ],
+  "BRB": [
+   "parliamentary republic",
+   "unitary state"
+  ],
+  "BRN": [
+   "Islamic state",
+   "absolute monarchy",
+   "unitary state"
+  ],
+  "BTN": [
+   "constitutional monarchy"
+  ],
+  "BWA": [
+   "parliamentary republic"
+  ],
+  "CAN": [
+   "constitutional monarchy",
+   "federation",
+   "parliamentary system"
+  ],
+  "CHE": [
+   "directorial system",
+   "federal republic"
+  ],
+  "CHL": [
+   "democratic republic"
+  ],
+  "CHN": [
+   "people's republic"
+  ],
+  "CIV": [
+   "republic"
+  ],
+  "CMR": [
+   "republic"
+  ],
+  "COD": [
+   "republic"
+  ],
+  "COG": [
+   "parliamentary republic"
+  ],
+  "COL": [
+   "republic"
+  ],
+  "COM": [
+   "federal republic"
+  ],
+  "CPV": [
+   "parliamentary republic"
+  ],
+  "CUB": [
+   "unitary state"
+  ],
+  "CYP": [
+   "presidential system",
+   "republic"
+  ],
+  "CZE": [
+   "parliamentary republic"
+  ],
+  "DEU": [
+   "federal parliamentary republic"
+  ],
+  "DNK": [
+   "constitutional monarchy"
+  ],
+  "DZA": [
+   "people's republic",
+   "semi-presidential system"
+  ],
+  "ECU": [
+   "presidential system",
+   "republic"
+  ],
+  "EGY": [
+   "republic"
+  ],
+  "ESP": [
+   "parliamentary monarchy"
+  ],
+  "EST": [
+   "parliamentary republic"
+  ],
+  "ETH": [
+   "federal republic"
+  ],
+  "FIN": [
+   "parliamentary republic"
+  ],
+  "FRA": [
+   "semi-presidential system"
+  ],
+  "FSM": [
+   "federal republic"
+  ],
+  "GAB": [
+   "presidential system"
+  ],
+  "GBR": [
+   "constitutional monarchy"
+  ],
+  "GEO": [
+   "parliamentary republic",
+   "presidential system",
+   "semi-presidential system",
+   "unitary state"
+  ],
+  "GHA": [
+   "democracy"
+  ],
+  "GIN": [
+   "republic"
+  ],
+  "GMB": [
+   "republic"
+  ],
+  "GRC": [
+   "parliamentary republic"
+  ],
+  "GTM": [
+   "presidential system",
+   "representative democracy"
+  ],
+  "GUY": [
+   "parliamentary republic"
+  ],
+  "HND": [
+   "republic"
+  ],
+  "HRV": [
+   "republic"
+  ],
+  "HUN": [
+   "parliamentary republic"
+  ],
+  "IDN": [
+   "presidential system",
+   "republic"
+  ],
+  "IND": [
+   "constitutional republic",
+   "democratic republic",
+   "federal republic",
+   "republic"
+  ],
+  "IRL": [
+   "parliamentary republic",
+   "unitary state"
+  ],
+  "IRN": [
+   "Islamic Republic",
+   "islamic theocracy",
+   "presidential system",
+   "unitary state"
+  ],
+  "IRQ": [
+   "federal republic",
+   "federation"
+  ],
+  "ISL": [
+   "parliamentary republic"
+  ],
+  "ISR": [
+   "parliamentary republic",
+   "unitary state"
+  ],
+  "ITA": [
+   "parliamentary republic"
+  ],
+  "JPN": [
+   "constitutional monarchy"
+  ],
+  "KAZ": [
+   "presidential system"
+  ],
+  "KGZ": [
+   "parliamentary republic"
+  ],
+  "KHM": [
+   "constitutional monarchy"
+  ],
+  "KNA": [
+   "constitutional monarchy",
+   "federal monarchy"
+  ],
+  "KOR": [
+   "presidential system",
+   "republic"
+  ],
+  "KWT": [
+   "constitutional monarchy"
+  ],
+  "LAO": [
+   "communist dictatorship",
+   "people's republic"
+  ],
+  "LBN": [
+   "parliamentary republic"
+  ],
+  "LBR": [
+   "Herrenvolk democracy",
+   "constitutional republic",
+   "presidential system",
+   "republic"
+  ],
+  "LBY": [
+   "republic"
+  ],
+  "LCA": [
+   "constitutional monarchy"
+  ],
+  "LIE": [
+   "constitutional monarchy"
+  ],
+  "LKA": [
+   "republic"
+  ],
+  "LSO": [
+   "constitutional monarchy"
+  ],
+  "LTU": [
+   "parliamentary republic",
+   "semi-presidential system"
+  ],
+  "LUX": [
+   "constitutional monarchy"
+  ],
+  "LVA": [
+   "parliamentary republic",
+   "republic"
+  ],
+  "MAR": [
+   "constitutional monarchy"
+  ],
+  "MCO": [
+   "constitutional monarchy",
+   "hereditary monarchy"
+  ],
+  "MDA": [
+   "parliamentary republic",
+   "unitary state"
+  ],
+  "MDG": [
+   "republic"
+  ],
+  "MEX": [
+   "constitutional republic",
+   "democratic republic",
+   "empire",
+   "federal republic",
+   "presidential system"
+  ],
+  "MKD": [
+   "parliamentary republic"
+  ],
+  "MLT": [
+   "parliamentary democracy"
+  ],
+  "MMR": [
+   "republic"
+  ],
+  "MNE": [
+   "parliamentary republic"
+  ],
+  "MNG": [
+   "parliamentary system"
+  ],
+  "MRT": [
+   "presidential system"
+  ],
+  "MUS": [
+   "parliamentary republic"
+  ],
+  "MYS": [
+   "constitutional monarchy",
+   "elective monarchy",
+   "federal monarchy",
+   "federation",
+   "parliamentary monarchy"
+  ],
+  "NGA": [
+   "federal republic"
+  ],
+  "NIC": [
+   "republic"
+  ],
+  "NLD": [
+   "constitutional monarchy"
+  ],
+  "NOR": [
+   "constitutional monarchy",
+   "parliamentary system",
+   "representative democracy",
+   "unitary state"
+  ],
+  "NPL": [
+   "federal republic",
+   "people's republic"
+  ],
+  "NZL": [
+   "parliamentary monarchy"
+  ],
+  "OMN": [
+   "absolute monarchy"
+  ],
+  "PAK": [
+   "federal republic",
+   "parliamentary republic"
+  ],
+  "PAN": [
+   "presidential system"
+  ],
+  "PER": [
+   "presidential system"
+  ],
+  "PHL": [
+   "republic"
+  ],
+  "POL": [
+   "parliamentary system",
+   "semi-presidential system",
+   "unitary state"
+  ],
+  "PRK": [
+   "Juche",
+   "communist dictatorship",
+   "family dictatorship",
+   "one-party state",
+   "republic",
+   "socialist state",
+   "unitary state"
+  ],
+  "PRT": [
+   "republic"
+  ],
+  "PSE": [
+   "parliamentary republic",
+   "semi-presidential system",
+   "unitary state"
+  ],
+  "QAT": [
+   "constitutional monarchy"
+  ],
+  "ROU": [
+   "semi-presidential system",
+   "unitary state"
+  ],
+  "RUS": [
+   "super-presidential republic"
+  ],
+  "RWA": [
+   "semi-presidential system"
+  ],
+  "SAU": [
+   "absolute monarchy",
+   "islamic theocracy",
+   "monarchy"
+  ],
+  "SDN": [
+   "federal republic"
+  ],
+  "SEN": [
+   "presidential system"
+  ],
+  "SGP": [
+   "parliamentary republic"
+  ],
+  "SLE": [
+   "presidential system"
+  ],
+  "SLV": [
+   "presidential system",
+   "representative democracy",
+   "republic"
+  ],
+  "SMR": [
+   "diarchy",
+   "parliamentary republic"
+  ],
+  "SOM": [
+   "federal republic"
+  ],
+  "SRB": [
+   "parliamentary republic"
+  ],
+  "SSD": [
+   "federal republic"
+  ],
+  "SUR": [
+   "republic"
+  ],
+  "SVK": [
+   "parliamentary republic"
+  ],
+  "SVN": [
+   "democratic republic"
+  ],
+  "SWE": [
+   "constitutional monarchy",
+   "representative democracy"
+  ],
+  "SWZ": [
+   "absolute monarchy"
+  ],
+  "SYR": [
+   "provisional government"
+  ],
+  "THA": [
+   "constitutional monarchy",
+   "parliamentary monarchy"
+  ],
+  "TJK": [
+   "presidential system"
+  ],
+  "TKM": [
+   "presidential system",
+   "republic"
+  ],
+  "TLS": [
+   "republic",
+   "semi-presidential system",
+   "unitary state"
+  ],
+  "TTO": [
+   "parliamentary republic"
+  ],
+  "TUN": [
+   "parliamentary republic",
+   "presidential system",
+   "semi-presidential system"
+  ],
+  "TUR": [
+   "presidential system",
+   "unitary state"
+  ],
+  "UGA": [
+   "presidential system"
+  ],
+  "UKR": [
+   "semi-presidential system"
+  ],
+  "URY": [
+   "participatory democracy",
+   "presidential system",
+   "republic"
+  ],
+  "USA": [
+   "constitutional republic",
+   "democratic republic"
+  ],
+  "UZB": [
+   "presidential system"
+  ],
+  "VAT": [
+   "constitutional monarchy",
+   "papacy",
+   "theocracy"
+  ],
+  "VCT": [
+   "constitutional monarchy"
+  ],
+  "VEN": [
+   "federal republic",
+   "presidential system"
+  ],
+  "VNM": [
+   "one-party state",
+   "republic",
+   "unitary state"
+  ],
+  "YEM": [
+   "presidential system",
+   "republic"
+  ],
+  "ZAF": [
+   "apartheid",
+   "parliamentary republic",
+   "representative democracy"
+  ],
+  "ZMB": [
+   "presidential system",
+   "representative democracy"
+  ]
+ }
+}

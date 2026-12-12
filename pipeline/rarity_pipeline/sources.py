@@ -32,3 +32,17 @@ WD_RIGHT = "Q14565199"  # driving side: right
 WD_LANDLOCKED_COUNTRY = "Q123480"
 WD_ISLAND_COUNTRY = "Q112099"
 WD_UN = "Q1065"
+
+# --- Fact families added in pack 1.1 -------------------------------------------------------------
+# World Bank Open Data API (CC BY 4.0). Income groups are the current analytical classification
+# (country metadata); indicators use the most recent non-empty value per country.
+WB_COUNTRIES = "https://api.worldbank.org/v2/country?format=json&per_page=400"
+WB_INDICATOR = "https://api.worldbank.org/v2/country/all/indicator/{code}?format=json&per_page=20000&mrnev=1"
+WB_SURFACE_AREA = "AG.SRF.TOTL.K2"  # surface area, km² (FAO; includes inland water)
+WB_FOREST = "AG.LND.FRST.ZS"  # forest area, % of land area (FAO Global Forest Resources Assessment)
+WB_CITATION = "World Bank Open Data (CC BY 4.0), https://data.worldbank.org/"
+
+# Wikidata cross-check for the curated membership and monarchy lists (the curated lists are authoritative).
+WD_OECD = "Q41550"
+WD_ARAB_LEAGUE = "Q7172"
+WD_OIC = "Q49112"

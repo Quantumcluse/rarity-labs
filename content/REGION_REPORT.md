@@ -187,3 +187,169 @@ Difficulty: **hard** · valid answers: 97 · VOID: 0 · certified empty: AC, ABC
 | B·C | 5 | Gambia (exotic), Ghana (uncommon), Nigeria (common), Sierra Leone (rare), Togo (anomaly) |
 | A·B·C (centre) | 0 | *certified empty* |
 
+## EXP-12: Commonwealth member · Lower-middle-income economy · OIC member
+
+Difficulty: **easy** · valid answers: 114 · VOID: 1 · certified empty: none
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 30 | Antigua and Barbuda (anomaly), Australia (common), Bahamas (rare), Barbados (rare), Belize (uncommon), Botswana (rare), Canada (common), Cyprus (common), Dominica (exotic), Fiji (uncommon), Grenada (exotic), Jamaica (uncommon), Malawi (anomaly), Malta (common), Mauritius (common), Nauru (rare), New Zealand (common), Rwanda (rare), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Samoa (exotic), Seychelles (uncommon), Singapore (common), South Africa (common), Sri Lanka (common), Tonga (exotic), Trinidad and Tobago (rare), Tuvalu (exotic), United Kingdom (common) |
+| B only | 15 | Angola (rare), Bhutan (uncommon), Bolivia (rare), Cambodia (uncommon), Haiti (uncommon), Honduras (exotic), Laos (rare), Myanmar (common), Nepal (common), Nicaragua (rare), Republic of the Congo (exotic), São Tomé and Príncipe (anomaly), Timor-Leste (rare), Venezuela (uncommon), Zimbabwe (uncommon) |
+| C only | 28 | Afghanistan (common), Albania (common), Algeria (common), Azerbaijan (common), Bahrain (uncommon), Burkina Faso (uncommon), Chad (exotic), Guinea-Bissau (anomaly), Indonesia (common), Iran (common), Iraq (uncommon), Jordan (uncommon), Kazakhstan (common), Kuwait (rare), Libya (uncommon), Mali (rare), Niger (rare), Oman (uncommon), Qatar (uncommon), Saudi Arabia (common), Somalia (uncommon), Sudan (uncommon), Suriname (uncommon), Syria (common), Turkmenistan (uncommon), Türkiye (common), United Arab Emirates (common), Yemen (uncommon) |
+| A·B | 12 | Eswatini (uncommon), Ghana (uncommon), India (common), Kenya (rare), Kiribati (rare), Lesotho (exotic), Namibia (rare), Papua New Guinea (uncommon), Solomon Islands (anomaly), Tanzania (uncommon), Vanuatu (rare), Zambia (exotic) |
+| A·C | 9 | Brunei (uncommon), Gabon (anomaly), Gambia (exotic), Guyana (common), Malaysia (common), Maldives (common), Mozambique (rare), Sierra Leone (rare), Uganda (rare) |
+| B·C | 15 | Benin (rare), Comoros (anomaly), Côte d'Ivoire (rare), Djibouti (exotic), Egypt (common), Guinea (exotic), Kyrgyzstan (uncommon), Lebanon (common), Mauritania (rare), Morocco (common), Palestine (common), Senegal (rare), Tajikistan (rare), Tunisia (rare), Uzbekistan (common) |
+| A·B·C (centre) | 5 | Bangladesh (common), Cameroon (rare), Nigeria (common), Pakistan (common), Togo (anomaly) |
+
+VOID (not scored, no penalty):
+
+- Vatican City: LOWER-MID INCOME: not classified by the World Bank
+
+## EXP-13: Upper-middle-income economy · Monarchy · OIC member
+
+Difficulty: **easy** · valid answers: 124 · VOID: 1 · certified empty: none
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 35 | Argentina (common), Armenia (common), Belarus (common), Bosnia and Herzegovina (common), Botswana (rare), Brazil (common), Cabo Verde (uncommon), China (common), Colombia (common), Cuba (uncommon), Dominica (exotic), Dominican Republic (uncommon), Ecuador (rare), El Salvador (uncommon), Equatorial Guinea (rare), Fiji (uncommon), Georgia (common), Guatemala (rare), Marshall Islands (exotic), Mauritius (common), Mexico (common), Micronesia (anomaly), Moldova (uncommon), Mongolia (uncommon), Montenegro (common), North Macedonia (uncommon), Paraguay (exotic), Peru (rare), Philippines (common), Samoa (exotic), Serbia (common), South Africa (common), Sri Lanka (common), Ukraine (common), Vietnam (common) |
+| B only | 24 | Andorra (uncommon), Antigua and Barbuda (anomaly), Australia (common), Bahamas (rare), Belgium (common), Bhutan (uncommon), Cambodia (uncommon), Canada (common), Denmark (common), Eswatini (uncommon), Japan (common), Lesotho (exotic), Liechtenstein (uncommon), Luxembourg (uncommon), Monaco (common), Netherlands (common), New Zealand (common), Norway (common), Papua New Guinea (uncommon), Saint Kitts and Nevis (exotic), Solomon Islands (anomaly), Spain (common), Sweden (common), United Kingdom (common) |
+| C only | 34 | Afghanistan (common), Bangladesh (common), Benin (rare), Burkina Faso (uncommon), Cameroon (rare), Chad (exotic), Comoros (anomaly), Côte d'Ivoire (rare), Djibouti (exotic), Egypt (common), Gambia (exotic), Guinea (exotic), Guinea-Bissau (anomaly), Guyana (common), Kyrgyzstan (uncommon), Lebanon (common), Mali (rare), Mauritania (rare), Mozambique (rare), Niger (rare), Nigeria (common), Pakistan (common), Palestine (common), Senegal (rare), Sierra Leone (rare), Somalia (uncommon), Sudan (uncommon), Syria (common), Tajikistan (rare), Togo (anomaly), Tunisia (rare), Uganda (rare), Uzbekistan (common), Yemen (uncommon) |
+| A·B | 8 | Belize (uncommon), Grenada (exotic), Jamaica (uncommon), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Thailand (common), Tonga (exotic), Tuvalu (exotic) |
+| A·C | 13 | Albania (common), Algeria (common), Azerbaijan (common), Gabon (anomaly), Indonesia (common), Iran (common), Iraq (uncommon), Kazakhstan (common), Libya (uncommon), Maldives (common), Suriname (uncommon), Turkmenistan (uncommon), Türkiye (common) |
+| B·C | 8 | Bahrain (uncommon), Brunei (uncommon), Kuwait (rare), Morocco (common), Oman (uncommon), Qatar (uncommon), Saudi Arabia (common), United Arab Emirates (common) |
+| A·B·C (centre) | 2 | Jordan (uncommon), Malaysia (common) |
+
+VOID (not scored, no penalty):
+
+- Vatican City: UPPER-MID INCOME: not classified by the World Bank
+
+## EXP-14: Island country · Monarchy · OECD member
+
+Difficulty: **easy** · valid answers: 96 · VOID: 1 · certified empty: none
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 28 | Barbados (rare), Cabo Verde (uncommon), Comoros (anomaly), Cuba (uncommon), Cyprus (common), Dominica (exotic), Dominican Republic (uncommon), Fiji (uncommon), Haiti (uncommon), Indonesia (common), Kiribati (rare), Madagascar (uncommon), Maldives (common), Malta (common), Marshall Islands (exotic), Mauritius (common), Micronesia (anomaly), Nauru (rare), Palau (exotic), Philippines (common), Samoa (exotic), Seychelles (uncommon), Singapore (common), Sri Lanka (common), São Tomé and Príncipe (anomaly), Timor-Leste (rare), Trinidad and Tobago (rare), Vanuatu (rare) |
+| B only | 18 | Andorra (uncommon), Belize (uncommon), Bhutan (uncommon), Cambodia (uncommon), Eswatini (uncommon), Jordan (uncommon), Kuwait (rare), Lesotho (exotic), Liechtenstein (uncommon), Malaysia (common), Monaco (common), Morocco (common), Oman (uncommon), Qatar (uncommon), Saudi Arabia (common), Thailand (common), United Arab Emirates (common), Vatican City (uncommon) |
+| C only | 24 | Austria (common), Chile (uncommon), Colombia (common), Costa Rica (rare), Czechia (common), Estonia (uncommon), Finland (common), France (common), Germany (common), Greece (common), Hungary (uncommon), Israel (common), Italy (common), Latvia (uncommon), Lithuania (uncommon), Mexico (common), Poland (common), Portugal (common), Slovakia (uncommon), Slovenia (uncommon), South Korea (common), Switzerland (common), Türkiye (common), United States (common) |
+| A·B | 13 | Antigua and Barbuda (anomaly), Bahamas (rare), Bahrain (uncommon), Brunei (uncommon), Grenada (exotic), Jamaica (uncommon), Papua New Guinea (uncommon), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Solomon Islands (anomaly), Tonga (exotic), Tuvalu (exotic) |
+| A·C | 2 | Iceland (common), Ireland (uncommon) |
+| B·C | 8 | Belgium (common), Canada (common), Denmark (common), Luxembourg (uncommon), Netherlands (common), Norway (common), Spain (common), Sweden (common) |
+| A·B·C (centre) | 3 | Japan (common), New Zealand (common), United Kingdom (common) |
+
+VOID (not scored, no penalty):
+
+- Australia: ISLAND: fact unknown or contested in the source
+
+## EXP-15: Drives on the left · High-income economy · OIC member
+
+Difficulty: **medium** · valid answers: 142 · VOID: 1 · certified empty: none
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 29 | Bhutan (uncommon), Botswana (rare), Dominica (exotic), Eswatini (uncommon), Fiji (uncommon), Grenada (exotic), India (common), Jamaica (uncommon), Kenya (rare), Kiribati (rare), Lesotho (exotic), Malawi (anomaly), Mauritius (common), Namibia (rare), Nepal (common), Papua New Guinea (uncommon), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Samoa (exotic), Solomon Islands (anomaly), South Africa (common), Sri Lanka (common), Tanzania (uncommon), Thailand (common), Timor-Leste (rare), Tonga (exotic), Tuvalu (exotic), Zambia (exotic), Zimbabwe (uncommon) |
+| B only | 41 | Andorra (uncommon), Austria (common), Belgium (common), Bulgaria (uncommon), Canada (common), Chile (uncommon), Costa Rica (rare), Croatia (common), Czechia (common), Denmark (common), Estonia (uncommon), Finland (common), France (common), Germany (common), Greece (common), Hungary (uncommon), Iceland (common), Israel (common), Italy (common), Latvia (uncommon), Liechtenstein (uncommon), Lithuania (uncommon), Luxembourg (uncommon), Monaco (common), Netherlands (common), Norway (common), Palau (exotic), Panama (rare), Poland (common), Portugal (common), Romania (common), Russia (common), San Marino (rare), Slovakia (uncommon), Slovenia (uncommon), South Korea (common), Spain (common), Sweden (common), Switzerland (common), United States (common), Uruguay (rare) |
+| C only | 41 | Afghanistan (common), Albania (common), Algeria (common), Azerbaijan (common), Benin (rare), Burkina Faso (uncommon), Cameroon (rare), Chad (exotic), Comoros (anomaly), Côte d'Ivoire (rare), Djibouti (exotic), Egypt (common), Gabon (anomaly), Gambia (exotic), Guinea (exotic), Guinea-Bissau (anomaly), Iran (common), Iraq (uncommon), Jordan (uncommon), Kazakhstan (common), Kyrgyzstan (uncommon), Lebanon (common), Libya (uncommon), Mali (rare), Mauritania (rare), Morocco (common), Niger (rare), Nigeria (common), Palestine (common), Senegal (rare), Sierra Leone (rare), Somalia (uncommon), Sudan (uncommon), Syria (common), Tajikistan (rare), Togo (anomaly), Tunisia (rare), Turkmenistan (uncommon), Türkiye (common), Uzbekistan (common), Yemen (uncommon) |
+| A·B | 15 | Antigua and Barbuda (anomaly), Australia (common), Bahamas (rare), Barbados (rare), Cyprus (common), Ireland (uncommon), Japan (common), Malta (common), Nauru (rare), New Zealand (common), Saint Kitts and Nevis (exotic), Seychelles (uncommon), Singapore (common), Trinidad and Tobago (rare), United Kingdom (common) |
+| A·C | 8 | Bangladesh (common), Indonesia (common), Malaysia (common), Maldives (common), Mozambique (rare), Pakistan (common), Suriname (uncommon), Uganda (rare) |
+| B·C | 6 | Bahrain (uncommon), Kuwait (rare), Oman (uncommon), Qatar (uncommon), Saudi Arabia (common), United Arab Emirates (common) |
+| A·B·C (centre) | 2 | Brunei (uncommon), Guyana (common) |
+
+VOID (not scored, no penalty):
+
+- Vatican City: HIGH INCOME: not classified by the World Bank
+
+## EXP-16: Uses the euro · Area under 1,000 km² · Monarchy
+
+Difficulty: **easy** · valid answers: 72 · VOID: 1 · certified empty: none
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 17 | Austria (common), Bulgaria (uncommon), Croatia (common), Cyprus (common), Estonia (uncommon), Finland (common), France (common), Germany (common), Greece (common), Ireland (uncommon), Italy (common), Latvia (uncommon), Lithuania (uncommon), Montenegro (common), Portugal (common), Slovakia (uncommon), Slovenia (uncommon) |
+| B only | 10 | Barbados (rare), Dominica (exotic), Kiribati (rare), Maldives (common), Marshall Islands (exotic), Micronesia (anomaly), Nauru (rare), Palau (exotic), Seychelles (uncommon), Singapore (common) |
+| C only | 27 | Australia (common), Bahamas (rare), Belize (uncommon), Bhutan (uncommon), Brunei (uncommon), Cambodia (uncommon), Canada (common), Denmark (common), Eswatini (uncommon), Jamaica (uncommon), Japan (common), Jordan (uncommon), Kuwait (rare), Lesotho (exotic), Malaysia (common), Morocco (common), New Zealand (common), Norway (common), Oman (uncommon), Papua New Guinea (uncommon), Qatar (uncommon), Saudi Arabia (common), Solomon Islands (anomaly), Sweden (common), Thailand (common), United Arab Emirates (common), United Kingdom (common) |
+| A·B | 2 | Malta (common), San Marino (rare) |
+| A·C | 4 | Belgium (common), Luxembourg (uncommon), Netherlands (common), Spain (common) |
+| B·C | 9 | Antigua and Barbuda (anomaly), Bahrain (uncommon), Grenada (exotic), Liechtenstein (uncommon), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Tonga (exotic), Tuvalu (exotic) |
+| A·B·C (centre) | 3 | Andorra (uncommon), Monaco (common), Vatican City (uncommon) |
+
+VOID (not scored, no penalty):
+
+- São Tomé and Príncipe: AREA < 1K KM²: too close to the threshold to call
+
+## EXP-17: Commonwealth member · Area under 10,000 km² · Monarchy
+
+Difficulty: **medium** · valid answers: 87 · VOID: 1 · certified empty: none
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 24 | Bangladesh (common), Botswana (rare), Cameroon (rare), Fiji (uncommon), Gabon (anomaly), Gambia (exotic), Ghana (uncommon), Guyana (common), India (common), Kenya (rare), Malawi (anomaly), Mozambique (rare), Namibia (rare), Nigeria (common), Pakistan (common), Rwanda (rare), Sierra Leone (rare), South Africa (common), Sri Lanka (common), Tanzania (uncommon), Togo (anomaly), Uganda (rare), Vanuatu (rare), Zambia (exotic) |
+| B only | 8 | Cabo Verde (uncommon), Comoros (anomaly), Marshall Islands (exotic), Micronesia (anomaly), Palau (exotic), Palestine (common), San Marino (rare), São Tomé and Príncipe (anomaly) |
+| C only | 17 | Belgium (common), Bhutan (uncommon), Cambodia (uncommon), Denmark (common), Japan (common), Jordan (uncommon), Kuwait (rare), Morocco (common), Netherlands (common), Norway (common), Oman (uncommon), Qatar (uncommon), Saudi Arabia (common), Spain (common), Sweden (common), Thailand (common), United Arab Emirates (common) |
+| A·B | 12 | Barbados (rare), Cyprus (common), Dominica (exotic), Kiribati (rare), Maldives (common), Malta (common), Mauritius (common), Nauru (rare), Samoa (exotic), Seychelles (uncommon), Singapore (common), Trinidad and Tobago (rare) |
+| A·C | 12 | Australia (common), Bahamas (rare), Belize (uncommon), Canada (common), Eswatini (uncommon), Jamaica (uncommon), Lesotho (exotic), Malaysia (common), New Zealand (common), Papua New Guinea (uncommon), Solomon Islands (anomaly), United Kingdom (common) |
+| B·C | 6 | Andorra (uncommon), Bahrain (uncommon), Liechtenstein (uncommon), Luxembourg (uncommon), Monaco (common), Vatican City (uncommon) |
+| A·B·C (centre) | 8 | Antigua and Barbuda (anomaly), Brunei (uncommon), Grenada (exotic), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Tonga (exotic), Tuvalu (exotic) |
+
+VOID (not scored, no penalty):
+
+- Lebanon: AREA < 10K KM²: too close to the threshold to call
+
+## EXP-18: Population under 1 million · Lower-middle-income economy · Monarchy
+
+Difficulty: **medium** · valid answers: 98 · VOID: 2 · certified empty: none
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 16 | Barbados (rare), Cabo Verde (uncommon), Dominica (exotic), Guyana (common), Iceland (common), Maldives (common), Malta (common), Marshall Islands (exotic), Micronesia (anomaly), Montenegro (common), Nauru (rare), Palau (exotic), Samoa (exotic), San Marino (rare), Seychelles (uncommon), Suriname (uncommon) |
+| B only | 36 | Angola (rare), Bangladesh (common), Benin (rare), Bolivia (rare), Cameroon (rare), Côte d'Ivoire (rare), Djibouti (exotic), Egypt (common), Ghana (uncommon), Guinea (exotic), Haiti (uncommon), Honduras (exotic), India (common), Kenya (rare), Kyrgyzstan (uncommon), Laos (rare), Lebanon (common), Mauritania (rare), Myanmar (common), Namibia (rare), Nepal (common), Nicaragua (rare), Nigeria (common), Pakistan (common), Palestine (common), Republic of the Congo (exotic), Senegal (rare), Tajikistan (rare), Tanzania (uncommon), Timor-Leste (rare), Togo (anomaly), Tunisia (rare), Uzbekistan (common), Venezuela (uncommon), Zambia (exotic), Zimbabwe (uncommon) |
+| C only | 21 | Australia (common), Bahrain (uncommon), Belgium (common), Canada (common), Denmark (common), Jamaica (uncommon), Japan (common), Jordan (uncommon), Kuwait (rare), Malaysia (common), Netherlands (common), New Zealand (common), Norway (common), Oman (uncommon), Qatar (uncommon), Saudi Arabia (common), Spain (common), Sweden (common), Thailand (common), United Arab Emirates (common), United Kingdom (common) |
+| A·B | 4 | Comoros (anomaly), Kiribati (rare), São Tomé and Príncipe (anomaly), Vanuatu (rare) |
+| A·C | 14 | Andorra (uncommon), Antigua and Barbuda (anomaly), Bahamas (rare), Belize (uncommon), Brunei (uncommon), Grenada (exotic), Liechtenstein (uncommon), Luxembourg (uncommon), Monaco (common), Saint Kitts and Nevis (exotic), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Tonga (exotic), Tuvalu (exotic) |
+| B·C | 5 | Cambodia (uncommon), Eswatini (uncommon), Lesotho (exotic), Morocco (common), Papua New Guinea (uncommon) |
+| A·B·C (centre) | 2 | Bhutan (uncommon), Solomon Islands (anomaly) |
+
+VOID (not scored, no penalty):
+
+- Fiji: POP < 1M: too close to the threshold to call
+- Vatican City: LOWER-MID INCOME: not classified by the World Bank
+
+## EXP-19: Low-income economy · Area 1 million km² or more · OIC member
+
+Difficulty: **medium** · valid answers: 81 · VOID: 3 · certified empty: none
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 9 | Burundi (exotic), Central African Republic (exotic), Eritrea (uncommon), Liberia (rare), Madagascar (uncommon), Malawi (anomaly), North Korea (common), Rwanda (rare), South Sudan (rare) |
+| B only | 15 | Angola (rare), Argentina (common), Australia (common), Bolivia (rare), Brazil (common), Canada (common), China (common), Colombia (common), India (common), Mexico (common), Mongolia (uncommon), Peru (rare), Russia (common), South Africa (common), United States (common) |
+| C only | 35 | Albania (common), Azerbaijan (common), Bahrain (uncommon), Bangladesh (common), Benin (rare), Brunei (uncommon), Cameroon (rare), Comoros (anomaly), Côte d'Ivoire (rare), Djibouti (exotic), Gabon (anomaly), Guinea (exotic), Guyana (common), Iraq (uncommon), Jordan (uncommon), Kuwait (rare), Kyrgyzstan (uncommon), Lebanon (common), Malaysia (common), Maldives (common), Morocco (common), Nigeria (common), Oman (uncommon), Pakistan (common), Palestine (common), Qatar (uncommon), Senegal (rare), Suriname (uncommon), Tajikistan (rare), Togo (anomaly), Tunisia (rare), Turkmenistan (uncommon), Türkiye (common), United Arab Emirates (common), Uzbekistan (common) |
+| A·B | 2 | DR Congo (common), Ethiopia (common) |
+| A·C | 10 | Afghanistan (common), Burkina Faso (uncommon), Gambia (exotic), Guinea-Bissau (anomaly), Mozambique (rare), Sierra Leone (rare), Somalia (uncommon), Syria (common), Uganda (rare), Yemen (uncommon) |
+| B·C | 6 | Algeria (common), Indonesia (common), Iran (common), Kazakhstan (common), Libya (uncommon), Saudi Arabia (common) |
+| A·B·C (centre) | 4 | Chad (exotic), Mali (rare), Niger (rare), Sudan (uncommon) |
+
+VOID (not scored, no penalty):
+
+- Egypt: AREA 1M KM²+: too close to the threshold to call
+- Mauritania: AREA 1M KM²+: too close to the threshold to call
+- Vatican City: LOW INCOME: not classified by the World Bank
+
+## EXP-20: Commonwealth member · Fewer than 10 people per km² · High-income economy
+
+Difficulty: **medium** · valid answers: 109 · VOID: 2 · certified empty: none
+
+| Region | Count | Members (estimated rarity) |
+|---|---|---|
+| A only | 37 | Bangladesh (common), Belize (uncommon), Cameroon (rare), Dominica (exotic), Eswatini (uncommon), Fiji (uncommon), Gambia (exotic), Ghana (uncommon), Grenada (exotic), India (common), Jamaica (uncommon), Kenya (rare), Kiribati (rare), Lesotho (exotic), Malawi (anomaly), Malaysia (common), Maldives (common), Mauritius (common), Mozambique (rare), Nigeria (common), Pakistan (common), Papua New Guinea (uncommon), Rwanda (rare), Saint Lucia (exotic), Saint Vincent and the Grenadines (anomaly), Samoa (exotic), Sierra Leone (rare), Solomon Islands (anomaly), South Africa (common), Sri Lanka (common), Tanzania (uncommon), Togo (anomaly), Tonga (exotic), Tuvalu (exotic), Uganda (rare), Vanuatu (rare), Zambia (exotic) |
+| B only | 6 | Central African Republic (exotic), Kazakhstan (common), Libya (uncommon), Mauritania (rare), Mongolia (uncommon), Suriname (uncommon) |
+| C only | 46 | Andorra (uncommon), Austria (common), Bahrain (uncommon), Belgium (common), Bulgaria (uncommon), Chile (uncommon), Costa Rica (rare), Croatia (common), Czechia (common), Denmark (common), Estonia (uncommon), Finland (common), France (common), Germany (common), Greece (common), Hungary (uncommon), Ireland (uncommon), Israel (common), Italy (common), Japan (common), Kuwait (rare), Latvia (uncommon), Liechtenstein (uncommon), Lithuania (uncommon), Luxembourg (uncommon), Monaco (common), Netherlands (common), Norway (common), Oman (uncommon), Palau (exotic), Panama (rare), Poland (common), Portugal (common), Qatar (uncommon), Romania (common), San Marino (rare), Saudi Arabia (common), Slovakia (uncommon), Slovenia (uncommon), South Korea (common), Spain (common), Sweden (common), Switzerland (common), United Arab Emirates (common), United States (common), Uruguay (rare) |
+| A·B | 2 | Botswana (rare), Namibia (rare) |
+| A·C | 13 | Antigua and Barbuda (anomaly), Bahamas (rare), Barbados (rare), Brunei (uncommon), Cyprus (common), Malta (common), Nauru (rare), New Zealand (common), Saint Kitts and Nevis (exotic), Seychelles (uncommon), Singapore (common), Trinidad and Tobago (rare), United Kingdom (common) |
+| B·C | 2 | Iceland (common), Russia (common) |
+| A·B·C (centre) | 3 | Australia (common), Canada (common), Guyana (common) |
+
+VOID (not scored, no penalty):
+
+- Gabon: DENSITY < 10: too close to the threshold to call
+- Vatican City: HIGH INCOME: not classified by the World Bank
+

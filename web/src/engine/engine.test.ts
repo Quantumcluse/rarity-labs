@@ -4,7 +4,7 @@ import exampleRounds from '@content/fixtures/example_rounds.json';
 import normalizeCases from '@content/fixtures/normalize_cases.json';
 import resolverCases from '@content/fixtures/resolver_cases.json';
 import scoringCases from '@content/fixtures/scoring_cases.json';
-import { ChallengeView } from './challenge';
+import { ChallengeView, factText } from './challenge';
 import { damerauLevenshtein, fuzzyBudget, normalize } from './normalize';
 import { PACK, validatePack } from './pack';
 import { Resolver } from './resolver';
@@ -161,8 +161,22 @@ describe('sessions', () => {
     const first = pickSession(PACK, 7).map((c) => c.id);
     const second = pickSession(PACK, 7, first).map((c) => c.id);
     const overlap = second.filter((id) => first.includes(id)).length;
-    expect(overlap).toBeLessThanOrEqual(1); // 11 challenges: at most one repeat is traded for reagent variety
+    expect(overlap).toBeLessThanOrEqual(1); // with 20 challenges a fresh session is normally possible; at most one repeat
     const reps = (ids: string[]) => { const r = ids.flatMap((id) => PACK.challenges.find((c) => c.id === id)!.reagents.map((x) => x.id)); return r.length - new Set(r).size; };
     expect(reps(first)).toBeLessThanOrEqual(2);
+  });
+});
+
+describe('fact explanations', () => {
+  it('explains every reagent of every shipped challenge for every country', () => {
+    for (const ch of PACK.challenges)
+      for (const r of ch.reagents)
+        for (const e of PACK.entities) expect(factText(r, e), `${ch.id} ${r.id} ${e.id}`).not.toBe('');
+  });
+
+  it('keeps the approved pack 1.0 challenges and reaches 20', () => {
+    expect(PACK.version).toBe('1.1.0');
+    expect(PACK.challenges.length).toBeGreaterThanOrEqual(20);
+    expect(PACK.challenges.slice(0, 11).map((c) => c.id)).toEqual(Array.from({ length: 11 }, (_, i) => `EXP-${String(i + 1).padStart(2, '0')}`));
   });
 });

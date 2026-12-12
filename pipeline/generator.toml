@@ -17,6 +17,15 @@ median_age_abs_low = 3.0
 growth_abs = 0.10            # percentage points
 growth_abs_low = 0.50
 capital_lat_abs = 1.0        # degrees from the Equator
+# pack 1.1 fact families
+tfr_abs = 0.10               # children per woman
+tfr_abs_low = 0.30
+life_expectancy_abs = 1.0    # years
+life_expectancy_abs_low = 3.0
+sex_ratio_abs = 1.0          # men per 100 women
+sex_ratio_abs_low = 3.0
+area_rel = 0.05              # surface area: covers measurement differences and disputed territory
+forest_abs = 2.0             # percentage points of land area (FAO estimates, revised between assessments)
 
 [rarity]
 # Estimated rarity tiers from the within-pool percentile of median daily English Wikipedia views.
@@ -77,3 +86,18 @@ max_reagent_uses = 5          # a reagent appears in at most this many shipped c
 max_family_uses = 10          # a fact family (e.g. geography) appears in at most this many shipped challenges
 max_null_centre_share = 0.40  # at most 40% of the target size may be certified-empty-centre (Null) designs
 restarts = 400                # seeded multi-start greedy search over the validated candidates
+# Owner-approved challenges (pack 1.0, EXP-01..EXP-11). They ship first, keep their ids and difficulty,
+# and must still pass every [constraints] check; new challenges are chosen around them by the same rules.
+approved = [
+  "landlocked+drives_left+eastern_africa",
+  "landlocked+euro+pop_lt_1m",
+  "africa+landlocked+commonwealth",
+  "africa+drives_left+sparse_lt_10",
+  "americas+nato+pop_lt_1m",
+  "asia+landlocked+sparse_lt_10",
+  "landlocked+eu+southern_europe",
+  "asia+drives_left+pop_ge_100m",
+  "africa+island+eu",
+  "drives_left+caribbean+pop_lt_1m",
+  "nato+commonwealth+western_africa",
+]

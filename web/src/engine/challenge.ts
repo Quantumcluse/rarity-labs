@@ -58,6 +58,15 @@ export function formatPopulation(n: number): string {
   return `${n}`;
 }
 
+const INCOME_TEXT = { high: 'high-income', upper_middle: 'upper-middle-income', lower_middle: 'lower-middle-income', low: 'low-income' } as const;
+
+export function formatArea(km2: number): string {
+  if (km2 >= 1e6) return `${(km2 / 1e6).toFixed(2)} M`;
+  if (km2 >= 1e4) return `${Math.round(km2 / 1e3)} k`;
+  if (km2 >= 10) return Math.round(km2).toLocaleString('en-US');
+  return km2.toFixed(2);
+}
+
 /** Short human-readable value of the fact a reagent tests, for recaps and explanations. */
 export function factText(reagent: Reagent, e: Entity): string {
   const f = e.facts;
@@ -90,6 +99,26 @@ export function factText(reagent: Reagent, e: Entity): string {
       return f.commonwealth ? 'Commonwealth member' : 'not in the Commonwealth';
     case 'uses_euro':
       return f.euro ? 'uses the euro' : 'own currency';
+    case 'income_group':
+      return f.incomeGroup === null ? 'not classified by the World Bank' : `${INCOME_TEXT[f.incomeGroup]} economy`;
+    case 'surface_area':
+      return f.area === null ? 'area unknown' : `${formatArea(f.area)} km²`;
+    case 'forest_pct':
+      return f.forest === null ? 'forest cover unknown' : `forest ${f.forest.toFixed(0)}% of land`;
+    case 'tfr':
+      return `fertility ${f.fertility.toFixed(2)}${f.reliability === 'low' ? ' (uncertain est.)' : ''}`;
+    case 'life_expectancy':
+      return `life expectancy ${f.lifeExpectancy.toFixed(1)}${f.reliability === 'low' ? ' (uncertain est.)' : ''}`;
+    case 'sex_ratio':
+      return `${f.sexRatio.toFixed(1)} men per 100 women`;
+    case 'monarchy':
+      return f.monarchy ? 'monarchy' : 'republic or other';
+    case 'oecd_member':
+      return f.oecd ? 'OECD member' : 'not in the OECD';
+    case 'arab_league_member':
+      return f.arabLeague ? 'Arab League member' : 'not in the Arab League';
+    case 'oic_member':
+      return f.oic ? 'OIC member' : 'not in the OIC';
     default:
       return '';
   }

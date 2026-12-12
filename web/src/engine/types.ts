@@ -21,6 +21,16 @@ export interface EntityFacts {
   nato: boolean;
   commonwealth: boolean;
   euro: boolean;
+  fertility: number;
+  lifeExpectancy: number;
+  sexRatio: number;
+  incomeGroup: 'high' | 'upper_middle' | 'lower_middle' | 'low' | null;
+  area: number | null;
+  forest: number | null;
+  monarchy: boolean;
+  oecd: boolean;
+  arabLeague: boolean;
+  oic: boolean;
   reliability: 'normal' | 'low';
 }
 

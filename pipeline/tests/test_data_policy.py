@@ -20,7 +20,8 @@ def test_pool_is_193_members_plus_two_observers(kb):
 def test_official_totals(kb):
     totals = validate_pool(kb)["official_totals"]
     assert totals == {"eu_member": 27, "nato_member": 32, "commonwealth_member": 56,
-                      "uses_euro": 26, "landlocked": 44, "island": 46}
+                      "uses_euro": 26, "landlocked": 44, "island": 46,
+                      "oecd_member": 38, "arab_league_member": 22, "oic_member": 57, "monarchy": 43}
 
 
 def test_caspian_only_coasts_are_landlocked(kb):

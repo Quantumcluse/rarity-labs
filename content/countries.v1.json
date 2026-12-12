@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "packId": "countries",
- "version": "1.0.0",
+ "version": "1.1.0",
  "pool": {
   "name": "Countries",
   "size": 195,
   "definition": "The 193 UN member states plus the two UN non-member observer states (Holy See, State of Palestine)."
  },
- "snapshotSha256": "6ee9e66f20383381b7d392c6df497cd5f2f08c3943ba0913374465ae78ee559d",
+ "snapshotSha256": "b38650fb32668937dfba8bc1faafd4d723449b37b28abe08ac5cdbf339225cfe",
  "rarity": {
   "basis": "Estimated from the median daily English Wikipedia pageviews, 1 Dec 2025 - 30 Nov 2026, as a percentile within the pool. A familiarity proxy, not a measure of player recall.",
   "thresholds": {
@@ -77,6 +77,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 4.84,
+    "lifeExpectancy": 66.0,
+    "sexRatio": 101.9,
+    "incomeGroup": "low",
+    "area": 652870.0,
+    "forest": 1.9,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "low"
    }
   },
@@ -113,6 +123,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.35,
+    "lifeExpectancy": 79.6,
+    "sexRatio": 97.8,
+    "incomeGroup": "upper_middle",
+    "area": 28750.0,
+    "forest": 34.3,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -146,6 +166,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.77,
+    "lifeExpectancy": 76.3,
+    "sexRatio": 104.1,
+    "incomeGroup": "upper_middle",
+    "area": 2381740.0,
+    "forest": 0.7,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": true,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -178,6 +208,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": true,
+    "fertility": 1.08,
+    "lifeExpectancy": 84.0,
+    "sexRatio": 104.7,
+    "incomeGroup": "high",
+    "area": 468.0,
+    "forest": 38.9,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -210,6 +250,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 5.12,
+    "lifeExpectancy": 64.6,
+    "sexRatio": 97.9,
+    "incomeGroup": "lower_middle",
+    "area": 1246700.0,
+    "forest": 51.2,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -242,6 +292,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 1.58,
+    "lifeExpectancy": 77.6,
+    "sexRatio": 90.8,
+    "incomeGroup": "high",
+    "area": 440.3,
+    "forest": 17.9,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -275,6 +335,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.5,
+    "lifeExpectancy": 77.4,
+    "sexRatio": 98.5,
+    "incomeGroup": "upper_middle",
+    "area": 2780400.0,
+    "forest": 17.1,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -307,6 +377,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.71,
+    "lifeExpectancy": 75.7,
+    "sexRatio": 86.5,
+    "incomeGroup": "upper_middle",
+    "area": 29740.0,
+    "forest": 11.8,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -346,6 +426,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 1.64,
+    "lifeExpectancy": 83.9,
+    "sexRatio": 98.5,
+    "incomeGroup": "high",
+    "area": 7741220.0,
+    "forest": 17.4,
+    "monarchy": true,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -377,6 +467,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": true,
+    "fertility": 1.32,
+    "lifeExpectancy": 82.0,
+    "sexRatio": 96.9,
+    "incomeGroup": "high",
+    "area": 83879.0,
+    "forest": 47.3,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -408,6 +508,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.67,
+    "lifeExpectancy": 74.4,
+    "sexRatio": 96.1,
+    "incomeGroup": "upper_middle",
+    "area": 86600.0,
+    "forest": 14.6,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -441,6 +551,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 1.37,
+    "lifeExpectancy": 74.6,
+    "sexRatio": 91.5,
+    "incomeGroup": "high",
+    "area": 13878.0,
+    "forest": 50.9,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -475,6 +595,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.82,
+    "lifeExpectancy": 81.3,
+    "sexRatio": 163.7,
+    "incomeGroup": "high",
+    "area": 800.0,
+    "forest": 4.9,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": true,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -509,6 +639,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 2.16,
+    "lifeExpectancy": 74.7,
+    "sexRatio": 96.8,
+    "incomeGroup": "lower_middle",
+    "area": 147570.0,
+    "forest": 14.4,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -541,6 +681,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 1.71,
+    "lifeExpectancy": 76.2,
+    "sexRatio": 92.1,
+    "incomeGroup": "high",
+    "area": 431.0,
+    "forest": 14.6,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -581,6 +731,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.21,
+    "lifeExpectancy": 74.4,
+    "sexRatio": 87.3,
+    "incomeGroup": "upper_middle",
+    "area": 207629.0,
+    "forest": 44.1,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -612,6 +772,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": true,
+    "fertility": 1.38,
+    "lifeExpectancy": 82.1,
+    "sexRatio": 97.2,
+    "incomeGroup": "high",
+    "area": 30689.17,
+    "forest": 22.0,
+    "monarchy": true,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -642,6 +812,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 2.01,
+    "lifeExpectancy": 73.6,
+    "sexRatio": 101.9,
+    "incomeGroup": "upper_middle",
+    "area": 22966.0,
+    "forest": 58.0,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -675,6 +855,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 4.56,
+    "lifeExpectancy": 60.8,
+    "sexRatio": 100.5,
+    "incomeGroup": "lower_middle",
+    "area": 114760.0,
+    "forest": 28.1,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -707,6 +897,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.46,
+    "lifeExpectancy": 73.0,
+    "sexRatio": 115.0,
+    "incomeGroup": "lower_middle",
+    "area": 38390.0,
+    "forest": 70.4,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -741,6 +941,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.55,
+    "lifeExpectancy": 68.6,
+    "sexRatio": 100.4,
+    "incomeGroup": "lower_middle",
+    "area": 1098580.0,
+    "forest": 50.2,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -775,6 +985,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.49,
+    "lifeExpectancy": 77.9,
+    "sexRatio": 90.7,
+    "incomeGroup": "upper_middle",
+    "area": 51210.0,
+    "forest": 42.2,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -808,6 +1028,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 2.73,
+    "lifeExpectancy": 69.2,
+    "sexRatio": 99.5,
+    "incomeGroup": "upper_middle",
+    "area": 581730.0,
+    "forest": 27.8,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -839,6 +1069,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.62,
+    "lifeExpectancy": 75.8,
+    "sexRatio": 96.9,
+    "incomeGroup": "upper_middle",
+    "area": 8510420.0,
+    "forest": 58.5,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -872,6 +1112,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 1.75,
+    "lifeExpectancy": 75.3,
+    "sexRatio": 113.4,
+    "incomeGroup": "high",
+    "area": 5770.0,
+    "forest": 72.1,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -904,6 +1154,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": true,
+    "fertility": 1.75,
+    "lifeExpectancy": 75.6,
+    "sexRatio": 93.8,
+    "incomeGroup": "high",
+    "area": 111000.0,
+    "forest": 36.4,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -936,6 +1196,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 4.19,
+    "lifeExpectancy": 61.1,
+    "sexRatio": 99.2,
+    "incomeGroup": "low",
+    "area": 274200.0,
+    "forest": 12.3,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -969,6 +1239,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 4.88,
+    "lifeExpectancy": 63.7,
+    "sexRatio": 98.7,
+    "incomeGroup": "low",
+    "area": 27834.0,
+    "forest": 10.9,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -1003,6 +1283,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.52,
+    "lifeExpectancy": 76.1,
+    "sexRatio": 103.5,
+    "incomeGroup": "upper_middle",
+    "area": 4030.0,
+    "forest": 12.5,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -1039,6 +1329,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.58,
+    "lifeExpectancy": 70.7,
+    "sexRatio": 96.0,
+    "incomeGroup": "lower_middle",
+    "area": 181035.0,
+    "forest": 37.6,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -1070,6 +1370,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 4.32,
+    "lifeExpectancy": 63.7,
+    "sexRatio": 99.4,
+    "incomeGroup": "lower_middle",
+    "area": 475442.0,
+    "forest": 40.7,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -1101,6 +1411,16 @@
     "nato": true,
     "commonwealth": true,
     "euro": false,
+    "fertility": 1.35,
+    "lifeExpectancy": 82.6,
+    "sexRatio": 98.6,
+    "incomeGroup": "high",
+    "area": 15634410.0,
+    "forest": 42.0,
+    "monarchy": true,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -1133,6 +1453,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 6.01,
+    "lifeExpectancy": 57.4,
+    "sexRatio": 91.9,
+    "incomeGroup": "low",
+    "area": 622980.0,
+    "forest": 72.5,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -1166,6 +1496,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 6.12,
+    "lifeExpectancy": 55.1,
+    "sexRatio": 100.7,
+    "incomeGroup": "low",
+    "area": 1284000.0,
+    "forest": 3.0,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -1198,6 +1538,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.17,
+    "lifeExpectancy": 81.2,
+    "sexRatio": 98.8,
+    "incomeGroup": "high",
+    "area": 756556.4,
+    "forest": 24.5,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -1234,6 +1584,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.0,
+    "lifeExpectancy": 78.0,
+    "sexRatio": 104.0,
+    "incomeGroup": "upper_middle",
+    "area": 9562910.0,
+    "forest": 24.0,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -1265,6 +1625,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.65,
+    "lifeExpectancy": 77.7,
+    "sexRatio": 97.4,
+    "incomeGroup": "upper_middle",
+    "area": 1140619.1,
+    "forest": 53.7,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -1303,6 +1673,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 3.88,
+    "lifeExpectancy": 66.8,
+    "sexRatio": 101.2,
+    "incomeGroup": "lower_middle",
+    "area": 1869.7,
+    "forest": 17.8,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": true,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -1334,6 +1714,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.33,
+    "lifeExpectancy": 80.8,
+    "sexRatio": 97.7,
+    "incomeGroup": "high",
+    "area": 51100.0,
+    "forest": 59.1,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -1365,6 +1755,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": true,
+    "fertility": 1.47,
+    "lifeExpectancy": 78.6,
+    "sexRatio": 93.1,
+    "incomeGroup": "high",
+    "area": 88070.0,
+    "forest": 34.8,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -1396,6 +1796,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.44,
+    "lifeExpectancy": 78.1,
+    "sexRatio": 97.5,
+    "incomeGroup": "upper_middle",
+    "area": 109884.01,
+    "forest": 34.9,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -1429,6 +1839,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": true,
+    "fertility": 1.39,
+    "lifeExpectancy": 81.6,
+    "sexRatio": 101.5,
+    "incomeGroup": "high",
+    "area": 9250.0,
+    "forest": 18.6,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -1460,6 +1880,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.45,
+    "lifeExpectancy": 79.8,
+    "sexRatio": 97.3,
+    "incomeGroup": "high",
+    "area": 78871.42,
+    "forest": 38.4,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -1496,6 +1926,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 4.28,
+    "lifeExpectancy": 61.9,
+    "sexRatio": 103.8,
+    "incomeGroup": "lower_middle",
+    "area": 322460.0,
+    "forest": 12.1,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -1536,6 +1976,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 6.05,
+    "lifeExpectancy": 61.9,
+    "sexRatio": 98.5,
+    "incomeGroup": "low",
+    "area": 2345410.0,
+    "forest": 61.5,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "low"
    }
   },
@@ -1572,6 +2022,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.51,
+    "lifeExpectancy": 81.9,
+    "sexRatio": 98.8,
+    "incomeGroup": "high",
+    "area": 42920.0,
+    "forest": 16.0,
+    "monarchy": true,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -1606,6 +2066,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.61,
+    "lifeExpectancy": 66.0,
+    "sexRatio": 98.3,
+    "incomeGroup": "lower_middle",
+    "area": 23200.0,
+    "forest": 0.3,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": true,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -1640,6 +2110,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 1.48,
+    "lifeExpectancy": 71.1,
+    "sexRatio": 100.3,
+    "incomeGroup": "upper_middle",
+    "area": 751.0,
+    "forest": 76.4,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -1673,6 +2153,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.24,
+    "lifeExpectancy": 73.7,
+    "sexRatio": 98.9,
+    "incomeGroup": "upper_middle",
+    "area": 146839.46,
+    "forest": 46.7,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -1707,6 +2197,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.82,
+    "lifeExpectancy": 77.4,
+    "sexRatio": 99.4,
+    "incomeGroup": "upper_middle",
+    "area": 256370.0,
+    "forest": 49.7,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -1742,6 +2242,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.75,
+    "lifeExpectancy": 71.6,
+    "sexRatio": 102.0,
+    "incomeGroup": "lower_middle",
+    "area": 1001450.0,
+    "forest": 0.0,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": true,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -1775,6 +2285,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.78,
+    "lifeExpectancy": 72.1,
+    "sexRatio": 90.5,
+    "incomeGroup": "upper_middle",
+    "area": 21040.0,
+    "forest": 33.0,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -1807,6 +2327,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 4.08,
+    "lifeExpectancy": 63.7,
+    "sexRatio": 111.7,
+    "incomeGroup": "upper_middle",
+    "area": 28051.5,
+    "forest": 86.1,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -1840,6 +2370,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 3.71,
+    "lifeExpectancy": 68.6,
+    "sexRatio": 97.4,
+    "incomeGroup": "low",
+    "area": 121630.0,
+    "forest": 12.0,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "low"
    }
   },
@@ -1873,6 +2413,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": true,
+    "fertility": 1.35,
+    "lifeExpectancy": 79.2,
+    "sexRatio": 90.5,
+    "incomeGroup": "high",
+    "area": 45340.0,
+    "forest": 57.2,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -1907,6 +2457,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 2.75,
+    "lifeExpectancy": 64.1,
+    "sexRatio": 96.4,
+    "incomeGroup": "lower_middle",
+    "area": 17364.0,
+    "forest": 25.3,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -1938,6 +2498,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 3.99,
+    "lifeExpectancy": 67.3,
+    "sexRatio": 100.4,
+    "incomeGroup": "low",
+    "area": 1129818.8,
+    "forest": 23.8,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -1973,6 +2543,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 2.28,
+    "lifeExpectancy": 67.3,
+    "sexRatio": 98.5,
+    "incomeGroup": "upper_middle",
+    "area": 18333.0,
+    "forest": 61.7,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -2008,6 +2588,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": true,
+    "fertility": 1.28,
+    "lifeExpectancy": 81.9,
+    "sexRatio": 97.7,
+    "incomeGroup": "high",
+    "area": 338485.0,
+    "forest": 74.2,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -2039,6 +2629,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": true,
+    "fertility": 1.64,
+    "lifeExpectancy": 83.3,
+    "sexRatio": 94.1,
+    "incomeGroup": "high",
+    "area": 606410.0,
+    "forest": 32.9,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -2072,6 +2672,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 3.65,
+    "lifeExpectancy": 68.3,
+    "sexRatio": 103.2,
+    "incomeGroup": "upper_middle",
+    "area": 267670.0,
+    "forest": 91.4,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -2104,6 +2714,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 4.01,
+    "lifeExpectancy": 65.9,
+    "sexRatio": 99.2,
+    "incomeGroup": "low",
+    "area": 11295.0,
+    "forest": 21.3,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -2138,6 +2758,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.81,
+    "lifeExpectancy": 74.5,
+    "sexRatio": 87.3,
+    "incomeGroup": "upper_middle",
+    "area": 69700.0,
+    "forest": 44.6,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -2172,6 +2802,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": true,
+    "fertility": 1.44,
+    "lifeExpectancy": 81.4,
+    "sexRatio": 97.5,
+    "incomeGroup": "high",
+    "area": 357680.0,
+    "forest": 32.8,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -2202,6 +2842,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 3.4,
+    "lifeExpectancy": 65.5,
+    "sexRatio": 99.8,
+    "incomeGroup": "lower_middle",
+    "area": 238539.0,
+    "forest": 30.9,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -2235,6 +2885,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": true,
+    "fertility": 1.33,
+    "lifeExpectancy": 81.9,
+    "sexRatio": 93.9,
+    "incomeGroup": "high",
+    "area": 131960.0,
+    "forest": 36.9,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -2266,6 +2926,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 1.49,
+    "lifeExpectancy": 75.2,
+    "sexRatio": 100.7,
+    "incomeGroup": "upper_middle",
+    "area": 344.0,
+    "forest": 51.5,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -2298,6 +2968,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.31,
+    "lifeExpectancy": 72.6,
+    "sexRatio": 98.4,
+    "incomeGroup": "upper_middle",
+    "area": 108889.0,
+    "forest": 33.1,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -2331,6 +3011,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 4.22,
+    "lifeExpectancy": 60.7,
+    "sexRatio": 97.8,
+    "incomeGroup": "lower_middle",
+    "area": 245857.0,
+    "forest": 20.0,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -2363,6 +3053,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 3.84,
+    "lifeExpectancy": 64.1,
+    "sexRatio": 97.6,
+    "incomeGroup": "low",
+    "area": 36125.0,
+    "forest": 74.8,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -2395,6 +3095,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 2.41,
+    "lifeExpectancy": 70.2,
+    "sexRatio": 94.9,
+    "incomeGroup": "high",
+    "area": 214970.0,
+    "forest": 87.1,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -2430,6 +3140,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.66,
+    "lifeExpectancy": 64.9,
+    "sexRatio": 98.1,
+    "incomeGroup": "lower_middle",
+    "area": 27750.0,
+    "forest": 13.5,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -2463,6 +3183,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.5,
+    "lifeExpectancy": 72.9,
+    "sexRatio": 101.4,
+    "incomeGroup": "lower_middle",
+    "area": 112492.0,
+    "forest": 52.8,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -2493,6 +3223,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.49,
+    "lifeExpectancy": 77.0,
+    "sexRatio": 92.3,
+    "incomeGroup": "high",
+    "area": 93030.0,
+    "forest": 22.8,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -2527,6 +3267,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.54,
+    "lifeExpectancy": 82.7,
+    "sexRatio": 104.9,
+    "incomeGroup": "high",
+    "area": 103000.0,
+    "forest": 0.6,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -2567,6 +3317,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 1.98,
+    "lifeExpectancy": 72.0,
+    "sexRatio": 106.6,
+    "incomeGroup": "lower_middle",
+    "area": 3287263.0,
+    "forest": 24.4,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -2599,6 +3359,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.13,
+    "lifeExpectancy": 71.1,
+    "sexRatio": 100.9,
+    "incomeGroup": "upper_middle",
+    "area": 1916906.8,
+    "forest": 50.7,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -2634,6 +3404,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.7,
+    "lifeExpectancy": 77.7,
+    "sexRatio": 103.4,
+    "incomeGroup": "upper_middle",
+    "area": 1745150.0,
+    "forest": 6.6,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -2665,6 +3445,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 3.25,
+    "lifeExpectancy": 72.3,
+    "sexRatio": 100.7,
+    "incomeGroup": "upper_middle",
+    "area": 435050.0,
+    "forest": 1.6,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": true,
+    "oic": true,
     "reliability": "low"
    }
   },
@@ -2698,6 +3488,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": true,
+    "fertility": 1.6,
+    "lifeExpectancy": 82.4,
+    "sexRatio": 98.0,
+    "incomeGroup": "high",
+    "area": 70280.0,
+    "forest": 12.0,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -2731,6 +3531,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.83,
+    "lifeExpectancy": 82.4,
+    "sexRatio": 99.1,
+    "incomeGroup": "high",
+    "area": 22070.0,
+    "forest": 6.8,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -2763,6 +3573,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": true,
+    "fertility": 1.2,
+    "lifeExpectancy": 83.7,
+    "sexRatio": 95.5,
+    "incomeGroup": "high",
+    "area": 302070.0,
+    "forest": 31.8,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -2794,6 +3614,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 1.36,
+    "lifeExpectancy": 71.5,
+    "sexRatio": 97.9,
+    "incomeGroup": "upper_middle",
+    "area": 10991.0,
+    "forest": 56.5,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -2831,6 +3661,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.21,
+    "lifeExpectancy": 84.7,
+    "sexRatio": 95.3,
+    "incomeGroup": "high",
+    "area": 377974.71,
+    "forest": 68.3,
+    "monarchy": true,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -2868,6 +3708,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.64,
+    "lifeExpectancy": 77.8,
+    "sexRatio": 106.6,
+    "incomeGroup": "upper_middle",
+    "area": 89318.0,
+    "forest": 0.8,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": true,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -2900,6 +3750,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 3.01,
+    "lifeExpectancy": 74.4,
+    "sexRatio": 94.9,
+    "incomeGroup": "upper_middle",
+    "area": 2724902.0,
+    "forest": 1.3,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -2931,6 +3791,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 3.21,
+    "lifeExpectancy": 63.6,
+    "sexRatio": 98.9,
+    "incomeGroup": "lower_middle",
+    "area": 591970.0,
+    "forest": 6.6,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -2962,6 +3832,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 3.15,
+    "lifeExpectancy": 66.5,
+    "sexRatio": 94.0,
+    "incomeGroup": "lower_middle",
+    "area": 811.0,
+    "forest": 1.3,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -2993,6 +3873,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.52,
+    "lifeExpectancy": 80.4,
+    "sexRatio": 157.4,
+    "incomeGroup": "high",
+    "area": 17820.0,
+    "forest": 0.4,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": true,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -3024,6 +3914,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.8,
+    "lifeExpectancy": 71.7,
+    "sexRatio": 97.8,
+    "incomeGroup": "lower_middle",
+    "area": 199950.0,
+    "forest": 6.5,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -3057,6 +3957,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.42,
+    "lifeExpectancy": 69.0,
+    "sexRatio": 101.0,
+    "incomeGroup": "lower_middle",
+    "area": 236800.0,
+    "forest": 56.6,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -3095,6 +4005,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": true,
+    "fertility": 1.34,
+    "lifeExpectancy": 76.2,
+    "sexRatio": 86.3,
+    "incomeGroup": "high",
+    "area": 64590.0,
+    "forest": 55.6,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -3129,6 +4049,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.24,
+    "lifeExpectancy": 77.8,
+    "sexRatio": 94.6,
+    "incomeGroup": "lower_middle",
+    "area": 10452.0,
+    "forest": 13.8,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": true,
+    "oic": true,
     "reliability": "low"
    }
   },
@@ -3163,6 +4093,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 2.69,
+    "lifeExpectancy": 57.4,
+    "sexRatio": 94.9,
+    "incomeGroup": "lower_middle",
+    "area": 30360.0,
+    "forest": 1.1,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -3195,6 +4135,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 3.95,
+    "lifeExpectancy": 62.2,
+    "sexRatio": 99.6,
+    "incomeGroup": "low",
+    "area": 111370.0,
+    "forest": 66.1,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -3227,6 +4177,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.35,
+    "lifeExpectancy": 69.3,
+    "sexRatio": 103.4,
+    "incomeGroup": "upper_middle",
+    "area": 1759540.0,
+    "forest": 0.1,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": true,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -3258,6 +4218,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.54,
+    "lifeExpectancy": 83.6,
+    "sexRatio": 98.7,
+    "incomeGroup": "high",
+    "area": 160.0,
+    "forest": 36.8,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -3289,6 +4259,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": true,
+    "fertility": 1.2,
+    "lifeExpectancy": 76.0,
+    "sexRatio": 89.2,
+    "incomeGroup": "high",
+    "area": 65290.0,
+    "forest": 35.4,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -3320,6 +4300,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": true,
+    "fertility": 1.4,
+    "lifeExpectancy": 82.2,
+    "sexRatio": 101.3,
+    "incomeGroup": "high",
+    "area": 2590.0,
+    "forest": 34.5,
+    "monarchy": true,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -3353,6 +4343,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 3.97,
+    "lifeExpectancy": 63.6,
+    "sexRatio": 100.6,
+    "incomeGroup": "low",
+    "area": 591896.0,
+    "forest": 17.3,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -3386,6 +4386,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 3.65,
+    "lifeExpectancy": 67.4,
+    "sexRatio": 95.2,
+    "incomeGroup": "low",
+    "area": 118484.0,
+    "forest": 22.0,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -3419,6 +4429,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 1.55,
+    "lifeExpectancy": 76.7,
+    "sexRatio": 110.1,
+    "incomeGroup": "upper_middle",
+    "area": 330534.0,
+    "forest": 57.7,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -3451,6 +4471,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 1.58,
+    "lifeExpectancy": 81.0,
+    "sexRatio": 163.8,
+    "incomeGroup": "upper_middle",
+    "area": 300.0,
+    "forest": 12.5,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -3482,6 +4512,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 5.61,
+    "lifeExpectancy": 60.4,
+    "sexRatio": 101.9,
+    "incomeGroup": "low",
+    "area": 1241238.0,
+    "forest": 8.7,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -3513,6 +4553,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": true,
+    "fertility": 1.1,
+    "lifeExpectancy": 83.3,
+    "sexRatio": 107.9,
+    "incomeGroup": "high",
+    "area": 315.15,
+    "forest": 1.5,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -3544,6 +4594,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.92,
+    "lifeExpectancy": 66.9,
+    "sexRatio": 105.2,
+    "incomeGroup": "upper_middle",
+    "area": 181.0,
+    "forest": 53.6,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -3581,6 +4641,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 4.7,
+    "lifeExpectancy": 68.5,
+    "sexRatio": 96.2,
+    "incomeGroup": "lower_middle",
+    "area": 1030700.0,
+    "forest": 1.0,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": true,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -3615,6 +4685,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 1.24,
+    "lifeExpectancy": 74.9,
+    "sexRatio": 99.9,
+    "incomeGroup": "upper_middle",
+    "area": 2010.0,
+    "forest": 19.1,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -3651,6 +4731,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.91,
+    "lifeExpectancy": 75.1,
+    "sexRatio": 94.2,
+    "incomeGroup": "upper_middle",
+    "area": 1957193.9,
+    "forest": 34.2,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -3687,6 +4777,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.75,
+    "lifeExpectancy": 67.2,
+    "sexRatio": 98.8,
+    "incomeGroup": "upper_middle",
+    "area": 701.0,
+    "forest": 92.1,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -3718,6 +4818,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.73,
+    "lifeExpectancy": 71.2,
+    "sexRatio": 85.3,
+    "incomeGroup": "upper_middle",
+    "area": 33849.0,
+    "forest": 11.3,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -3755,6 +4865,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": true,
+    "fertility": 2.11,
+    "lifeExpectancy": 86.4,
+    "sexRatio": 95.9,
+    "incomeGroup": "high",
+    "area": 74.9,
+    "forest": 0.0,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -3787,6 +4907,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.69,
+    "lifeExpectancy": 71.7,
+    "sexRatio": 99.6,
+    "incomeGroup": "upper_middle",
+    "area": 1564115.75,
+    "forest": 9.1,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -3819,6 +4949,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": true,
+    "fertility": 1.8,
+    "lifeExpectancy": 77.1,
+    "sexRatio": 92.8,
+    "incomeGroup": "upper_middle",
+    "area": 13883.0,
+    "forest": 61.5,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -3854,6 +4994,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.23,
+    "lifeExpectancy": 75.3,
+    "sexRatio": 101.8,
+    "incomeGroup": "lower_middle",
+    "area": 446550.0,
+    "forest": 12.8,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": true,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -3887,6 +5037,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 4.76,
+    "lifeExpectancy": 63.6,
+    "sexRatio": 94.1,
+    "incomeGroup": "low",
+    "area": 799380.0,
+    "forest": 41.3,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -3922,6 +5082,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.12,
+    "lifeExpectancy": 66.9,
+    "sexRatio": 99.2,
+    "incomeGroup": "lower_middle",
+    "area": 676578.0,
+    "forest": 42.0,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -3953,6 +5123,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 3.21,
+    "lifeExpectancy": 67.4,
+    "sexRatio": 95.5,
+    "incomeGroup": "lower_middle",
+    "area": 824292.0,
+    "forest": 9.8,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -3987,6 +5167,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 3.33,
+    "lifeExpectancy": 62.1,
+    "sexRatio": 103.8,
+    "incomeGroup": "high",
+    "area": 21.0,
+    "forest": 0.0,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -4046,6 +5236,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.98,
+    "lifeExpectancy": 70.4,
+    "sexRatio": 92.6,
+    "incomeGroup": "lower_middle",
+    "area": 147181.0,
+    "forest": 43.6,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -4081,6 +5281,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": true,
+    "fertility": 1.43,
+    "lifeExpectancy": 82.2,
+    "sexRatio": 98.7,
+    "incomeGroup": "high",
+    "area": 41540.0,
+    "forest": 11.0,
+    "monarchy": true,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -4115,6 +5325,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 1.67,
+    "lifeExpectancy": 82.1,
+    "sexRatio": 98.7,
+    "incomeGroup": "high",
+    "area": 267710.0,
+    "forest": 38.9,
+    "monarchy": true,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -4148,6 +5368,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.22,
+    "lifeExpectancy": 74.9,
+    "sexRatio": 96.8,
+    "incomeGroup": "lower_middle",
+    "area": 130370.0,
+    "forest": 25.8,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -4181,6 +5411,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 6.06,
+    "lifeExpectancy": 61.2,
+    "sexRatio": 103.1,
+    "incomeGroup": "low",
+    "area": 1267000.0,
+    "forest": 0.8,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -4213,6 +5453,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 4.48,
+    "lifeExpectancy": 54.5,
+    "sexRatio": 102.2,
+    "incomeGroup": "lower_middle",
+    "area": 923768.0,
+    "forest": 18.9,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -4249,6 +5499,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.78,
+    "lifeExpectancy": 73.6,
+    "sexRatio": 97.7,
+    "incomeGroup": "low",
+    "area": 120540.0,
+    "forest": 64.1,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -4286,6 +5546,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.46,
+    "lifeExpectancy": 77.4,
+    "sexRatio": 94.7,
+    "incomeGroup": "upper_middle",
+    "area": 25713.0,
+    "forest": 40.8,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -4317,6 +5587,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.4,
+    "lifeExpectancy": 83.3,
+    "sexRatio": 101.6,
+    "incomeGroup": "high",
+    "area": 624500.0,
+    "forest": 33.2,
+    "monarchy": true,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -4350,6 +5630,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.53,
+    "lifeExpectancy": 80.0,
+    "sexRatio": 163.7,
+    "incomeGroup": "high",
+    "area": 309500.0,
+    "forest": 0.0,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": true,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -4384,6 +5674,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 3.61,
+    "lifeExpectancy": 67.6,
+    "sexRatio": 103.3,
+    "incomeGroup": "lower_middle",
+    "area": 796100.0,
+    "forest": 4.1,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -4421,6 +5721,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.91,
+    "lifeExpectancy": 69.3,
+    "sexRatio": 116.9,
+    "incomeGroup": "high",
+    "area": 460.0,
+    "forest": 90.8,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -4455,6 +5765,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 3.31,
+    "lifeExpectancy": 65.2,
+    "sexRatio": 98.8,
+    "incomeGroup": "lower_middle",
+    "area": 6025.0,
+    "forest": 1.8,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": true,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -4486,6 +5806,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.12,
+    "lifeExpectancy": 79.6,
+    "sexRatio": 100.0,
+    "incomeGroup": "high",
+    "area": 75320.0,
+    "forest": 62.2,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -4518,6 +5848,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 3.1,
+    "lifeExpectancy": 66.1,
+    "sexRatio": 106.1,
+    "incomeGroup": "lower_middle",
+    "area": 462840.0,
+    "forest": 75.2,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -4550,6 +5890,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.42,
+    "lifeExpectancy": 73.8,
+    "sexRatio": 100.6,
+    "incomeGroup": "upper_middle",
+    "area": 406752.0,
+    "forest": 36.5,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -4583,6 +5933,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.98,
+    "lifeExpectancy": 77.7,
+    "sexRatio": 99.0,
+    "incomeGroup": "upper_middle",
+    "area": 1285215.6,
+    "forest": 52.7,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -4615,6 +5975,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.92,
+    "lifeExpectancy": 69.8,
+    "sexRatio": 99.5,
+    "incomeGroup": "upper_middle",
+    "area": 300000.0,
+    "forest": 24.8,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -4646,6 +6016,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.3,
+    "lifeExpectancy": 78.6,
+    "sexRatio": 94.0,
+    "incomeGroup": "high",
+    "area": 313940.0,
+    "forest": 31.0,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -4678,6 +6058,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": true,
+    "fertility": 1.51,
+    "lifeExpectancy": 82.4,
+    "sexRatio": 91.0,
+    "incomeGroup": "high",
+    "area": 92230.0,
+    "forest": 36.6,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -4710,6 +6100,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.73,
+    "lifeExpectancy": 82.4,
+    "sexRatio": 251.1,
+    "incomeGroup": "high",
+    "area": 11636.8,
+    "forest": 0.1,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": true,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -4746,6 +6146,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 4.16,
+    "lifeExpectancy": 65.8,
+    "sexRatio": 100.0,
+    "incomeGroup": "lower_middle",
+    "area": 342000.0,
+    "forest": 64.0,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -4778,6 +6188,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.71,
+    "lifeExpectancy": 75.9,
+    "sexRatio": 93.9,
+    "incomeGroup": "high",
+    "area": 238397.0,
+    "forest": 30.2,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -4809,6 +6229,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.45,
+    "lifeExpectancy": 73.2,
+    "sexRatio": 86.7,
+    "incomeGroup": "high",
+    "area": 17125190.0,
+    "forest": 50.8,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -4841,6 +6271,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 3.7,
+    "lifeExpectancy": 67.8,
+    "sexRatio": 95.1,
+    "incomeGroup": "low",
+    "area": 26340.0,
+    "forest": 26.1,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -4877,6 +6317,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 1.51,
+    "lifeExpectancy": 72.1,
+    "sexRatio": 92.0,
+    "incomeGroup": "high",
+    "area": 261.0,
+    "forest": 42.1,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -4911,6 +6361,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 1.38,
+    "lifeExpectancy": 72.7,
+    "sexRatio": 97.7,
+    "incomeGroup": "upper_middle",
+    "area": 616.0,
+    "forest": 53.8,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -4945,6 +6405,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 1.78,
+    "lifeExpectancy": 71.2,
+    "sexRatio": 104.0,
+    "incomeGroup": "upper_middle",
+    "area": 389.0,
+    "forest": 73.4,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -4978,6 +6448,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 3.83,
+    "lifeExpectancy": 71.7,
+    "sexRatio": 101.4,
+    "incomeGroup": "upper_middle",
+    "area": 2840.0,
+    "forest": 57.6,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -5009,6 +6489,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": true,
+    "fertility": 1.15,
+    "lifeExpectancy": 85.7,
+    "sexRatio": 96.7,
+    "incomeGroup": "high",
+    "area": 61.2,
+    "forest": 16.3,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -5041,6 +6531,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.28,
+    "lifeExpectancy": 78.7,
+    "sexRatio": 154.2,
+    "incomeGroup": "high",
+    "area": 2149690.0,
+    "forest": 1.3,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": true,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -5072,6 +6572,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 3.82,
+    "lifeExpectancy": 68.7,
+    "sexRatio": 103.6,
+    "incomeGroup": "lower_middle",
+    "area": 196710.0,
+    "forest": 45.0,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -5103,6 +6613,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.5,
+    "lifeExpectancy": 76.8,
+    "sexRatio": 90.4,
+    "incomeGroup": "upper_middle",
+    "area": 88490.0,
+    "forest": 39.2,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -5135,6 +6655,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 2.13,
+    "lifeExpectancy": 72.9,
+    "sexRatio": 123.1,
+    "incomeGroup": "high",
+    "area": 457.0,
+    "forest": 58.5,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -5167,6 +6697,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 3.79,
+    "lifeExpectancy": 61.8,
+    "sexRatio": 99.5,
+    "incomeGroup": "low",
+    "area": 72300.0,
+    "forest": 34.0,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -5202,6 +6742,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 0.94,
+    "lifeExpectancy": 83.7,
+    "sexRatio": 107.0,
+    "incomeGroup": "high",
+    "area": 735.6,
+    "forest": 21.8,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -5234,6 +6784,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": true,
+    "fertility": 1.56,
+    "lifeExpectancy": 78.3,
+    "sexRatio": 95.4,
+    "incomeGroup": "high",
+    "area": 49030.0,
+    "forest": 40.3,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -5268,6 +6828,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": true,
+    "fertility": 1.58,
+    "lifeExpectancy": 81.6,
+    "sexRatio": 100.9,
+    "incomeGroup": "high",
+    "area": 20480.0,
+    "forest": 61.8,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -5299,6 +6869,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 3.56,
+    "lifeExpectancy": 70.5,
+    "sexRatio": 104.6,
+    "incomeGroup": "lower_middle",
+    "area": 28446.0,
+    "forest": 89.8,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -5330,6 +6910,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 6.13,
+    "lifeExpectancy": 58.8,
+    "sexRatio": 100.4,
+    "incomeGroup": "low",
+    "area": 637657.0,
+    "forest": 7.8,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": true,
+    "oic": true,
     "reliability": "low"
    }
   },
@@ -5365,6 +6955,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 2.22,
+    "lifeExpectancy": 66.1,
+    "sexRatio": 94.7,
+    "incomeGroup": "upper_middle",
+    "area": 1219602.0,
+    "forest": 18.8,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -5406,6 +7006,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 0.72,
+    "lifeExpectancy": 84.3,
+    "sexRatio": 99.7,
+    "incomeGroup": "high",
+    "area": 100460.0,
+    "forest": 64.4,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -5438,6 +7048,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 3.86,
+    "lifeExpectancy": 57.6,
+    "sexRatio": 96.8,
+    "incomeGroup": "low",
+    "area": 646883.0,
+    "forest": 11.3,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -5469,6 +7089,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": true,
+    "fertility": 1.21,
+    "lifeExpectancy": 83.7,
+    "sexRatio": 96.5,
+    "incomeGroup": "high",
+    "area": 505981.25,
+    "forest": 38.2,
+    "monarchy": true,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -5509,6 +7139,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 1.97,
+    "lifeExpectancy": 77.5,
+    "sexRatio": 93.8,
+    "incomeGroup": "upper_middle",
+    "area": 65610.0,
+    "forest": 34.4,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -5546,6 +7186,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 4.32,
+    "lifeExpectancy": 66.3,
+    "sexRatio": 98.4,
+    "incomeGroup": "low",
+    "area": 1878000.0,
+    "forest": 11.9,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": true,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -5581,6 +7231,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.25,
+    "lifeExpectancy": 73.6,
+    "sexRatio": 99.9,
+    "incomeGroup": "upper_middle",
+    "area": 163820.0,
+    "forest": 91.5,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -5613,6 +7273,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.43,
+    "lifeExpectancy": 83.3,
+    "sexRatio": 101.4,
+    "incomeGroup": "high",
+    "area": 528860.0,
+    "forest": 68.6,
+    "monarchy": true,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -5646,6 +7316,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.43,
+    "lifeExpectancy": 84.0,
+    "sexRatio": 98.7,
+    "incomeGroup": "high",
+    "area": 41290.7,
+    "forest": 32.0,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -5679,6 +7359,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.71,
+    "lifeExpectancy": 72.1,
+    "sexRatio": 100.0,
+    "incomeGroup": "low",
+    "area": 185180.0,
+    "forest": 2.9,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": true,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -5712,6 +7402,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 3.64,
+    "lifeExpectancy": 69.7,
+    "sexRatio": 98.9,
+    "incomeGroup": "lower_middle",
+    "area": 960.0,
+    "forest": 57.6,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -5743,6 +7443,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 3.07,
+    "lifeExpectancy": 71.8,
+    "sexRatio": 96.5,
+    "incomeGroup": "lower_middle",
+    "area": 141379.0,
+    "forest": 3.1,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -5777,6 +7487,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 4.61,
+    "lifeExpectancy": 67.0,
+    "sexRatio": 98.2,
+    "incomeGroup": "lower_middle",
+    "area": 945500.0,
+    "forest": 49.6,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -5813,6 +7533,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.21,
+    "lifeExpectancy": 76.4,
+    "sexRatio": 95.1,
+    "incomeGroup": "upper_middle",
+    "area": 513115.0,
+    "forest": 38.7,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -5845,6 +7575,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.71,
+    "lifeExpectancy": 67.7,
+    "sexRatio": 101.6,
+    "incomeGroup": "lower_middle",
+    "area": 14870.0,
+    "forest": 71.0,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -5876,6 +7616,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 4.19,
+    "lifeExpectancy": 62.7,
+    "sexRatio": 101.3,
+    "incomeGroup": "lower_middle",
+    "area": 56785.0,
+    "forest": 22.5,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -5909,6 +7659,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 3.13,
+    "lifeExpectancy": 72.9,
+    "sexRatio": 90.2,
+    "incomeGroup": "upper_middle",
+    "area": 749.0,
+    "forest": 12.1,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -5941,6 +7701,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 1.53,
+    "lifeExpectancy": 73.5,
+    "sexRatio": 97.8,
+    "incomeGroup": "high",
+    "area": 5128.0,
+    "forest": 44.2,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -5973,6 +7743,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.83,
+    "lifeExpectancy": 76.5,
+    "sexRatio": 97.8,
+    "incomeGroup": "lower_middle",
+    "area": 163610.0,
+    "forest": 4.4,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": true,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -6004,6 +7784,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.69,
+    "lifeExpectancy": 70.1,
+    "sexRatio": 96.2,
+    "incomeGroup": "upper_middle",
+    "area": 491209.0,
+    "forest": 5.0,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -6036,6 +7826,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 3.21,
+    "lifeExpectancy": 67.1,
+    "sexRatio": 104.7,
+    "incomeGroup": "upper_middle",
+    "area": 26.0,
+    "forest": 39.6,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -6069,6 +7869,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.62,
+    "lifeExpectancy": 77.2,
+    "sexRatio": 99.7,
+    "incomeGroup": "upper_middle",
+    "area": 785350.0,
+    "forest": 29.5,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -6103,6 +7913,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 4.28,
+    "lifeExpectancy": 68.3,
+    "sexRatio": 98.3,
+    "incomeGroup": "low",
+    "area": 241551.0,
+    "forest": 11.9,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -6136,6 +7956,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 0.98,
+    "lifeExpectancy": 73.4,
+    "sexRatio": 86.9,
+    "incomeGroup": "upper_middle",
+    "area": 603550.0,
+    "forest": 17.3,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "low"
    }
   },
@@ -6168,6 +7998,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.2,
+    "lifeExpectancy": 82.9,
+    "sexRatio": 177.9,
+    "incomeGroup": "high",
+    "area": 98647.9,
+    "forest": 4.6,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": true,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -6203,6 +8043,16 @@
     "nato": true,
     "commonwealth": true,
     "euro": false,
+    "fertility": 1.56,
+    "lifeExpectancy": 81.3,
+    "sexRatio": 97.0,
+    "incomeGroup": "high",
+    "area": 243610.0,
+    "forest": 13.5,
+    "monarchy": true,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -6242,6 +8092,16 @@
     "nato": true,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.62,
+    "lifeExpectancy": 79.3,
+    "sexRatio": 101.0,
+    "incomeGroup": "high",
+    "area": 9831510.0,
+    "forest": 33.8,
+    "monarchy": false,
+    "oecd": true,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -6275,6 +8135,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.41,
+    "lifeExpectancy": 78.1,
+    "sexRatio": 94.2,
+    "incomeGroup": "high",
+    "area": 176215.0,
+    "forest": 11.5,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -6306,6 +8176,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 3.5,
+    "lifeExpectancy": 72.4,
+    "sexRatio": 101.8,
+    "incomeGroup": "lower_middle",
+    "area": 448923.0,
+    "forest": 8.8,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": true,
     "reliability": "low"
    }
   },
@@ -6339,6 +8219,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 3.6,
+    "lifeExpectancy": 71.5,
+    "sexRatio": 102.0,
+    "incomeGroup": "lower_middle",
+    "area": 12189.0,
+    "forest": 74.6,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -6377,6 +8267,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": true,
+    "fertility": 1.0,
+    "lifeExpectancy": 83.0,
+    "sexRatio": 91.7,
+    "incomeGroup": null,
+    "area": 0.44,
+    "forest": null,
+    "monarchy": true,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -6411,6 +8311,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 2.08,
+    "lifeExpectancy": 72.5,
+    "sexRatio": 97.7,
+    "incomeGroup": "lower_middle",
+    "area": 912050.0,
+    "forest": 53.4,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -6446,6 +8356,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 1.91,
+    "lifeExpectancy": 74.6,
+    "sexRatio": 96.0,
+    "incomeGroup": "upper_middle",
+    "area": 331338.31,
+    "forest": 47.1,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -6479,6 +8399,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 4.59,
+    "lifeExpectancy": 69.3,
+    "sexRatio": 102.6,
+    "incomeGroup": "low",
+    "area": 527968.0,
+    "forest": 1.0,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": true,
+    "oic": true,
     "reliability": "normal"
    }
   },
@@ -6511,6 +8441,16 @@
     "nato": false,
     "commonwealth": true,
     "euro": false,
+    "fertility": 4.1,
+    "lifeExpectancy": 66.3,
+    "sexRatio": 98.0,
+    "incomeGroup": "lower_middle",
+    "area": 752612.0,
+    "forest": 60.5,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   },
@@ -6545,6 +8485,16 @@
     "nato": false,
     "commonwealth": false,
     "euro": false,
+    "fertility": 3.72,
+    "lifeExpectancy": 62.8,
+    "sexRatio": 90.9,
+    "incomeGroup": "lower_middle",
+    "area": 390760.0,
+    "forest": 35.7,
+    "monarchy": false,
+    "oecd": false,
+    "arabLeague": false,
+    "oic": false,
     "reliability": "normal"
    }
   }
@@ -8229,7 +10179,830 @@
     },
     "difficulty": "hard"
    }
+  },
+  {
+   "id": "EXP-12",
+   "key": "commonwealth+income_lower_middle+oic",
+   "title": "Commonwealth member · Lower-middle-income economy · OIC member",
+   "difficulty": "easy",
+   "reagents": [
+    {
+     "id": "commonwealth",
+     "family": "commonwealth",
+     "label": "Commonwealth member",
+     "short": "COMMONWEALTH",
+     "kind": "bool",
+     "field": "commonwealth_member",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "Member of the Commonwealth of Nations (56)."
+    },
+    {
+     "id": "income_lower_middle",
+     "family": "income",
+     "label": "Lower-middle-income economy",
+     "short": "LOWER-MID INCOME",
+     "kind": "category",
+     "field": "income_group",
+     "op": "==",
+     "value": "lower_middle",
+     "unit": "",
+     "detail": "World Bank country income classification (current fiscal year), via the World Bank API."
+    },
+    {
+     "id": "oic",
+     "family": "oic",
+     "label": "OIC member",
+     "short": "OIC",
+     "kind": "bool",
+     "field": "oic_member",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "Member state of the Organisation of Islamic Cooperation (57)."
+    }
+   ],
+   "cells": "444021001041471001622010504002710400060001060061006000030100550030106452200344400010443346206304000015541061000000652312012470004706030000042001111104601510034100014400426302711641450410063v20432",
+   "voids": {
+    "VAT": "LOWER-MID INCOME: not classified by the World Bank"
+   },
+   "certifiedEmpty": [],
+   "regionCounts": {
+    "A": 30,
+    "B": 15,
+    "C": 28,
+    "AB": 12,
+    "AC": 9,
+    "BC": 15,
+    "ABC": 5
+   },
+   "stats": {
+    "total_valid": 114,
+    "void_count": 1,
+    "evenness": 0.927,
+    "rare_plus": 52,
+    "rare_plus_regions": 7,
+    "max_mutual_information": 0.018,
+    "simulation": {
+     "novice": {
+      "single_spam": 122.7,
+      "farm_one": 200.5,
+      "hunter": 447.2,
+      "balanced": 469.9
+     },
+     "regular": {
+      "single_spam": 116.8,
+      "farm_one": 256.2,
+      "hunter": 475.8,
+      "balanced": 495.4
+     },
+     "expert": {
+      "single_spam": 108.2,
+      "farm_one": 354.4,
+      "hunter": 592.0,
+      "balanced": 495.3
+     },
+     "farm_ratio": {
+      "regular": 0.517,
+      "expert": 0.599
+     }
+    },
+    "difficulty": "easy"
+   }
+  },
+  {
+   "id": "EXP-13",
+   "key": "income_upper_middle+monarchy+oic",
+   "title": "Upper-middle-income economy · Monarchy · OIC member",
+   "difficulty": "easy",
+   "reagents": [
+    {
+     "id": "income_upper_middle",
+     "family": "income",
+     "label": "Upper-middle-income economy",
+     "short": "UPPER-MID INCOME",
+     "kind": "category",
+     "field": "income_group",
+     "op": "==",
+     "value": "upper_middle",
+     "unit": "",
+     "detail": "World Bank country income classification (current fiscal year), via the World Bank API."
+    },
+    {
+     "id": "monarchy",
+     "family": "monarchy",
+     "label": "Monarchy",
+     "short": "MONARCHY",
+     "kind": "bool",
+     "field": "monarchy",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "The head of state is a monarch, hereditary or elective (43 states, including the Commonwealth realms, Andorra and Vatican City)."
+    },
+    {
+     "id": "oic",
+     "family": "oic",
+     "label": "OIC member",
+     "short": "OIC",
+     "kind": "bool",
+     "field": "oic_member",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "Member state of the Organisation of Islamic Cooperation (57)."
+    }
+   ],
+   "cells": "455202112052640123420111604012420401140010040241114110020100541000314440000055500032750064004205202007540141111211640000220440126404021110060000233106410400024100214520404030430453541620040v01400",
+   "voids": {
+    "VAT": "UPPER-MID INCOME: not classified by the World Bank"
+   },
+   "certifiedEmpty": [],
+   "regionCounts": {
+    "A": 35,
+    "B": 24,
+    "C": 34,
+    "AB": 8,
+    "AC": 13,
+    "BC": 8,
+    "ABC": 2
+   },
+   "stats": {
+    "total_valid": 124,
+    "void_count": 1,
+    "evenness": 0.867,
+    "rare_plus": 41,
+    "rare_plus_regions": 6,
+    "max_mutual_information": 0.004,
+    "simulation": {
+     "novice": {
+      "single_spam": 99.2,
+      "farm_one": 209.5,
+      "hunter": 361.8,
+      "balanced": 373.6
+     },
+     "regular": {
+      "single_spam": 90.2,
+      "farm_one": 249.8,
+      "hunter": 382.1,
+      "balanced": 500.3
+     },
+     "expert": {
+      "single_spam": 90.0,
+      "farm_one": 274.3,
+      "hunter": 399.0,
+      "balanced": 530.8
+     },
+     "farm_ratio": {
+      "regular": 0.499,
+      "expert": 0.517
+     }
+    },
+    "difficulty": "easy"
+   }
+  },
+  {
+   "id": "EXP-14",
+   "key": "island+monarchy+oecd",
+   "title": "Island country · Monarchy · OECD member",
+   "difficulty": "easy",
+   "reagents": [
+    {
+     "id": "island",
+     "family": "coast",
+     "label": "Island country",
+     "short": "ISLAND",
+     "kind": "bool",
+     "field": "island",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "The whole territory lies on islands (shared islands such as Hispaniola count). Australia is not scored: continent or island is definition-dependent."
+    },
+    {
+     "id": "monarchy",
+     "family": "monarchy",
+     "label": "Monarchy",
+     "short": "MONARCHY",
+     "kind": "bool",
+     "field": "monarchy",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "The head of state is a monarch, hereditary or elective (43 states, including the Commonwealth realms, Andorra and Vatican City)."
+    },
+    {
+     "id": "oecd",
+     "family": "oecd",
+     "label": "OECD member",
+     "short": "OECD",
+     "kind": "bool",
+     "field": "oecd_member",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "Member of the Organisation for Economic Co-operation and Development (38)."
+    }
+   ],
+   "cells": "00020300v403301062020000300012060040414011400601100000420144000404300001045010054437200120040200246102101101410200200010670000062010030014420000333102001014430040610064010021031003400274001200000",
+   "voids": {
+    "AUS": "ISLAND: fact unknown or contested in the source"
+   },
+   "certifiedEmpty": [],
+   "regionCounts": {
+    "A": 28,
+    "B": 18,
+    "C": 24,
+    "AB": 13,
+    "AC": 2,
+    "BC": 8,
+    "ABC": 3
+   },
+   "stats": {
+    "total_valid": 96,
+    "void_count": 1,
+    "evenness": 0.867,
+    "rare_plus": 25,
+    "rare_plus_regions": 4,
+    "max_mutual_information": 0.021,
+    "simulation": {
+     "novice": {
+      "single_spam": 120.3,
+      "farm_one": 204.2,
+      "hunter": 425.5,
+      "balanced": 418.0
+     },
+     "regular": {
+      "single_spam": 118.8,
+      "farm_one": 220.6,
+      "hunter": 409.8,
+      "balanced": 512.3
+     },
+     "expert": {
+      "single_spam": 112.1,
+      "farm_one": 314.5,
+      "hunter": 466.5,
+      "balanced": 524.2
+     },
+     "farm_ratio": {
+      "regular": 0.431,
+      "expert": 0.6
+     }
+    },
+    "difficulty": "easy"
+   }
+  },
+  {
+   "id": "EXP-15",
+   "key": "drives_left+income_high+oic",
+   "title": "Drives on the left · High-income economy · OIC member",
+   "difficulty": "medium",
+   "reagents": [
+    {
+     "id": "drives_left",
+     "family": "traffic",
+     "label": "Drives on the left",
+     "short": "DRIVES LEFT",
+     "kind": "bool",
+     "field": "drives_left",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "Road traffic keeps to the left (Wikidata P1622)."
+    },
+    {
+     "id": "income_high",
+     "family": "income",
+     "label": "High-income economy",
+     "short": "HIGH INCOME",
+     "kind": "category",
+     "field": "income_group",
+     "op": "==",
+     "value": "high",
+     "unit": "",
+     "detail": "World Bank country income classification (current fiscal year), via the World Bank API."
+    },
+    {
+     "id": "oic",
+     "family": "oic",
+     "label": "OIC member",
+     "short": "OIC",
+     "kind": "bool",
+     "field": "oic_member",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "Member state of the Organisation of Islamic Cooperation (57)."
+    }
+   ],
+   "cells": "444203003243653020410010724000420420042203240241004000210122440202104470022154432213441164024104222015543041000200450131230440026524210002260220311126403432214120214522404111413441450632240v00411",
+   "voids": {
+    "VAT": "HIGH INCOME: not classified by the World Bank"
+   },
+   "certifiedEmpty": [],
+   "regionCounts": {
+    "A": 29,
+    "B": 41,
+    "C": 41,
+    "AB": 15,
+    "AC": 8,
+    "BC": 6,
+    "ABC": 2
+   },
+   "stats": {
+    "total_valid": 142,
+    "void_count": 1,
+    "evenness": 0.84,
+    "rare_plus": 48,
+    "rare_plus_regions": 6,
+    "max_mutual_information": 0.054,
+    "simulation": {
+     "novice": {
+      "single_spam": 109.8,
+      "farm_one": 222.2,
+      "hunter": 341.1,
+      "balanced": 351.9
+     },
+     "regular": {
+      "single_spam": 128.6,
+      "farm_one": 256.2,
+      "hunter": 369.1,
+      "balanced": 453.3
+     },
+     "expert": {
+      "single_spam": 123.8,
+      "farm_one": 301.0,
+      "hunter": 401.7,
+      "balanced": 507.1
+     },
+     "farm_ratio": {
+      "regular": 0.565,
+      "expert": 0.594
+     }
+    },
+    "difficulty": "medium"
+   }
+  },
+  {
+   "id": "EXP-16",
+   "key": "euro+area_lt_1000+monarchy",
+   "title": "Uses the euro · Area under 1,000 km² · Monarchy",
+   "difficulty": "easy",
+   "reagents": [
+    {
+     "id": "euro",
+     "family": "currency",
+     "label": "Uses the euro",
+     "short": "EURO",
+     "kind": "bool",
+     "field": "uses_euro",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "The euro is the national currency: euro-area members plus Andorra, Monaco, San Marino, Vatican City and Montenegro."
+    },
+    {
+     "id": "area_lt_1000",
+     "family": "area",
+     "label": "Area under 1,000 km²",
+     "short": "AREA < 1K KM²",
+     "kind": "numeric",
+     "field": "surface_area",
+     "op": "<",
+     "value": 1000.0,
+     "unit": "km²",
+     "detail": "Surface area including inland water: World Bank AG.SRF.TOTL.K2 (FAO)."
+    },
+    {
+     "id": "monarchy",
+     "family": "monarchy",
+     "label": "Monarchy",
+     "short": "MONARCHY",
+     "kind": "bool",
+     "field": "monarchy",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "The head of state is a monarch, hereditary or elective (43 states, including the Commonwealth realms, Andorra and Vatican City)."
+    }
+   ],
+   "cells": "0007060041046020540400004100040400000001010004020000001400110001016000000000000101444002400104006150042032000207014000205400000440200400001400006660340020211400005000400v0040060006000440000700000",
+   "voids": {
+    "STP": "AREA < 1K KM²: too close to the threshold to call"
+   },
+   "certifiedEmpty": [],
+   "regionCounts": {
+    "A": 17,
+    "B": 10,
+    "C": 27,
+    "AB": 2,
+    "AC": 4,
+    "BC": 9,
+    "ABC": 3
+   },
+   "stats": {
+    "total_valid": 72,
+    "void_count": 1,
+    "evenness": 0.84,
+    "rare_plus": 19,
+    "rare_plus_regions": 4,
+    "max_mutual_information": 0.039,
+    "simulation": {
+     "novice": {
+      "single_spam": 119.6,
+      "farm_one": 175.3,
+      "hunter": 296.9,
+      "balanced": 341.1
+     },
+     "regular": {
+      "single_spam": 109.1,
+      "farm_one": 196.4,
+      "hunter": 504.4,
+      "balanced": 510.9
+     },
+     "expert": {
+      "single_spam": 105.2,
+      "farm_one": 294.9,
+      "hunter": 671.5,
+      "balanced": 568.6
+     },
+     "farm_ratio": {
+      "regular": 0.384,
+      "expert": 0.439
+     }
+    },
+    "difficulty": "easy"
+   }
+  },
+  {
+   "id": "EXP-17",
+   "key": "commonwealth+area_lt_10000+monarchy",
+   "title": "Commonwealth member · Area under 10,000 km² · Monarchy",
+   "difficulty": "medium",
+   "reagents": [
+    {
+     "id": "commonwealth",
+     "family": "commonwealth",
+     "label": "Commonwealth member",
+     "short": "COMMONWEALTH",
+     "kind": "bool",
+     "field": "commonwealth_member",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "Member of the Commonwealth of Nations (56)."
+    },
+    {
+     "id": "area_lt_10000",
+     "family": "area",
+     "label": "Area under 10,000 km²",
+     "short": "AREA < 10K KM²",
+     "kind": "numeric",
+     "field": "surface_area",
+     "op": "<",
+     "value": 10000.0,
+     "unit": "km²",
+     "detail": "Surface area including inland water: World Bank AG.SRF.TOTL.K2 (FAO)."
+    },
+    {
+     "id": "monarchy",
+     "family": "monarchy",
+     "label": "Monarchy",
+     "short": "MONARCHY",
+     "kind": "bool",
+     "field": "monarchy",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "The head of state is a monarch, hereditary or elective (43 states, including the Commonwealth realms, Andorra and Vatican City)."
+    }
+   ],
+   "cells": "00060700500561304504001070002415000002000300040300000005010011001070001000010000005440134000v500606015303203020600410130450010044122050000040001777324003130050100410040020140173007010450001600010",
+   "voids": {
+    "LBN": "AREA < 10K KM²: too close to the threshold to call"
+   },
+   "certifiedEmpty": [],
+   "regionCounts": {
+    "A": 24,
+    "B": 8,
+    "C": 17,
+    "AB": 12,
+    "AC": 12,
+    "BC": 6,
+    "ABC": 8
+   },
+   "stats": {
+    "total_valid": 87,
+    "void_count": 1,
+    "evenness": 0.948,
+    "rare_plus": 37,
+    "rare_plus_regions": 6,
+    "max_mutual_information": 0.061,
+    "simulation": {
+     "novice": {
+      "single_spam": 120.2,
+      "farm_one": 213.2,
+      "hunter": 352.8,
+      "balanced": 320.5
+     },
+     "regular": {
+      "single_spam": 140.2,
+      "farm_one": 246.3,
+      "hunter": 453.2,
+      "balanced": 477.2
+     },
+     "expert": {
+      "single_spam": 126.5,
+      "farm_one": 313.6,
+      "hunter": 939.3,
+      "balanced": 700.0
+     },
+     "farm_ratio": {
+      "regular": 0.516,
+      "expert": 0.334
+     }
+    },
+    "difficulty": "medium"
+   }
+  },
+  {
+   "id": "EXP-18",
+   "key": "pop_lt_1m+income_lower_middle+monarchy",
+   "title": "Population under 1 million · Lower-middle-income economy · Monarchy",
+   "difficulty": "medium",
+   "reagents": [
+    {
+     "id": "pop_lt_1m",
+     "family": "population",
+     "label": "Population under 1 million",
+     "short": "POP < 1M",
+     "kind": "numeric",
+     "field": "population",
+     "op": "<",
+     "value": 1000000,
+     "unit": "people",
+     "detail": "UN World Population Prospects 2024, 2023 estimate."
+    },
+    {
+     "id": "income_lower_middle",
+     "family": "income",
+     "label": "Lower-middle-income economy",
+     "short": "LOWER-MID INCOME",
+     "kind": "category",
+     "field": "income_group",
+     "op": "==",
+     "value": "lower_middle",
+     "unit": "",
+     "detail": "World Bank country income classification (current fiscal year), via the World Bank API."
+    },
+    {
+     "id": "monarchy",
+     "family": "monarchy",
+     "label": "Monarchy",
+     "short": "MONARCHY",
+     "kind": "bool",
+     "field": "monarchy",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "The head of state is a monarch, hereditary or elective (43 states, including the Commonwealth realms, Andorra and Vatican City)."
+    }
+   ],
+   "cells": "000525004005421045272000500016240000030000020421002000060v00000020502012201200000044402342202600505004101120010501602212442020044212060000042000555114201000070000400140032242250205000440023v20022",
+   "voids": {
+    "FJI": "POP < 1M: too close to the threshold to call",
+    "VAT": "LOWER-MID INCOME: not classified by the World Bank"
+   },
+   "certifiedEmpty": [],
+   "regionCounts": {
+    "A": 16,
+    "B": 36,
+    "C": 21,
+    "AB": 4,
+    "AC": 14,
+    "BC": 5,
+    "ABC": 2
+   },
+   "stats": {
+    "total_valid": 98,
+    "void_count": 2,
+    "evenness": 0.84,
+    "rare_plus": 43,
+    "rare_plus_regions": 7,
+    "max_mutual_information": 0.049,
+    "simulation": {
+     "novice": {
+      "single_spam": 123.9,
+      "farm_one": 180.8,
+      "hunter": 218.5,
+      "balanced": 225.2
+     },
+     "regular": {
+      "single_spam": 117.9,
+      "farm_one": 278.0,
+      "hunter": 453.7,
+      "balanced": 396.2
+     },
+     "expert": {
+      "single_spam": 141.6,
+      "farm_one": 375.2,
+      "hunter": 592.2,
+      "balanced": 614.2
+     },
+     "farm_ratio": {
+      "regular": 0.613,
+      "expert": 0.611
+     }
+    },
+    "difficulty": "medium"
+   }
+  },
+  {
+   "id": "EXP-19",
+   "key": "income_low+area_ge_1000000+oic",
+   "title": "Low-income economy · Area 1 million km² or more · OIC member",
+   "difficulty": "medium",
+   "reagents": [
+    {
+     "id": "income_low",
+     "family": "income",
+     "label": "Low-income economy",
+     "short": "LOW INCOME",
+     "kind": "category",
+     "field": "income_group",
+     "op": "==",
+     "value": "low",
+     "unit": "",
+     "detail": "World Bank country income classification (current fiscal year), via the World Bank API."
+    },
+    {
+     "id": "area_ge_1000000",
+     "family": "area",
+     "label": "Area 1 million km² or more",
+     "short": "AREA 1M KM²+",
+     "kind": "numeric",
+     "field": "surface_area",
+     "op": ">=",
+     "value": 1000000.0,
+     "unit": "km²",
+     "detail": "Surface area including inland water: World Bank AG.SRF.TOTL.K2 (FAO)."
+    },
+    {
+     "id": "oic",
+     "family": "oic",
+     "label": "OIC member",
+     "short": "OIC",
+     "kind": "bool",
+     "field": "oic_member",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "Member state of the Organisation of Islamic Cooperation (57)."
+    }
+   ],
+   "cells": "54602020204044000040200240510042170224000004304000v0010030004500000045400002664000004600440040160001144700v0200020450000000741004404000200040021000006400500005201007400504000400440450402040v00500",
+   "voids": {
+    "EGY": "AREA 1M KM²+: too close to the threshold to call",
+    "MRT": "AREA 1M KM²+: too close to the threshold to call",
+    "VAT": "LOW INCOME: not classified by the World Bank"
+   },
+   "certifiedEmpty": [],
+   "regionCounts": {
+    "A": 9,
+    "B": 15,
+    "C": 35,
+    "AB": 2,
+    "AC": 10,
+    "BC": 6,
+    "ABC": 4
+   },
+   "stats": {
+    "total_valid": 81,
+    "void_count": 3,
+    "evenness": 0.827,
+    "rare_plus": 29,
+    "rare_plus_regions": 5,
+    "max_mutual_information": 0.033,
+    "simulation": {
+     "novice": {
+      "single_spam": 116.3,
+      "farm_one": 198.2,
+      "hunter": 302.5,
+      "balanced": 294.4
+     },
+     "regular": {
+      "single_spam": 124.2,
+      "farm_one": 256.0,
+      "hunter": 445.1,
+      "balanced": 418.7
+     },
+     "expert": {
+      "single_spam": 140.2,
+      "farm_one": 329.2,
+      "hunter": 675.4,
+      "balanced": 596.6
+     },
+     "farm_ratio": {
+      "regular": 0.575,
+      "expert": 0.487
+     }
+    },
+    "difficulty": "medium"
+   }
+  },
+  {
+   "id": "EXP-20",
+   "key": "commonwealth+sparse_lt_10+income_high",
+   "title": "Commonwealth member · Fewer than 10 people per km² · High-income economy",
+   "difficulty": "medium",
+   "reagents": [
+    {
+     "id": "commonwealth",
+     "family": "commonwealth",
+     "label": "Commonwealth member",
+     "short": "COMMONWEALTH",
+     "kind": "bool",
+     "field": "commonwealth_member",
+     "op": "==",
+     "value": true,
+     "unit": "",
+     "detail": "Member of the Commonwealth of Nations (56)."
+    },
+    {
+     "id": "sparse_lt_10",
+     "family": "density",
+     "label": "Fewer than 10 people per km²",
+     "short": "DENSITY < 10",
+     "kind": "numeric",
+     "field": "density",
+     "op": "<",
+     "value": 10.0,
+     "unit": "per km²",
+     "detail": "UN World Population Prospects 2024, 2023 estimate."
+    },
+    {
+     "id": "income_high",
+     "family": "income",
+     "label": "High-income economy",
+     "short": "HIGH INCOME",
+     "kind": "category",
+     "field": "income_group",
+     "op": "==",
+     "value": "high",
+     "unit": "",
+     "detail": "World Bank country income classification (current fiscal year), via the World Bank API."
+    }
+   ],
+   "cells": "000405007405415041000030540000172040004405400401000000410144v10414100070046100044414021140040102444011105021000420010350450010044140410004440461511144005154410140410244000100115001010454401v00010",
+   "voids": {
+    "GAB": "DENSITY < 10: too close to the threshold to call",
+    "VAT": "HIGH INCOME: not classified by the World Bank"
+   },
+   "certifiedEmpty": [],
+   "regionCounts": {
+    "A": 37,
+    "B": 6,
+    "C": 46,
+    "AB": 2,
+    "AC": 13,
+    "BC": 2,
+    "ABC": 3
+   },
+   "stats": {
+    "total_valid": 109,
+    "void_count": 2,
+    "evenness": 0.714,
+    "rare_plus": 37,
+    "rare_plus_regions": 5,
+    "max_mutual_information": 0.003,
+    "simulation": {
+     "novice": {
+      "single_spam": 121.3,
+      "farm_one": 204.1,
+      "hunter": 397.3,
+      "balanced": 366.4
+     },
+     "regular": {
+      "single_spam": 119.1,
+      "farm_one": 236.8,
+      "hunter": 429.6,
+      "balanced": 420.3
+     },
+     "expert": {
+      "single_spam": 108.6,
+      "farm_one": 313.8,
+      "hunter": 422.4,
+      "balanced": 503.5
+     },
+     "farm_ratio": {
+      "regular": 0.551,
+      "expert": 0.623
+     }
+    },
+    "difficulty": "medium"
+   }
   }
  ],
- "hash": "67398b1a07eb5825cf497ea5ebb760c11ba7ac6cdd1f398fd85db2e4e11d6fef"
+ "hash": "b4a121cf0afe48afb0012d67e7500d942fc110a5c892e68e5a135fbe23b58457"
 }

@@ -89,7 +89,7 @@ def build_all() -> int:
     chosen = select(passed, cfg)
     if not chosen:
         raise BuildError("no challenge passed validation")
-    assign_difficulty(chosen)
+    assign_difficulty(chosen, len(cfg["selection"].get("approved", [])))
 
     CONTENT.mkdir(exist_ok=True)
     FIXTURES.mkdir(parents=True, exist_ok=True)

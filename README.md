@@ -66,17 +66,20 @@ version 1). Use **Export flags** on the shift report to save flags as JSON.
 ## Content: what ships
 
 - **Pool:** the 193 UN member states plus the Holy See and Palestine (195 countries).
-- **Challenges:** **11** validated experiments. The target was about 20; 1,161 candidate triples were
-  evaluated, 145 passed every validation check, and the variety rules plus the approved centre size
-  (2–8 answers, or certified empty, with Null-centre designs capped at 40%) leave 11. Validation was
-  not loosened to reach 20. See [docs/CHALLENGE_REVIEW.md](docs/CHALLENGE_REVIEW.md).
+- **Challenges:** **20** validated experiments (content pack 1.1.0). 7,033 candidate triples were
+  evaluated and 885 passed every validation check. The variety rules and the approved centre size
+  (2–8 answers, or certified empty, with Null-centre designs capped at 40%) are unchanged from pack 1.0.
+  The 11 pack 1.0 experiments (EXP-01 to EXP-11) ship unchanged. The 9 new ones (EXP-12 to EXP-20) come
+  from fact families added in pack 1.1: World Bank income group, surface area, monarchy, OECD and OIC
+  membership. See [docs/CHALLENGE_REVIEW.md](docs/CHALLENGE_REVIEW.md).
 - **Region membership** for every experiment, generated from the data:
   [content/REGION_REPORT.md](content/REGION_REPORT.md).
 - **Sources and policies:** [content/PROVENANCE.md](content/PROVENANCE.md) and
   [docs/DATA_POLICY.md](docs/DATA_POLICY.md). These cover UN WPP 2024 population (2023 estimate), the
   census-based reliability rule (Eritrea is VOID near population thresholds), Caspian-only coasts
-  counting as landlocked, UN M49 continents, Wikidata facts with documented overrides, and pageview-based
-  rarity.
+  counting as landlocked, UN M49 continents, Wikidata facts with documented overrides, World Bank income
+  groups and FAO surface area (CC BY 4.0), curated OECD, Arab League, OIC and monarchy lists cross-checked
+  against Wikidata, and pageview-based rarity.
 - **Rarity is estimated** from English Wikipedia pageviews (1 Dec 2025 – 30 Nov 2026) and labelled
   "est." everywhere. It is a familiarity proxy, not a measure of how often players recall an answer.
 
@@ -91,7 +94,7 @@ py -3.12 -m venv .venv
 .venv\Scripts\python -m pip install -r pipeline\requirements.txt
 .venv\Scripts\python -m pip install -e pipeline --no-deps
 cd pipeline
-..\.venv\Scripts\python -m pytest -q                 # 24 tests
+..\.venv\Scripts\python -m pytest -q                 # 30 tests
 ..\.venv\Scripts\python -m rarity_pipeline build      # rebuild content/ from committed snapshots (no network)
 ..\.venv\Scripts\python -m rarity_pipeline simulate   # strategy simulation report for the shipped pack
 ```
@@ -150,9 +153,9 @@ TypeScript tests replay them. The two must agree exactly or the tests fail.
 
 ## Known limitations (v0.1)
 
-- **11 challenges, not 20.** Explained above and in the challenge review. Options that need an owner
-  decision: allow one-answer centres (21 more candidates would pass), add more fact families, or relax
-  variety rules.
+- **Some candidate fact families are unusable.** Fertility, life expectancy, sex ratio and forest cover
+  were evaluated and kept in the knowledge base. At every tested threshold they put too many countries
+  within the uncertainty margin, so the existing usability rule (at most 4 VOID countries) excludes them.
 - **Estimated rarity only.** Observed rarity (how often real players find an answer) needs play data
   and a backend, which are out of scope for v0.1.
 - **Solo and local only.** No accounts, daily mode, sharing or multiplayer (R14). Flags stay on the
@@ -164,5 +167,7 @@ TypeScript tests replay them. The two must agree exactly or the tests fail.
   the on-screen keyboard covers part of the Venn on small phones; a compact reagent strip stays above
   the input.
 - **Data currency.** Facts reflect the snapshot dates in `PROVENANCE.md` (for example NATO has 32 members, and 26 pool countries use the euro:
-  21 euro-area members including Bulgaria plus 5 other users). Rebuilding with fresh snapshots may change challenges.
-- **Owner sign-off pending** for the challenge set (see the review document).
+  21 euro-area members including Bulgaria plus 5 other users). World Bank income groups are revised every 1 July.
+  Rebuilding with fresh snapshots may change challenges. The approved list in `generator.toml` makes the build fail
+  rather than silently drop an approved experiment.
+- **Owner sign-off pending** for the challenge set, including the 9 new experiments (see the review document).
