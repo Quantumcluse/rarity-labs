@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react';
 import { RoundEngine, type RoundSummary, type SubmitResult } from '../engine/round';
 import type { Resolver } from '../engine/resolver';
+import { article, nounOf } from '../engine/pack';
 import { REGIONS, type ContentPack, type Entity, type Region, type Tier } from '../engine/types';
 import { sfx } from './audio';
 import { layout, pct } from './geometry';
@@ -315,7 +316,7 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
                 autoCorrect="off"
                 autoCapitalize="off"
                 spellCheck={false}
-                placeholder={mode === 'null' ? 'Press 1–7 or click a region' : 'Type a country, press Enter'}
+                placeholder={mode === 'null' ? 'Press 1–7 or click a region' : `Type ${article(nounOf(pack))}, press Enter`}
                 aria-describedby="feedback"
               />
             </div>
@@ -331,7 +332,7 @@ export function Play({ pack, resolver, challengeId, index, total, sessionScore, 
             )}
             {mode === 'null' && (
               <div className="null-help">
-                <strong>NULL CLAIM</strong> Claim a region you believe <em>no country</em> can fill. +{pack.scoring.null_confirmed} if certified empty, {pack.scoring.null_refuted} if
+                <strong>NULL CLAIM</strong> Claim a region you believe <em>no {nounOf(pack)}</em> can fill. +{pack.scoring.null_confirmed} if certified empty, {pack.scoring.null_refuted} if
                 it has members. One per experiment. <kbd>Esc</kbd> to cancel.
               </div>
             )}

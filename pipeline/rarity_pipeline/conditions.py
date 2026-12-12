@@ -23,9 +23,12 @@ class Reagent:
     value: object = None
     unit: str = ""
     detail: str = ""  # one-line definition shown via the info button
+    yes: str = ""  # short phrase for an entity that satisfies the clue (recap text), curated pools
+    no: str = ""  # short phrase for one that does not
 
     def as_json(self) -> dict:
-        return {
+        extra = {"yes": self.yes, "no": self.no} if self.yes else {}
+        return extra | {
             "id": self.id,
             "family": self.family,
             "label": self.label,

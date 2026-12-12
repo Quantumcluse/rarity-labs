@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { ChallengeView, factText } from '../engine/challenge';
 import type { RoundSummary } from '../engine/round';
+import type { ChallengeRef } from '../engine/pack';
 import { REGIONS, type Challenge, type ContentPack, type Entity, type Region, type Tier } from '../engine/types';
 import { sfx } from './audio';
 import type { Flag, SaveData } from './storage';
@@ -342,7 +343,7 @@ function Row({ label, value, strong, accent }: { label: string; value: number | 
 /* ------------------------------------------------------------------ Results */
 
 interface ResultsProps {
-  pack: ContentPack;
+  refs: ChallengeRef[];
   summaries: RoundSummary[];
   previousBest: number;
   flagsCount: number;
@@ -351,7 +352,7 @@ interface ResultsProps {
   onExportFlags: () => void;
 }
 
-export function Results({ pack, summaries, previousBest, flagsCount, onAgain, onTitle, onExportFlags }: ResultsProps) {
+export function Results({ refs, summaries, previousBest, flagsCount, onAgain, onTitle, onExportFlags }: ResultsProps) {
   const total = summaries.reduce((s, r) => s + r.score.points, 0);
   const shown = useTween(total, 1400);
   const record = total > previousBest;
@@ -378,7 +379,7 @@ export function Results({ pack, summaries, previousBest, flagsCount, onAgain, on
           <h3>Experiments</h3>
           <ol className="exp-list">
             {summaries.map((s) => {
-              const c = pack.challenges.find((x) => x.id === s.challengeId)!;
+              const c = refs.find((r) => r.challenge.id === s.challengeId)!.challenge;
               return (
                 <li key={s.challengeId}>
                   <span className="exp-title">{c.title}</span>

@@ -145,11 +145,11 @@ def check(c: Candidate, info: dict[str, dict], cfg: dict, mi_cache: dict) -> Non
     )
 
 
-def usable_reagents(entities: list[Entity], cfg: dict) -> tuple[list[Reagent], list[dict]]:
+def usable_reagents(entities: list[Entity], cfg: dict, reagents: list[Reagent] | None = None) -> tuple[list[Reagent], list[dict]]:
     """A reagent is usable only if its threshold sits where the data is clear (few VOIDs pool-wide)."""
     usable, report = [], []
     limit = cfg["constraints"]["reagent_void_max"]
-    for r in REAGENTS:
+    for r in REAGENTS if reagents is None else reagents:
         vals = [evaluate(r, e, cfg["margins"]) for e in entities]
         voids = sorted(e.iso3 for e, (v, _) in zip(entities, vals) if v is None)
         true = sum(1 for v, _ in vals if v is True)
@@ -160,9 +160,10 @@ def usable_reagents(entities: list[Entity], cfg: dict) -> tuple[list[Reagent], l
     return usable, report
 
 
-def generate(entities: list[Entity], info: dict[str, dict], cfg: dict) -> tuple[list[Candidate], list[Candidate], list[dict]]:
+def generate(entities: list[Entity], info: dict[str, dict], cfg: dict, pool_reagents: list[Reagent] | None = None
+             ) -> tuple[list[Candidate], list[Candidate], list[dict]]:
     margins = cfg["margins"]
-    reagents, reagent_report = usable_reagents(entities, cfg)
+    reagents, reagent_report = usable_reagents(entities, cfg, pool_reagents)
     mi_cache = {}
     for a, b in itertools.permutations(reagents, 2):
         if a.family != b.family:
@@ -247,6 +248,18 @@ def select(passed: list[Candidate], cfg: dict) -> list[Candidate]:
     return approved + new
 
 
+def _high_value(c: Candidate) -> frozenset:
+    """Entities in two or three circles: where most points are, so where gameplay repeats would show."""
+    hv = c.stats.get("_high_value")
+    if hv is None:
+        hv = c.stats["_high_value"] = frozenset(i for r in ("AB", "AC", "BC", "ABC") for i in c.regions[r])
+    return hv
+
+
+def _overlap(a: frozenset, b: frozenset) -> float:
+    return len(a & b) / len(a | b) if a | b else 0.0
+
+
 def _greedy(ranked: list[Candidate], sel_cfg: dict, start: list[Candidate], stop) -> list[Candidate]:
     chosen: list[Candidate] = list(start)
     uses: dict[str, int] = {}
@@ -271,8 +284,14 @@ def _greedy(ranked: list[Candidate], sel_cfg: dict, start: list[Candidate], stop
             continue
         if any(uses.get(i, 0) >= sel_cfg["max_reagent_uses"] for i in ids):
             continue
-        if any(fam_uses.get(f, 0) >= sel_cfg["max_family_uses"] for f in fams):
+        caps = sel_cfg.get("family_caps", {})
+        if any(fam_uses.get(f, 0) >= caps.get(f, sel_cfg["max_family_uses"]) for f in fams):
             continue
+        limit = sel_cfg.get("max_answer_overlap")
+        if limit is not None:
+            mine = _high_value(c)
+            if any(_overlap(mine, _high_value(o)) > limit for o in chosen):
+                continue
         chosen.append(c)
         for i in ids:
             uses[i] = uses.get(i, 0) + 1

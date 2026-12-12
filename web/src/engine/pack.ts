@@ -1,16 +1,77 @@
-import raw from '@content/countries.v1.json';
-import type { ContentPack } from './types';
+import countriesRaw from '@content/countries.v1.json';
+import type { Challenge, ContentPack } from './types';
 
-export const PACK = raw as unknown as ContentPack;
+/** The Geography (countries) pack. Kept as a named export for tests and single-pool tools. */
+export const PACK = countriesRaw as unknown as ContentPack;
+
+/** Every bundled knowledge pool. Adding a pool = one import here plus its content pack. */
+export const PACKS: ContentPack[] = [PACK];
+
+/** A pool joins normal PLAY rotation only with at least this many validated core experiments. */
+export const ACTIVE_MIN = 50;
+
+export interface ChallengeRef {
+  pack: ContentPack;
+  challenge: Challenge;
+}
+
+export function coreChallenges(pack: ContentPack): Challenge[] {
+  return pack.challenges.filter((c) => (c.collection ?? 'core') === 'core');
+}
+
+export function isActive(pack: ContentPack, min = ACTIVE_MIN): boolean {
+  return coreChallenges(pack).length >= min;
+}
+
+export function activePacks(packs: ContentPack[] = PACKS, min = ACTIVE_MIN): ContentPack[] {
+  return packs.filter((p) => isActive(p, min));
+}
+
+/** Singular noun for one answer of this pool ('country', 'animal', ...). */
+export function nounOf(pack: ContentPack): string {
+  return pack.pool.noun ?? 'country';
+}
+
+export function nounPluralOf(pack: ContentPack): string {
+  return pack.pool.nounPlural ?? `${nounOf(pack)}s`.replace(/ys$/, 'ies');
+}
+
+export function article(word: string): string {
+  return `${/^[aeiou]/i.test(word) ? 'an' : 'a'} ${word}`;
+}
+
+/** Display name of a pool ('Geography' for the countries pack). */
+export function poolTitle(pack: ContentPack): string {
+  return pack.packId === 'countries' ? 'Geography' : pack.pool.name;
+}
+
+const BY_ID = new Map<string, ChallengeRef>();
+for (const pack of PACKS) for (const challenge of pack.challenges) BY_ID.set(challenge.id, { pack, challenge });
+
+export function findChallenge(id: string): ChallengeRef | undefined {
+  return BY_ID.get(id);
+}
 
 export function validatePack(pack: ContentPack): string[] {
   const errors: string[] = [];
-  if (pack.schema !== 1) errors.push(`unsupported schema ${pack.schema}`);
+  if (pack.schema !== 1 && pack.schema !== 2) errors.push(`unsupported schema ${pack.schema}`);
   const n = pack.entities.length;
   if (n !== pack.pool.size) errors.push('pool size mismatch');
   for (const c of pack.challenges) {
     if (c.cells.length !== n) errors.push(`${c.id}: ${c.cells.length} cells for ${n} entities`);
     if (c.reagents.length !== 3) errors.push(`${c.id}: needs three reagents`);
   }
+  return errors;
+}
+
+/** Challenge ids must be unique across every pool (records and history are keyed by id). */
+export function validatePacks(packs: ContentPack[] = PACKS): string[] {
+  const errors = packs.flatMap((p) => validatePack(p).map((e) => `${p.packId}: ${e}`));
+  const seen = new Set<string>();
+  for (const p of packs)
+    for (const c of p.challenges) {
+      if (seen.has(c.id)) errors.push(`duplicate challenge id ${c.id}`);
+      seen.add(c.id);
+    }
   return errors;
 }

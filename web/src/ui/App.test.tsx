@@ -7,7 +7,7 @@ import { layout } from './geometry';
 import { STORAGE_KEY, loadSave } from './storage';
 
 function startShift() {
-  render(<App seed={1} />);
+  render(<App seed={1} packs={[PACK]} />);
   fireEvent.click(screen.getByRole('button', { name: /start shift/i }));
   expect(screen.getByTestId('intro')).toBeTruthy();
   fireEvent.click(screen.getByRole('button', { name: /skip/i }));
@@ -40,7 +40,7 @@ describe('Venn layout', () => {
 
 describe('App flow', () => {
   it('shows the title with the estimated-rarity disclaimer in How to play', () => {
-    render(<App />);
+    render(<App packs={[PACK]} />);
     expect(screen.getByRole('heading', { level: 1 }).textContent).toContain('RARITY');
     fireEvent.click(screen.getByRole('button', { name: /how to play/i }));
     expect(screen.getByText(/not a measure of how often players recall/i)).toBeTruthy();
@@ -132,7 +132,7 @@ describe('App flow', () => {
   });
 
   it('settings: mute toggle with M outside the input, reduced motion class, persisted', () => {
-    render(<App />);
+    render(<App packs={[PACK]} />);
     fireEvent.keyDown(window, { key: 'm', code: 'KeyM' });
     expect(loadSave().settings.sound).toBe(false);
     fireEvent.click(screen.getAllByRole('button', { name: /^settings$/i })[0]);

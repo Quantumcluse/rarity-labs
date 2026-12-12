@@ -12,6 +12,9 @@ def main(argv: list[str] | None = None) -> int:
     fetch = sub.add_parser("fetch", help="download source data and refresh committed snapshots (network)")
     fetch.add_argument("steps", nargs="*", choices=["wpp", "un", "census", "wikidata", "pageviews", "wpp_extra", "worldbank", "wikidata_extra"])
     sub.add_parser("build", help="build the content pack offline from snapshots")
+    fp = sub.add_parser("fetch-pool", help="fetch familiarity signals for curated pools (network)")
+    fp.add_argument("pools", nargs="*")
+    sub.add_parser("build-pools", help="build every curated pool pack offline")
     sub.add_parser("simulate", help="print the strategy simulation report for the built pack")
     args = parser.parse_args(argv)
 
@@ -19,6 +22,15 @@ def main(argv: list[str] | None = None) -> int:
         from .fetch import fetch_all
 
         fetch_all(args.steps or None)
+    elif args.command == "fetch-pool":
+        from .pools import fetch_familiarity, pool_ids
+
+        for pid in args.pools or pool_ids():
+            fetch_familiarity(pid)
+    elif args.command == "build-pools":
+        from .pools import build_all_pools
+
+        build_all_pools()
     elif args.command == "build":
         from .build import build_all
 

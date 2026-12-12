@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { PACK, validatePack } from '../engine/pack';
+import { PACKS, validatePacks, type ChallengeRef } from '../engine/pack';
 import { Resolver } from '../engine/resolver';
 import type { RoundSummary } from '../engine/round';
-import { pickSession } from '../engine/session';
-import type { Challenge, ContentPack } from '../engine/types';
+import { pickMixedSession } from '../engine/session';
+import type { ContentPack } from '../engine/types';
 import { sfx } from './audio';
 import { useSystemReducedMotion } from './hooks';
 import { Play } from './Play';
@@ -13,12 +13,12 @@ import { defaultSave, loadSave, writeSave, type Flag, type SaveData } from './st
 
 type Screen = 'title' | 'intro' | 'play' | 'recap' | 'results';
 
-export function App({ pack = PACK, seed }: { pack?: ContentPack; seed?: number }) {
-  const resolver = useMemo(() => new Resolver(pack), [pack]);
-  const errors = useMemo(() => validatePack(pack), [pack]);
+export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: number }) {
+  const resolvers = useMemo(() => new Map(packs.map((p) => [p.packId, new Resolver(p)])), [packs]);
+  const errors = useMemo(() => validatePacks(packs), [packs]);
   const [save, setSave] = useState<SaveData>(() => loadSave());
   const [screen, setScreen] = useState<Screen>('title');
-  const [session, setSession] = useState<Challenge[]>([]);
+  const [session, setSession] = useState<ChallengeRef[]>([]);
   const [index, setIndex] = useState(0);
   const [summaries, setSummaries] = useState<RoundSummary[]>([]);
   const [settingsOpen, setSettingsOpen] = useState(false);
@@ -63,13 +63,13 @@ export function App({ pack = PACK, seed }: { pack?: ContentPack; seed?: number }
 
   const start = useCallback(() => {
     sfx.unlock();
-    const picked = pickSession(pack, seed ?? (Date.now() & 0x7fffffff), save.recent);
+    const picked = pickMixedSession(packs, seed ?? (Date.now() & 0x7fffffff), { recent: save.recent });
     setSession(picked);
     setIndex(0);
     setSummaries([]);
     setPreviousBest(save.records.bestSession);
     setScreen('intro');
-  }, [pack, seed, save.recent, save.records.bestSession]);
+  }, [packs, seed, save.recent, save.records.bestSession]);
 
   const go = useCallback(() => setScreen((s) => (s === 'intro' ? 'play' : s)), []);
 
@@ -114,14 +114,14 @@ export function App({ pack = PACK, seed }: { pack?: ContentPack; seed?: number }
   }, [update]);
 
   const exportFlags = useCallback(() => {
-    const blob = new Blob([JSON.stringify({ pack: pack.packId, version: pack.version, flags: save.flags }, null, 2)], { type: 'application/json' });
+    const blob = new Blob([JSON.stringify({ packs: packs.map((p) => ({ id: p.packId, version: p.version })), flags: save.flags }, null, 2)], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
     a.download = `rarity-labs-flags-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     URL.revokeObjectURL(url);
-  }, [pack, save.flags]);
+  }, [packs, save.flags]);
 
   if (errors.length) {
     return (
@@ -132,7 +132,8 @@ export function App({ pack = PACK, seed }: { pack?: ContentPack; seed?: number }
     );
   }
 
-  const ch = session[index];
+  const ref = session[index];
+  const ch = ref?.challenge;
   const sessionScore = summaries.reduce((s, r) => s + r.score.points, 0);
 
   return (
@@ -164,8 +165,8 @@ export function App({ pack = PACK, seed }: { pack?: ContentPack; seed?: number }
         {screen === 'intro' && ch && <Intro challenge={ch} index={index} total={session.length} onGo={go} />}
         {screen === 'play' && ch && (
           <Play
-            pack={pack}
-            resolver={resolver}
+            pack={ref.pack}
+            resolver={resolvers.get(ref.pack.packId)!}
             challengeId={ch.id}
             index={index}
             total={session.length}
@@ -177,7 +178,7 @@ export function App({ pack = PACK, seed }: { pack?: ContentPack; seed?: number }
         )}
         {screen === 'recap' && summaries[index] && (
           <Recap
-            pack={pack}
+            pack={session[index].pack}
             summary={summaries[index]}
             index={index}
             total={session.length}
@@ -189,7 +190,7 @@ export function App({ pack = PACK, seed }: { pack?: ContentPack; seed?: number }
         )}
         {screen === 'results' && (
           <Results
-            pack={pack}
+            refs={session}
             summaries={summaries}
             previousBest={previousBest}
             flagsCount={save.flags.length}

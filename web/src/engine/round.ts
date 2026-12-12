@@ -1,6 +1,7 @@
 import { ChallengeView } from './challenge';
 import { Resolver } from './resolver';
 import { answerPoints, nullPoints, scoreRound, type NullVerdict, type RoundScore, type ScoreEvent } from './scoring';
+import { article, nounOf } from './pack';
 import type { ContentPack, Entity, Region } from './types';
 
 export type Outcome =
@@ -135,7 +136,7 @@ export class RoundEngine {
             points: 0,
             penaltySeconds: this.cfg.decoy_penalty_seconds,
             label: res.label,
-            message: `${res.label} is ${res.what}, not a country. −${this.cfg.decoy_penalty_seconds}s`,
+            message: `${res.label} is ${res.what}, not ${article(nounOf(this.pack))}. −${this.cfg.decoy_penalty_seconds}s`,
           },
           { kind: 'decoy' },
         );

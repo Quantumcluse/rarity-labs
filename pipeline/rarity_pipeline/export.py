@@ -80,7 +80,7 @@ def write_pack(kb, info, idx, chosen, cfg) -> dict:
                 "certifiedEmpty": c.certified_empty,
                 "regionCounts": c.stats["region_counts"],
                 "stats": {
-                    k: v for k, v in c.stats.items() if k not in ("region_counts",)
+                    k: v for k, v in c.stats.items() if k not in ("region_counts",) and not k.startswith("_")
                 },
             }
         )

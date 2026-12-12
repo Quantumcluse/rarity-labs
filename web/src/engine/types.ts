@@ -41,7 +41,8 @@ export interface Entity {
   pct: number;
   tier: Tier;
   views: number;
-  facts: EntityFacts;
+  /** Countries packs carry the typed fields of EntityFacts; curated pools carry clue id -> true/false/null. */
+  facts: EntityFacts & Record<string, unknown>;
 }
 
 export interface Reagent {
@@ -55,11 +56,18 @@ export interface Reagent {
   value: string | number | boolean;
   unit: string;
   detail: string;
+  /** Curated pools: short phrases for an entity that does / does not satisfy the clue. */
+  yes?: string;
+  no?: string;
 }
 
 export interface Challenge {
   id: string;
   key: string;
+  /** Pool id (schema 2); countries challenges omit it. */
+  pool?: string;
+  /** 'core' challenges join PLAY rotation; 'specialist' ones live in the Archive only. */
+  collection?: 'core' | 'specialist';
   title: string;
   difficulty: 'easy' | 'medium' | 'hard';
   reagents: [Reagent, Reagent, Reagent];
@@ -102,7 +110,7 @@ export interface ContentPack {
   packId: string;
   version: string;
   hash: string;
-  pool: { name: string; size: number; definition: string };
+  pool: { name: string; size: number; definition: string; noun?: string; nounPlural?: string; idPrefix?: string; accent?: string };
   rarity: { basis: string; thresholds: Record<string, number> };
   scoring: ScoringConfig;
   entities: Entity[];

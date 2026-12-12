@@ -70,6 +70,10 @@ export function formatArea(km2: number): string {
 /** Short human-readable value of the fact a reagent tests, for recaps and explanations. */
 export function factText(reagent: Reagent, e: Entity): string {
   const f = e.facts;
+  if (reagent.yes) {
+    const v = f[reagent.field];
+    return v === null || v === undefined ? `${reagent.label.toLowerCase()}: uncertain` : v ? reagent.yes : (reagent.no ?? '');
+  }
   switch (reagent.field) {
     case 'continent':
       return f.continent;

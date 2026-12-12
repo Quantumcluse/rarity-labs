@@ -6,11 +6,12 @@ import resolverCases from '@content/fixtures/resolver_cases.json';
 import scoringCases from '@content/fixtures/scoring_cases.json';
 import { ChallengeView, factText } from './challenge';
 import { damerauLevenshtein, fuzzyBudget, normalize } from './normalize';
-import { PACK, validatePack } from './pack';
+import { ACTIVE_MIN, PACK, PACKS, findChallenge, validatePack, validatePacks } from './pack';
+import poolResolverCases from '@content/fixtures/pool_resolver_cases.json';
 import { Resolver } from './resolver';
 import { RoundEngine } from './round';
 import { scoreRound, type ScoreEvent } from './scoring';
-import { pickSession } from './session';
+import { pickMixedSession, pickSession } from './session';
 import { REGIONS, type Region, type ScoringConfig } from './types';
 
 const resolver = new Resolver(PACK);
@@ -178,5 +179,86 @@ describe('fact explanations', () => {
     expect(PACK.version).toBe('1.1.0');
     expect(PACK.challenges.length).toBeGreaterThanOrEqual(20);
     expect(PACK.challenges.slice(0, 11).map((c) => c.id)).toEqual(Array.from({ length: 11 }, (_, i) => `EXP-${String(i + 1).padStart(2, '0')}`));
+  });
+});
+
+
+
+
+
+describe('multi-pool content', () => {
+  it('validates every pack and keeps challenge ids unique across pools', () => {
+    expect(validatePacks(PACKS)).toEqual([]);
+    for (const p of PACKS) for (const c of p.challenges) expect(findChallenge(c.id)?.pack).toBe(p);
+  });
+
+  it('resolves answers in every pool exactly as the Python reference does', () => {
+    const cases = poolResolverCases as Record<string, { input: string; kind: string; id?: string; ids?: string[]; label?: string }[]>;
+    for (const pack of PACKS.filter((p) => p.packId in cases)) {
+      const r = new Resolver(pack);
+      for (const c of cases[pack.packId]) {
+        const got = r.resolve(c.input);
+        expect(got.kind, `${pack.packId}: ${c.input}`).toBe(c.kind);
+        if (c.kind === 'entity' && got.kind === 'entity') expect(got.id, c.input).toBe(c.id);
+        if (c.kind === 'ambiguous' && got.kind === 'ambiguous') expect(got.ids, c.input).toEqual(c.ids);
+        if ((c.kind === 'decoy' || c.kind === 'policy') && 'label' in got) expect(got.label, c.input).toBe(c.label);
+      }
+    }
+  });
+
+  it('never resolves an answer from another pool (no cross-pool leakage)', () => {
+    const animals = PACKS.find((p) => p.packId === 'animals');
+    if (!animals) return;
+    expect(new Resolver(animals).resolve('Kazakhstan').kind).toBe('unresolved');
+    expect(new Resolver(PACKS[0]).resolve('Hippopotamus').kind).toBe('unresolved');
+  });
+});
+
+describe('global session selector', () => {
+  const full = (n: number) => PACKS.filter((p) => p.challenges.length >= n);
+
+  it('draws five distinct experiments, ordered easy to hard, deterministically per seed', () => {
+    for (let seed = 1; seed <= 25; seed++) {
+      const s = pickMixedSession(PACKS, seed, { recent: [] }, { activeMin: 5 });
+      expect(s).toHaveLength(5);
+      expect(new Set(s.map((r) => r.challenge.id)).size).toBe(5);
+      const order = { easy: 0, medium: 1, hard: 2 };
+      for (let i = 1; i < 5; i++) expect(order[s[i].challenge.difficulty]).toBeGreaterThanOrEqual(order[s[i - 1].challenge.difficulty]);
+      expect(pickMixedSession(PACKS, seed, { recent: [] }, { activeMin: 5 }).map((r) => r.challenge.id)).toEqual(s.map((r) => r.challenge.id));
+    }
+  });
+
+  it('mixes pools, caps each pool at two and does not follow a fixed pool sequence', () => {
+    const pools = full(5);
+    const sequences = new Set<string>();
+    for (let seed = 1; seed <= 40; seed++) {
+      const s = pickMixedSession(pools, seed, { recent: [] }, { activeMin: 5 });
+      const counts = new Map<string, number>();
+      for (const r of s) counts.set(r.pack.packId, (counts.get(r.pack.packId) ?? 0) + 1);
+      if (pools.length >= 3) for (const n of counts.values()) expect(n).toBeLessThanOrEqual(2);
+      expect(counts.size).toBeGreaterThanOrEqual(Math.min(pools.length, 3));
+      sequences.add(s.map((r) => r.pack.packId).join(','));
+    }
+    if (pools.length >= 3) expect(sequences.size).toBeGreaterThan(3);
+  });
+
+  it('respects recent history across many sessions', () => {
+    const pools = full(5);
+    let recent: string[] = [];
+    for (let seed = 100; seed < 112; seed++) {
+      const s = pickMixedSession(pools, seed, { recent }, { activeMin: 5 }).map((r) => r.challenge.id);
+      // the hard cooldown is counted within each pool and capped at 60% of the pool
+      const window = Math.min(15, Math.floor(0.6 * Math.min(...pools.map((p) => p.challenges.length))));
+      const last = recent.slice(0, window);
+      expect(s.filter((id) => last.includes(id))).toEqual([]);
+      recent = [...s, ...recent].slice(0, 60);
+    }
+  });
+
+  it('only draws from pools with at least the activation minimum when any pool is complete', () => {
+    const s = pickMixedSession(PACKS, 9);
+    const active = PACKS.filter((p) => p.challenges.filter((c) => (c.collection ?? 'core') === 'core').length >= ACTIVE_MIN);
+    if (active.length) for (const r of s) expect(active).toContain(r.pack);
+    for (const r of s) expect(r.challenge.collection ?? 'core').toBe('core');
   });
 });
