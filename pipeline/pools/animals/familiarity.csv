@@ -1,0 +1,317 @@
+id,article,qid,sitelinks,days,median_daily_views
+lion,Lion,Q140,244,365,3392
+tiger,Tiger,Q19939,207,365,3154
+leopard,Leopard,Q34706,178,365,1937
+cheetah,Cheetah,Q23907,144,365,2250
+jaguar,Jaguar,Q35694,128,365,2589
+cougar,Cougar,Q35255,120,365,2374
+lynx,Lynx,Q677014,111,365,1272
+cat,Cat,Q146,280,365,8811
+dog,Dog,Q144,284,365,5338
+wolf,Wolf,Q18498,197,365,2717
+fox,Red fox,Q8332,155,365,1516
+arctic fox,Arctic fox,Q82738,102,365,968
+fennec fox,Fennec fox,Q131564,86,365,840
+coyote,Coyote,Q44299,103,365,2082
+hyena,Hyena,Q42046,135,365,1724
+brown bear,Brown bear,Q36341,132,365,1914
+polar bear,Polar bear,Q33609,151,365,2409
+giant panda,Giant panda,Q33602,142,365,2768
+red panda,Red panda,Q41960,112,365,1923
+raccoon,Raccoon,Q121439,106,365,2562
+skunk,Skunk,Q43604020,17,365,1146
+badger,Badger,Q638105,39,365,1125
+otter,Otter,Q200184,98,365,1241
+sea otter,Sea otter,Q41407,77,365,883
+weasel,Weasel,Q28521,84,365,1050
+meerkat,Meerkat,Q134015,89,365,1149
+mongoose,Mongoose,Q80479,108,365,1387
+dormouse,Dormouse,Q108235,71,365,301
+elephant,Elephant,Q7378,201,365,2562
+rhinoceros,Rhinoceros,Q34718,145,365,1298
+hippopotamus,Hippopotamus,Q34505,142,365,2094
+giraffe,Giraffe,Q862089,94,365,1809
+zebra,Zebra,Q32789,155,365,1029
+okapi,Okapi,Q82037,96,365,1295
+horse,Horse,Q726,250,365,2591
+donkey,Donkey,Q19707,172,365,1378
+cow,Cattle,Q830,238,365,2191
+bison,Bison,Q18099,95,365,1134
+water buffalo,Water buffalo,Q42710,127,365,949
+yak,Yak,Q13408062,65,365,813
+sheep,Sheep,Q7368,209,365,1479
+goat,Goat,Q2934,200,365,1532
+pig,Pig,Q787,199,365,1518
+wild boar,Wild boar,Q58697,151,365,1530
+deer,Deer,Q23390,164,365,1647
+moose,Moose,Q35517,122,365,2134
+reindeer,Reindeer,Q39624,116,365,1104
+camel,Camel,Q7375,187,365,1350
+llama,Llama,Q42569,102,365,893
+alpaca,Alpaca,Q122181742,6,365,1021
+gazelle,Gazelle,Q29001815,28,365,406
+kangaroo,Kangaroo,Q5070208,124,365,1472
+koala,Koala,Q36101,126,365,1538
+wombat,Wombat,Q23175,82,365,1048
+tasmanian devil,Tasmanian devil,Q134964,89,365,1680
+sugar glider,Sugar glider,Q723435,44,365,832
+platypus,Platypus,Q15343,115,365,2521
+echidna,Echidna,Q21824,82,365,1445
+sloth,Sloth,Q2274076,93,365,1174
+armadillo,Armadillo,Q104840543,19,365,1292
+anteater,Anteater,Q972452,61,365,697
+opossum,Opossum,Q21834,83,365,2174
+groundhog,Groundhog,Q221612,48,365,1082
+capybara,Capybara,Q131538,102,365,3555
+tapir,Tapir,Q3745367,37,365,913
+gorilla,Gorilla,Q36611,129,365,2000
+chimpanzee,Chimpanzee,Q4126704,94,365,1449
+orangutan,Orangutan,Q41050,119,365,1610
+lemur,Lemur,Q1192405,49,365,942
+baboon,Baboon,Q159429,97,365,799
+bat,Bat,Q28425,184,365,1621
+hedgehog,Hedgehog,Q6120,90,365,1298
+rabbit,Rabbit,Q9394,137,365,2058
+hare,Hare,Q46076,125,365,966
+squirrel,Squirrel,Q9482,152,365,2468
+chipmunk,Chipmunk,Q18227870,2,365,671
+flying squirrel,Flying squirrel,Q9490,62,365,494
+beaver,Beaver,Q47542,111,365,1589
+mouse,Mouse,Q2751034,41,365,828
+rat,Rat,Q26018,18,365,1658
+hamster,Hamster,Q6573,88,365,1689
+guinea pig,Guinea pig,Q79803,104,365,1589
+jerboa,Jerboa,Q273071,60,365,479
+porcupine,Porcupine,Q1223829,75,365,1052
+mole,Mole (animal),Q3189180,45,365,874
+pangolin,Pangolin,Q2191516,96,365,1708
+aardvark,Aardvark,Q46212,105,365,1135
+warthog,Common warthog,Q183255,65,365,208
+dolphin,Dolphin,Q7369,120,365,1262
+blue whale,Blue whale,Q42196,107,365,2301
+humpback whale,Humpback whale,Q132905,83,365,1145
+orca,Orca,Q26843,110,365,3462
+narwhal,Narwhal,Q159426,83,365,1754
+seal,Earless seal,Q25587,91,365,352
+walrus,Walrus,Q40994,115,365,1275
+sea lion,Sea lion,Q3887135,62,365,1154
+manatee,Manatee,Q42797,92,365,1192
+eagle,Eagle,Q2092297,149,365,886
+owl,Owl,Q25222,174,365,1304
+parrot,Parrot,Q31431,142,365,1269
+penguin,Penguin,Q9147,143,365,1901
+ostrich,Common ostrich,Q17592,141,365,529
+emu,Emu,Q93208,96,365,1201
+kiwi,Kiwi (bird),Q43642,93,365,1288
+cassowary,Cassowary,Q201231,85,365,1445
+flamingo,Flamingo,Q3901583,50,365,998
+peacock,Peafowl,Q201251,69,365,1401
+swan,Swan,Q29564928,141,365,783
+duck,Duck,Q3736439,145,365,1114
+goose,Goose,Q16529344,71,365,723
+chicken,Chicken,Q780,222,365,2405
+turkey,Turkey (bird),Q43794,126,365,848
+quail,Quail,Q6072584,57,365,758
+pigeon,Columbidae,Q10856,171,365,1101
+crow,Crow,Q388450,29,365,1004
+magpie,Magpie,Q2495957,27,365,1094
+robin,European robin,Q25334,114,365,697
+sparrow,House sparrow,Q14683,136,365,1037
+swallow,Swallow,Q39861,126,365,499
+hummingbird,Hummingbird,Q43624,107,365,1316
+woodpecker,Woodpecker,Q25439,126,365,688
+toucan,Toucan,Q1325045,84,365,691
+kingfisher,Kingfisher,Q8154335,80,365,782
+pelican,Pelican,Q19413,114,365,640
+seagull,Gull,Q2699803,50,365,693
+albatross,Albatross,Q55805,96,365,1019
+puffin,Puffin,Q311761,59,365,910
+vulture,Vulture,Q123120,88,365,817
+falcon,Falcon,Q43489,108,365,811
+hawk,Hawk,Q846664,47,365,547
+condor,Condor,Q1211606,34,365,543
+stork,Stork,Q28507,113,365,494
+heron,Heron,Q18789,118,365,729
+crane,Crane (bird),Q25365,97,365,554
+budgerigar,Budgerigar,Q121221,86,365,919
+cockatoo,Cockatoo,Q31448,88,365,604
+kookaburra,Kookaburra,Q340041,37,365,630
+roadrunner,Roadrunner,Q1452250,39,365,990
+crocodile,Crocodile,Q43169,128,365,1372
+alligator,Alligator,Q530397,81,365,1070
+turtle,Turtle,Q223044,159,365,1176
+tortoise,Tortoise,Q46360,99,365,783
+cobra,Cobra,Q2303322,69,365,400
+python,Pythonidae,Q184018,77,365,379
+rattlesnake,Rattlesnake,Q10282840,37,365,761
+boa constrictor,Boa constrictor,Q215388,62,365,532
+anaconda,Anaconda,Q188622,65,365,1129
+viper,Viper,Q163656,82,365,435
+iguana,Iguana,Q205531,63,365,572
+chameleon,Chameleon,Q37686,120,365,813
+gecko,Gecko,Q16546828,31,365,738
+komodo dragon,Komodo dragon,Q4504,99,365,2687
+gila monster,Gila monster,Q207058,59,365,1015
+thorny devil,Thorny devil,Q320665,47,365,229
+tuatara,Tuatara,Q163283,72,365,952
+frog,Frog,Q53636,171,365,1341
+toad,Toad,Q6453151,47,365,343
+tree frog,Tree frog,Q1144302,20,365,150
+poison dart frog,Poison dart frog,Q53750,53,365,654
+salamander,Salamander,Q53663,94,365,961
+newt,Newt,Q10980893,33,365,519
+axolotl,Axolotl,Q22718,78,365,3894
+caecilian,Caecilian,Q4758,65,365,386
+great white shark,Great white shark,Q129026,104,365,2004
+hammerhead shark,Hammerhead shark,Q208490,68,365,700
+whale shark,Whale shark,Q80378,93,365,1702
+goldfish,Goldfish,Q123141,102,365,653
+salmon,Salmon,Q2796766,60,365,982
+tuna,Tuna,Q6146274,49,365,783
+cod,Cod,Q13194939,20,365,958
+sardine,Sardine,Q5141254,40,365,584
+clownfish,Clownfish,Q472616,44,365,597
+seahorse,Seahorse,Q74363,98,365,945
+pufferfish,Tetraodontidae,Q201701,70,365,560
+lionfish,Lionfish,Q475711,51,365,885
+swordfish,Swordfish,Q164327,80,365,659
+barracuda,Barracuda,Q193921,52,365,854
+anglerfish,Anglerfish,Q206948,62,365,1133
+flying fish,Flying fish,Q183686,79,365,419
+stingray,Stingray,Q5328202,18,365,811
+manta ray,Manta ray,Q1536199,29,365,735
+piranha,Piranha,Q185215,76,365,757
+catfish,Catfish,Q59576,76,365,1052
+eel,Eel,Q128685,95,365,813
+trout,Trout,Q2258881,68,365,523
+carp,Carp,Q2751223,19,365,448
+ant,Ant,Q7386,211,365,1104
+honey bee,Honey bee,Q102857,99,365,873
+bumblebee,Bumblebee,Q25407,104,365,1116
+wasp,Wasp,Q9458574,95,365,953
+butterfly,Butterfly,Q11946202,138,365,1160
+moth,Moth,Q1725788,110,365,917
+ladybird,Coccinellidae,Q25327,114,365,1004
+dragonfly,Dragonfly,Q80066,102,365,1003
+grasshopper,Grasshopper,Q18398431,39,365,604
+cricket,Cricket (insect),Q3776776,9,365,420
+cockroach,Cockroach,Q1661828,58,365,1178
+mosquito,Mosquito,Q7367,176,365,1209
+housefly,Housefly,Q166111,95,365,445
+firefly,Firefly,Q25420,124,365,798
+praying mantis,Mantis,Q131250,106,365,1066
+termite,Termite,Q546583,125,365,731
+flea,Flea,Q388162,112,365,550
+stick insect,Phasmatodea,Q188029,66,365,440
+cicada,Cicada,Q1947892,33,365,1210
+silkworm,Bombyx mori,Q134747,102,365,577
+spider,Spider,Q1357,190,365,1380
+tarantula,Tarantula,Q213383,81,365,1117
+scorpion,Scorpion,Q19125,141,365,1227
+centipede,Centipede,Q43447,106,365,1361
+millipede,Millipede,Q167367,87,365,707
+earthworm,Earthworm,Q124378,102,365,602
+snail,Snail,Q308841,112,365,690
+slug,Slug,Q1953597,69,365,494
+octopus,Octopus,Q40152,114,365,2062
+squid,Squid,Q81900,94,365,789
+jellyfish,Jellyfish,Q30178,98,365,1701
+starfish,Starfish,Q25349,102,365,792
+sea urchin,Sea urchin,Q83483,92,365,883
+crab,Crab,Q16033394,17,365,752
+lobster,Lobster,Q1038113,79,365,892
+shrimp,Shrimp,Q1517781,51,365,708
+oyster,Oyster,Q107411,69,365,706
+snow leopard,Snow leopard,Q30197,128,365,1720
+ibex,Ibex,Q951220,16,365,427
+wildebeest,Wildebeest,Q7609,94,365,714
+impala,Impala,Q132576,92,365,430
+bobcat,Bobcat,Q131907,83,365,1809
+ocelot,Ocelot,Q33261,87,365,1008
+prairie dog,Prairie dog,Q30359,58,365,807
+lemming,Lemming,Q234150,46,365,633
+ferret,Ferret,Q178973,64,365,1252
+chinchilla,Chinchilla,Q192930,71,365,858
+dingo,Dingo,Q38584,85,365,1537
+wallaby,Wallaby,Q623169,50,365,690
+quokka,Quokka,Q726151,65,365,1659
+jackal,Jackal,Q125525,95,365,917
+wolverine,Wolverine,Q14334,101,365,2234
+mink,Mink,Q17700,35,365,735
+mandrill,Mandrill,Q189868,63,365,653
+gibbon,Gibbon,Q185939,91,365,720
+macaque,Macaque,Q177601,87,365,756
+marmoset,Marmoset,Q19829485,13,365,408
+howler monkey,Howler monkey,Q504247,50,365,256
+black bear,American black bear,Q122783,96,365,1429
+sun bear,Sun bear,Q144923,79,365,729
+beluga whale,Beluga whale,Q132072,82,365,973
+sperm whale,Sperm whale,Q81214,92,365,2171
+porpoise,Porpoise,Q10867,77,365,630
+dugong,Dugong,Q129544,80,365,1058
+canary,Domestic canary,Q253941,28,365,374
+finch,Finch,Q160835,88,365,385
+blackbird,Common blackbird,Q25234,122,365,648
+ibis,Ibis,Q193833,67,365,460
+hornbill,Hornbill,Q26773,87,365,432
+snowy owl,Snowy owl,Q170177,89,365,544
+lyrebird,Lyrebird,Q214096,56,365,272
+crayfish,Crayfish,Q1211742,47,365,937
+mussel,Mussel,Q13042834,23,365,484
+clam,Clam,Q1192868,35,365,441
+cuttlefish,Cuttlefish,Q135119,28,365,974
+sea anemone,Sea anemone,Q147256,76,365,584
+krill,Krill,Q29498,72,365,556
+leech,Leech,Q43012,114,365,724
+tick,Tick,Q10304508,92,365,740
+beetle,Beetle,Q22671,124,365,928
+dung beetle,Dung beetle,Q861966,49,365,428
+earwig,Earwig,Q13676,88,365,856
+black mamba,Black mamba,Q188690,69,365,1065
+sea snake,Sea snake,Q141575607,1,365,396
+monitor lizard,Monitor lizard,Q81228,74,365,1161
+skink,Skink,Q272206,60,365,473
+gharial,Gharial,Q17134,77,365,824
+guppy,Guppy,Q178202,77,365,439
+betta,Siamese fighting fish,Q549,62,365,721
+mackerel,Mackerel,Q8064278,24,365,645
+herring,Herring,Q3127419,20,365,448
+marlin,Marlin,Q123478185,13,365,399
+electric eel,Electric eel,Q18926800,24,365,709
+muskox,Muskox,Q184004,83,365,731
+arctic tern,Arctic tern,Q26800,71,365,275
+ptarmigan,Lagopus,Q162029,50,365,86
+sidewinder,Crotalus cerastes,Q1366532,34,365,151
+locust,Locust,Q83931,65,365,858
+horned lizard,Horned lizard,Q288720,29,365,272
+capuchin monkey,Capuchin monkey,Q326260,34,365,501
+spider monkey,Spider monkey,Q258244,58,365,441
+tarsier,Tarsier,Q1114471,52,365,555
+harpy eagle,Harpy eagle,Q53745,68,365,939
+macaw,Macaw,Q219035,37,365,614
+african wild dog,African wild dog,Q173651,89,365,1005
+secretary bird,Secretarybird,Q168748,85,365,753
+pronghorn,Pronghorn,Q187943,63,365,759
+rhea,Rhea (bird),Q19171,74,365,444
+serval,Serval,Q42699,100,365,995
+sea turtle,Sea turtle,Q219329,73,365,575
+moray eel,Moray eel,Q35076,52,365,547
+nautilus,Nautilus,Q223939,54,365,959
+hermit crab,Hermit crab,Q273291,56,365,538
+barnacle,Barnacle,Q220457,56,365,1247
+koi,Koi,Q378846,48,365,786
+bee-eater,Bee-eater,Q183147,83,365,136
+swift,Swift (bird),Q26617,87,365,311
+wren,Wren,Q208304,68,365,361
+nightjar,Nightjar,Q27244,69,365,464
+aye-aye,Aye-aye,Q186778,70,365,636
+slow loris,Slow loris,Q74941,39,365,435
+bearded dragon,Pogona,Q743973,35,365,394
+box jellyfish,Box jellyfish,Q273179,50,365,786
+hornet,Hornet,Q334422,63,365,846
+black widow,Latrodectus,Q385932,47,365,1150
+pike,Northern pike,Q165278,87,365,599
+perch,Perch,Q600262,56,365,248
+ocean sunfish,Ocean sunfish,Q192285,67,365,1406
+anchovy,Anchovy,Q192662,67,365,507
+tilapia,Tilapia,Q47793,40,365,921

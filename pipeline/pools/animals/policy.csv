@@ -1,0 +1,9 @@
+label,reason,keys
+Dinosaurs,"Extinct animals are not in this pool (no penalty).",dinosaur;t rex;tyrannosaurus;tyrannosaurus rex;velociraptor;triceratops;stegosaurus;brachiosaurus;pterodactyl
+Mammoth,"Extinct animals are not in this pool (no penalty).",mammoth;woolly mammoth;sabre-toothed tiger;saber-toothed tiger
+Dodo,"Extinct animals are not in this pool (no penalty).",dodo;dodos
+Human,"People are not counted as an answer (no penalty).",human;humans;person;people;man;woman
+Monkey,"Too general: name a kind of monkey, such as baboon (no penalty).",monkey;monkeys
+Snake,"Too general: name a kind of snake, such as cobra or python (no penalty).",snake;snakes
+Bird,"Too general: name a kind of bird (no penalty).",bird;birds
+Fish,"Too general: name a kind of fish (no penalty).",fish;fishes

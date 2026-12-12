@@ -1,1 +1,5446 @@
-{}
+{
+ "animals": [
+  {
+   "input": "Aardvark",
+   "kind": "entity",
+   "id": "aardvark"
+  },
+  {
+   "input": "aardvarks",
+   "kind": "entity",
+   "id": "aardvark"
+  },
+  {
+   "input": "aadrvark",
+   "kind": "entity",
+   "id": "aardvark"
+  },
+  {
+   "input": "African wild dog",
+   "kind": "entity",
+   "id": "african wild dog"
+  },
+  {
+   "input": "african wild dogs",
+   "kind": "entity",
+   "id": "african wild dog"
+  },
+  {
+   "input": "painted dog",
+   "kind": "entity",
+   "id": "african wild dog"
+  },
+  {
+   "input": "painted wolf",
+   "kind": "entity",
+   "id": "african wild dog"
+  },
+  {
+   "input": "afircanwilddog",
+   "kind": "entity",
+   "id": "african wild dog"
+  },
+  {
+   "input": "Albatross",
+   "kind": "entity",
+   "id": "albatross"
+  },
+  {
+   "input": "albatrosses",
+   "kind": "entity",
+   "id": "albatross"
+  },
+  {
+   "input": "alabtross",
+   "kind": "entity",
+   "id": "albatross"
+  },
+  {
+   "input": "Alligator",
+   "kind": "entity",
+   "id": "alligator"
+  },
+  {
+   "input": "alligators",
+   "kind": "entity",
+   "id": "alligator"
+  },
+  {
+   "input": "gator",
+   "kind": "entity",
+   "id": "alligator"
+  },
+  {
+   "input": "alilgator",
+   "kind": "entity",
+   "id": "alligator"
+  },
+  {
+   "input": "Alpaca",
+   "kind": "entity",
+   "id": "alpaca"
+  },
+  {
+   "input": "alpacas",
+   "kind": "entity",
+   "id": "alpaca"
+  },
+  {
+   "input": "alapca",
+   "kind": "entity",
+   "id": "alpaca"
+  },
+  {
+   "input": "Anaconda",
+   "kind": "entity",
+   "id": "anaconda"
+  },
+  {
+   "input": "anacondas",
+   "kind": "entity",
+   "id": "anaconda"
+  },
+  {
+   "input": "ancaonda",
+   "kind": "entity",
+   "id": "anaconda"
+  },
+  {
+   "input": "Anchovy",
+   "kind": "entity",
+   "id": "anchovy"
+  },
+  {
+   "input": "anchovies",
+   "kind": "entity",
+   "id": "anchovy"
+  },
+  {
+   "input": "anhcovy",
+   "kind": "entity",
+   "id": "anchovy"
+  },
+  {
+   "input": "Anglerfish",
+   "kind": "entity",
+   "id": "anglerfish"
+  },
+  {
+   "input": "angler fish",
+   "kind": "entity",
+   "id": "anglerfish"
+  },
+  {
+   "input": "anglerfishes",
+   "kind": "entity",
+   "id": "anglerfish"
+  },
+  {
+   "input": "monkfish",
+   "kind": "entity",
+   "id": "anglerfish"
+  },
+  {
+   "input": "anlgerfish",
+   "kind": "entity",
+   "id": "anglerfish"
+  },
+  {
+   "input": "Ant",
+   "kind": "entity",
+   "id": "ant"
+  },
+  {
+   "input": "ants",
+   "kind": "entity",
+   "id": "ant"
+  },
+  {
+   "input": "Anteater",
+   "kind": "entity",
+   "id": "anteater"
+  },
+  {
+   "input": "anteaters",
+   "kind": "entity",
+   "id": "anteater"
+  },
+  {
+   "input": "anetater",
+   "kind": "entity",
+   "id": "anteater"
+  },
+  {
+   "input": "Arctic fox",
+   "kind": "entity",
+   "id": "arctic fox"
+  },
+  {
+   "input": "arctic foxes",
+   "kind": "entity",
+   "id": "arctic fox"
+  },
+  {
+   "input": "polar fox",
+   "kind": "entity",
+   "id": "arctic fox"
+  },
+  {
+   "input": "artcicfox",
+   "kind": "entity",
+   "id": "arctic fox"
+  },
+  {
+   "input": "Arctic tern",
+   "kind": "entity",
+   "id": "arctic tern"
+  },
+  {
+   "input": "arctic terns",
+   "kind": "entity",
+   "id": "arctic tern"
+  },
+  {
+   "input": "artcictern",
+   "kind": "entity",
+   "id": "arctic tern"
+  },
+  {
+   "input": "Armadillo",
+   "kind": "entity",
+   "id": "armadillo"
+  },
+  {
+   "input": "armadilloes",
+   "kind": "entity",
+   "id": "armadillo"
+  },
+  {
+   "input": "armadillos",
+   "kind": "entity",
+   "id": "armadillo"
+  },
+  {
+   "input": "aramdillo",
+   "kind": "entity",
+   "id": "armadillo"
+  },
+  {
+   "input": "Axolotl",
+   "kind": "entity",
+   "id": "axolotl"
+  },
+  {
+   "input": "axolotls",
+   "kind": "entity",
+   "id": "axolotl"
+  },
+  {
+   "input": "axlootl",
+   "kind": "entity",
+   "id": "axolotl"
+  },
+  {
+   "input": "Aye-aye",
+   "kind": "entity",
+   "id": "aye-aye"
+  },
+  {
+   "input": "aye ayes",
+   "kind": "entity",
+   "id": "aye-aye"
+  },
+  {
+   "input": "ayaeye",
+   "kind": "entity",
+   "id": "aye-aye"
+  },
+  {
+   "input": "Baboon",
+   "kind": "entity",
+   "id": "baboon"
+  },
+  {
+   "input": "baboons",
+   "kind": "entity",
+   "id": "baboon"
+  },
+  {
+   "input": "baobon",
+   "kind": "entity",
+   "id": "baboon"
+  },
+  {
+   "input": "Badger",
+   "kind": "entity",
+   "id": "badger"
+  },
+  {
+   "input": "badgers",
+   "kind": "entity",
+   "id": "badger"
+  },
+  {
+   "input": "honey badger",
+   "kind": "entity",
+   "id": "badger"
+  },
+  {
+   "input": "bagder",
+   "kind": "entity",
+   "id": "badger"
+  },
+  {
+   "input": "Barnacle",
+   "kind": "entity",
+   "id": "barnacle"
+  },
+  {
+   "input": "barnacles",
+   "kind": "entity",
+   "id": "barnacle"
+  },
+  {
+   "input": "banracle",
+   "kind": "entity",
+   "id": "barnacle"
+  },
+  {
+   "input": "Barracuda",
+   "kind": "entity",
+   "id": "barracuda"
+  },
+  {
+   "input": "barracudas",
+   "kind": "entity",
+   "id": "barracuda"
+  },
+  {
+   "input": "barracuda",
+   "kind": "entity",
+   "id": "barracuda"
+  },
+  {
+   "input": "Bat",
+   "kind": "entity",
+   "id": "bat"
+  },
+  {
+   "input": "bats",
+   "kind": "entity",
+   "id": "bat"
+  },
+  {
+   "input": "Bearded dragon",
+   "kind": "entity",
+   "id": "bearded dragon"
+  },
+  {
+   "input": "bearded dragons",
+   "kind": "entity",
+   "id": "bearded dragon"
+  },
+  {
+   "input": "beradeddragon",
+   "kind": "entity",
+   "id": "bearded dragon"
+  },
+  {
+   "input": "Beaver",
+   "kind": "entity",
+   "id": "beaver"
+  },
+  {
+   "input": "beavers",
+   "kind": "entity",
+   "id": "beaver"
+  },
+  {
+   "input": "bevaer",
+   "kind": "entity",
+   "id": "beaver"
+  },
+  {
+   "input": "Bee-eater",
+   "kind": "entity",
+   "id": "bee-eater"
+  },
+  {
+   "input": "bee eaters",
+   "kind": "entity",
+   "id": "bee-eater"
+  },
+  {
+   "input": "beeeater",
+   "kind": "entity",
+   "id": "bee-eater"
+  },
+  {
+   "input": "Beetle",
+   "kind": "entity",
+   "id": "beetle"
+  },
+  {
+   "input": "beetles",
+   "kind": "entity",
+   "id": "beetle"
+  },
+  {
+   "input": "betele",
+   "kind": "entity",
+   "id": "beetle"
+  },
+  {
+   "input": "Beluga whale",
+   "kind": "entity",
+   "id": "beluga whale"
+  },
+  {
+   "input": "beluga",
+   "kind": "entity",
+   "id": "beluga whale"
+  },
+  {
+   "input": "beluga whales",
+   "kind": "entity",
+   "id": "beluga whale"
+  },
+  {
+   "input": "white whale",
+   "kind": "entity",
+   "id": "beluga whale"
+  },
+  {
+   "input": "beulgawhale",
+   "kind": "entity",
+   "id": "beluga whale"
+  },
+  {
+   "input": "Betta",
+   "kind": "entity",
+   "id": "betta"
+  },
+  {
+   "input": "bettas",
+   "kind": "entity",
+   "id": "betta"
+  },
+  {
+   "input": "fighting fish",
+   "kind": "entity",
+   "id": "betta"
+  },
+  {
+   "input": "siamese fighting fish",
+   "kind": "entity",
+   "id": "betta"
+  },
+  {
+   "input": "Bison",
+   "kind": "entity",
+   "id": "bison"
+  },
+  {
+   "input": "american bison",
+   "kind": "entity",
+   "id": "bison"
+  },
+  {
+   "input": "bisons",
+   "kind": "entity",
+   "id": "bison"
+  },
+  {
+   "input": "buffalo",
+   "kind": "ambiguous",
+   "ids": [
+    "bison",
+    "water buffalo"
+   ]
+  },
+  {
+   "input": "Black bear",
+   "kind": "entity",
+   "id": "black bear"
+  },
+  {
+   "input": "american black bear",
+   "kind": "entity",
+   "id": "black bear"
+  },
+  {
+   "input": "black bears",
+   "kind": "entity",
+   "id": "black bear"
+  },
+  {
+   "input": "blcakbear",
+   "kind": "entity",
+   "id": "black bear"
+  },
+  {
+   "input": "Black mamba",
+   "kind": "entity",
+   "id": "black mamba"
+  },
+  {
+   "input": "black mambas",
+   "kind": "entity",
+   "id": "black mamba"
+  },
+  {
+   "input": "mamba",
+   "kind": "entity",
+   "id": "black mamba"
+  },
+  {
+   "input": "blcakmamba",
+   "kind": "entity",
+   "id": "black mamba"
+  },
+  {
+   "input": "Black widow",
+   "kind": "entity",
+   "id": "black widow"
+  },
+  {
+   "input": "black widow spider",
+   "kind": "entity",
+   "id": "black widow"
+  },
+  {
+   "input": "black widows",
+   "kind": "entity",
+   "id": "black widow"
+  },
+  {
+   "input": "blcakwidow",
+   "kind": "entity",
+   "id": "black widow"
+  },
+  {
+   "input": "Blackbird",
+   "kind": "entity",
+   "id": "blackbird"
+  },
+  {
+   "input": "blackbirds",
+   "kind": "entity",
+   "id": "blackbird"
+  },
+  {
+   "input": "blcakbird",
+   "kind": "entity",
+   "id": "blackbird"
+  },
+  {
+   "input": "Blue whale",
+   "kind": "entity",
+   "id": "blue whale"
+  },
+  {
+   "input": "blue whales",
+   "kind": "entity",
+   "id": "blue whale"
+  },
+  {
+   "input": "whale",
+   "kind": "ambiguous",
+   "ids": [
+    "blue whale",
+    "humpback whale"
+   ]
+  },
+  {
+   "input": "whales",
+   "kind": "entity",
+   "id": "blue whale"
+  },
+  {
+   "input": "bleuwhale",
+   "kind": "entity",
+   "id": "blue whale"
+  },
+  {
+   "input": "Boa constrictor",
+   "kind": "entity",
+   "id": "boa constrictor"
+  },
+  {
+   "input": "boa",
+   "kind": "entity",
+   "id": "boa constrictor"
+  },
+  {
+   "input": "boa constrictors",
+   "kind": "entity",
+   "id": "boa constrictor"
+  },
+  {
+   "input": "boas",
+   "kind": "entity",
+   "id": "boa constrictor"
+  },
+  {
+   "input": "bocaonstrictor",
+   "kind": "entity",
+   "id": "boa constrictor"
+  },
+  {
+   "input": "Bobcat",
+   "kind": "entity",
+   "id": "bobcat"
+  },
+  {
+   "input": "bobcats",
+   "kind": "entity",
+   "id": "bobcat"
+  },
+  {
+   "input": "bocbat",
+   "kind": "entity",
+   "id": "bobcat"
+  },
+  {
+   "input": "Box jellyfish",
+   "kind": "entity",
+   "id": "box jellyfish"
+  },
+  {
+   "input": "box jellyfishes",
+   "kind": "entity",
+   "id": "box jellyfish"
+  },
+  {
+   "input": "sea wasp",
+   "kind": "entity",
+   "id": "box jellyfish"
+  },
+  {
+   "input": "bojxellyfish",
+   "kind": "entity",
+   "id": "box jellyfish"
+  },
+  {
+   "input": "Brown bear",
+   "kind": "entity",
+   "id": "brown bear"
+  },
+  {
+   "input": "bear",
+   "kind": "entity",
+   "id": "brown bear"
+  },
+  {
+   "input": "bears",
+   "kind": "entity",
+   "id": "brown bear"
+  },
+  {
+   "input": "brown bears",
+   "kind": "entity",
+   "id": "brown bear"
+  },
+  {
+   "input": "brwonbear",
+   "kind": "entity",
+   "id": "brown bear"
+  },
+  {
+   "input": "Budgerigar",
+   "kind": "entity",
+   "id": "budgerigar"
+  },
+  {
+   "input": "budgerigars",
+   "kind": "entity",
+   "id": "budgerigar"
+  },
+  {
+   "input": "budgie",
+   "kind": "entity",
+   "id": "budgerigar"
+  },
+  {
+   "input": "budgies",
+   "kind": "entity",
+   "id": "budgerigar"
+  },
+  {
+   "input": "bugderigar",
+   "kind": "entity",
+   "id": "budgerigar"
+  },
+  {
+   "input": "Bumblebee",
+   "kind": "entity",
+   "id": "bumblebee"
+  },
+  {
+   "input": "bumble bee",
+   "kind": "entity",
+   "id": "bumblebee"
+  },
+  {
+   "input": "bumblebees",
+   "kind": "entity",
+   "id": "bumblebee"
+  },
+  {
+   "input": "bubmlebee",
+   "kind": "entity",
+   "id": "bumblebee"
+  },
+  {
+   "input": "Butterfly",
+   "kind": "entity",
+   "id": "butterfly"
+  },
+  {
+   "input": "butterflies",
+   "kind": "entity",
+   "id": "butterfly"
+  },
+  {
+   "input": "butterfly",
+   "kind": "entity",
+   "id": "butterfly"
+  },
+  {
+   "input": "Caecilian",
+   "kind": "entity",
+   "id": "caecilian"
+  },
+  {
+   "input": "caecilians",
+   "kind": "entity",
+   "id": "caecilian"
+  },
+  {
+   "input": "caceilian",
+   "kind": "entity",
+   "id": "caecilian"
+  },
+  {
+   "input": "Camel",
+   "kind": "entity",
+   "id": "camel"
+  },
+  {
+   "input": "camels",
+   "kind": "entity",
+   "id": "camel"
+  },
+  {
+   "input": "dromedary",
+   "kind": "entity",
+   "id": "camel"
+  },
+  {
+   "input": "Canary",
+   "kind": "entity",
+   "id": "canary"
+  },
+  {
+   "input": "canaries",
+   "kind": "entity",
+   "id": "canary"
+  },
+  {
+   "input": "caanry",
+   "kind": "entity",
+   "id": "canary"
+  },
+  {
+   "input": "Capuchin monkey",
+   "kind": "entity",
+   "id": "capuchin monkey"
+  },
+  {
+   "input": "capuchin",
+   "kind": "entity",
+   "id": "capuchin monkey"
+  },
+  {
+   "input": "capuchin monkeys",
+   "kind": "entity",
+   "id": "capuchin monkey"
+  },
+  {
+   "input": "capuchins",
+   "kind": "entity",
+   "id": "capuchin monkey"
+  },
+  {
+   "input": "caupchinmonkey",
+   "kind": "entity",
+   "id": "capuchin monkey"
+  },
+  {
+   "input": "Capybara",
+   "kind": "entity",
+   "id": "capybara"
+  },
+  {
+   "input": "capybaras",
+   "kind": "entity",
+   "id": "capybara"
+  },
+  {
+   "input": "caypbara",
+   "kind": "entity",
+   "id": "capybara"
+  },
+  {
+   "input": "Carp",
+   "kind": "entity",
+   "id": "carp"
+  },
+  {
+   "input": "carps",
+   "kind": "entity",
+   "id": "carp"
+  },
+  {
+   "input": "Cassowary",
+   "kind": "entity",
+   "id": "cassowary"
+  },
+  {
+   "input": "cassowaries",
+   "kind": "entity",
+   "id": "cassowary"
+  },
+  {
+   "input": "cassowary",
+   "kind": "entity",
+   "id": "cassowary"
+  },
+  {
+   "input": "Cat",
+   "kind": "entity",
+   "id": "cat"
+  },
+  {
+   "input": "cats",
+   "kind": "entity",
+   "id": "cat"
+  },
+  {
+   "input": "domestic cat",
+   "kind": "entity",
+   "id": "cat"
+  },
+  {
+   "input": "house cat",
+   "kind": "entity",
+   "id": "cat"
+  },
+  {
+   "input": "Catfish",
+   "kind": "entity",
+   "id": "catfish"
+  },
+  {
+   "input": "catfishes",
+   "kind": "entity",
+   "id": "catfish"
+  },
+  {
+   "input": "caftish",
+   "kind": "entity",
+   "id": "catfish"
+  },
+  {
+   "input": "Centipede",
+   "kind": "entity",
+   "id": "centipede"
+  },
+  {
+   "input": "centipedes",
+   "kind": "entity",
+   "id": "centipede"
+  },
+  {
+   "input": "cetnipede",
+   "kind": "entity",
+   "id": "centipede"
+  },
+  {
+   "input": "Chameleon",
+   "kind": "entity",
+   "id": "chameleon"
+  },
+  {
+   "input": "chameleons",
+   "kind": "entity",
+   "id": "chameleon"
+  },
+  {
+   "input": "chmaeleon",
+   "kind": "entity",
+   "id": "chameleon"
+  },
+  {
+   "input": "Cheetah",
+   "kind": "entity",
+   "id": "cheetah"
+  },
+  {
+   "input": "cheetahs",
+   "kind": "entity",
+   "id": "cheetah"
+  },
+  {
+   "input": "cheetah",
+   "kind": "entity",
+   "id": "cheetah"
+  },
+  {
+   "input": "Chicken",
+   "kind": "entity",
+   "id": "chicken"
+  },
+  {
+   "input": "chick",
+   "kind": "entity",
+   "id": "chicken"
+  },
+  {
+   "input": "chickens",
+   "kind": "entity",
+   "id": "chicken"
+  },
+  {
+   "input": "cockerel",
+   "kind": "entity",
+   "id": "chicken"
+  },
+  {
+   "input": "chciken",
+   "kind": "entity",
+   "id": "chicken"
+  },
+  {
+   "input": "Chimpanzee",
+   "kind": "entity",
+   "id": "chimpanzee"
+  },
+  {
+   "input": "chimp",
+   "kind": "entity",
+   "id": "chimpanzee"
+  },
+  {
+   "input": "chimpanzees",
+   "kind": "entity",
+   "id": "chimpanzee"
+  },
+  {
+   "input": "chimps",
+   "kind": "entity",
+   "id": "chimpanzee"
+  },
+  {
+   "input": "chmipanzee",
+   "kind": "entity",
+   "id": "chimpanzee"
+  },
+  {
+   "input": "Chinchilla",
+   "kind": "entity",
+   "id": "chinchilla"
+  },
+  {
+   "input": "chinchillas",
+   "kind": "entity",
+   "id": "chinchilla"
+  },
+  {
+   "input": "chnichilla",
+   "kind": "entity",
+   "id": "chinchilla"
+  },
+  {
+   "input": "Chipmunk",
+   "kind": "entity",
+   "id": "chipmunk"
+  },
+  {
+   "input": "chipmunks",
+   "kind": "entity",
+   "id": "chipmunk"
+  },
+  {
+   "input": "chpimunk",
+   "kind": "entity",
+   "id": "chipmunk"
+  },
+  {
+   "input": "Cicada",
+   "kind": "entity",
+   "id": "cicada"
+  },
+  {
+   "input": "cicadas",
+   "kind": "entity",
+   "id": "cicada"
+  },
+  {
+   "input": "ciacda",
+   "kind": "entity",
+   "id": "cicada"
+  },
+  {
+   "input": "Clam",
+   "kind": "entity",
+   "id": "clam"
+  },
+  {
+   "input": "clams",
+   "kind": "entity",
+   "id": "clam"
+  },
+  {
+   "input": "Clownfish",
+   "kind": "entity",
+   "id": "clownfish"
+  },
+  {
+   "input": "anemonefish",
+   "kind": "entity",
+   "id": "clownfish"
+  },
+  {
+   "input": "clown fish",
+   "kind": "entity",
+   "id": "clownfish"
+  },
+  {
+   "input": "clownfishes",
+   "kind": "entity",
+   "id": "clownfish"
+  },
+  {
+   "input": "clwonfish",
+   "kind": "entity",
+   "id": "clownfish"
+  },
+  {
+   "input": "Cobra",
+   "kind": "entity",
+   "id": "cobra"
+  },
+  {
+   "input": "cobras",
+   "kind": "entity",
+   "id": "cobra"
+  },
+  {
+   "input": "king cobra",
+   "kind": "entity",
+   "id": "cobra"
+  },
+  {
+   "input": "Cockatoo",
+   "kind": "entity",
+   "id": "cockatoo"
+  },
+  {
+   "input": "cockatooes",
+   "kind": "entity",
+   "id": "cockatoo"
+  },
+  {
+   "input": "cockatoos",
+   "kind": "entity",
+   "id": "cockatoo"
+  },
+  {
+   "input": "cokcatoo",
+   "kind": "entity",
+   "id": "cockatoo"
+  },
+  {
+   "input": "Cockroach",
+   "kind": "entity",
+   "id": "cockroach"
+  },
+  {
+   "input": "cockroaches",
+   "kind": "entity",
+   "id": "cockroach"
+  },
+  {
+   "input": "roach",
+   "kind": "entity",
+   "id": "cockroach"
+  },
+  {
+   "input": "cokcroach",
+   "kind": "entity",
+   "id": "cockroach"
+  },
+  {
+   "input": "Cod",
+   "kind": "entity",
+   "id": "cod"
+  },
+  {
+   "input": "codfish",
+   "kind": "entity",
+   "id": "cod"
+  },
+  {
+   "input": "cods",
+   "kind": "entity",
+   "id": "cod"
+  },
+  {
+   "input": "Condor",
+   "kind": "entity",
+   "id": "condor"
+  },
+  {
+   "input": "condors",
+   "kind": "entity",
+   "id": "condor"
+  },
+  {
+   "input": "codnor",
+   "kind": "entity",
+   "id": "condor"
+  },
+  {
+   "input": "Cougar",
+   "kind": "entity",
+   "id": "cougar"
+  },
+  {
+   "input": "cougars",
+   "kind": "entity",
+   "id": "cougar"
+  },
+  {
+   "input": "mountain lion",
+   "kind": "entity",
+   "id": "cougar"
+  },
+  {
+   "input": "puma",
+   "kind": "entity",
+   "id": "cougar"
+  },
+  {
+   "input": "coguar",
+   "kind": "entity",
+   "id": "cougar"
+  },
+  {
+   "input": "Cow",
+   "kind": "entity",
+   "id": "cow"
+  },
+  {
+   "input": "bull",
+   "kind": "entity",
+   "id": "cow"
+  },
+  {
+   "input": "calf",
+   "kind": "entity",
+   "id": "cow"
+  },
+  {
+   "input": "cattle",
+   "kind": "entity",
+   "id": "cow"
+  },
+  {
+   "input": "Coyote",
+   "kind": "entity",
+   "id": "coyote"
+  },
+  {
+   "input": "coyotes",
+   "kind": "entity",
+   "id": "coyote"
+  },
+  {
+   "input": "cooyte",
+   "kind": "entity",
+   "id": "coyote"
+  },
+  {
+   "input": "Crab",
+   "kind": "entity",
+   "id": "crab"
+  },
+  {
+   "input": "crabs",
+   "kind": "entity",
+   "id": "crab"
+  },
+  {
+   "input": "Crane",
+   "kind": "entity",
+   "id": "crane"
+  },
+  {
+   "input": "cranes",
+   "kind": "entity",
+   "id": "crane"
+  },
+  {
+   "input": "Crayfish",
+   "kind": "entity",
+   "id": "crayfish"
+  },
+  {
+   "input": "crawdad",
+   "kind": "entity",
+   "id": "crayfish"
+  },
+  {
+   "input": "crawfish",
+   "kind": "entity",
+   "id": "crayfish"
+  },
+  {
+   "input": "crayfishes",
+   "kind": "entity",
+   "id": "crayfish"
+  },
+  {
+   "input": "cryafish",
+   "kind": "entity",
+   "id": "crayfish"
+  },
+  {
+   "input": "Cricket",
+   "kind": "entity",
+   "id": "cricket"
+  },
+  {
+   "input": "crickets",
+   "kind": "entity",
+   "id": "cricket"
+  },
+  {
+   "input": "crciket",
+   "kind": "entity",
+   "id": "cricket"
+  },
+  {
+   "input": "Crocodile",
+   "kind": "entity",
+   "id": "crocodile"
+  },
+  {
+   "input": "croc",
+   "kind": "entity",
+   "id": "crocodile"
+  },
+  {
+   "input": "crocodiles",
+   "kind": "entity",
+   "id": "crocodile"
+  },
+  {
+   "input": "crcoodile",
+   "kind": "entity",
+   "id": "crocodile"
+  },
+  {
+   "input": "Crow",
+   "kind": "entity",
+   "id": "crow"
+  },
+  {
+   "input": "crows",
+   "kind": "entity",
+   "id": "crow"
+  },
+  {
+   "input": "Cuttlefish",
+   "kind": "entity",
+   "id": "cuttlefish"
+  },
+  {
+   "input": "cuttlefishes",
+   "kind": "entity",
+   "id": "cuttlefish"
+  },
+  {
+   "input": "cuttlefish",
+   "kind": "entity",
+   "id": "cuttlefish"
+  },
+  {
+   "input": "Deer",
+   "kind": "entity",
+   "id": "deer"
+  },
+  {
+   "input": "deers",
+   "kind": "entity",
+   "id": "deer"
+  },
+  {
+   "input": "doe",
+   "kind": "entity",
+   "id": "deer"
+  },
+  {
+   "input": "fawn",
+   "kind": "entity",
+   "id": "deer"
+  },
+  {
+   "input": "Dingo",
+   "kind": "entity",
+   "id": "dingo"
+  },
+  {
+   "input": "dingoes",
+   "kind": "entity",
+   "id": "dingo"
+  },
+  {
+   "input": "dingos",
+   "kind": "entity",
+   "id": "dingo"
+  },
+  {
+   "input": "Dog",
+   "kind": "entity",
+   "id": "dog"
+  },
+  {
+   "input": "dogs",
+   "kind": "entity",
+   "id": "dog"
+  },
+  {
+   "input": "domestic dog",
+   "kind": "entity",
+   "id": "dog"
+  },
+  {
+   "input": "hound",
+   "kind": "entity",
+   "id": "dog"
+  },
+  {
+   "input": "Dolphin",
+   "kind": "entity",
+   "id": "dolphin"
+  },
+  {
+   "input": "dolphins",
+   "kind": "entity",
+   "id": "dolphin"
+  },
+  {
+   "input": "doplhin",
+   "kind": "entity",
+   "id": "dolphin"
+  },
+  {
+   "input": "Donkey",
+   "kind": "entity",
+   "id": "donkey"
+  },
+  {
+   "input": "ass",
+   "kind": "entity",
+   "id": "donkey"
+  },
+  {
+   "input": "donkeys",
+   "kind": "entity",
+   "id": "donkey"
+  },
+  {
+   "input": "dokney",
+   "kind": "entity",
+   "id": "donkey"
+  },
+  {
+   "input": "Dormouse",
+   "kind": "entity",
+   "id": "dormouse"
+  },
+  {
+   "input": "dormice",
+   "kind": "entity",
+   "id": "dormouse"
+  },
+  {
+   "input": "dormouses",
+   "kind": "entity",
+   "id": "dormouse"
+  },
+  {
+   "input": "domrouse",
+   "kind": "entity",
+   "id": "dormouse"
+  },
+  {
+   "input": "Dragonfly",
+   "kind": "entity",
+   "id": "dragonfly"
+  },
+  {
+   "input": "dragonflies",
+   "kind": "entity",
+   "id": "dragonfly"
+  },
+  {
+   "input": "drgaonfly",
+   "kind": "entity",
+   "id": "dragonfly"
+  },
+  {
+   "input": "Duck",
+   "kind": "entity",
+   "id": "duck"
+  },
+  {
+   "input": "duckling",
+   "kind": "entity",
+   "id": "duck"
+  },
+  {
+   "input": "ducks",
+   "kind": "entity",
+   "id": "duck"
+  },
+  {
+   "input": "mallard",
+   "kind": "entity",
+   "id": "duck"
+  },
+  {
+   "input": "Dugong",
+   "kind": "entity",
+   "id": "dugong"
+  },
+  {
+   "input": "dugongs",
+   "kind": "entity",
+   "id": "dugong"
+  },
+  {
+   "input": "duogng",
+   "kind": "entity",
+   "id": "dugong"
+  },
+  {
+   "input": "Dung beetle",
+   "kind": "entity",
+   "id": "dung beetle"
+  },
+  {
+   "input": "dung beetles",
+   "kind": "entity",
+   "id": "dung beetle"
+  },
+  {
+   "input": "scarab",
+   "kind": "entity",
+   "id": "dung beetle"
+  },
+  {
+   "input": "scarab beetle",
+   "kind": "entity",
+   "id": "dung beetle"
+  },
+  {
+   "input": "dugnbeetle",
+   "kind": "entity",
+   "id": "dung beetle"
+  },
+  {
+   "input": "Eagle",
+   "kind": "entity",
+   "id": "eagle"
+  },
+  {
+   "input": "bald eagle",
+   "kind": "entity",
+   "id": "eagle"
+  },
+  {
+   "input": "eagles",
+   "kind": "entity",
+   "id": "eagle"
+  },
+  {
+   "input": "golden eagle",
+   "kind": "entity",
+   "id": "eagle"
+  },
+  {
+   "input": "Earthworm",
+   "kind": "entity",
+   "id": "earthworm"
+  },
+  {
+   "input": "earthworms",
+   "kind": "entity",
+   "id": "earthworm"
+  },
+  {
+   "input": "worm",
+   "kind": "entity",
+   "id": "earthworm"
+  },
+  {
+   "input": "worms",
+   "kind": "entity",
+   "id": "earthworm"
+  },
+  {
+   "input": "eatrhworm",
+   "kind": "entity",
+   "id": "earthworm"
+  },
+  {
+   "input": "Earwig",
+   "kind": "entity",
+   "id": "earwig"
+  },
+  {
+   "input": "earwigs",
+   "kind": "entity",
+   "id": "earwig"
+  },
+  {
+   "input": "eawrig",
+   "kind": "entity",
+   "id": "earwig"
+  },
+  {
+   "input": "Echidna",
+   "kind": "entity",
+   "id": "echidna"
+  },
+  {
+   "input": "echidnas",
+   "kind": "entity",
+   "id": "echidna"
+  },
+  {
+   "input": "spiny anteater",
+   "kind": "entity",
+   "id": "echidna"
+  },
+  {
+   "input": "ecihdna",
+   "kind": "entity",
+   "id": "echidna"
+  },
+  {
+   "input": "Eel",
+   "kind": "entity",
+   "id": "eel"
+  },
+  {
+   "input": "eels",
+   "kind": "entity",
+   "id": "eel"
+  },
+  {
+   "input": "Electric eel",
+   "kind": "entity",
+   "id": "electric eel"
+  },
+  {
+   "input": "electric eels",
+   "kind": "entity",
+   "id": "electric eel"
+  },
+  {
+   "input": "elcetriceel",
+   "kind": "entity",
+   "id": "electric eel"
+  },
+  {
+   "input": "Elephant",
+   "kind": "entity",
+   "id": "elephant"
+  },
+  {
+   "input": "elephants",
+   "kind": "entity",
+   "id": "elephant"
+  },
+  {
+   "input": "elpehant",
+   "kind": "entity",
+   "id": "elephant"
+  },
+  {
+   "input": "Emu",
+   "kind": "entity",
+   "id": "emu"
+  },
+  {
+   "input": "emus",
+   "kind": "entity",
+   "id": "emu"
+  },
+  {
+   "input": "Falcon",
+   "kind": "entity",
+   "id": "falcon"
+  },
+  {
+   "input": "falcons",
+   "kind": "entity",
+   "id": "falcon"
+  },
+  {
+   "input": "peregrine falcon",
+   "kind": "entity",
+   "id": "falcon"
+  },
+  {
+   "input": "faclon",
+   "kind": "entity",
+   "id": "falcon"
+  },
+  {
+   "input": "Fennec fox",
+   "kind": "entity",
+   "id": "fennec fox"
+  },
+  {
+   "input": "fennec",
+   "kind": "entity",
+   "id": "fennec fox"
+  },
+  {
+   "input": "fennec foxes",
+   "kind": "entity",
+   "id": "fennec fox"
+  },
+  {
+   "input": "fennecfox",
+   "kind": "entity",
+   "id": "fennec fox"
+  },
+  {
+   "input": "Ferret",
+   "kind": "entity",
+   "id": "ferret"
+  },
+  {
+   "input": "ferrets",
+   "kind": "entity",
+   "id": "ferret"
+  },
+  {
+   "input": "ferret",
+   "kind": "entity",
+   "id": "ferret"
+  },
+  {
+   "input": "Finch",
+   "kind": "entity",
+   "id": "finch"
+  },
+  {
+   "input": "finches",
+   "kind": "entity",
+   "id": "finch"
+  },
+  {
+   "input": "Firefly",
+   "kind": "entity",
+   "id": "firefly"
+  },
+  {
+   "input": "fireflies",
+   "kind": "entity",
+   "id": "firefly"
+  },
+  {
+   "input": "lightning bug",
+   "kind": "entity",
+   "id": "firefly"
+  },
+  {
+   "input": "fierfly",
+   "kind": "entity",
+   "id": "firefly"
+  },
+  {
+   "input": "Flamingo",
+   "kind": "entity",
+   "id": "flamingo"
+  },
+  {
+   "input": "flamingoes",
+   "kind": "entity",
+   "id": "flamingo"
+  },
+  {
+   "input": "flamingos",
+   "kind": "entity",
+   "id": "flamingo"
+  },
+  {
+   "input": "flmaingo",
+   "kind": "entity",
+   "id": "flamingo"
+  },
+  {
+   "input": "Flea",
+   "kind": "entity",
+   "id": "flea"
+  },
+  {
+   "input": "fleas",
+   "kind": "entity",
+   "id": "flea"
+  },
+  {
+   "input": "Flying fish",
+   "kind": "entity",
+   "id": "flying fish"
+  },
+  {
+   "input": "flying fishes",
+   "kind": "entity",
+   "id": "flying fish"
+  },
+  {
+   "input": "flyingfish",
+   "kind": "entity",
+   "id": "flying fish"
+  },
+  {
+   "input": "fliyngfish",
+   "kind": "entity",
+   "id": "flying fish"
+  },
+  {
+   "input": "Flying squirrel",
+   "kind": "entity",
+   "id": "flying squirrel"
+  },
+  {
+   "input": "flying squirrels",
+   "kind": "entity",
+   "id": "flying squirrel"
+  },
+  {
+   "input": "fliyngsquirrel",
+   "kind": "entity",
+   "id": "flying squirrel"
+  },
+  {
+   "input": "Fox",
+   "kind": "entity",
+   "id": "fox"
+  },
+  {
+   "input": "foxes",
+   "kind": "entity",
+   "id": "fox"
+  },
+  {
+   "input": "red fox",
+   "kind": "entity",
+   "id": "fox"
+  },
+  {
+   "input": "Frog",
+   "kind": "entity",
+   "id": "frog"
+  },
+  {
+   "input": "frogs",
+   "kind": "entity",
+   "id": "frog"
+  },
+  {
+   "input": "Gazelle",
+   "kind": "entity",
+   "id": "gazelle"
+  },
+  {
+   "input": "gazelles",
+   "kind": "entity",
+   "id": "gazelle"
+  },
+  {
+   "input": "gaezlle",
+   "kind": "entity",
+   "id": "gazelle"
+  },
+  {
+   "input": "Gecko",
+   "kind": "entity",
+   "id": "gecko"
+  },
+  {
+   "input": "geckoes",
+   "kind": "entity",
+   "id": "gecko"
+  },
+  {
+   "input": "geckos",
+   "kind": "entity",
+   "id": "gecko"
+  },
+  {
+   "input": "Gharial",
+   "kind": "entity",
+   "id": "gharial"
+  },
+  {
+   "input": "gavial",
+   "kind": "entity",
+   "id": "gharial"
+  },
+  {
+   "input": "gharials",
+   "kind": "entity",
+   "id": "gharial"
+  },
+  {
+   "input": "ghraial",
+   "kind": "entity",
+   "id": "gharial"
+  },
+  {
+   "input": "Giant panda",
+   "kind": "entity",
+   "id": "giant panda"
+  },
+  {
+   "input": "giant pandas",
+   "kind": "entity",
+   "id": "giant panda"
+  },
+  {
+   "input": "panda",
+   "kind": "entity",
+   "id": "giant panda"
+  },
+  {
+   "input": "panda bear",
+   "kind": "entity",
+   "id": "giant panda"
+  },
+  {
+   "input": "ginatpanda",
+   "kind": "entity",
+   "id": "giant panda"
+  },
+  {
+   "input": "Gibbon",
+   "kind": "entity",
+   "id": "gibbon"
+  },
+  {
+   "input": "gibbons",
+   "kind": "entity",
+   "id": "gibbon"
+  },
+  {
+   "input": "gibbon",
+   "kind": "entity",
+   "id": "gibbon"
+  },
+  {
+   "input": "Gila monster",
+   "kind": "entity",
+   "id": "gila monster"
+  },
+  {
+   "input": "gila",
+   "kind": "entity",
+   "id": "gila monster"
+  },
+  {
+   "input": "gila monsters",
+   "kind": "entity",
+   "id": "gila monster"
+  },
+  {
+   "input": "gialmonster",
+   "kind": "entity",
+   "id": "gila monster"
+  },
+  {
+   "input": "Giraffe",
+   "kind": "entity",
+   "id": "giraffe"
+  },
+  {
+   "input": "giraffes",
+   "kind": "entity",
+   "id": "giraffe"
+  },
+  {
+   "input": "girafves",
+   "kind": "entity",
+   "id": "giraffe"
+  },
+  {
+   "input": "giarffe",
+   "kind": "entity",
+   "id": "giraffe"
+  },
+  {
+   "input": "Goat",
+   "kind": "entity",
+   "id": "goat"
+  },
+  {
+   "input": "billy goat",
+   "kind": "entity",
+   "id": "goat"
+  },
+  {
+   "input": "goats",
+   "kind": "entity",
+   "id": "goat"
+  },
+  {
+   "input": "nanny goat",
+   "kind": "entity",
+   "id": "goat"
+  },
+  {
+   "input": "Goldfish",
+   "kind": "entity",
+   "id": "goldfish"
+  },
+  {
+   "input": "goldfishes",
+   "kind": "entity",
+   "id": "goldfish"
+  },
+  {
+   "input": "godlfish",
+   "kind": "entity",
+   "id": "goldfish"
+  },
+  {
+   "input": "Goose",
+   "kind": "entity",
+   "id": "goose"
+  },
+  {
+   "input": "geese",
+   "kind": "entity",
+   "id": "goose"
+  },
+  {
+   "input": "gooses",
+   "kind": "entity",
+   "id": "goose"
+  },
+  {
+   "input": "Gorilla",
+   "kind": "entity",
+   "id": "gorilla"
+  },
+  {
+   "input": "gorillas",
+   "kind": "entity",
+   "id": "gorilla"
+  },
+  {
+   "input": "goirlla",
+   "kind": "entity",
+   "id": "gorilla"
+  },
+  {
+   "input": "Grasshopper",
+   "kind": "entity",
+   "id": "grasshopper"
+  },
+  {
+   "input": "grasshoppers",
+   "kind": "entity",
+   "id": "grasshopper"
+  },
+  {
+   "input": "grsashopper",
+   "kind": "entity",
+   "id": "grasshopper"
+  },
+  {
+   "input": "Great white shark",
+   "kind": "entity",
+   "id": "great white shark"
+  },
+  {
+   "input": "great white sharks",
+   "kind": "entity",
+   "id": "great white shark"
+  },
+  {
+   "input": "shark",
+   "kind": "entity",
+   "id": "great white shark"
+  },
+  {
+   "input": "sharks",
+   "kind": "entity",
+   "id": "great white shark"
+  },
+  {
+   "input": "graetwhiteshark",
+   "kind": "entity",
+   "id": "great white shark"
+  },
+  {
+   "input": "Groundhog",
+   "kind": "entity",
+   "id": "groundhog"
+  },
+  {
+   "input": "groundhogs",
+   "kind": "entity",
+   "id": "groundhog"
+  },
+  {
+   "input": "woodchuck",
+   "kind": "entity",
+   "id": "groundhog"
+  },
+  {
+   "input": "gruondhog",
+   "kind": "entity",
+   "id": "groundhog"
+  },
+  {
+   "input": "Guinea pig",
+   "kind": "entity",
+   "id": "guinea pig"
+  },
+  {
+   "input": "cavy",
+   "kind": "entity",
+   "id": "guinea pig"
+  },
+  {
+   "input": "guinea pigs",
+   "kind": "entity",
+   "id": "guinea pig"
+  },
+  {
+   "input": "gunieapig",
+   "kind": "entity",
+   "id": "guinea pig"
+  },
+  {
+   "input": "Guppy",
+   "kind": "entity",
+   "id": "guppy"
+  },
+  {
+   "input": "guppies",
+   "kind": "entity",
+   "id": "guppy"
+  },
+  {
+   "input": "Hammerhead shark",
+   "kind": "entity",
+   "id": "hammerhead shark"
+  },
+  {
+   "input": "hammerhead",
+   "kind": "entity",
+   "id": "hammerhead shark"
+  },
+  {
+   "input": "hammerhead sharks",
+   "kind": "entity",
+   "id": "hammerhead shark"
+  },
+  {
+   "input": "hammerheadshark",
+   "kind": "entity",
+   "id": "hammerhead shark"
+  },
+  {
+   "input": "Hamster",
+   "kind": "entity",
+   "id": "hamster"
+  },
+  {
+   "input": "hamsters",
+   "kind": "entity",
+   "id": "hamster"
+  },
+  {
+   "input": "hasmter",
+   "kind": "entity",
+   "id": "hamster"
+  },
+  {
+   "input": "Hare",
+   "kind": "entity",
+   "id": "hare"
+  },
+  {
+   "input": "hares",
+   "kind": "entity",
+   "id": "hare"
+  },
+  {
+   "input": "jackrabbit",
+   "kind": "entity",
+   "id": "hare"
+  },
+  {
+   "input": "Harpy eagle",
+   "kind": "entity",
+   "id": "harpy eagle"
+  },
+  {
+   "input": "harpy",
+   "kind": "entity",
+   "id": "harpy eagle"
+  },
+  {
+   "input": "harpy eagles",
+   "kind": "entity",
+   "id": "harpy eagle"
+  },
+  {
+   "input": "hapryeagle",
+   "kind": "entity",
+   "id": "harpy eagle"
+  },
+  {
+   "input": "Hawk",
+   "kind": "entity",
+   "id": "hawk"
+  },
+  {
+   "input": "hawks",
+   "kind": "entity",
+   "id": "hawk"
+  },
+  {
+   "input": "Hedgehog",
+   "kind": "entity",
+   "id": "hedgehog"
+  },
+  {
+   "input": "hedgehogs",
+   "kind": "entity",
+   "id": "hedgehog"
+  },
+  {
+   "input": "hegdehog",
+   "kind": "entity",
+   "id": "hedgehog"
+  },
+  {
+   "input": "Hermit crab",
+   "kind": "entity",
+   "id": "hermit crab"
+  },
+  {
+   "input": "hermit crabs",
+   "kind": "entity",
+   "id": "hermit crab"
+  },
+  {
+   "input": "hemritcrab",
+   "kind": "entity",
+   "id": "hermit crab"
+  },
+  {
+   "input": "Heron",
+   "kind": "entity",
+   "id": "heron"
+  },
+  {
+   "input": "herons",
+   "kind": "entity",
+   "id": "heron"
+  },
+  {
+   "input": "Herring",
+   "kind": "entity",
+   "id": "herring"
+  },
+  {
+   "input": "herrings",
+   "kind": "entity",
+   "id": "herring"
+  },
+  {
+   "input": "herring",
+   "kind": "entity",
+   "id": "herring"
+  },
+  {
+   "input": "Hippopotamus",
+   "kind": "entity",
+   "id": "hippopotamus"
+  },
+  {
+   "input": "hippo",
+   "kind": "entity",
+   "id": "hippopotamus"
+  },
+  {
+   "input": "hippopotamuses",
+   "kind": "entity",
+   "id": "hippopotamus"
+  },
+  {
+   "input": "hippos",
+   "kind": "entity",
+   "id": "hippopotamus"
+  },
+  {
+   "input": "hippopotamus",
+   "kind": "entity",
+   "id": "hippopotamus"
+  },
+  {
+   "input": "Honey bee",
+   "kind": "entity",
+   "id": "honey bee"
+  },
+  {
+   "input": "bee",
+   "kind": "entity",
+   "id": "honey bee"
+  },
+  {
+   "input": "bees",
+   "kind": "entity",
+   "id": "honey bee"
+  },
+  {
+   "input": "honey bees",
+   "kind": "entity",
+   "id": "honey bee"
+  },
+  {
+   "input": "hoenybee",
+   "kind": "entity",
+   "id": "honey bee"
+  },
+  {
+   "input": "Hornbill",
+   "kind": "entity",
+   "id": "hornbill"
+  },
+  {
+   "input": "hornbills",
+   "kind": "entity",
+   "id": "hornbill"
+  },
+  {
+   "input": "honrbill",
+   "kind": "entity",
+   "id": "hornbill"
+  },
+  {
+   "input": "Horned lizard",
+   "kind": "entity",
+   "id": "horned lizard"
+  },
+  {
+   "input": "horned lizards",
+   "kind": "entity",
+   "id": "horned lizard"
+  },
+  {
+   "input": "horned toad",
+   "kind": "entity",
+   "id": "horned lizard"
+  },
+  {
+   "input": "horny toad",
+   "kind": "entity",
+   "id": "horned lizard"
+  },
+  {
+   "input": "honredlizard",
+   "kind": "entity",
+   "id": "horned lizard"
+  },
+  {
+   "input": "Hornet",
+   "kind": "entity",
+   "id": "hornet"
+  },
+  {
+   "input": "hornets",
+   "kind": "entity",
+   "id": "hornet"
+  },
+  {
+   "input": "honret",
+   "kind": "entity",
+   "id": "hornet"
+  },
+  {
+   "input": "Horse",
+   "kind": "entity",
+   "id": "horse"
+  },
+  {
+   "input": "foal",
+   "kind": "entity",
+   "id": "horse"
+  },
+  {
+   "input": "horses",
+   "kind": "entity",
+   "id": "horse"
+  },
+  {
+   "input": "mare",
+   "kind": "entity",
+   "id": "horse"
+  },
+  {
+   "input": "Housefly",
+   "kind": "entity",
+   "id": "housefly"
+  },
+  {
+   "input": "flies",
+   "kind": "entity",
+   "id": "housefly"
+  },
+  {
+   "input": "fly",
+   "kind": "entity",
+   "id": "housefly"
+  },
+  {
+   "input": "house fly",
+   "kind": "entity",
+   "id": "housefly"
+  },
+  {
+   "input": "hosuefly",
+   "kind": "entity",
+   "id": "housefly"
+  },
+  {
+   "input": "Howler monkey",
+   "kind": "entity",
+   "id": "howler monkey"
+  },
+  {
+   "input": "howler",
+   "kind": "entity",
+   "id": "howler monkey"
+  },
+  {
+   "input": "howler monkeys",
+   "kind": "entity",
+   "id": "howler monkey"
+  },
+  {
+   "input": "holwermonkey",
+   "kind": "entity",
+   "id": "howler monkey"
+  },
+  {
+   "input": "Hummingbird",
+   "kind": "entity",
+   "id": "hummingbird"
+  },
+  {
+   "input": "hummingbirds",
+   "kind": "entity",
+   "id": "hummingbird"
+  },
+  {
+   "input": "hummingbird",
+   "kind": "entity",
+   "id": "hummingbird"
+  },
+  {
+   "input": "Humpback whale",
+   "kind": "entity",
+   "id": "humpback whale"
+  },
+  {
+   "input": "humpback",
+   "kind": "entity",
+   "id": "humpback whale"
+  },
+  {
+   "input": "humpback whales",
+   "kind": "entity",
+   "id": "humpback whale"
+  },
+  {
+   "input": "whale",
+   "kind": "ambiguous",
+   "ids": [
+    "blue whale",
+    "humpback whale"
+   ]
+  },
+  {
+   "input": "hupmbackwhale",
+   "kind": "entity",
+   "id": "humpback whale"
+  },
+  {
+   "input": "Hyena",
+   "kind": "entity",
+   "id": "hyena"
+  },
+  {
+   "input": "hyaena",
+   "kind": "entity",
+   "id": "hyena"
+  },
+  {
+   "input": "hyenas",
+   "kind": "entity",
+   "id": "hyena"
+  },
+  {
+   "input": "Ibex",
+   "kind": "entity",
+   "id": "ibex"
+  },
+  {
+   "input": "ibexes",
+   "kind": "entity",
+   "id": "ibex"
+  },
+  {
+   "input": "Ibis",
+   "kind": "entity",
+   "id": "ibis"
+  },
+  {
+   "input": "ibises",
+   "kind": "entity",
+   "id": "ibis"
+  },
+  {
+   "input": "Iguana",
+   "kind": "entity",
+   "id": "iguana"
+  },
+  {
+   "input": "iguanas",
+   "kind": "entity",
+   "id": "iguana"
+  },
+  {
+   "input": "igauna",
+   "kind": "entity",
+   "id": "iguana"
+  },
+  {
+   "input": "Impala",
+   "kind": "entity",
+   "id": "impala"
+  },
+  {
+   "input": "impalas",
+   "kind": "entity",
+   "id": "impala"
+  },
+  {
+   "input": "imapla",
+   "kind": "entity",
+   "id": "impala"
+  },
+  {
+   "input": "Jackal",
+   "kind": "entity",
+   "id": "jackal"
+  },
+  {
+   "input": "jackals",
+   "kind": "entity",
+   "id": "jackal"
+  },
+  {
+   "input": "jakcal",
+   "kind": "entity",
+   "id": "jackal"
+  },
+  {
+   "input": "Jaguar",
+   "kind": "entity",
+   "id": "jaguar"
+  },
+  {
+   "input": "jaguars",
+   "kind": "entity",
+   "id": "jaguar"
+  },
+  {
+   "input": "jaugar",
+   "kind": "entity",
+   "id": "jaguar"
+  },
+  {
+   "input": "Jellyfish",
+   "kind": "entity",
+   "id": "jellyfish"
+  },
+  {
+   "input": "jelly fish",
+   "kind": "entity",
+   "id": "jellyfish"
+  },
+  {
+   "input": "jellyfishes",
+   "kind": "entity",
+   "id": "jellyfish"
+  },
+  {
+   "input": "jellyfish",
+   "kind": "entity",
+   "id": "jellyfish"
+  },
+  {
+   "input": "Jerboa",
+   "kind": "entity",
+   "id": "jerboa"
+  },
+  {
+   "input": "jerboas",
+   "kind": "entity",
+   "id": "jerboa"
+  },
+  {
+   "input": "jebroa",
+   "kind": "entity",
+   "id": "jerboa"
+  },
+  {
+   "input": "Kangaroo",
+   "kind": "entity",
+   "id": "kangaroo"
+  },
+  {
+   "input": "kangarooes",
+   "kind": "entity",
+   "id": "kangaroo"
+  },
+  {
+   "input": "kangaroos",
+   "kind": "entity",
+   "id": "kangaroo"
+  },
+  {
+   "input": "roo",
+   "kind": "entity",
+   "id": "kangaroo"
+  },
+  {
+   "input": "kagnaroo",
+   "kind": "entity",
+   "id": "kangaroo"
+  },
+  {
+   "input": "Kingfisher",
+   "kind": "entity",
+   "id": "kingfisher"
+  },
+  {
+   "input": "kingfishers",
+   "kind": "entity",
+   "id": "kingfisher"
+  },
+  {
+   "input": "kignfisher",
+   "kind": "entity",
+   "id": "kingfisher"
+  },
+  {
+   "input": "Kiwi",
+   "kind": "entity",
+   "id": "kiwi"
+  },
+  {
+   "input": "kiwi bird",
+   "kind": "entity",
+   "id": "kiwi"
+  },
+  {
+   "input": "kiwis",
+   "kind": "entity",
+   "id": "kiwi"
+  },
+  {
+   "input": "Koala",
+   "kind": "entity",
+   "id": "koala"
+  },
+  {
+   "input": "koala bear",
+   "kind": "entity",
+   "id": "koala"
+  },
+  {
+   "input": "koalas",
+   "kind": "entity",
+   "id": "koala"
+  },
+  {
+   "input": "Koi",
+   "kind": "entity",
+   "id": "koi"
+  },
+  {
+   "input": "koi carp",
+   "kind": "entity",
+   "id": "koi"
+  },
+  {
+   "input": "kois",
+   "kind": "entity",
+   "id": "koi"
+  },
+  {
+   "input": "nishikigoi",
+   "kind": "entity",
+   "id": "koi"
+  },
+  {
+   "input": "Komodo dragon",
+   "kind": "entity",
+   "id": "komodo dragon"
+  },
+  {
+   "input": "komodo",
+   "kind": "entity",
+   "id": "komodo dragon"
+  },
+  {
+   "input": "komodo dragons",
+   "kind": "entity",
+   "id": "komodo dragon"
+  },
+  {
+   "input": "koomdodragon",
+   "kind": "entity",
+   "id": "komodo dragon"
+  },
+  {
+   "input": "Kookaburra",
+   "kind": "entity",
+   "id": "kookaburra"
+  },
+  {
+   "input": "kookaburras",
+   "kind": "entity",
+   "id": "kookaburra"
+  },
+  {
+   "input": "kokoaburra",
+   "kind": "entity",
+   "id": "kookaburra"
+  },
+  {
+   "input": "Krill",
+   "kind": "entity",
+   "id": "krill"
+  },
+  {
+   "input": "krills",
+   "kind": "entity",
+   "id": "krill"
+  },
+  {
+   "input": "Ladybird",
+   "kind": "entity",
+   "id": "ladybird"
+  },
+  {
+   "input": "lady beetle",
+   "kind": "entity",
+   "id": "ladybird"
+  },
+  {
+   "input": "ladybirds",
+   "kind": "entity",
+   "id": "ladybird"
+  },
+  {
+   "input": "ladybug",
+   "kind": "entity",
+   "id": "ladybird"
+  },
+  {
+   "input": "laydbird",
+   "kind": "entity",
+   "id": "ladybird"
+  },
+  {
+   "input": "Leech",
+   "kind": "entity",
+   "id": "leech"
+  },
+  {
+   "input": "leeches",
+   "kind": "entity",
+   "id": "leech"
+  },
+  {
+   "input": "Lemming",
+   "kind": "entity",
+   "id": "lemming"
+  },
+  {
+   "input": "lemmings",
+   "kind": "entity",
+   "id": "lemming"
+  },
+  {
+   "input": "lemming",
+   "kind": "entity",
+   "id": "lemming"
+  },
+  {
+   "input": "Lemur",
+   "kind": "entity",
+   "id": "lemur"
+  },
+  {
+   "input": "lemurs",
+   "kind": "entity",
+   "id": "lemur"
+  },
+  {
+   "input": "Leopard",
+   "kind": "entity",
+   "id": "leopard"
+  },
+  {
+   "input": "leopards",
+   "kind": "entity",
+   "id": "leopard"
+  },
+  {
+   "input": "lepoard",
+   "kind": "entity",
+   "id": "leopard"
+  },
+  {
+   "input": "Lion",
+   "kind": "entity",
+   "id": "lion"
+  },
+  {
+   "input": "lioness",
+   "kind": "entity",
+   "id": "lion"
+  },
+  {
+   "input": "lions",
+   "kind": "entity",
+   "id": "lion"
+  },
+  {
+   "input": "Lionfish",
+   "kind": "entity",
+   "id": "lionfish"
+  },
+  {
+   "input": "lion fish",
+   "kind": "entity",
+   "id": "lionfish"
+  },
+  {
+   "input": "lionfishes",
+   "kind": "entity",
+   "id": "lionfish"
+  },
+  {
+   "input": "linofish",
+   "kind": "entity",
+   "id": "lionfish"
+  },
+  {
+   "input": "Llama",
+   "kind": "entity",
+   "id": "llama"
+  },
+  {
+   "input": "llamas",
+   "kind": "entity",
+   "id": "llama"
+  },
+  {
+   "input": "Lobster",
+   "kind": "entity",
+   "id": "lobster"
+  },
+  {
+   "input": "lobsters",
+   "kind": "entity",
+   "id": "lobster"
+  },
+  {
+   "input": "losbter",
+   "kind": "entity",
+   "id": "lobster"
+  },
+  {
+   "input": "Locust",
+   "kind": "entity",
+   "id": "locust"
+  },
+  {
+   "input": "locusts",
+   "kind": "entity",
+   "id": "locust"
+  },
+  {
+   "input": "loucst",
+   "kind": "entity",
+   "id": "locust"
+  },
+  {
+   "input": "Lynx",
+   "kind": "entity",
+   "id": "lynx"
+  },
+  {
+   "input": "lynxes",
+   "kind": "entity",
+   "id": "lynx"
+  },
+  {
+   "input": "Lyrebird",
+   "kind": "entity",
+   "id": "lyrebird"
+  },
+  {
+   "input": "lyrebirds",
+   "kind": "entity",
+   "id": "lyrebird"
+  },
+  {
+   "input": "lyerbird",
+   "kind": "entity",
+   "id": "lyrebird"
+  },
+  {
+   "input": "Macaque",
+   "kind": "entity",
+   "id": "macaque"
+  },
+  {
+   "input": "macaques",
+   "kind": "entity",
+   "id": "macaque"
+  },
+  {
+   "input": "maacque",
+   "kind": "entity",
+   "id": "macaque"
+  },
+  {
+   "input": "Macaw",
+   "kind": "entity",
+   "id": "macaw"
+  },
+  {
+   "input": "macaws",
+   "kind": "entity",
+   "id": "macaw"
+  },
+  {
+   "input": "Mackerel",
+   "kind": "entity",
+   "id": "mackerel"
+  },
+  {
+   "input": "mackerels",
+   "kind": "entity",
+   "id": "mackerel"
+  },
+  {
+   "input": "makcerel",
+   "kind": "entity",
+   "id": "mackerel"
+  },
+  {
+   "input": "Magpie",
+   "kind": "entity",
+   "id": "magpie"
+  },
+  {
+   "input": "magpies",
+   "kind": "entity",
+   "id": "magpie"
+  },
+  {
+   "input": "mapgie",
+   "kind": "entity",
+   "id": "magpie"
+  },
+  {
+   "input": "Manatee",
+   "kind": "entity",
+   "id": "manatee"
+  },
+  {
+   "input": "manatees",
+   "kind": "entity",
+   "id": "manatee"
+  },
+  {
+   "input": "sea cow",
+   "kind": "entity",
+   "id": "manatee"
+  },
+  {
+   "input": "maantee",
+   "kind": "entity",
+   "id": "manatee"
+  },
+  {
+   "input": "Mandrill",
+   "kind": "entity",
+   "id": "mandrill"
+  },
+  {
+   "input": "mandrills",
+   "kind": "entity",
+   "id": "mandrill"
+  },
+  {
+   "input": "madnrill",
+   "kind": "entity",
+   "id": "mandrill"
+  },
+  {
+   "input": "Manta ray",
+   "kind": "entity",
+   "id": "manta ray"
+  },
+  {
+   "input": "manta",
+   "kind": "entity",
+   "id": "manta ray"
+  },
+  {
+   "input": "manta rays",
+   "kind": "entity",
+   "id": "manta ray"
+  },
+  {
+   "input": "matnaray",
+   "kind": "entity",
+   "id": "manta ray"
+  },
+  {
+   "input": "Marlin",
+   "kind": "entity",
+   "id": "marlin"
+  },
+  {
+   "input": "marlins",
+   "kind": "entity",
+   "id": "marlin"
+  },
+  {
+   "input": "malrin",
+   "kind": "entity",
+   "id": "marlin"
+  },
+  {
+   "input": "Marmoset",
+   "kind": "entity",
+   "id": "marmoset"
+  },
+  {
+   "input": "marmosets",
+   "kind": "entity",
+   "id": "marmoset"
+  },
+  {
+   "input": "mamroset",
+   "kind": "entity",
+   "id": "marmoset"
+  },
+  {
+   "input": "Meerkat",
+   "kind": "entity",
+   "id": "meerkat"
+  },
+  {
+   "input": "meerkats",
+   "kind": "entity",
+   "id": "meerkat"
+  },
+  {
+   "input": "merekat",
+   "kind": "entity",
+   "id": "meerkat"
+  },
+  {
+   "input": "Millipede",
+   "kind": "entity",
+   "id": "millipede"
+  },
+  {
+   "input": "millipedes",
+   "kind": "entity",
+   "id": "millipede"
+  },
+  {
+   "input": "millipede",
+   "kind": "entity",
+   "id": "millipede"
+  },
+  {
+   "input": "Mink",
+   "kind": "entity",
+   "id": "mink"
+  },
+  {
+   "input": "minks",
+   "kind": "entity",
+   "id": "mink"
+  },
+  {
+   "input": "Mole",
+   "kind": "entity",
+   "id": "mole"
+  },
+  {
+   "input": "moles",
+   "kind": "entity",
+   "id": "mole"
+  },
+  {
+   "input": "Mongoose",
+   "kind": "entity",
+   "id": "mongoose"
+  },
+  {
+   "input": "mongooses",
+   "kind": "entity",
+   "id": "mongoose"
+  },
+  {
+   "input": "mognoose",
+   "kind": "entity",
+   "id": "mongoose"
+  },
+  {
+   "input": "Monitor lizard",
+   "kind": "entity",
+   "id": "monitor lizard"
+  },
+  {
+   "input": "goanna",
+   "kind": "entity",
+   "id": "monitor lizard"
+  },
+  {
+   "input": "monitor",
+   "kind": "entity",
+   "id": "monitor lizard"
+  },
+  {
+   "input": "monitor lizards",
+   "kind": "entity",
+   "id": "monitor lizard"
+  },
+  {
+   "input": "mointorlizard",
+   "kind": "entity",
+   "id": "monitor lizard"
+  },
+  {
+   "input": "Moose",
+   "kind": "entity",
+   "id": "moose"
+  },
+  {
+   "input": "mooses",
+   "kind": "entity",
+   "id": "moose"
+  },
+  {
+   "input": "Moray eel",
+   "kind": "entity",
+   "id": "moray eel"
+  },
+  {
+   "input": "moray",
+   "kind": "entity",
+   "id": "moray eel"
+  },
+  {
+   "input": "moray eels",
+   "kind": "entity",
+   "id": "moray eel"
+  },
+  {
+   "input": "morays",
+   "kind": "entity",
+   "id": "moray eel"
+  },
+  {
+   "input": "moaryeel",
+   "kind": "entity",
+   "id": "moray eel"
+  },
+  {
+   "input": "Mosquito",
+   "kind": "entity",
+   "id": "mosquito"
+  },
+  {
+   "input": "mosquitoes",
+   "kind": "entity",
+   "id": "mosquito"
+  },
+  {
+   "input": "mosquitos",
+   "kind": "entity",
+   "id": "mosquito"
+  },
+  {
+   "input": "moqsuito",
+   "kind": "entity",
+   "id": "mosquito"
+  },
+  {
+   "input": "Moth",
+   "kind": "entity",
+   "id": "moth"
+  },
+  {
+   "input": "moths",
+   "kind": "entity",
+   "id": "moth"
+  },
+  {
+   "input": "Mouse",
+   "kind": "entity",
+   "id": "mouse"
+  },
+  {
+   "input": "mice",
+   "kind": "entity",
+   "id": "mouse"
+  },
+  {
+   "input": "mouses",
+   "kind": "entity",
+   "id": "mouse"
+  },
+  {
+   "input": "Muskox",
+   "kind": "entity",
+   "id": "muskox"
+  },
+  {
+   "input": "musk ox",
+   "kind": "entity",
+   "id": "muskox"
+  },
+  {
+   "input": "musk oxen",
+   "kind": "entity",
+   "id": "muskox"
+  },
+  {
+   "input": "muskoxen",
+   "kind": "entity",
+   "id": "muskox"
+  },
+  {
+   "input": "muksox",
+   "kind": "entity",
+   "id": "muskox"
+  },
+  {
+   "input": "Mussel",
+   "kind": "entity",
+   "id": "mussel"
+  },
+  {
+   "input": "mussels",
+   "kind": "entity",
+   "id": "mussel"
+  },
+  {
+   "input": "mussel",
+   "kind": "entity",
+   "id": "mussel"
+  },
+  {
+   "input": "Narwhal",
+   "kind": "entity",
+   "id": "narwhal"
+  },
+  {
+   "input": "narwhals",
+   "kind": "entity",
+   "id": "narwhal"
+  },
+  {
+   "input": "nawrhal",
+   "kind": "entity",
+   "id": "narwhal"
+  },
+  {
+   "input": "Nautilus",
+   "kind": "entity",
+   "id": "nautilus"
+  },
+  {
+   "input": "nautili",
+   "kind": "entity",
+   "id": "nautilus"
+  },
+  {
+   "input": "nautiluses",
+   "kind": "entity",
+   "id": "nautilus"
+  },
+  {
+   "input": "natuilus",
+   "kind": "entity",
+   "id": "nautilus"
+  },
+  {
+   "input": "Newt",
+   "kind": "entity",
+   "id": "newt"
+  },
+  {
+   "input": "newts",
+   "kind": "entity",
+   "id": "newt"
+  },
+  {
+   "input": "Nightjar",
+   "kind": "entity",
+   "id": "nightjar"
+  },
+  {
+   "input": "goatsucker",
+   "kind": "entity",
+   "id": "nightjar"
+  },
+  {
+   "input": "nightjars",
+   "kind": "entity",
+   "id": "nightjar"
+  },
+  {
+   "input": "nihgtjar",
+   "kind": "entity",
+   "id": "nightjar"
+  },
+  {
+   "input": "Ocean sunfish",
+   "kind": "entity",
+   "id": "ocean sunfish"
+  },
+  {
+   "input": "mola",
+   "kind": "entity",
+   "id": "ocean sunfish"
+  },
+  {
+   "input": "mola mola",
+   "kind": "entity",
+   "id": "ocean sunfish"
+  },
+  {
+   "input": "ocean sunfishes",
+   "kind": "entity",
+   "id": "ocean sunfish"
+  },
+  {
+   "input": "ocaensunfish",
+   "kind": "entity",
+   "id": "ocean sunfish"
+  },
+  {
+   "input": "Ocelot",
+   "kind": "entity",
+   "id": "ocelot"
+  },
+  {
+   "input": "ocelots",
+   "kind": "entity",
+   "id": "ocelot"
+  },
+  {
+   "input": "ocleot",
+   "kind": "entity",
+   "id": "ocelot"
+  },
+  {
+   "input": "Octopus",
+   "kind": "entity",
+   "id": "octopus"
+  },
+  {
+   "input": "octopi",
+   "kind": "entity",
+   "id": "octopus"
+  },
+  {
+   "input": "octopuses",
+   "kind": "entity",
+   "id": "octopus"
+  },
+  {
+   "input": "ocotpus",
+   "kind": "entity",
+   "id": "octopus"
+  },
+  {
+   "input": "Okapi",
+   "kind": "entity",
+   "id": "okapi"
+  },
+  {
+   "input": "okapis",
+   "kind": "entity",
+   "id": "okapi"
+  },
+  {
+   "input": "Opossum",
+   "kind": "entity",
+   "id": "opossum"
+  },
+  {
+   "input": "opossums",
+   "kind": "entity",
+   "id": "opossum"
+  },
+  {
+   "input": "possum",
+   "kind": "entity",
+   "id": "opossum"
+  },
+  {
+   "input": "opsosum",
+   "kind": "entity",
+   "id": "opossum"
+  },
+  {
+   "input": "Orangutan",
+   "kind": "entity",
+   "id": "orangutan"
+  },
+  {
+   "input": "orang utan",
+   "kind": "entity",
+   "id": "orangutan"
+  },
+  {
+   "input": "orangutans",
+   "kind": "entity",
+   "id": "orangutan"
+  },
+  {
+   "input": "ornagutan",
+   "kind": "entity",
+   "id": "orangutan"
+  },
+  {
+   "input": "Orca",
+   "kind": "entity",
+   "id": "orca"
+  },
+  {
+   "input": "killer whale",
+   "kind": "entity",
+   "id": "orca"
+  },
+  {
+   "input": "orcas",
+   "kind": "entity",
+   "id": "orca"
+  },
+  {
+   "input": "Ostrich",
+   "kind": "entity",
+   "id": "ostrich"
+  },
+  {
+   "input": "ostriches",
+   "kind": "entity",
+   "id": "ostrich"
+  },
+  {
+   "input": "osrtich",
+   "kind": "entity",
+   "id": "ostrich"
+  },
+  {
+   "input": "Otter",
+   "kind": "entity",
+   "id": "otter"
+  },
+  {
+   "input": "otters",
+   "kind": "entity",
+   "id": "otter"
+  },
+  {
+   "input": "river otter",
+   "kind": "entity",
+   "id": "otter"
+  },
+  {
+   "input": "Owl",
+   "kind": "entity",
+   "id": "owl"
+  },
+  {
+   "input": "owls",
+   "kind": "entity",
+   "id": "owl"
+  },
+  {
+   "input": "Oyster",
+   "kind": "entity",
+   "id": "oyster"
+  },
+  {
+   "input": "oysters",
+   "kind": "entity",
+   "id": "oyster"
+  },
+  {
+   "input": "oytser",
+   "kind": "entity",
+   "id": "oyster"
+  },
+  {
+   "input": "Pangolin",
+   "kind": "entity",
+   "id": "pangolin"
+  },
+  {
+   "input": "pangolins",
+   "kind": "entity",
+   "id": "pangolin"
+  },
+  {
+   "input": "scaly anteater",
+   "kind": "entity",
+   "id": "pangolin"
+  },
+  {
+   "input": "pagnolin",
+   "kind": "entity",
+   "id": "pangolin"
+  },
+  {
+   "input": "Parrot",
+   "kind": "entity",
+   "id": "parrot"
+  },
+  {
+   "input": "parrots",
+   "kind": "entity",
+   "id": "parrot"
+  },
+  {
+   "input": "parrot",
+   "kind": "entity",
+   "id": "parrot"
+  },
+  {
+   "input": "Peacock",
+   "kind": "entity",
+   "id": "peacock"
+  },
+  {
+   "input": "peacocks",
+   "kind": "entity",
+   "id": "peacock"
+  },
+  {
+   "input": "peafowl",
+   "kind": "entity",
+   "id": "peacock"
+  },
+  {
+   "input": "peahen",
+   "kind": "entity",
+   "id": "peacock"
+  },
+  {
+   "input": "pecaock",
+   "kind": "entity",
+   "id": "peacock"
+  },
+  {
+   "input": "Pelican",
+   "kind": "entity",
+   "id": "pelican"
+  },
+  {
+   "input": "pelicans",
+   "kind": "entity",
+   "id": "pelican"
+  },
+  {
+   "input": "peilcan",
+   "kind": "entity",
+   "id": "pelican"
+  },
+  {
+   "input": "Penguin",
+   "kind": "entity",
+   "id": "penguin"
+  },
+  {
+   "input": "penguins",
+   "kind": "entity",
+   "id": "penguin"
+  },
+  {
+   "input": "pegnuin",
+   "kind": "entity",
+   "id": "penguin"
+  },
+  {
+   "input": "Perch",
+   "kind": "entity",
+   "id": "perch"
+  },
+  {
+   "input": "perches",
+   "kind": "entity",
+   "id": "perch"
+  },
+  {
+   "input": "Pig",
+   "kind": "entity",
+   "id": "pig"
+  },
+  {
+   "input": "hog",
+   "kind": "entity",
+   "id": "pig"
+  },
+  {
+   "input": "piglet",
+   "kind": "entity",
+   "id": "pig"
+  },
+  {
+   "input": "pigs",
+   "kind": "entity",
+   "id": "pig"
+  },
+  {
+   "input": "Pigeon",
+   "kind": "entity",
+   "id": "pigeon"
+  },
+  {
+   "input": "dove",
+   "kind": "entity",
+   "id": "pigeon"
+  },
+  {
+   "input": "doves",
+   "kind": "entity",
+   "id": "pigeon"
+  },
+  {
+   "input": "pigeons",
+   "kind": "entity",
+   "id": "pigeon"
+  },
+  {
+   "input": "piegon",
+   "kind": "entity",
+   "id": "pigeon"
+  },
+  {
+   "input": "Pike",
+   "kind": "entity",
+   "id": "pike"
+  },
+  {
+   "input": "pikes",
+   "kind": "entity",
+   "id": "pike"
+  },
+  {
+   "input": "Piranha",
+   "kind": "entity",
+   "id": "piranha"
+  },
+  {
+   "input": "piranhas",
+   "kind": "entity",
+   "id": "piranha"
+  },
+  {
+   "input": "piarnha",
+   "kind": "entity",
+   "id": "piranha"
+  },
+  {
+   "input": "Platypus",
+   "kind": "entity",
+   "id": "platypus"
+  },
+  {
+   "input": "duck billed platypus",
+   "kind": "entity",
+   "id": "platypus"
+  },
+  {
+   "input": "platypuses",
+   "kind": "entity",
+   "id": "platypus"
+  },
+  {
+   "input": "pltaypus",
+   "kind": "entity",
+   "id": "platypus"
+  },
+  {
+   "input": "Poison dart frog",
+   "kind": "entity",
+   "id": "poison dart frog"
+  },
+  {
+   "input": "dart frog",
+   "kind": "entity",
+   "id": "poison dart frog"
+  },
+  {
+   "input": "poison dart frogs",
+   "kind": "entity",
+   "id": "poison dart frog"
+  },
+  {
+   "input": "poison frog",
+   "kind": "entity",
+   "id": "poison dart frog"
+  },
+  {
+   "input": "posiondartfrog",
+   "kind": "entity",
+   "id": "poison dart frog"
+  },
+  {
+   "input": "Polar bear",
+   "kind": "entity",
+   "id": "polar bear"
+  },
+  {
+   "input": "ice bear",
+   "kind": "entity",
+   "id": "polar bear"
+  },
+  {
+   "input": "polar bears",
+   "kind": "entity",
+   "id": "polar bear"
+  },
+  {
+   "input": "poalrbear",
+   "kind": "entity",
+   "id": "polar bear"
+  },
+  {
+   "input": "Porcupine",
+   "kind": "entity",
+   "id": "porcupine"
+  },
+  {
+   "input": "porcupines",
+   "kind": "entity",
+   "id": "porcupine"
+  },
+  {
+   "input": "pocrupine",
+   "kind": "entity",
+   "id": "porcupine"
+  },
+  {
+   "input": "Porpoise",
+   "kind": "entity",
+   "id": "porpoise"
+  },
+  {
+   "input": "porpoises",
+   "kind": "entity",
+   "id": "porpoise"
+  },
+  {
+   "input": "poproise",
+   "kind": "entity",
+   "id": "porpoise"
+  },
+  {
+   "input": "Prairie dog",
+   "kind": "entity",
+   "id": "prairie dog"
+  },
+  {
+   "input": "prairie dogs",
+   "kind": "entity",
+   "id": "prairie dog"
+  },
+  {
+   "input": "priariedog",
+   "kind": "entity",
+   "id": "prairie dog"
+  },
+  {
+   "input": "Praying mantis",
+   "kind": "entity",
+   "id": "praying mantis"
+  },
+  {
+   "input": "mantid",
+   "kind": "entity",
+   "id": "praying mantis"
+  },
+  {
+   "input": "mantis",
+   "kind": "entity",
+   "id": "praying mantis"
+  },
+  {
+   "input": "praying mantises",
+   "kind": "entity",
+   "id": "praying mantis"
+  },
+  {
+   "input": "pryaingmantis",
+   "kind": "entity",
+   "id": "praying mantis"
+  },
+  {
+   "input": "Pronghorn",
+   "kind": "entity",
+   "id": "pronghorn"
+  },
+  {
+   "input": "pronghorn antelope",
+   "kind": "entity",
+   "id": "pronghorn"
+  },
+  {
+   "input": "pronghorns",
+   "kind": "entity",
+   "id": "pronghorn"
+  },
+  {
+   "input": "prnoghorn",
+   "kind": "entity",
+   "id": "pronghorn"
+  },
+  {
+   "input": "Ptarmigan",
+   "kind": "entity",
+   "id": "ptarmigan"
+  },
+  {
+   "input": "ptarmigans",
+   "kind": "entity",
+   "id": "ptarmigan"
+  },
+  {
+   "input": "ptramigan",
+   "kind": "entity",
+   "id": "ptarmigan"
+  },
+  {
+   "input": "Pufferfish",
+   "kind": "entity",
+   "id": "pufferfish"
+  },
+  {
+   "input": "blowfish",
+   "kind": "entity",
+   "id": "pufferfish"
+  },
+  {
+   "input": "fugu",
+   "kind": "entity",
+   "id": "pufferfish"
+  },
+  {
+   "input": "puffer fish",
+   "kind": "entity",
+   "id": "pufferfish"
+  },
+  {
+   "input": "pufferfish",
+   "kind": "entity",
+   "id": "pufferfish"
+  },
+  {
+   "input": "Puffin",
+   "kind": "entity",
+   "id": "puffin"
+  },
+  {
+   "input": "puffins",
+   "kind": "entity",
+   "id": "puffin"
+  },
+  {
+   "input": "puffin",
+   "kind": "entity",
+   "id": "puffin"
+  },
+  {
+   "input": "Python",
+   "kind": "entity",
+   "id": "python"
+  },
+  {
+   "input": "pythons",
+   "kind": "entity",
+   "id": "python"
+  },
+  {
+   "input": "pyhton",
+   "kind": "entity",
+   "id": "python"
+  },
+  {
+   "input": "Quail",
+   "kind": "entity",
+   "id": "quail"
+  },
+  {
+   "input": "quails",
+   "kind": "entity",
+   "id": "quail"
+  },
+  {
+   "input": "Quokka",
+   "kind": "entity",
+   "id": "quokka"
+  },
+  {
+   "input": "quokkas",
+   "kind": "entity",
+   "id": "quokka"
+  },
+  {
+   "input": "qukoka",
+   "kind": "entity",
+   "id": "quokka"
+  },
+  {
+   "input": "Rabbit",
+   "kind": "entity",
+   "id": "rabbit"
+  },
+  {
+   "input": "bunny",
+   "kind": "entity",
+   "id": "rabbit"
+  },
+  {
+   "input": "rabbits",
+   "kind": "entity",
+   "id": "rabbit"
+  },
+  {
+   "input": "rabbit",
+   "kind": "entity",
+   "id": "rabbit"
+  },
+  {
+   "input": "Raccoon",
+   "kind": "entity",
+   "id": "raccoon"
+  },
+  {
+   "input": "raccoons",
+   "kind": "entity",
+   "id": "raccoon"
+  },
+  {
+   "input": "racoon",
+   "kind": "entity",
+   "id": "raccoon"
+  },
+  {
+   "input": "raccoon",
+   "kind": "entity",
+   "id": "raccoon"
+  },
+  {
+   "input": "Rat",
+   "kind": "entity",
+   "id": "rat"
+  },
+  {
+   "input": "rats",
+   "kind": "entity",
+   "id": "rat"
+  },
+  {
+   "input": "Rattlesnake",
+   "kind": "entity",
+   "id": "rattlesnake"
+  },
+  {
+   "input": "rattlesnakes",
+   "kind": "entity",
+   "id": "rattlesnake"
+  },
+  {
+   "input": "rattlesnake",
+   "kind": "entity",
+   "id": "rattlesnake"
+  },
+  {
+   "input": "Red panda",
+   "kind": "entity",
+   "id": "red panda"
+  },
+  {
+   "input": "red pandas",
+   "kind": "entity",
+   "id": "red panda"
+  },
+  {
+   "input": "repdanda",
+   "kind": "entity",
+   "id": "red panda"
+  },
+  {
+   "input": "Reindeer",
+   "kind": "entity",
+   "id": "reindeer"
+  },
+  {
+   "input": "caribou",
+   "kind": "entity",
+   "id": "reindeer"
+  },
+  {
+   "input": "reindeers",
+   "kind": "entity",
+   "id": "reindeer"
+  },
+  {
+   "input": "renideer",
+   "kind": "entity",
+   "id": "reindeer"
+  },
+  {
+   "input": "Rhea",
+   "kind": "entity",
+   "id": "rhea"
+  },
+  {
+   "input": "rheas",
+   "kind": "entity",
+   "id": "rhea"
+  },
+  {
+   "input": "Rhinoceros",
+   "kind": "entity",
+   "id": "rhinoceros"
+  },
+  {
+   "input": "rhino",
+   "kind": "entity",
+   "id": "rhinoceros"
+  },
+  {
+   "input": "rhinoceroses",
+   "kind": "entity",
+   "id": "rhinoceros"
+  },
+  {
+   "input": "rhinos",
+   "kind": "entity",
+   "id": "rhinoceros"
+  },
+  {
+   "input": "rhnioceros",
+   "kind": "entity",
+   "id": "rhinoceros"
+  },
+  {
+   "input": "Roadrunner",
+   "kind": "entity",
+   "id": "roadrunner"
+  },
+  {
+   "input": "roadrunners",
+   "kind": "entity",
+   "id": "roadrunner"
+  },
+  {
+   "input": "rodarunner",
+   "kind": "entity",
+   "id": "roadrunner"
+  },
+  {
+   "input": "Robin",
+   "kind": "entity",
+   "id": "robin"
+  },
+  {
+   "input": "robin redbreast",
+   "kind": "entity",
+   "id": "robin"
+  },
+  {
+   "input": "robins",
+   "kind": "entity",
+   "id": "robin"
+  },
+  {
+   "input": "Salamander",
+   "kind": "entity",
+   "id": "salamander"
+  },
+  {
+   "input": "salamanders",
+   "kind": "entity",
+   "id": "salamander"
+  },
+  {
+   "input": "saalmander",
+   "kind": "entity",
+   "id": "salamander"
+  },
+  {
+   "input": "Salmon",
+   "kind": "entity",
+   "id": "salmon"
+  },
+  {
+   "input": "salmons",
+   "kind": "entity",
+   "id": "salmon"
+  },
+  {
+   "input": "samlon",
+   "kind": "entity",
+   "id": "salmon"
+  },
+  {
+   "input": "Sardine",
+   "kind": "entity",
+   "id": "sardine"
+  },
+  {
+   "input": "pilchard",
+   "kind": "entity",
+   "id": "sardine"
+  },
+  {
+   "input": "sardines",
+   "kind": "entity",
+   "id": "sardine"
+  },
+  {
+   "input": "sadrine",
+   "kind": "entity",
+   "id": "sardine"
+  },
+  {
+   "input": "Scorpion",
+   "kind": "entity",
+   "id": "scorpion"
+  },
+  {
+   "input": "scorpions",
+   "kind": "entity",
+   "id": "scorpion"
+  },
+  {
+   "input": "scropion",
+   "kind": "entity",
+   "id": "scorpion"
+  },
+  {
+   "input": "Sea anemone",
+   "kind": "entity",
+   "id": "sea anemone"
+  },
+  {
+   "input": "anemone",
+   "kind": "entity",
+   "id": "sea anemone"
+  },
+  {
+   "input": "sea anemones",
+   "kind": "entity",
+   "id": "sea anemone"
+  },
+  {
+   "input": "seaanemone",
+   "kind": "entity",
+   "id": "sea anemone"
+  },
+  {
+   "input": "Sea lion",
+   "kind": "entity",
+   "id": "sea lion"
+  },
+  {
+   "input": "sea lions",
+   "kind": "entity",
+   "id": "sea lion"
+  },
+  {
+   "input": "selaion",
+   "kind": "entity",
+   "id": "sea lion"
+  },
+  {
+   "input": "Sea otter",
+   "kind": "entity",
+   "id": "sea otter"
+  },
+  {
+   "input": "sea otters",
+   "kind": "entity",
+   "id": "sea otter"
+  },
+  {
+   "input": "seoatter",
+   "kind": "entity",
+   "id": "sea otter"
+  },
+  {
+   "input": "Sea snake",
+   "kind": "entity",
+   "id": "sea snake"
+  },
+  {
+   "input": "sea snakes",
+   "kind": "entity",
+   "id": "sea snake"
+  },
+  {
+   "input": "sesanake",
+   "kind": "entity",
+   "id": "sea snake"
+  },
+  {
+   "input": "Sea turtle",
+   "kind": "entity",
+   "id": "sea turtle"
+  },
+  {
+   "input": "marine turtle",
+   "kind": "entity",
+   "id": "sea turtle"
+  },
+  {
+   "input": "sea turtles",
+   "kind": "entity",
+   "id": "sea turtle"
+  },
+  {
+   "input": "setaurtle",
+   "kind": "entity",
+   "id": "sea turtle"
+  },
+  {
+   "input": "Sea urchin",
+   "kind": "entity",
+   "id": "sea urchin"
+  },
+  {
+   "input": "sea urchins",
+   "kind": "entity",
+   "id": "sea urchin"
+  },
+  {
+   "input": "urchin",
+   "kind": "entity",
+   "id": "sea urchin"
+  },
+  {
+   "input": "seuarchin",
+   "kind": "entity",
+   "id": "sea urchin"
+  },
+  {
+   "input": "Seagull",
+   "kind": "entity",
+   "id": "seagull"
+  },
+  {
+   "input": "gull",
+   "kind": "entity",
+   "id": "seagull"
+  },
+  {
+   "input": "gulls",
+   "kind": "entity",
+   "id": "seagull"
+  },
+  {
+   "input": "seagulls",
+   "kind": "entity",
+   "id": "seagull"
+  },
+  {
+   "input": "segaull",
+   "kind": "entity",
+   "id": "seagull"
+  },
+  {
+   "input": "Seahorse",
+   "kind": "entity",
+   "id": "seahorse"
+  },
+  {
+   "input": "sea horse",
+   "kind": "entity",
+   "id": "seahorse"
+  },
+  {
+   "input": "seahorses",
+   "kind": "entity",
+   "id": "seahorse"
+  },
+  {
+   "input": "sehaorse",
+   "kind": "entity",
+   "id": "seahorse"
+  },
+  {
+   "input": "Seal",
+   "kind": "entity",
+   "id": "seal"
+  },
+  {
+   "input": "seals",
+   "kind": "entity",
+   "id": "seal"
+  },
+  {
+   "input": "true seal",
+   "kind": "entity",
+   "id": "seal"
+  },
+  {
+   "input": "Secretary bird",
+   "kind": "entity",
+   "id": "secretary bird"
+  },
+  {
+   "input": "secretary birds",
+   "kind": "entity",
+   "id": "secretary bird"
+  },
+  {
+   "input": "secretarybird",
+   "kind": "entity",
+   "id": "secretary bird"
+  },
+  {
+   "input": "sercetarybird",
+   "kind": "entity",
+   "id": "secretary bird"
+  },
+  {
+   "input": "Serval",
+   "kind": "entity",
+   "id": "serval"
+  },
+  {
+   "input": "servals",
+   "kind": "entity",
+   "id": "serval"
+  },
+  {
+   "input": "sevral",
+   "kind": "entity",
+   "id": "serval"
+  },
+  {
+   "input": "Sheep",
+   "kind": "entity",
+   "id": "sheep"
+  },
+  {
+   "input": "ewe",
+   "kind": "entity",
+   "id": "sheep"
+  },
+  {
+   "input": "lamb",
+   "kind": "entity",
+   "id": "sheep"
+  },
+  {
+   "input": "ram",
+   "kind": "entity",
+   "id": "sheep"
+  },
+  {
+   "input": "Shrimp",
+   "kind": "entity",
+   "id": "shrimp"
+  },
+  {
+   "input": "prawn",
+   "kind": "entity",
+   "id": "shrimp"
+  },
+  {
+   "input": "prawns",
+   "kind": "entity",
+   "id": "shrimp"
+  },
+  {
+   "input": "shrimps",
+   "kind": "entity",
+   "id": "shrimp"
+  },
+  {
+   "input": "shirmp",
+   "kind": "entity",
+   "id": "shrimp"
+  },
+  {
+   "input": "Sidewinder",
+   "kind": "entity",
+   "id": "sidewinder"
+  },
+  {
+   "input": "sidewinders",
+   "kind": "entity",
+   "id": "sidewinder"
+  },
+  {
+   "input": "siedwinder",
+   "kind": "entity",
+   "id": "sidewinder"
+  },
+  {
+   "input": "Silkworm",
+   "kind": "entity",
+   "id": "silkworm"
+  },
+  {
+   "input": "silk moth",
+   "kind": "entity",
+   "id": "silkworm"
+  },
+  {
+   "input": "silkworms",
+   "kind": "entity",
+   "id": "silkworm"
+  },
+  {
+   "input": "siklworm",
+   "kind": "entity",
+   "id": "silkworm"
+  },
+  {
+   "input": "Skink",
+   "kind": "entity",
+   "id": "skink"
+  },
+  {
+   "input": "skinks",
+   "kind": "entity",
+   "id": "skink"
+  },
+  {
+   "input": "Skunk",
+   "kind": "entity",
+   "id": "skunk"
+  },
+  {
+   "input": "skunks",
+   "kind": "entity",
+   "id": "skunk"
+  },
+  {
+   "input": "Sloth",
+   "kind": "entity",
+   "id": "sloth"
+  },
+  {
+   "input": "sloths",
+   "kind": "entity",
+   "id": "sloth"
+  },
+  {
+   "input": "Slow loris",
+   "kind": "entity",
+   "id": "slow loris"
+  },
+  {
+   "input": "loris",
+   "kind": "entity",
+   "id": "slow loris"
+  },
+  {
+   "input": "slow lorises",
+   "kind": "entity",
+   "id": "slow loris"
+  },
+  {
+   "input": "slwoloris",
+   "kind": "entity",
+   "id": "slow loris"
+  },
+  {
+   "input": "Slug",
+   "kind": "entity",
+   "id": "slug"
+  },
+  {
+   "input": "slugs",
+   "kind": "entity",
+   "id": "slug"
+  },
+  {
+   "input": "Snail",
+   "kind": "entity",
+   "id": "snail"
+  },
+  {
+   "input": "snails",
+   "kind": "entity",
+   "id": "snail"
+  },
+  {
+   "input": "Snow leopard",
+   "kind": "entity",
+   "id": "snow leopard"
+  },
+  {
+   "input": "ounce",
+   "kind": "entity",
+   "id": "snow leopard"
+  },
+  {
+   "input": "snow leopards",
+   "kind": "entity",
+   "id": "snow leopard"
+  },
+  {
+   "input": "snwoleopard",
+   "kind": "entity",
+   "id": "snow leopard"
+  },
+  {
+   "input": "Snowy owl",
+   "kind": "entity",
+   "id": "snowy owl"
+  },
+  {
+   "input": "snowy owls",
+   "kind": "entity",
+   "id": "snowy owl"
+  },
+  {
+   "input": "snwoyowl",
+   "kind": "entity",
+   "id": "snowy owl"
+  },
+  {
+   "input": "Sparrow",
+   "kind": "entity",
+   "id": "sparrow"
+  },
+  {
+   "input": "sparrows",
+   "kind": "entity",
+   "id": "sparrow"
+  },
+  {
+   "input": "sprarow",
+   "kind": "entity",
+   "id": "sparrow"
+  },
+  {
+   "input": "Sperm whale",
+   "kind": "entity",
+   "id": "sperm whale"
+  },
+  {
+   "input": "cachalot",
+   "kind": "entity",
+   "id": "sperm whale"
+  },
+  {
+   "input": "sperm whales",
+   "kind": "entity",
+   "id": "sperm whale"
+  },
+  {
+   "input": "spremwhale",
+   "kind": "entity",
+   "id": "sperm whale"
+  },
+  {
+   "input": "Spider",
+   "kind": "entity",
+   "id": "spider"
+  },
+  {
+   "input": "spiders",
+   "kind": "entity",
+   "id": "spider"
+  },
+  {
+   "input": "spdier",
+   "kind": "entity",
+   "id": "spider"
+  },
+  {
+   "input": "Spider monkey",
+   "kind": "entity",
+   "id": "spider monkey"
+  },
+  {
+   "input": "spider monkeys",
+   "kind": "entity",
+   "id": "spider monkey"
+  },
+  {
+   "input": "spdiermonkey",
+   "kind": "entity",
+   "id": "spider monkey"
+  },
+  {
+   "input": "Squid",
+   "kind": "entity",
+   "id": "squid"
+  },
+  {
+   "input": "squids",
+   "kind": "entity",
+   "id": "squid"
+  },
+  {
+   "input": "Squirrel",
+   "kind": "entity",
+   "id": "squirrel"
+  },
+  {
+   "input": "squirrels",
+   "kind": "entity",
+   "id": "squirrel"
+  },
+  {
+   "input": "sqiurrel",
+   "kind": "entity",
+   "id": "squirrel"
+  },
+  {
+   "input": "Starfish",
+   "kind": "entity",
+   "id": "starfish"
+  },
+  {
+   "input": "sea star",
+   "kind": "entity",
+   "id": "starfish"
+  },
+  {
+   "input": "starfishes",
+   "kind": "entity",
+   "id": "starfish"
+  },
+  {
+   "input": "strafish",
+   "kind": "entity",
+   "id": "starfish"
+  },
+  {
+   "input": "Stick insect",
+   "kind": "entity",
+   "id": "stick insect"
+  },
+  {
+   "input": "stick bug",
+   "kind": "entity",
+   "id": "stick insect"
+  },
+  {
+   "input": "stick insects",
+   "kind": "entity",
+   "id": "stick insect"
+  },
+  {
+   "input": "walking stick",
+   "kind": "entity",
+   "id": "stick insect"
+  },
+  {
+   "input": "stcikinsect",
+   "kind": "entity",
+   "id": "stick insect"
+  },
+  {
+   "input": "Stingray",
+   "kind": "entity",
+   "id": "stingray"
+  },
+  {
+   "input": "sting ray",
+   "kind": "entity",
+   "id": "stingray"
+  },
+  {
+   "input": "stingrays",
+   "kind": "entity",
+   "id": "stingray"
+  },
+  {
+   "input": "stnigray",
+   "kind": "entity",
+   "id": "stingray"
+  },
+  {
+   "input": "Stork",
+   "kind": "entity",
+   "id": "stork"
+  },
+  {
+   "input": "storks",
+   "kind": "entity",
+   "id": "stork"
+  },
+  {
+   "input": "Sugar glider",
+   "kind": "entity",
+   "id": "sugar glider"
+  },
+  {
+   "input": "sugar gliders",
+   "kind": "entity",
+   "id": "sugar glider"
+  },
+  {
+   "input": "suagrglider",
+   "kind": "entity",
+   "id": "sugar glider"
+  },
+  {
+   "input": "Sun bear",
+   "kind": "entity",
+   "id": "sun bear"
+  },
+  {
+   "input": "honey bear",
+   "kind": "entity",
+   "id": "sun bear"
+  },
+  {
+   "input": "sun bears",
+   "kind": "entity",
+   "id": "sun bear"
+  },
+  {
+   "input": "subnear",
+   "kind": "entity",
+   "id": "sun bear"
+  },
+  {
+   "input": "Swallow",
+   "kind": "entity",
+   "id": "swallow"
+  },
+  {
+   "input": "swallows",
+   "kind": "entity",
+   "id": "swallow"
+  },
+  {
+   "input": "swlalow",
+   "kind": "entity",
+   "id": "swallow"
+  },
+  {
+   "input": "Swan",
+   "kind": "entity",
+   "id": "swan"
+  },
+  {
+   "input": "swans",
+   "kind": "entity",
+   "id": "swan"
+  },
+  {
+   "input": "Swift",
+   "kind": "entity",
+   "id": "swift"
+  },
+  {
+   "input": "swifts",
+   "kind": "entity",
+   "id": "swift"
+  },
+  {
+   "input": "Swordfish",
+   "kind": "entity",
+   "id": "swordfish"
+  },
+  {
+   "input": "broadbill",
+   "kind": "entity",
+   "id": "swordfish"
+  },
+  {
+   "input": "swordfishes",
+   "kind": "entity",
+   "id": "swordfish"
+  },
+  {
+   "input": "swrodfish",
+   "kind": "entity",
+   "id": "swordfish"
+  },
+  {
+   "input": "Tapir",
+   "kind": "entity",
+   "id": "tapir"
+  },
+  {
+   "input": "tapirs",
+   "kind": "entity",
+   "id": "tapir"
+  },
+  {
+   "input": "Tarantula",
+   "kind": "entity",
+   "id": "tarantula"
+  },
+  {
+   "input": "tarantulas",
+   "kind": "entity",
+   "id": "tarantula"
+  },
+  {
+   "input": "taarntula",
+   "kind": "entity",
+   "id": "tarantula"
+  },
+  {
+   "input": "Tarsier",
+   "kind": "entity",
+   "id": "tarsier"
+  },
+  {
+   "input": "tarsiers",
+   "kind": "entity",
+   "id": "tarsier"
+  },
+  {
+   "input": "tasrier",
+   "kind": "entity",
+   "id": "tarsier"
+  },
+  {
+   "input": "Tasmanian devil",
+   "kind": "entity",
+   "id": "tasmanian devil"
+  },
+  {
+   "input": "tasmanian devils",
+   "kind": "entity",
+   "id": "tasmanian devil"
+  },
+  {
+   "input": "tassie devil",
+   "kind": "entity",
+   "id": "tasmanian devil"
+  },
+  {
+   "input": "tamsaniandevil",
+   "kind": "entity",
+   "id": "tasmanian devil"
+  },
+  {
+   "input": "Termite",
+   "kind": "entity",
+   "id": "termite"
+  },
+  {
+   "input": "termites",
+   "kind": "entity",
+   "id": "termite"
+  },
+  {
+   "input": "white ant",
+   "kind": "entity",
+   "id": "termite"
+  },
+  {
+   "input": "temrite",
+   "kind": "entity",
+   "id": "termite"
+  },
+  {
+   "input": "Thorny devil",
+   "kind": "entity",
+   "id": "thorny devil"
+  },
+  {
+   "input": "moloch",
+   "kind": "entity",
+   "id": "thorny devil"
+  },
+  {
+   "input": "thorny devils",
+   "kind": "entity",
+   "id": "thorny devil"
+  },
+  {
+   "input": "thronydevil",
+   "kind": "entity",
+   "id": "thorny devil"
+  },
+  {
+   "input": "Tick",
+   "kind": "entity",
+   "id": "tick"
+  },
+  {
+   "input": "ticks",
+   "kind": "entity",
+   "id": "tick"
+  },
+  {
+   "input": "Tiger",
+   "kind": "entity",
+   "id": "tiger"
+  },
+  {
+   "input": "tigers",
+   "kind": "entity",
+   "id": "tiger"
+  },
+  {
+   "input": "Tilapia",
+   "kind": "entity",
+   "id": "tilapia"
+  },
+  {
+   "input": "tilapias",
+   "kind": "entity",
+   "id": "tilapia"
+  },
+  {
+   "input": "tialpia",
+   "kind": "entity",
+   "id": "tilapia"
+  },
+  {
+   "input": "Toad",
+   "kind": "entity",
+   "id": "toad"
+  },
+  {
+   "input": "toads",
+   "kind": "entity",
+   "id": "toad"
+  },
+  {
+   "input": "Tortoise",
+   "kind": "entity",
+   "id": "tortoise"
+  },
+  {
+   "input": "tortoises",
+   "kind": "entity",
+   "id": "tortoise"
+  },
+  {
+   "input": "totroise",
+   "kind": "entity",
+   "id": "tortoise"
+  },
+  {
+   "input": "Toucan",
+   "kind": "entity",
+   "id": "toucan"
+  },
+  {
+   "input": "toucans",
+   "kind": "entity",
+   "id": "toucan"
+  },
+  {
+   "input": "tocuan",
+   "kind": "entity",
+   "id": "toucan"
+  },
+  {
+   "input": "Tree frog",
+   "kind": "entity",
+   "id": "tree frog"
+  },
+  {
+   "input": "tree frogs",
+   "kind": "entity",
+   "id": "tree frog"
+  },
+  {
+   "input": "treefrog",
+   "kind": "entity",
+   "id": "tree frog"
+  },
+  {
+   "input": "treefrog",
+   "kind": "entity",
+   "id": "tree frog"
+  },
+  {
+   "input": "Trout",
+   "kind": "entity",
+   "id": "trout"
+  },
+  {
+   "input": "trouts",
+   "kind": "entity",
+   "id": "trout"
+  },
+  {
+   "input": "Tuatara",
+   "kind": "entity",
+   "id": "tuatara"
+  },
+  {
+   "input": "tuataras",
+   "kind": "entity",
+   "id": "tuatara"
+  },
+  {
+   "input": "tutaara",
+   "kind": "entity",
+   "id": "tuatara"
+  },
+  {
+   "input": "Tuna",
+   "kind": "entity",
+   "id": "tuna"
+  },
+  {
+   "input": "tunas",
+   "kind": "entity",
+   "id": "tuna"
+  },
+  {
+   "input": "tunny",
+   "kind": "entity",
+   "id": "tuna"
+  },
+  {
+   "input": "Turkey",
+   "kind": "entity",
+   "id": "turkey"
+  },
+  {
+   "input": "turkeys",
+   "kind": "entity",
+   "id": "turkey"
+  },
+  {
+   "input": "tukrey",
+   "kind": "entity",
+   "id": "turkey"
+  },
+  {
+   "input": "Turtle",
+   "kind": "entity",
+   "id": "turtle"
+  },
+  {
+   "input": "terrapin",
+   "kind": "entity",
+   "id": "turtle"
+  },
+  {
+   "input": "turtles",
+   "kind": "entity",
+   "id": "turtle"
+  },
+  {
+   "input": "tutrle",
+   "kind": "entity",
+   "id": "turtle"
+  },
+  {
+   "input": "Viper",
+   "kind": "entity",
+   "id": "viper"
+  },
+  {
+   "input": "adder",
+   "kind": "entity",
+   "id": "viper"
+  },
+  {
+   "input": "vipers",
+   "kind": "entity",
+   "id": "viper"
+  },
+  {
+   "input": "Vulture",
+   "kind": "entity",
+   "id": "vulture"
+  },
+  {
+   "input": "vultures",
+   "kind": "entity",
+   "id": "vulture"
+  },
+  {
+   "input": "vutlure",
+   "kind": "entity",
+   "id": "vulture"
+  },
+  {
+   "input": "Wallaby",
+   "kind": "entity",
+   "id": "wallaby"
+  },
+  {
+   "input": "wallabies",
+   "kind": "entity",
+   "id": "wallaby"
+  },
+  {
+   "input": "wallaby",
+   "kind": "entity",
+   "id": "wallaby"
+  },
+  {
+   "input": "Walrus",
+   "kind": "entity",
+   "id": "walrus"
+  },
+  {
+   "input": "walruses",
+   "kind": "entity",
+   "id": "walrus"
+  },
+  {
+   "input": "warlus",
+   "kind": "entity",
+   "id": "walrus"
+  },
+  {
+   "input": "Warthog",
+   "kind": "entity",
+   "id": "warthog"
+  },
+  {
+   "input": "warthogs",
+   "kind": "entity",
+   "id": "warthog"
+  },
+  {
+   "input": "watrhog",
+   "kind": "entity",
+   "id": "warthog"
+  },
+  {
+   "input": "Wasp",
+   "kind": "entity",
+   "id": "wasp"
+  },
+  {
+   "input": "wasps",
+   "kind": "entity",
+   "id": "wasp"
+  },
+  {
+   "input": "Water buffalo",
+   "kind": "entity",
+   "id": "water buffalo"
+  },
+  {
+   "input": "buffalo",
+   "kind": "ambiguous",
+   "ids": [
+    "bison",
+    "water buffalo"
+   ]
+  },
+  {
+   "input": "water buffaloes",
+   "kind": "entity",
+   "id": "water buffalo"
+  },
+  {
+   "input": "water buffalos",
+   "kind": "entity",
+   "id": "water buffalo"
+  },
+  {
+   "input": "waetrbuffalo",
+   "kind": "entity",
+   "id": "water buffalo"
+  },
+  {
+   "input": "Weasel",
+   "kind": "entity",
+   "id": "weasel"
+  },
+  {
+   "input": "stoat",
+   "kind": "entity",
+   "id": "weasel"
+  },
+  {
+   "input": "weasels",
+   "kind": "entity",
+   "id": "weasel"
+  },
+  {
+   "input": "wesael",
+   "kind": "entity",
+   "id": "weasel"
+  },
+  {
+   "input": "Whale shark",
+   "kind": "entity",
+   "id": "whale shark"
+  },
+  {
+   "input": "whale sharks",
+   "kind": "entity",
+   "id": "whale shark"
+  },
+  {
+   "input": "whlaeshark",
+   "kind": "entity",
+   "id": "whale shark"
+  },
+  {
+   "input": "Wild boar",
+   "kind": "entity",
+   "id": "wild boar"
+  },
+  {
+   "input": "boar",
+   "kind": "entity",
+   "id": "wild boar"
+  },
+  {
+   "input": "boars",
+   "kind": "entity",
+   "id": "wild boar"
+  },
+  {
+   "input": "wild boars",
+   "kind": "entity",
+   "id": "wild boar"
+  },
+  {
+   "input": "widlboar",
+   "kind": "entity",
+   "id": "wild boar"
+  },
+  {
+   "input": "Wildebeest",
+   "kind": "entity",
+   "id": "wildebeest"
+  },
+  {
+   "input": "gnu",
+   "kind": "entity",
+   "id": "wildebeest"
+  },
+  {
+   "input": "gnus",
+   "kind": "entity",
+   "id": "wildebeest"
+  },
+  {
+   "input": "wildebeests",
+   "kind": "entity",
+   "id": "wildebeest"
+  },
+  {
+   "input": "widlebeest",
+   "kind": "entity",
+   "id": "wildebeest"
+  },
+  {
+   "input": "Wolf",
+   "kind": "entity",
+   "id": "wolf"
+  },
+  {
+   "input": "gray wolf",
+   "kind": "entity",
+   "id": "wolf"
+  },
+  {
+   "input": "grey wolf",
+   "kind": "entity",
+   "id": "wolf"
+  },
+  {
+   "input": "wolfs",
+   "kind": "entity",
+   "id": "wolf"
+  },
+  {
+   "input": "Wolverine",
+   "kind": "entity",
+   "id": "wolverine"
+  },
+  {
+   "input": "wolverines",
+   "kind": "entity",
+   "id": "wolverine"
+  },
+  {
+   "input": "wovlerine",
+   "kind": "entity",
+   "id": "wolverine"
+  },
+  {
+   "input": "Wombat",
+   "kind": "entity",
+   "id": "wombat"
+  },
+  {
+   "input": "wombats",
+   "kind": "entity",
+   "id": "wombat"
+  },
+  {
+   "input": "wobmat",
+   "kind": "entity",
+   "id": "wombat"
+  },
+  {
+   "input": "Woodpecker",
+   "kind": "entity",
+   "id": "woodpecker"
+  },
+  {
+   "input": "woodpeckers",
+   "kind": "entity",
+   "id": "woodpecker"
+  },
+  {
+   "input": "wodopecker",
+   "kind": "entity",
+   "id": "woodpecker"
+  },
+  {
+   "input": "Wren",
+   "kind": "entity",
+   "id": "wren"
+  },
+  {
+   "input": "wrens",
+   "kind": "entity",
+   "id": "wren"
+  },
+  {
+   "input": "Yak",
+   "kind": "entity",
+   "id": "yak"
+  },
+  {
+   "input": "yaks",
+   "kind": "entity",
+   "id": "yak"
+  },
+  {
+   "input": "Zebra",
+   "kind": "entity",
+   "id": "zebra"
+  },
+  {
+   "input": "zebras",
+   "kind": "entity",
+   "id": "zebra"
+  },
+  {
+   "input": "unicorn",
+   "kind": "decoy",
+   "label": "Unicorn"
+  },
+  {
+   "input": "unicorns",
+   "kind": "decoy",
+   "label": "Unicorn"
+  },
+  {
+   "input": "dragon",
+   "kind": "decoy",
+   "label": "Dragon"
+  },
+  {
+   "input": "dragons",
+   "kind": "decoy",
+   "label": "Dragon"
+  },
+  {
+   "input": "phoenix",
+   "kind": "decoy",
+   "label": "Phoenix"
+  },
+  {
+   "input": "griffin",
+   "kind": "decoy",
+   "label": "Griffin"
+  },
+  {
+   "input": "gryphon",
+   "kind": "decoy",
+   "label": "Griffin"
+  },
+  {
+   "input": "mermaid",
+   "kind": "decoy",
+   "label": "Mermaid"
+  },
+  {
+   "input": "mermaids",
+   "kind": "decoy",
+   "label": "Mermaid"
+  },
+  {
+   "input": "bigfoot",
+   "kind": "decoy",
+   "label": "Yeti"
+  },
+  {
+   "input": "sasquatch",
+   "kind": "decoy",
+   "label": "Yeti"
+  },
+  {
+   "input": "pegasus",
+   "kind": "decoy",
+   "label": "Pegasus"
+  },
+  {
+   "input": "kraken",
+   "kind": "decoy",
+   "label": "Kraken"
+  },
+  {
+   "input": "loch ness monster",
+   "kind": "decoy",
+   "label": "Loch Ness Monster"
+  },
+  {
+   "input": "nessie",
+   "kind": "decoy",
+   "label": "Loch Ness Monster"
+  },
+  {
+   "input": "brachiosaurus",
+   "kind": "policy",
+   "label": "Dinosaurs"
+  },
+  {
+   "input": "dinosaur",
+   "kind": "policy",
+   "label": "Dinosaurs"
+  },
+  {
+   "input": "mammoth",
+   "kind": "policy",
+   "label": "Mammoth"
+  },
+  {
+   "input": "saber toothed tiger",
+   "kind": "policy",
+   "label": "Mammoth"
+  },
+  {
+   "input": "dodo",
+   "kind": "policy",
+   "label": "Dodo"
+  },
+  {
+   "input": "dodos",
+   "kind": "policy",
+   "label": "Dodo"
+  },
+  {
+   "input": "human",
+   "kind": "policy",
+   "label": "Human"
+  },
+  {
+   "input": "humans",
+   "kind": "policy",
+   "label": "Human"
+  },
+  {
+   "input": "monkey",
+   "kind": "policy",
+   "label": "Monkey"
+  },
+  {
+   "input": "monkeys",
+   "kind": "policy",
+   "label": "Monkey"
+  },
+  {
+   "input": "snake",
+   "kind": "policy",
+   "label": "Snake"
+  },
+  {
+   "input": "snakes",
+   "kind": "policy",
+   "label": "Snake"
+  },
+  {
+   "input": "bird",
+   "kind": "policy",
+   "label": "Bird"
+  },
+  {
+   "input": "birds",
+   "kind": "policy",
+   "label": "Bird"
+  },
+  {
+   "input": "fish",
+   "kind": "policy",
+   "label": "Fish"
+  },
+  {
+   "input": "fishes",
+   "kind": "policy",
+   "label": "Fish"
+  }
+ ]
+}

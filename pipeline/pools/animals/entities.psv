@@ -1,0 +1,317 @@
+# id|name|enwiki article|aliases (;)|tags (space separated; ?tag = uncertain, VOID for that clue; absent = false)
+lion|Lion|Lion|lions;lioness|mam carn afr asi big noct grass
+tiger|Tiger|Tiger|tigers|mam carn asi big stripe rain zod noct
+leopard|Leopard|Leopard|leopards|mam carn afr asi spot noct rain
+cheetah|Cheetah|Cheetah|cheetahs|mam carn afr asi spot grass
+jaguar|Jaguar|Jaguar|jaguars|mam carn ame spot rain noct
+cougar|Cougar|Cougar|puma;mountain lion;cougars|mam carn ame mount
+lynx|Lynx|Lynx|lynxes|mam carn eur asi ame
+cat|Cat|Cat|house cat;domestic cat;kitten;cats;kitty|mam carn dom pet
+dog|Dog|Dog|domestic dog;puppy;dogs;hound|mam omni dom zod pet
+wolf|Wolf|Wolf|grey wolf;gray wolf;wolves|mam carn eur asi ame polar
+fox|Fox|Red fox|red fox;foxes|mam omni eur asi ame afr noct burrow
+arctic fox|Arctic fox|Arctic fox|polar fox|mam carn eur asi ame polar white
+fennec fox|Fennec fox|Fennec fox|fennec|mam omni afr asi desert noct burrow
+coyote|Coyote|Coyote|coyotes|mam omni ame desert
+hyena|Hyena|Hyena|hyenas;hyaena|mam carn afr asi noct grass ?spot
+brown bear|Brown bear|Brown bear|grizzly bear;grizzly;bear;bears|mam omni eur asi ame big ?hib mount
+polar bear|Polar bear|Polar bear|polar bears;ice bear|mam carn eur asi ame polar big white
+giant panda|Giant panda|Giant panda|panda;panda bear;pandas|mam herb asi bw mount
+red panda|Red panda|Red panda|red pandas|mam herb asi mount tree
+raccoon|Raccoon|Raccoon|racoon;raccoons|mam omni ame noct
+skunk|Skunk|Skunk|skunks|mam omni ame noct bw stripe ?insect
+badger|Badger|Badger|badgers;honey badger|mam omni eur asi afr ame noct burrow
+otter|Otter|Otter|river otter;otters|mam carn eur asi afr ame ?aqua fresh fisheat
+sea otter|Sea otter|Sea otter|sea otters|mam carn aqua sea
+weasel|Weasel|Weasel|weasels;stoat|mam carn eur asi afr ame
+meerkat|Meerkat|Meerkat|meerkats|mam carn afr desert burrow insect
+mongoose|Mongoose|Mongoose|mongooses|mam carn afr asi
+dormouse|Dormouse|Dormouse|dormice|mam omni eur asi afr noct hib small
+elephant|Elephant|Elephant|elephants|mam herb afr asi big tusk rain grass
+rhinoceros|Rhinoceros|Rhinoceros|rhino;rhinos|mam herb afr asi big horn grass hoof
+hippopotamus|Hippopotamus|Hippopotamus|hippo;hippos|mam herb afr big noct tusk aqua fresh ?hoof
+giraffe|Giraffe|Giraffe|giraffes|mam herb afr big spot grass ?horn hoof
+zebra|Zebra|Zebra|zebras|mam herb afr big bw stripe grass hoof migr
+okapi|Okapi|Okapi|okapis|mam herb afr big stripe rain hoof
+horse|Horse|Horse|pony;stallion;mare;foal;horses|mam herb dom farm big zod hoof
+donkey|Donkey|Donkey|ass;donkeys|mam herb dom farm big hoof
+cow|Cow|Cattle|cattle;bull;ox;calf;cows;oxen|mam herb dom farm big horn zod hoof ?bw
+bison|Bison|Bison|buffalo;american bison;wisent|mam herb ame eur big horn grass hoof
+water buffalo|Water buffalo|Water buffalo|buffalo|mam herb asi dom farm big horn hoof
+yak|Yak|Yak|yaks|mam herb asi dom farm big horn mount hoof
+sheep|Sheep|Sheep|lamb;ram;ewe|mam herb dom farm horn ?zod white hoof
+goat|Goat|Goat|billy goat;nanny goat;goats|mam herb dom farm horn zod mount hoof
+pig|Pig|Pig|hog;piglet;swine;pigs|mam omni dom farm big zod hoof ?tusk
+wild boar|Wild boar|Wild boar|boar;boars|mam omni eur asi afr tusk zod hoof
+deer|Deer|Deer|stag;doe;fawn|mam herb eur asi afr ame horn hoof
+moose|Moose|Moose|mooses|mam herb eur asi ame big horn hoof
+reindeer|Reindeer|Reindeer|caribou|mam herb eur asi ame polar horn dom big farm hoof migr
+camel|Camel|Camel|dromedary;camels|mam herb asi dom farm desert big
+llama|Llama|Llama|llamas|mam herb dom farm big mount
+alpaca|Alpaca|Alpaca|alpacas|mam herb dom farm mount
+gazelle|Gazelle|Gazelle|gazelles|mam herb afr asi desert horn grass hoof
+kangaroo|Kangaroo|Kangaroo|kangaroos;roo|mam herb aus pouch grass
+koala|Koala|Koala|koala bear;koalas|mam herb aus noct pouch tree
+wombat|Wombat|Wombat|wombats|mam herb aus noct pouch burrow
+tasmanian devil|Tasmanian devil|Tasmanian devil|tassie devil|mam carn aus noct pouch
+sugar glider|Sugar glider|Sugar glider|sugar gliders|mam omni aus noct pouch tree
+platypus|Platypus|Platypus|duck-billed platypus|mam carn aus egg ven noct beak burrow fresh
+echidna|Echidna|Echidna|spiny anteater;echidnas|mam carn aus egg burrow spine insect
+sloth|Sloth|Sloth|sloths|mam herb ame rain tree
+armadillo|Armadillo|Armadillo|armadillos|mam carn ame shell noct burrow insect
+anteater|Anteater|Anteater|anteaters|mam carn ame rain insect
+opossum|Opossum|Opossum|possum|mam omni ame noct pouch ?tree
+groundhog|Groundhog|Groundhog|woodchuck|mam herb ame hib burrow
+capybara|Capybara|Capybara|capybaras|mam herb ame
+tapir|Tapir|Tapir|tapirs|mam herb ame asi rain noct big hoof
+gorilla|Gorilla|Gorilla|gorillas|mam herb afr rain big black
+chimpanzee|Chimpanzee|Chimpanzee|chimp;chimps|mam omni afr rain black ?tree
+orangutan|Orangutan|Orangutan|orang-utan;orangutans|mam omni asi rain tree
+lemur|Lemur|Lemur|lemurs|mam afr rain ?herb tree
+baboon|Baboon|Baboon|baboons|mam omni afr asi zod grass
+bat|Bat|Bat|bats|mam fly wing noct eur asi afr ame aus small ?hib carn echo insect rain
+hedgehog|Hedgehog|Hedgehog|hedgehogs|mam carn eur asi afr noct hib spine insect ?pet
+rabbit|Rabbit|Rabbit|bunny;rabbits|mam herb dom eur afr ame zod burrow farm pet
+hare|Hare|Hare|hares;jackrabbit|mam herb eur asi afr ame
+squirrel|Squirrel|Squirrel|squirrels|mam herb eur asi afr ame tree
+chipmunk|Chipmunk|Chipmunk|chipmunks|mam omni ame asi stripe hib small burrow
+flying squirrel|Flying squirrel|Flying squirrel|flying squirrels|mam omni eur asi ame noct tree
+beaver|Beaver|Beaver|beavers|mam herb eur asi ame noct fresh burrow ?aqua
+mouse|Mouse|Mouse|mice|mam omni eur asi afr ame noct small dom burrow pest pet
+rat|Rat|Rat|rats|mam omni asi aus noct dom zod burrow pest pet
+hamster|Hamster|Hamster|hamsters|mam omni eur asi dom noct small burrow pet
+guinea pig|Guinea pig|Guinea pig|cavy;guinea pigs|mam herb dom farm pet
+jerboa|Jerboa|Jerboa|jerboas|mam omni afr asi desert noct small burrow
+porcupine|Porcupine|Porcupine|porcupines|mam herb afr asi ame noct spine ?rain
+mole|Mole|Mole (animal)|moles|mam carn eur asi ame small burrow black insect
+pangolin|Pangolin|Pangolin|pangolins;scaly anteater|mam carn afr asi noct insect
+aardvark|Aardvark|Aardvark|aardvarks|mam carn afr noct burrow insect
+warthog|Warthog|Common warthog|warthogs|mam omni afr tusk grass hoof
+dolphin|Dolphin|Dolphin|dolphins|mam carn aqua sea big echo fisheat
+blue whale|Blue whale|Blue whale|whale;whales|mam carn aqua sea big polar migr
+humpback whale|Humpback whale|Humpback whale|humpback;whale|mam carn aqua sea big polar ?echo migr
+orca|Orca|Orca|killer whale;orcas|mam carn aqua sea big bw polar echo
+narwhal|Narwhal|Narwhal|narwhals|mam carn aqua sea big polar tusk echo
+seal|Seal|Earless seal|seals;true seal|mam carn aqua sea polar big fisheat
+walrus|Walrus|Walrus|walruses|mam carn aqua sea polar big tusk
+sea lion|Sea lion|Sea lion|sea lions|mam carn aqua sea big fisheat
+manatee|Manatee|Manatee|sea cow;manatees|mam herb aqua big afr ame sea
+eagle|Eagle|Eagle|eagles;bald eagle;golden eagle|bird carn fly wing egg eur asi afr ame aus beak rain mount
+owl|Owl|Owl|owls|bird carn fly wing egg noct eur asi afr ame aus beak grass rain desert polar
+parrot|Parrot|Parrot|parrots;macaw|bird herb fly wing egg afr asi ame aus rain beak green pet
+penguin|Penguin|Penguin|penguins|bird carn wing egg aqua sea polar bw beak fisheat
+ostrich|Ostrich|Common ostrich|ostriches|bird herb wing egg afr desert big beak grass ?farm
+emu|Emu|Emu|emus|bird omni wing egg aus beak grass ?farm
+kiwi|Kiwi|Kiwi (bird)|kiwi bird;kiwis|bird omni wing egg noct beak
+cassowary|Cassowary|Cassowary|cassowaries|bird omni wing egg aus rain beak
+flamingo|Flamingo|Flamingo|flamingos;flamingoes|bird omni fly wing egg afr asi eur ame beak
+peacock|Peacock|Peafowl|peafowl;peahen;peacocks|bird omni fly wing egg asi beak
+swan|Swan|Swan|swans|bird herb fly wing egg eur asi ame aus beak white fresh
+duck|Duck|Duck|mallard;ducks;duckling|bird omni fly wing egg dom farm eur asi afr ame aus beak fresh
+goose|Goose|Goose|geese|bird herb fly wing egg dom farm eur asi afr ame beak ?white polar migr
+chicken|Chicken|Chicken|hen;rooster;cockerel;chick;chickens|bird omni fly wing egg dom farm zod beak
+turkey|Turkey|Turkey (bird)|turkeys|bird omni wing egg dom farm ame ?fly beak
+quail|Quail|Quail|quails|bird omni fly wing egg dom farm eur asi afr ame aus small beak
+pigeon|Pigeon|Columbidae|dove;doves;pigeons|bird herb fly wing egg dom eur asi afr ame aus beak ?pet
+crow|Crow|Crow|crows|bird omni fly wing egg eur asi afr ame aus beak black
+magpie|Magpie|Magpie|magpies|bird omni fly wing egg eur asi bw beak
+robin|Robin|European robin|robin redbreast;robins|bird omni fly wing egg eur asi afr small beak insect
+sparrow|Sparrow|House sparrow|sparrows|bird omni fly wing egg eur asi afr small beak
+swallow|Swallow|Swallow|swallows|bird carn fly wing egg eur asi afr ame aus small beak insect migr
+hummingbird|Hummingbird|Hummingbird|hummingbirds|bird omni fly wing egg ame rain small beak
+woodpecker|Woodpecker|Woodpecker|woodpeckers|bird carn fly wing egg eur asi afr ame beak ?tree insect rain
+toucan|Toucan|Toucan|toucans|bird omni fly wing egg ame rain beak
+kingfisher|Kingfisher|Kingfisher|kingfishers|bird carn fly wing egg eur asi afr ame aus small beak burrow fisheat ?rain
+pelican|Pelican|Pelican|pelicans|bird carn fly wing egg eur asi afr ame aus beak white fisheat
+seagull|Seagull|Gull|gull;gulls;seagulls|bird omni fly wing egg eur asi afr ame aus beak ?white ?fisheat
+albatross|Albatross|Albatross|albatrosses|bird carn fly wing egg beak ?migr sea
+puffin|Puffin|Puffin|puffins|bird carn fly wing egg eur ame bw beak burrow fisheat sea
+vulture|Vulture|Vulture|vultures|bird carn fly wing egg eur asi afr ame beak grass desert mount
+falcon|Falcon|Falcon|falcons;peregrine falcon|bird carn fly wing egg eur asi afr ame aus beak
+hawk|Hawk|Hawk|hawks|bird carn fly wing egg eur asi afr ame aus beak
+condor|Condor|Condor|condors|bird carn fly wing egg ame beak mount
+stork|Stork|Stork|storks|bird carn fly wing egg eur asi afr ame aus bw beak ?white migr grass
+heron|Heron|Heron|herons|bird carn fly wing egg eur asi afr ame aus beak fisheat
+crane|Crane|Crane (bird)|cranes|bird omni fly wing egg eur asi afr ame aus beak migr grass
+budgerigar|Budgerigar|Budgerigar|budgie;budgies;parakeet|bird herb fly wing egg aus dom small beak green pet
+cockatoo|Cockatoo|Cockatoo|cockatoos|bird herb fly wing egg aus beak white pet
+kookaburra|Kookaburra|Kookaburra|kookaburras|bird carn fly wing egg aus beak
+roadrunner|Roadrunner|Roadrunner|roadrunners|bird carn fly wing egg ame desert beak ?insect
+crocodile|Crocodile|Crocodile|crocodiles;croc|rep carn egg afr asi aus ame big ?aqua fresh ?fisheat noct
+alligator|Alligator|Alligator|alligators;gator|rep carn egg ame asi big ?aqua ?fisheat fresh noct
+turtle|Turtle|Turtle|turtles;terrapin|rep omni egg shell aqua eur asi afr ame aus beak fresh pet
+tortoise|Tortoise|Tortoise|tortoises|rep herb egg shell eur asi afr ame beak burrow desert pet grass
+cobra|Cobra|Cobra|cobras;king cobra|rep carn egg ven afr asi zod nolegs rain desert
+python|Python|Pythonidae|pythons|rep carn egg afr asi aus rain zod nolegs pet
+rattlesnake|Rattlesnake|Rattlesnake|rattlesnakes|rep carn ven ame desert zod nolegs
+boa constrictor|Boa constrictor|Boa constrictor|boa;boas|rep carn ame rain zod nolegs
+anaconda|Anaconda|Anaconda|anacondas|rep carn ame rain aqua zod nolegs fresh noct
+viper|Viper|Viperidae|adder;vipers|rep carn ven eur asi afr ame zod nolegs rain desert
+iguana|Iguana|Iguana|iguanas|rep herb egg ame rain green regrow tree pet
+chameleon|Chameleon|Chameleon|chameleons|rep carn egg afr asi eur rain ?green tree insect ?pet
+gecko|Gecko|Gecko|geckos;geckoes|rep carn egg noct afr asi eur aus ame small regrow ?tree insect pet rain desert
+komodo dragon|Komodo dragon|Komodo dragon|komodo|rep carn egg asi ven
+gila monster|Gila monster|Gila monster|gila|rep carn egg ven ame desert
+thorny devil|Thorny devil|Thorny devil|moloch|rep carn egg aus desert spine insect
+tuatara|Tuatara|Tuatara|tuataras|rep carn egg noct ?beak
+frog|Frog|Frog|frogs|amph carn egg noct eur asi afr ame aus small ?green insect rain ?fresh
+toad|Toad|Toad|toads|amph carn egg noct eur asi afr ame small insect
+tree frog|Tree frog|Tree frog|treefrog;tree frogs|amph carn egg noct eur asi afr ame aus rain small green tree insect
+poison dart frog|Poison dart frog|Poison dart frog|poison frog;dart frog|amph carn egg ame rain small insect
+salamander|Salamander|Salamander|salamanders|amph carn egg noct eur asi ame regrow insect
+newt|Newt|Newt|newts|amph carn egg eur asi ame small regrow insect
+axolotl|Axolotl|Axolotl|axolotls|amph carn egg aqua ame fresh regrow ?pet
+caecilian|Caecilian|Caecilian|caecilians|amph carn afr asi ame rain nolegs egg insect
+great white shark|Great white shark|Great white shark|shark;white shark;sharks|fish carn aqua sea big nolegs
+hammerhead shark|Hammerhead shark|Hammerhead shark|hammerhead|fish carn aqua sea big nolegs ?fisheat
+whale shark|Whale shark|Whale shark|whale sharks|fish carn aqua sea big spot nolegs
+goldfish|Goldfish|Goldfish|goldfishes|fish omni aqua egg dom small nolegs fresh pet
+salmon|Salmon|Salmon|salmons|fish carn aqua sea egg nolegs migr ?fresh
+tuna|Tuna|Tuna|tunas;tunny|fish carn aqua sea egg ?big nolegs fisheat
+cod|Cod|Cod|codfish|fish carn aqua sea egg nolegs
+sardine|Sardine|Sardine|sardines;pilchard|fish omni aqua sea egg nolegs small
+clownfish|Clownfish|Amphiprioninae|clown fish;anemonefish;nemo|fish omni aqua sea egg stripe small nolegs
+seahorse|Seahorse|Seahorse|sea horse;seahorses|fish carn aqua sea egg small pouch nolegs
+pufferfish|Pufferfish|Tetraodontidae|blowfish;puffer fish;fugu|fish omni aqua sea egg nolegs spine
+lionfish|Lionfish|Lionfish|lion fish|fish carn aqua sea egg ven stripe nolegs spine
+swordfish|Swordfish|Swordfish|broadbill|fish carn aqua sea egg big nolegs fisheat
+barracuda|Barracuda|Barracuda|barracudas|fish carn aqua sea egg nolegs fisheat
+anglerfish|Anglerfish|Anglerfish|angler fish;monkfish|fish carn aqua sea egg nolegs
+flying fish|Flying fish|Flying fish|flyingfish|fish carn aqua sea egg nolegs
+stingray|Stingray|Stingray|sting ray;stingrays|fish carn aqua sea ven nolegs spine
+manta ray|Manta ray|Manta ray|manta|fish carn aqua sea big nolegs
+piranha|Piranha|Piranha|piranhas|fish omni aqua egg ame nolegs fresh
+catfish|Catfish|Catfish|catfishes|fish omni aqua egg noct eur asi afr ame aus nolegs fresh rain
+eel|Eel|Eel|eels|fish carn aqua egg noct eur asi afr ame aus nolegs fresh migr
+trout|Trout|Trout|trouts|fish carn aqua egg spot eur asi ame nolegs fresh
+carp|Carp|Carp|koi|fish omni aqua egg eur asi nolegs dom fresh
+ant|Ant|Ant|ants|ins inv omni egg small eur asi afr ame aus ?wing manylegs burrow ven pest ?black rain desert
+honey bee|Honey bee|Honey bee|bee;bees;honeybee|ins inv herb fly wing egg ven small dom stripe eur asi afr manylegs ?farm
+bumblebee|Bumblebee|Bumblebee|bumble bee;bumblebees|ins inv herb fly wing egg ven small stripe eur asi ame manylegs
+wasp|Wasp|Wasp|wasps;hornet|ins inv omni fly wing egg ven small stripe eur asi afr ame aus manylegs
+butterfly|Butterfly|Butterfly|butterflies|ins inv herb fly wing egg small eur asi afr ame aus manylegs ?migr rain
+moth|Moth|Moth|moths|ins inv herb fly wing egg small noct eur asi afr ame aus manylegs ?pest rain
+ladybird|Ladybird|Coccinellidae|ladybug;lady beetle;ladybirds|ins inv carn fly wing egg small spot eur asi afr ame aus manylegs
+dragonfly|Dragonfly|Dragonfly|dragonflies|ins inv carn fly wing egg small eur asi afr ame aus manylegs insect ?migr ?fresh
+grasshopper|Grasshopper|Grasshopper|grasshoppers;locust|ins inv herb fly wing egg small eur asi afr ame aus manylegs green grass
+cricket|Cricket|Cricket (insect)|crickets|ins inv omni wing egg small noct eur asi afr ame aus manylegs
+cockroach|Cockroach|Cockroach|roach;cockroaches|ins inv omni wing egg small noct eur asi afr ame aus ?fly manylegs pest ?regrow ?rain
+mosquito|Mosquito|Mosquito|mosquitoes;mosquitos|ins inv fly wing egg small eur asi afr ame aus ?omni manylegs rain ?fresh
+housefly|Housefly|Housefly|fly;flies;house fly|ins inv omni fly wing egg small eur asi afr ame aus manylegs pest
+firefly|Firefly|Firefly|lightning bug;fireflies|ins inv fly wing egg small noct eur asi afr ame aus manylegs carn
+praying mantis|Praying mantis|Mantis|mantis;mantid|ins inv carn fly wing egg small eur asi afr ame aus manylegs green insect
+termite|Termite|Termite|termites;white ant|ins inv herb egg small eur asi afr ame aus manylegs burrow pest rain grass
+flea|Flea|Flea|fleas|ins inv egg small eur asi afr ame aus manylegs carn pest
+stick insect|Stick insect|Phasmatodea|walking stick;stick bug|ins inv herb egg eur asi afr ame aus rain ?wing manylegs tree
+cicada|Cicada|Cicada|cicadas|ins inv herb fly wing egg small eur asi afr ame aus manylegs
+silkworm|Silkworm|Bombyx mori|silk moth;silkworms|ins inv herb wing egg dom small manylegs ?farm
+spider|Spider|Spider|spiders|inv carn egg ven small eur asi afr ame aus manylegs regrow insect rain desert
+tarantula|Tarantula|Tarantula|tarantulas|inv carn egg ven noct small ame afr asi aus manylegs burrow regrow insect pet rain desert
+scorpion|Scorpion|Scorpion|scorpions|inv carn ven noct desert small eur asi afr ame aus manylegs burrow insect rain
+centipede|Centipede|Centipede|centipedes|inv carn egg ven noct small eur asi afr ame aus manylegs insect rain
+millipede|Millipede|Millipede|millipedes|inv herb egg small eur asi afr ame aus manylegs
+earthworm|Earthworm|Earthworm|worm;worms;earthworms|inv egg eur asi afr ame aus nolegs burrow ?regrow
+snail|Snail|Snail|snails|inv herb shell egg small eur asi afr ame aus nolegs
+slug|Slug|Slug|slugs|inv herb egg noct small eur asi afr ame aus nolegs
+octopus|Octopus|Octopus|octopuses;octopi|inv carn aqua sea ven egg beak regrow ?manylegs
+squid|Squid|Squid|squids|inv carn aqua sea egg beak ?manylegs
+jellyfish|Jellyfish|Jellyfish|jelly fish;jellyfishes|inv carn aqua sea ven nolegs egg
+starfish|Starfish|Starfish|sea star;starfishes|inv carn aqua sea egg regrow ?spine ?nolegs
+sea urchin|Sea urchin|Sea urchin|urchin;sea urchins|inv herb aqua sea egg small ?ven ?nolegs spine ?black
+crab|Crab|Crab|crabs|inv omni aqua sea shell egg manylegs burrow regrow
+lobster|Lobster|Lobster|lobsters|inv omni aqua sea shell egg noct manylegs regrow
+shrimp|Shrimp|Shrimp|prawn;prawns;shrimps|inv omni aqua sea egg small manylegs
+oyster|Oyster|Oyster|oysters|inv aqua sea shell egg small nolegs
+snow leopard|Snow leopard|Snow leopard|ounce|mam carn asi spot mount
+ibex|Ibex|Ibex|ibexes|mam herb eur asi afr horn mount hoof
+wildebeest|Wildebeest|Wildebeest|gnu;gnus|mam herb afr horn grass big hoof migr
+impala|Impala|Impala|impalas|mam herb afr horn grass hoof
+bobcat|Bobcat|Bobcat|bobcats|mam carn ame spot
+ocelot|Ocelot|Ocelot|ocelots|mam carn ame spot noct rain
+prairie dog|Prairie dog|Prairie dog|prairie dogs|mam herb ame burrow grass
+lemming|Lemming|Lemming|lemmings|mam herb eur asi ame polar burrow small
+ferret|Ferret|Ferret|ferrets|mam carn dom pet
+chinchilla|Chinchilla|Chinchilla|chinchillas|mam herb ame dom mount noct pet
+dingo|Dingo|Dingo|dingoes;dingos|mam carn aus
+wallaby|Wallaby|Wallaby|wallabies|mam herb aus pouch
+quokka|Quokka|Quokka|quokkas|mam herb aus pouch noct
+jackal|Jackal|Jackal|jackals|mam omni afr asi eur
+wolverine|Wolverine|Wolverine|wolverines|mam carn eur asi ame polar mount
+mink|Mink|Mink|minks|mam carn eur ame noct
+mandrill|Mandrill|Mandrill|mandrills|mam omni afr rain zod
+gibbon|Gibbon|Gibbon|gibbons|mam omni asi rain tree
+macaque|Macaque|Macaque|macaques|mam omni asi afr zod rain
+marmoset|Marmoset|Marmoset|marmosets|mam omni ame rain zod tree
+howler monkey|Howler monkey|Howler monkey|howler|mam herb ame rain zod tree
+black bear|Black bear|American black bear|american black bear|mam omni ame ?hib black
+sun bear|Sun bear|Sun bear|honey bear|mam omni asi rain black
+beluga whale|Beluga whale|Beluga whale|beluga;white whale|mam carn aqua sea big polar white echo ?migr
+sperm whale|Sperm whale|Sperm whale|cachalot|mam carn aqua sea big echo
+porpoise|Porpoise|Porpoise|porpoises|mam carn aqua sea echo fisheat
+dugong|Dugong|Dugong|dugongs|mam herb aqua sea big
+canary|Canary|Domestic canary|canaries|bird herb fly wing egg beak dom small pet
+finch|Finch|Finch|finches|bird herb fly wing egg beak small eur asi afr ame aus
+blackbird|Blackbird|Common blackbird|blackbirds|bird omni fly wing egg beak eur asi afr black
+ibis|Ibis|Ibis|ibises|bird carn fly wing egg beak eur asi afr ame aus
+hornbill|Hornbill|Hornbill|hornbills|bird omni fly wing egg beak afr asi rain
+snowy owl|Snowy owl|Snowy owl||bird carn fly wing egg beak eur asi ame polar white
+lyrebird|Lyrebird|Lyrebird|lyrebirds|bird carn fly wing egg beak aus insect
+crayfish|Crayfish|Crayfish|crawfish;crawdad|inv omni aqua shell egg manylegs small eur asi afr ame aus fresh regrow
+mussel|Mussel|Mussel|mussels|inv aqua sea shell egg small nolegs ?black
+clam|Clam|Clam|clams|inv aqua sea shell egg nolegs
+cuttlefish|Cuttlefish|Cuttlefish|cuttlefishes|inv carn aqua sea egg beak ?manylegs
+sea anemone|Sea anemone|Sea anemone|anemone|inv carn aqua sea ven egg nolegs regrow
+krill|Krill|Krill|krills|inv omni aqua sea egg small polar manylegs
+leech|Leech|Leech|leeches|inv carn egg small nolegs eur asi afr ame aus fresh
+tick|Tick|Tick|ticks|inv carn egg small manylegs eur asi afr ame aus
+beetle|Beetle|Beetle|beetles|ins inv fly wing egg small manylegs eur asi afr ame aus ?omni ?black rain desert
+dung beetle|Dung beetle|Dung beetle|scarab;scarab beetle|ins inv fly wing egg small manylegs afr eur asi ame aus black
+earwig|Earwig|Earwig|earwigs|ins inv omni wing egg small manylegs noct eur asi afr ame aus ?pest
+black mamba|Black mamba|Black mamba|mamba|rep carn egg ven afr zod nolegs
+sea snake|Sea snake|Sea snake|sea snakes|rep carn aqua sea ven zod nolegs fisheat
+monitor lizard|Monitor lizard|Monitor lizard|goanna;monitor|rep carn egg afr asi aus rain desert
+skink|Skink|Skink|skinks|rep carn egg small eur asi afr ame aus regrow insect desert
+gharial|Gharial|Gharial|gavial|rep carn egg asi aqua fresh fisheat
+guppy|Guppy|Guppy|guppies|fish omni aqua dom small nolegs ame fresh pet
+betta|Betta|Siamese fighting fish|siamese fighting fish;fighting fish|fish carn aqua egg dom small nolegs asi fresh pet
+mackerel|Mackerel|Mackerel|mackerels|fish carn aqua sea egg nolegs stripe
+herring|Herring|Herring|herrings|fish omni aqua sea egg nolegs
+marlin|Marlin|Marlin|marlins|fish carn aqua sea egg big nolegs fisheat
+electric eel|Electric eel|Electric eel|electric eels|fish carn aqua egg ame nolegs fresh fisheat
+muskox|Muskox|Muskox|musk ox;musk oxen;muskoxen|mam herb ame eur polar big horn hoof
+arctic tern|Arctic tern|Arctic tern|arctic terns|bird carn fly wing egg polar sea beak eur asi ame fisheat migr
+ptarmigan|Ptarmigan|Ptarmigan|ptarmigans|bird herb fly wing egg polar white beak eur asi ame mount
+sidewinder|Sidewinder|Crotalus cerastes|sidewinders|rep carn ven ame desert zod nolegs
+locust|Locust|Locust|locusts|ins inv herb fly wing egg afr asi desert manylegs
+horned lizard|Horned lizard|Horned lizard|horny toad;horned toad|rep carn egg ame desert spine ?horn insect
+capuchin monkey|Capuchin monkey|Capuchin monkey|capuchin;capuchins|mam omni ame rain tree zod
+spider monkey|Spider monkey|Spider monkey|spider monkeys|mam herb ame rain tree zod
+tarsier|Tarsier|Tarsier|tarsiers|mam carn asi rain tree noct insect
+harpy eagle|Harpy eagle|Harpy eagle|harpy|bird carn fly wing egg ame rain beak big
+macaw|Macaw|Macaw|macaws|bird herb fly wing egg ame rain beak ?dom
+african wild dog|African wild dog|African wild dog|painted wolf;wild dog;painted dog|mam carn afr grass spot
+secretary bird|Secretary bird|Secretarybird|secretarybird|bird carn fly wing egg afr grass beak
+pronghorn|Pronghorn|Pronghorn|pronghorns;pronghorn antelope|mam herb ame grass horn hoof
+rhea|Rhea|Rhea (bird)|rheas|bird omni wing egg ame grass beak
+serval|Serval|Serval|servals|mam carn afr grass spot
+sea turtle|Sea turtle|Sea turtle|sea turtles;marine turtle|rep aqua sea egg shell beak ?omni ?big migr
+moray eel|Moray eel|Moray eel|moray;morays|fish carn aqua sea egg nolegs fisheat
+nautilus|Nautilus|Nautilus|nautiluses;nautili|inv carn aqua sea shell egg beak
+hermit crab|Hermit crab|Hermit crab|hermit crabs|inv omni aqua sea shell egg manylegs ?regrow pet
+barnacle|Barnacle|Barnacle|barnacles|inv aqua sea shell egg nolegs small
+koi|Koi|Koi|koi carp;nishikigoi|fish omni aqua fresh dom egg nolegs asi pet
+bee-eater|Bee-eater|Bee-eater|bee eater;bee-eaters|bird carn fly wing egg beak insect afr eur asi migr
+swift|Swift|Swift (bird)|swifts|bird carn fly wing egg beak insect small eur asi afr migr
+wren|Wren|Wren|wrens|bird carn fly wing egg beak insect small eur asi ame
+nightjar|Nightjar|Nightjar|nightjars;goatsucker|bird carn fly wing egg beak insect noct eur asi afr migr
+aye-aye|Aye-aye|Aye-aye|aye aye|mam omni afr noct tree rain
+slow loris|Slow loris|Slow loris|loris|mam omni asi noct tree rain ven
+bearded dragon|Bearded dragon|Pogona|bearded dragons|rep omni egg aus desert pet ?spine
+box jellyfish|Box jellyfish|Box jellyfish|sea wasp|inv carn aqua sea ven aus asi nolegs
+hornet|Hornet|Hornet|hornets|ins inv carn fly wing egg ven stripe eur asi manylegs insect
+black widow|Black widow|Latrodectus|black widow spider|inv carn ven egg manylegs insect black small ame
+pike|Pike|Northern pike|pikes|fish carn aqua fresh egg nolegs eur asi ame fisheat
+perch|Perch|Perch|perches|fish carn aqua fresh egg nolegs eur asi ame stripe
+ocean sunfish|Ocean sunfish|Ocean sunfish|mola;sunfish;mola mola|fish carn aqua sea egg big nolegs
+anchovy|Anchovy|Anchovy|anchovies|fish omni aqua sea egg small nolegs
+tilapia|Tilapia|Tilapia|tilapias|fish omni aqua fresh egg nolegs afr

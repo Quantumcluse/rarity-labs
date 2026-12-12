@@ -1,0 +1,17 @@
+[pool]
+id = "animals"
+name = "Animals"
+noun = "animal"
+noun_plural = "animals"
+id_prefix = "ANI"
+definition = "Familiar living animals, curated: mammals, birds, reptiles, amphibians, fish, insects and other invertebrates. Entries are species or well-known groups (for example 'owl' or 'bat') as people name them."
+accent = "#ffb347"
+
+# Pool-specific overrides of generator.toml (the validation framework is shared).
+[selection]
+target = 60
+max_reagent_uses = 8
+max_family_uses = 22
+max_answer_overlap = 0.5
+# Name-based clues are word play rather than knowledge: keep them a seasoning, not the meal.
+family_caps = { name = 8 }
