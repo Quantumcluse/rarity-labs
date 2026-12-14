@@ -3,7 +3,7 @@ import { ChallengeView } from '../../engine/challenge';
 import { poolTitle, type ChallengeRef } from '../../engine/pack';
 import { MASK_TO_REGION, REGIONS, type ContentPack, type Region, type Tier } from '../../engine/types';
 import { sfx } from '../../ui/audio';
-import { CIRCLES, R, RIM, VB, layout, maskAt, pct } from '../../ui/geometry';
+import { CIRCLES, R, VB, layout, maskAt, pct } from '../../ui/geometry';
 import { useTween } from '../../ui/hooks';
 import { REGION_KEYS, shortName } from '../../ui/Venn';
 import {
@@ -492,16 +492,6 @@ export function SortRush({ packs, onExit, seed, autoStart }: { packs: ContentPac
         </div>
       </header>
 
-      {set && reagents && (
-        <div className="sr-clues" key={`c${set.number}`}>
-          {reagents.map((r, i) => (
-            <div key={r.id} className={`sr-clue ${'abc'[i]} ${set.fresh[i] ? 'fresh' : 'kept'}`} style={{ ['--i' as string]: i } as CSSProperties} title={r.detail}>
-              <i>{LETTERS[i]}</i>
-              <span>{r.label}</span>
-            </div>
-          ))}
-        </div>
-      )}
 
       <section className="sr-board">
         <div
@@ -557,24 +547,9 @@ export function SortRush({ packs, onExit, seed, autoStart }: { packs: ContentPac
                 <circle key={c} className={`ring ${c.toLowerCase()}`} cx={CIRCLES[c].cx} cy={CIRCLES[c].cy} r={R} />
               ))}
             </g>
+            {set && reagents && <ArcLabels key={`arcs${set.number}`} labels={reagents.map((r) => r.label) as [string, string, string]} fresh={set.fresh} />}
           </svg>
           <div className="sr-overlay">
-            {REGIONS.map((r) => (
-              <span key={r} className={`sr-key d${r.length}`} style={pct(L.anchor[r])}>
-                {REGION_KEYS[r]}
-              </span>
-            ))}
-            {LETTERS.map((c) => (
-              <span key={c} className={`sr-rim ${c.toLowerCase()}`} style={pct(RIM[c])}>
-                {c}
-              </span>
-            ))}
-            {reagents?.map((r, i) => (
-              <div key={`${set!.number}-${r.id}`} className={`sr-tab ${'abc'[i]} ${set!.fresh[i] ? 'fresh' : 'kept'}`} style={{ ...pct(RIM[LETTERS[i]]), ['--i' as string]: i } as CSSProperties}>
-                <i>{LETTERS[i]}</i>
-                <span>{r.label}</span>
-              </div>
-            ))}
             {fx.land && fx.land.region !== 'OUT' && (
               <span key={`land${fx.id}`} className="sr-land" style={pct(L.anchor[fx.land.region])}>
                 <span className="sr-land-name">{shortName(fx.land.name)}</span>
@@ -762,5 +737,53 @@ function Collection({ finds, total, found }: { finds: Find[]; total: number; fou
         </ul>
       )}
     </div>
+  );
+}
+
+/**
+ * Each condition is written along the outside of its own circle: A arches over the top-left, B over the
+ * top-right, C curves under the bottom. Long conditions shrink to fit their arc.
+ */
+const ARCS = {
+  // A and B run clockwise (text sits outside the path); C runs left to right under the circle, so its
+  // path is pushed further out and the glyphs sit between the path and the ring.
+  A: { mid: 222, r: R + 16, cw: true },
+  B: { mid: 318, r: R + 16, cw: true },
+  C: { mid: 90, r: R + 44, cw: false },
+} as const;
+const ARC_SPAN = 140; // degrees of path; the text is centred on it
+const ARC_FIT = 0.36; // share of the full circle a label may fill before it shrinks (130 degrees)
+
+function arcPath(c: 'A' | 'B' | 'C'): string {
+  const { mid, r, cw } = ARCS[c];
+  const { cx, cy } = CIRCLES[c];
+  const at = (deg: number) => {
+    const t = (deg * Math.PI) / 180;
+    return `${(cx + r * Math.cos(t)).toFixed(1)} ${(cy + r * Math.sin(t)).toFixed(1)}`;
+  };
+  const a0 = cw ? mid - ARC_SPAN / 2 : mid + ARC_SPAN / 2;
+  const a1 = cw ? mid + ARC_SPAN / 2 : mid - ARC_SPAN / 2;
+  return `M ${at(a0)} A ${r} ${r} 0 0 ${cw ? 1 : 0} ${at(a1)}`;
+}
+
+function ArcLabels({ labels, fresh }: { labels: [string, string, string]; fresh: [boolean, boolean, boolean] }) {
+  return (
+    <g className="sr-arcs">
+      {LETTERS.map((c, i) => {
+        const text = `${c} · ${labels[i]}`;
+        const room = 2 * Math.PI * ARCS[c].r * ARC_FIT;
+        const size = Math.min(40, room / (text.length * 0.55));
+        return (
+          <g key={c} className={`sr-arc ${c.toLowerCase()} ${fresh[i] ? 'fresh' : 'kept'}`}>
+            <path id={`sr-arc-${c}`} d={arcPath(c)} fill="none" />
+            <text style={{ fontSize: size }}>
+              <textPath href={`#sr-arc-${c}`} startOffset="50%" textAnchor="middle">
+                <tspan className="sr-arc-l">{c}</tspan> · {labels[i]}
+              </textPath>
+            </text>
+          </g>
+        );
+      })}
+    </g>
   );
 }

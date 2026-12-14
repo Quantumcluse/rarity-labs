@@ -604,3 +604,14 @@ Classic rounds, as it did before M21.
 - Tests: decks contain no outside cards, the NONE button is absent, wrong answers in the flow test pick a
   region with no shared circle (or let the fuse burn for an A+B+C card). Vitest 65/65, typecheck and build
   clean; Edge runs at 1440x900 and 390x844 to game over with no console errors.
+
+### M22c: conditions arched along the circles (14 December 2026)
+
+- The 1–7 region numbers are gone from the board (the keys still work). Each condition is written along
+  the outside of its own circle as SVG `textPath`: "A · …" arches over the top-left of A, "B · …" over
+  the top-right of B, "C · …" curves under C. Long conditions shrink to fit about 130° of arc.
+- With the conditions on the diagram, the clue row above it (phones), the side nameplates (desktop) and the
+  A/B/C rim dots are removed; the reading panel before each set still shows the three conditions large.
+- The stage is sized so the arcs stay inside the board on desktop and phones.
+- Vitest 65/65 (the PLAY test now checks three arc labels and no region numbers), typecheck and build
+  clean; Edge runs at 1440x900 and 390x844 with no console errors.

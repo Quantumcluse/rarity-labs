@@ -176,6 +176,13 @@ describe('M21: PLAY is Sort Rush', () => {
       fireEvent.click(screen.getByRole('button', { name: /start sorting/i }));
       expect(rush.querySelector('.sr-card .sr-card-name')?.textContent).toBeTruthy();
       expect(rush.querySelector('.sr-fuse')).toBeTruthy();
+      // conditions are arched along their circles; no 1-7 region numbers on the board
+      const arcs = [...rush.querySelectorAll('.sr-arc textPath')].map((t) => t.textContent);
+      expect(rush.querySelector('.sr-intro')).toBeNull(); // the reading panel is gone once sorting starts
+      expect(arcs).toHaveLength(3);
+      arcs.forEach((t, i) => expect(t).toMatch(new RegExp(`^${'ABC'[i]} · .+`)));
+      expect(rush.querySelector('.sr-key')).toBeNull();
+      expect(rush.querySelector('.sr-clues')).toBeNull();
       // there is no NONE button: every choice is one of the seven regions
       expect(screen.queryByRole('button', { name: /none of the circles/i })).toBeNull();
       // a tap on a region resolves the card and the reason or points line appears
