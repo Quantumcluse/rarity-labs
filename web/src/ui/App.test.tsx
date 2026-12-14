@@ -8,8 +8,8 @@ import { STORAGE_KEY, loadSave } from './storage';
 
 function startShift() {
   render(<App seed={1} packs={[PACK]} />);
-  fireEvent.click(screen.getByRole('button', { name: /^play/i }));
-  // no screen between PLAY and the experiment: the round starts at once
+  fireEvent.click(screen.getByRole('button', { name: /^classic/i }));
+  // no screen between Classic and the experiment: the round starts at once
   expect(screen.queryByTestId('intro')).toBeNull();
   return screen.getByTestId('play');
 }
@@ -160,10 +160,32 @@ describe('App flow', () => {
   });
 });
 
+describe('M21: PLAY is Sort Rush', () => {
+  it('PLAY goes straight into a set: three conditions, then a specimen card with a fuse', () => {
+    vi.useFakeTimers();
+    try {
+      render(<App seed={5} />);
+      fireEvent.click(screen.getByRole('button', { name: /^play/i }));
+      const rush = screen.getByTestId('sortrush');
+      expect(rush.querySelectorAll('.sr-intro-clue').length).toBe(3);
+      act(() => {
+        vi.advanceTimersByTime(3000);
+      });
+      expect(rush.querySelector('.sr-card .sr-card-name')?.textContent).toBeTruthy();
+      expect(rush.querySelector('.sr-fuse')).toBeTruthy();
+      // a wrong-or-right tap resolves the card and the reason or points line appears
+      fireEvent.pointerDown(screen.getByRole('button', { name: /none of the circles/i }));
+      expect(rush.querySelector('.sr-reason-line')).toBeTruthy();
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+});
+
 describe('V2 home, archive and stats', () => {
-  it('PLAY starts a mixed shift immediately, with no category screen', () => {
+  it('Classic starts a mixed typed shift immediately, with no category screen', () => {
     render(<App seed={3} />);
-    fireEvent.click(screen.getByRole('button', { name: /^play/i }));
+    fireEvent.click(screen.getByRole('button', { name: /^classic/i }));
     const play = screen.getByTestId('play');
     expect(play.querySelector('.pool-badge')).toBeTruthy();
     // the three conditions are shown in large text above the diagram
@@ -192,7 +214,7 @@ describe('V2 home, archive and stats', () => {
 describe('M18: goals, hints and callouts in the Venn round', () => {
   it('shows the star goal bar and region lights, and a hint names a real unfound answer', () => {
     render(<App seed={1} packs={[PACK]} />);
-    fireEvent.click(screen.getByRole('button', { name: /^play/i }));
+    fireEvent.click(screen.getByRole('button', { name: /^classic/i }));
     const play = screen.getByTestId('play');
     expect(play.querySelectorAll('.sm-star').length).toBe(3);
     expect(play.querySelectorAll('.pip').length).toBeGreaterThanOrEqual(5);
@@ -203,7 +225,7 @@ describe('M18: goals, hints and callouts in the Venn round', () => {
 
   it('lights a region pip when an answer lands there', () => {
     render(<App seed={1} packs={[PACK]} />);
-    fireEvent.click(screen.getByRole('button', { name: /^play/i }));
+    fireEvent.click(screen.getByRole('button', { name: /^classic/i }));
     const before = document.querySelectorAll('.pip.on').length;
     for (const w of ['india', 'china', 'brazil', 'nigeria', 'france', 'japan', 'kenya', 'chad', 'nepal', 'peru']) {
       const input = screen.getByLabelText(/specimen input/i) as HTMLInputElement;
@@ -217,7 +239,7 @@ describe('M18: goals, hints and callouts in the Venn round', () => {
 describe('M20: conditions attached to their circles', () => {
   it('renders a nameplate per condition inside the diagram, matching the clue row, with no answer tray', () => {
     render(<App seed={1} packs={[PACK]} />);
-    fireEvent.click(screen.getByRole('button', { name: /^play/i }));
+    fireEvent.click(screen.getByRole('button', { name: /^classic/i }));
     const play = screen.getByTestId('play');
     const row = [...play.querySelectorAll('.clue-bar .clue')].map((n) => n.textContent);
     const plates = [...play.querySelectorAll('.venn-overlay .clue-tab')];

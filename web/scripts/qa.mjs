@@ -132,7 +132,7 @@ async function run(name, viewport, { sessions = 1, rounds = 5, extras = true } =
   await page.screenshot({ path: `${out}${name}-1-home.png` });
   check(`${name}: PLAY button visible without scrolling`, await inViewport(page, '.play-btn'));
   for (let s = 0; s < sessions; s++) {
-    await page.click('.play-btn');
+    await page.click('.classic-btn');
     const pools = [];
     for (let i = 0; i < rounds; i++) pools.push(await playRound(page, name, s === 0 && i === 0));
     check(`${name} shift ${s + 1}: five experiments, ${new Set(pools).size} pools`, pools.length === rounds, pools.join(','));
@@ -174,7 +174,7 @@ async function keyboardFit() {
   const page = await browser.newPage({ viewport: { width: 360, height: 640 } });
   page.on('pageerror', (e) => errors.push(`keyboard: ${e.message}`));
   await page.goto(url);
-  await page.click('.play-btn');
+  await page.click('.classic-btn');
   await page.waitForSelector('[data-testid=play]');
   await page.setViewportSize({ width: 360, height: 340 });
   await page.focus('#cmd');
@@ -195,7 +195,7 @@ async function landscapeFit() {
     const page = await browser.newPage({ viewport: { width: w, height: h } });
     page.on('pageerror', (e) => errors.push(`${tag}: ${e.message}`));
     await page.goto(url);
-    await page.click('.play-btn');
+    await page.click('.classic-btn');
     await page.waitForSelector('[data-testid=play]');
     await page.waitForTimeout(300);
     for (const word of ['india', 'china', 'dog', 'cat', 'eagle']) await typeAnswer(page, word);
