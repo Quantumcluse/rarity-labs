@@ -594,3 +594,13 @@ runs at 1440x900 and 390x844 to game over with no console errors, inspected by s
 generous on purpose (a partial answer never costs a heart), which lengthens runs. Some clue facts are
 debatable, and a miss on those can feel unfair. `scripts/qa.mjs` still crashes headless Edge during typed
 Classic rounds, as it did before M21.
+
+### M22b: no NONE button, three more seconds (14 December 2026)
+
+- The NONE button (and its 0 / Space / X keys) is gone: every card dealt belongs inside at least one
+  circle (`INSIDE_SHARE = 1`), so each pick is one of the seven regions. Experiments no longer need ten
+  outside items to be playable, so `sortable` only checks inside items.
+- Fuses are 3 s longer: 10 s per card at the start, easing to 6.5 s.
+- Tests: decks contain no outside cards, the NONE button is absent, wrong answers in the flow test pick a
+  region with no shared circle (or let the fuse burn for an A+B+C card). Vitest 65/65, typecheck and build
+  clean; Edge runs at 1440x900 and 390x844 to game over with no console errors.

@@ -146,7 +146,6 @@ export function SortRush({ packs, onExit, seed, autoStart }: { packs: ContentPac
   const fxId = useRef(0);
   const stageRef = useRef<HTMLDivElement>(null);
   const cardRef = useRef<HTMLDivElement>(null);
-  const noneRef = useRef<HTMLButtonElement>(null);
   const L = layout();
 
   const later = (fn: () => void, ms: number) => {
@@ -289,10 +288,7 @@ export function SortRush({ packs, onExit, seed, autoStart }: { packs: ContentPac
 
   /** Screen point (px) of a drop target: a region's centre, or the NONE button. */
   const targetPoint = (a: Answer): { x: number; y: number } | null => {
-    if (a === 'OUT') {
-      const b = noneRef.current?.getBoundingClientRect();
-      return b ? { x: b.left + b.width / 2, y: b.top + b.height / 2 } : null;
-    }
+    if (a === 'OUT') return null;
     const s = stageRef.current?.getBoundingClientRect();
     if (!s) return null;
     const p = L.anchor[a];
@@ -419,9 +415,6 @@ export function SortRush({ packs, onExit, seed, autoStart }: { packs: ContentPac
       if (r) {
         e.preventDefault();
         answer(r);
-      } else if (e.key === '0' || e.key === ' ' || e.key === 'x' || e.key === 'X') {
-        e.preventDefault();
-        answer('OUT');
       }
     };
     window.addEventListener('keydown', onKey);
@@ -458,7 +451,7 @@ export function SortRush({ packs, onExit, seed, autoStart }: { packs: ContentPac
             START
           </button>
           <p className="sr-keys">
-            <kbd>1</kbd>–<kbd>7</kbd> regions · <kbd>0</kbd> none
+            <kbd>1</kbd>–<kbd>7</kbd> regions
           </p>
           {save.best > 0 && (
             <p className="sr-best-line">
@@ -666,20 +659,6 @@ export function SortRush({ packs, onExit, seed, autoStart }: { packs: ContentPac
               <div className="sr-card ghost" />
             )}
           </div>
-          <button
-            ref={noneRef}
-            className={`sr-none ${fx.noneKind ? `fx-${fx.noneKind}` : ''}`}
-            key={`none${fx.noneKind ? fx.id : 0}`}
-            onPointerDown={(e) => {
-              e.preventDefault();
-              answer('OUT');
-            }}
-            aria-label="None of the circles (0)"
-          >
-            <span className="sr-none-x">✕</span>
-            <span className="sr-none-label">NONE</span>
-            <kbd>0</kbd>
-          </button>
         </div>
         <div className="sr-reason" aria-live="polite">
           {fx.reason ? (

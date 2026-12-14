@@ -176,8 +176,12 @@ describe('M21: PLAY is Sort Rush', () => {
       fireEvent.click(screen.getByRole('button', { name: /start sorting/i }));
       expect(rush.querySelector('.sr-card .sr-card-name')?.textContent).toBeTruthy();
       expect(rush.querySelector('.sr-fuse')).toBeTruthy();
-      // a wrong-or-right tap resolves the card and the reason or points line appears
-      fireEvent.pointerDown(screen.getByRole('button', { name: /none of the circles/i }));
+      // there is no NONE button: every choice is one of the seven regions
+      expect(screen.queryByRole('button', { name: /none of the circles/i })).toBeNull();
+      // a tap on a region resolves the card and the reason or points line appears
+      act(() => {
+        fireEvent.keyDown(window, { key: '1' });
+      });
       expect(rush.querySelector('.sr-reason-line')).toBeTruthy();
     } finally {
       vi.useRealTimers();
@@ -246,7 +250,10 @@ describe('M22: reading phase, partial credit, points popups and the run summary'
           press(KEY[truth]); // right until an overlap card comes up for the partial answer
           correct += 1;
         } else {
-          press(truth === 'OUT' ? '1' : '0');
+          // a region sharing no circle with the truth; for A+B+C there is none, so let the fuse burn
+          const miss = ['A', 'B', 'C', 'AB', 'AC', 'BC'].find((r) => ![...r].some((c) => truth.includes(c)));
+          if (miss) press(KEY[miss]);
+          else wait(11000);
           wrong += 1;
           expect(rush.querySelector('.sr-gain.miss strong')?.textContent).toBe('+0 points');
         }

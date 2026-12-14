@@ -46,10 +46,13 @@ describe('sort rush', () => {
     let n = 0;
     for (const ref of refs.slice(0, 40)) {
       const deck = dealSet(ref.pack, new ChallengeView(ref.pack, ref.challenge), rng, 0.6);
+      // no NONE button, so every card belongs inside a circle
+      expect(deck.some((c) => c.answer === 'OUT')).toBe(false);
       n += deck.length;
       rare += deck.filter((c) => ['rare', 'exotic', 'anomaly'].includes(c.entity.tier)).length;
     }
     console.log(`rare share at d=0.6: ${((rare / n) * 100).toFixed(1)}%`);
+    expect(n).toBe(40 * 10);
     expect(rare).toBeGreaterThan(0);
   });
 

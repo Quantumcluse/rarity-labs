@@ -18,8 +18,11 @@ export interface Card {
 
 export const SET_SIZE = 10;
 export const MAX_LIVES = 3;
-/** Share of cards in a set that belong inside a circle (the rest belong outside). */
-export const INSIDE_SHARE = 0.6;
+/**
+ * Share of cards in a set that belong inside a circle. 1: every card belongs in some region, so the
+ * player only ever chooses among the seven regions (there is no NONE button).
+ */
+export const INSIDE_SHARE = 1;
 /** Consecutive correct cards per combo level (x1 → x2 → x3 …). */
 export const COMBO_STEP = 4;
 export const MAX_COMBO = 8;
@@ -63,9 +66,9 @@ function weightedPick<T>(xs: T[], weight: (x: T) => number, rng: Rng): T | undef
 
 /* ------------------------------------------------------------------ timing */
 
-/** Fuse for the n-th card of a run (0-based): 7 s at the start, easing towards 3.5 s. */
+/** Fuse for the n-th card of a run (0-based): 10 s at the start, easing towards 6.5 s. */
 export function fuseMs(n: number): number {
-  return Math.round(3500 + 3500 * Math.exp(-n / 25));
+  return Math.round(6500 + 3500 * Math.exp(-n / 25));
 }
 
 /** Extra reading time on the first card after new conditions appear. */
@@ -257,11 +260,10 @@ function dealFrom(pack: ContentPack, view: ChallengeView, rng: Rng, d: number, s
   return deck;
 }
 
-/** A challenge is playable in Sort Rush if it has enough inside and outside items to fill a set. */
-export function sortable(pack: ContentPack, view: ChallengeView): boolean {
+/** A challenge is playable in Sort Rush if enough items sit inside the circles to fill a set. */
+export function sortable(_pack: ContentPack, view: ChallengeView): boolean {
   const inside = REGIONS.reduce((n, r) => n + view.regions[r].length, 0);
-  const outside = pack.entities.filter((e) => view.place(e.id).kind === 'outside').length;
-  return inside >= SET_SIZE && outside >= SET_SIZE && view.scoringRegions.length >= 4;
+  return inside >= SET_SIZE && view.scoringRegions.length >= 4;
 }
 
 /**
