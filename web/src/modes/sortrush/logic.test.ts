@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { ChallengeView } from '../../engine/challenge';
 import { PACKS } from '../../engine/pack';
 import { REGIONS } from '../../engine/types';
-import { cardPoints, dealSet, makeRng, nextLinked, permuteChallenge, rushChallenges } from './logic';
+import { applyAnswer, cardPoints, dealSet, makeRng, newRun, nextLinked, overlapShare, permuteChallenge, rushChallenges, summarize, type Card } from './logic';
 
 describe('sort rush', () => {
   const refs = rushChallenges(PACKS);
@@ -51,5 +51,66 @@ describe('sort rush', () => {
     }
     console.log(`rare share at d=0.6: ${((rare / n) * 100).toFixed(1)}%`);
     expect(rare).toBeGreaterThan(0);
+  });
+
+  it('scores overlap: half for one of two circles, a third for one of three, nothing for NONE', () => {
+    expect(overlapShare('AB', 'AB')).toBe(1);
+    expect(overlapShare('A', 'AB')).toBe(0.5);
+    expect(overlapShare('A', 'ABC')).toBeCloseTo(1 / 3);
+    expect(overlapShare('AC', 'AB')).toBeCloseTo(1 / 3);
+    expect(overlapShare('A', 'B')).toBe(0);
+    expect(overlapShare('OUT', 'A')).toBe(0);
+  });
+
+  it('a partly right answer pays a share, keeps hearts and ends the combo; a wrong one costs a heart', () => {
+    const card = { entity: refs[0].pack.entities[0], answer: 'AB' } as Card;
+    const run = { ...newRun(), streak: 5 };
+    const full = applyAnswer(run, card, 'AB', 0);
+    const part = applyAnswer(run, card, 'A', 0);
+    const miss = applyAnswer(run, card, 'C', 0);
+    expect(part.partial).toBe(true);
+    expect(part.points).toBeGreaterThan(0);
+    expect(part.points).toBeLessThan(full.points);
+    expect(part.run.lives).toBe(run.lives);
+    expect(part.run.streak).toBe(0);
+    expect(miss.points).toBe(0);
+    expect(miss.run.lives).toBe(run.lives - 1);
+    expect(applyAnswer(run, card, null, 0).run.lives).toBe(run.lives - 1);
+  });
+
+  it('full credit is the card points; zero credit for a miss or a burnt fuse', () => {
+    const card = { entity: refs[0].pack.entities[0], answer: 'ABC' } as Card;
+    const full = applyAnswer(newRun(), card, 'ABC', 0.5);
+    expect(full.correct).toBe(true);
+    expect(full.points).toBe(cardPoints('ABC', card.entity.tier, 1, 0.5));
+    const none = applyAnswer(newRun(), card, 'OUT', 0.5);
+    expect(none.points).toBe(0);
+    expect(none.partial).toBe(false);
+    // two of the three conditions: partial, never the full amount
+    const two = applyAnswer(newRun(), card, 'AB', 0.5);
+    expect(two.partial).toBe(true);
+    expect(two.points).toBeLessThan(full.points);
+    expect(two.share).toBeCloseTo(2 / 3);
+  });
+
+  it('keeps a running total and a summary of correct, partial and wrong answers', () => {
+    const e = refs[0].pack.entities[0];
+    let run = newRun();
+    let expected = 0;
+    const plays: [Card['answer'], Card['answer'] | null][] = [
+      ['AB', 'AB'],
+      ['AB', 'A'],
+      ['A', 'C'],
+      ['OUT', 'OUT'],
+      ['BC', null],
+    ];
+    for (const [truth, given] of plays) {
+      const out = applyAnswer(run, { entity: e, answer: truth }, given, 0);
+      expected += out.points;
+      run = out.run;
+      expect(run.score).toBe(expected);
+    }
+    expect(summarize(run)).toEqual({ score: expected, correct: 2, partial: 1, wrong: 2, bestStreak: 1 });
+    expect(run.lives).toBe(1);
   });
 });

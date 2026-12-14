@@ -161,21 +161,105 @@ describe('App flow', () => {
 });
 
 describe('M21: PLAY is Sort Rush', () => {
-  it('PLAY goes straight into a set: three conditions, then a specimen card with a fuse', () => {
+  it('PLAY goes straight into a set: three conditions, a tap to start, then a specimen card with a fuse', () => {
     vi.useFakeTimers();
     try {
       render(<App seed={5} />);
       fireEvent.click(screen.getByRole('button', { name: /^play/i }));
       const rush = screen.getByTestId('sortrush');
       expect(rush.querySelectorAll('.sr-intro-clue').length).toBe(3);
+      // the set waits for the player to read the conditions
       act(() => {
-        vi.advanceTimersByTime(3000);
+        vi.advanceTimersByTime(10000);
       });
+      expect(rush.querySelector('.sr-card .sr-card-name')).toBeNull();
+      fireEvent.click(screen.getByRole('button', { name: /start sorting/i }));
       expect(rush.querySelector('.sr-card .sr-card-name')?.textContent).toBeTruthy();
       expect(rush.querySelector('.sr-fuse')).toBeTruthy();
       // a wrong-or-right tap resolves the card and the reason or points line appears
       fireEvent.pointerDown(screen.getByRole('button', { name: /none of the circles/i }));
       expect(rush.querySelector('.sr-reason-line')).toBeTruthy();
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+});
+
+describe('M22: reading phase, partial credit, points popups and the run summary', () => {
+  const KEY: Record<string, string> = { A: '1', B: '2', C: '3', AB: '4', AC: '5', BC: '6', ABC: '7', OUT: '0' };
+  type Live = { phase: string; run: { score: number }; set: { index: number; deck: { answer: string }[] } };
+  const live = () => (window as unknown as { __rush: Live }).__rush;
+  const press = (key: string) =>
+    act(() => {
+      fireEvent.keyDown(window, { key });
+    });
+  const wait = (ms: number) =>
+    act(() => {
+      vi.advanceTimersByTime(ms);
+    });
+
+  it('plays a set to its recap, then shows correct, partial and wrong counts at game over', () => {
+    vi.useFakeTimers();
+    try {
+      render(<App seed={11} />);
+      fireEvent.click(screen.getByRole('button', { name: /^play/i }));
+      const rush = screen.getByTestId('sortrush');
+      // reading phase: conditions and a Start Sorting button, no card yet
+      expect(screen.getByRole('dialog', { name: /read the conditions/i })).toBeTruthy();
+      expect(rush.querySelector('.sr-intro-q')?.textContent).toMatch(/where does each card belong/i);
+      expect(rush.querySelector('.sr-card-name')).toBeNull();
+      press('Enter');
+      expect(live().phase).toBe('play');
+
+      // set 1: every card right; the popup shows the points just added
+      let total = 0;
+      for (let i = 0; i < 10; i++) {
+        const before = live().run.score;
+        press(KEY[live().set.deck[live().set.index].answer]);
+        const gained = live().run.score - before;
+        expect(gained).toBeGreaterThan(0);
+        expect(rush.querySelector('.sr-gain.full strong')?.textContent).toBe(`+${gained.toLocaleString('en-GB')} points`);
+        total += gained;
+        wait(i === 9 ? 1800 : 350);
+      }
+      expect(live().run.score).toBeGreaterThan(total - 1); // + perfect-set bonus
+      const recap = screen.getByTestId('set-recap').textContent ?? '';
+      expect(recap).toMatch(/10 correct/);
+      expect(recap).toMatch(/0 partial/);
+      expect(recap).toMatch(/0 wrong/);
+      expect(rush.querySelector('.sr-card-name')).toBeNull(); // waits for the player again
+      fireEvent.click(screen.getByRole('button', { name: /start sorting/i }));
+
+      // then: right answers until an overlap card, one partial answer on it, then three wrong answers end the run
+      let partial = 0;
+      let wrong = 0;
+      let correct = 10;
+      while (live().phase !== 'over') {
+        const truth = live().set.deck[live().set.index].answer;
+        if (!partial && truth.length >= 2 && truth !== 'OUT') {
+          const before = live().run.score;
+          press(KEY[truth[0]]);
+          partial += 1;
+          expect(live().run.score).toBeGreaterThan(before);
+          expect(rush.querySelector('.sr-gain.part strong')?.textContent).toMatch(/^\+\d+ points$/);
+        } else if (!partial) {
+          press(KEY[truth]); // right until an overlap card comes up for the partial answer
+          correct += 1;
+        } else {
+          press(truth === 'OUT' ? '1' : '0');
+          wrong += 1;
+          expect(rush.querySelector('.sr-gain.miss strong')?.textContent).toBe('+0 points');
+        }
+        wait(1500);
+        if (live().phase === 'intro') press('Enter');
+      }
+      const tiles = within(screen.getByTestId('run-summary'));
+      expect(tiles.getByText('correct').previousSibling?.textContent).toBe(String(correct));
+      expect(tiles.getByText('partial').previousSibling?.textContent).toBe(String(partial));
+      expect(tiles.getByText('wrong').previousSibling?.textContent).toBe(String(wrong));
+      expect(wrong).toBe(3);
+      expect(partial).toBe(1); // the partial path is always exercised
+      expect(screen.getByLabelText('Lab Collection')).toBeTruthy();
     } finally {
       vi.useRealTimers();
     }

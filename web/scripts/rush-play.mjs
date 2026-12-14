@@ -23,6 +23,7 @@ while (true) {
   const s = await st();
   if (s.phase === 'over') break;
   if (s.phase === 'intro' && s.n === 2 && !shots.has('link')) { shots.add('link'); await page.waitForTimeout(500); await page.screenshot({ path: `${out}/05-linked-intro.png` }); }
+  if (s.phase === 'intro') { await page.waitForTimeout(1500); await page.keyboard.press('Enter'); continue; } // read, then start
   if (s.phase !== 'play') { await page.waitForTimeout(60); continue; }
   if (firstCard === null) firstCard = Date.now() - t0;
   dealt++;
@@ -30,9 +31,12 @@ while (true) {
   if (['rare','exotic','anomaly'].includes(s.tier) && !shots.has('rare')) { shots.add('rare'); await page.screenshot({ path: `${out}/06-rare-card.png` }); }
   await page.waitForTimeout(500 + Math.random() * 500); // human-ish reaction time
   const miss = dealt % +missEvery === 0;
-  const given = miss ? (s.ans === 'A' ? 'B' : 'A') : s.ans;
+  // every 4th card: a partly right answer when the truth is an overlap (one of its circles)
+  const part = !miss && dealt % 4 === 0 && s.ans.length >= 2 && s.ans !== 'OUT';
+  const given = miss ? (s.ans === 'A' ? 'B' : 'A') : part ? s.ans[0] : s.ans;
   await page.keyboard.press(KEYS[given]);
-  log.push(`${s.n}.${s.idx} ${s.name} [${s.tier}] -> ${s.ans}${miss ? ' MISS' : ''}`);
+  log.push(`${s.n}.${s.idx} ${s.name} [${s.tier}] -> ${s.ans}${miss ? ' MISS' : part ? ' PART ' + given : ''}`);
+  if (part && !shots.has('part')) { shots.add('part'); await page.waitForTimeout(250); await page.screenshot({ path: `${out}/09-partial.png` }); }
   if (!miss && s.ans !== 'OUT' && !shots.has('hit')) { shots.add('hit'); await page.waitForTimeout(120); await page.screenshot({ path: `${out}/04-hit.png` }); }
   if (miss && !shots.has('miss')) { shots.add('miss'); await page.waitForTimeout(250); await page.screenshot({ path: `${out}/07-miss.png` }); }
   if (dealt > 400) break;

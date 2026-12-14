@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useReducer, useRef, useState, type CSSProperties, type PointerEvent as ReactPointerEvent } from 'react';
 import { ChallengeView } from '../../engine/challenge';
-import type { ChallengeRef } from '../../engine/pack';
+import { poolTitle, type ChallengeRef } from '../../engine/pack';
 import { MASK_TO_REGION, REGIONS, type ContentPack, type Region, type Tier } from '../../engine/types';
 import { sfx } from '../../ui/audio';
 import { CIRCLES, R, RIM, VB, layout, maskAt, pct } from '../../ui/geometry';
@@ -9,6 +9,7 @@ import { REGION_KEYS, shortName } from '../../ui/Venn';
 import {
   FIRST_CARD_GRACE_MS,
   MAX_LIVES,
+  PERFECT_BONUS,
   SET_SIZE,
   applyAnswer,
   comboMult,
@@ -20,6 +21,7 @@ import {
   makeRng,
   newRun,
   nextLinked,
+  summarize,
   rushChallenges,
   type Answer,
   type Card,
@@ -36,7 +38,9 @@ interface SetState {
   view: ChallengeView;
   deck: Card[];
   index: number;
-  results: (boolean | null)[];
+  results: ('ok' | 'part' | 'bad' | null)[];
+  /** Points earned in this set (answers and discoveries). */
+  points: number;
   number: number;
   /** Per circle: new condition this set (true) or carried over (false). */
   fresh: [boolean, boolean, boolean];
@@ -72,6 +76,16 @@ interface Game {
   found: Set<string>;
   /** "pool:entityId" of every card dealt this run, so sets avoid repeats. */
   dealtIds: string[];
+  /** Recap of the set just finished, shown on the next reading screen. */
+  lastSet: SetRecap | null;
+}
+
+interface SetRecap {
+  number: number;
+  points: number;
+  correct: number;
+  partial: number;
+  wrong: number;
 }
 
 const POOL_ICON: Record<string, string> = { countries: '🌍', animals: '🐾', food: '🍎', objects: '🔧' };
@@ -111,16 +125,18 @@ interface Fx {
   land: { name: string; region: Answer; points: number; discovery: number; tier: Tier } | null;
   reason: { card: Card; timeout: boolean } | null;
   callout: { text: string; kind: 'combo' | 'perfect' } | null;
+  /** Points popup for the answer just given. */
+  gain: { points: number; kind: 'full' | 'part' | 'miss'; label: string; total: number } | null;
   fly: { dx: number; dy: number } | null;
   shake: boolean;
 }
 
-const NO_FX: Fx = { id: 0, flash: [], noneKind: null, land: null, reason: null, callout: null, fly: null, shake: false };
+const NO_FX: Fx = { id: 0, flash: [], noneKind: null, land: null, reason: null, callout: null, gain: null, fly: null, shake: false };
 
 export function SortRush({ packs, onExit, seed, autoStart }: { packs: ContentPack[]; onExit: () => void; seed?: number; autoStart?: boolean }) {
   const refs = useMemo(() => rushChallenges(packs), [packs]);
   const [, render] = useReducer((x: number) => x + 1, 0);
-  const g = useRef<Game>({ rng: makeRng(seed ?? 1), run: newRun(), set: null, used: new Set(), phase: 'ready', cardStart: 0, fuse: 0, misses: [], finds: [], found: new Set(), dealtIds: [] });
+  const g = useRef<Game>({ rng: makeRng(seed ?? 1), run: newRun(), set: null, used: new Set(), phase: 'ready', cardStart: 0, fuse: 0, misses: [], finds: [], found: new Set(), dealtIds: [], lastSet: null });
   const [fx, setFx] = useState<Fx>(NO_FX);
   const [save, setSave] = useState<RushSave>(() => loadRushSave());
   const saveRef = useRef(save);
@@ -189,11 +205,11 @@ export function SortRush({ packs, onExit, seed, autoStart }: { packs: ContentPac
     const dealtIds = new Set(game.dealtIds.filter((k) => k.startsWith(`${ref.pack.packId}:`)).map((k) => k.slice(ref.pack.packId.length + 1)));
     const deck = dealSet(ref.pack, view, game.rng, d, undefined, dealtIds);
     for (const c of deck) game.dealtIds.push(`${ref.pack.packId}:${c.entity.id}`);
-    game.set = { ref, view, deck, index: 0, results: [], number, fresh, chain: linked ? (game.set?.chain ?? 1) + 1 : 1 };
+    game.set = { ref, view, deck, index: 0, results: [], points: 0, number, fresh, chain: linked ? (game.set?.chain ?? 1) + 1 : 1 };
     game.phase = 'intro';
     sfx.swoosh();
     render();
-    later(startCard, number === 1 ? 2600 : linked ? 1500 : 2000);
+    // no timer: the player reads the three conditions and starts the set (tap, Enter or Space)
   };
 
   const skipIntro = () => {
@@ -218,6 +234,7 @@ export function SortRush({ packs, onExit, seed, autoStart }: { packs: ContentPac
       finds: [],
       found: new Set(saveRef.current.found),
       dealtIds: [],
+      lastSet: null,
     };
     setPrevBest(saveRef.current.best);
     setFx(NO_FX);
@@ -253,12 +270,20 @@ export function SortRush({ packs, onExit, seed, autoStart }: { packs: ContentPac
     const { run, perfect } = finishSet(game.run);
     const healed = run.lives > game.run.lives;
     game.run = run;
+    const setPoints = set.points + (perfect ? PERFECT_BONUS : 0);
+    game.lastSet = {
+      number: set.number,
+      points: setPoints,
+      correct: set.results.filter((r) => r === 'ok').length,
+      partial: set.results.filter((r) => r === 'part').length,
+      wrong: set.results.filter((r) => r === 'bad').length,
+    };
     if (perfect) {
-      fxNext({ callout: { text: healed ? 'PERFECT +♥' : 'PERFECT +500', kind: 'perfect' } });
       if (healed) sfx.heart();
       else sfx.comboUp(4);
     }
-    later(beginSet, perfect ? 700 : 0);
+    fxNext({ callout: { text: `${perfect ? (healed ? 'PERFECT +♥ · ' : 'PERFECT · ') : ''}SET +${setPoints.toLocaleString('en-GB')}`, kind: 'perfect' } });
+    later(beginSet, 1300);
     render();
   };
 
@@ -284,7 +309,7 @@ export function SortRush({ packs, onExit, seed, autoStart }: { packs: ContentPac
     const left = Math.max(0, 1 - elapsed / game.fuse);
     const out = applyAnswer(game.run, card, given, left);
     game.run = out.run;
-    set.results[set.index] = out.correct;
+    set.results[set.index] = out.correct ? 'ok' : out.partial ? 'part' : 'bad';
     game.phase = 'resolve';
     const rm = reduced();
     if (out.correct) {
@@ -296,6 +321,7 @@ export function SortRush({ packs, onExit, seed, autoStart }: { packs: ContentPac
         game.run = { ...game.run, score: game.run.score + discovery };
         game.finds.push({ name: card.entity.name, tier: card.entity.tier, pool: set.ref.pack.packId });
       }
+      set.points += out.points + discovery;
       sfx.sortHit(out.run.streak, card.answer === 'OUT' ? 1 : card.answer.length);
       if (discovery && RARE_TIERS.includes(card.entity.tier)) later(() => sfx.rareFind(), 90);
       const c = cardRef.current?.getBoundingClientRect();
@@ -307,6 +333,7 @@ export function SortRush({ packs, onExit, seed, autoStart }: { packs: ContentPac
         flash: card.answer === 'OUT' ? [] : [{ region: card.answer, kind: 'hit' }],
         noneKind: card.answer === 'OUT' ? 'hit' : null,
         land: { name: card.entity.name, region: card.answer, points: out.points, discovery, tier: card.entity.tier },
+        gain: { points: out.points + discovery, kind: 'full', label: discovery ? `Correct · new specimen +${discovery}` : mult > 1 ? `Correct · combo ×${mult}` : 'Correct', total: game.run.score },
         callout: out.levelUp
           ? { text: `COMBO ×${mult}`, kind: 'combo' }
           : card.answer === 'ABC'
@@ -317,6 +344,18 @@ export function SortRush({ packs, onExit, seed, autoStart }: { packs: ContentPac
         fly,
       });
       later(advance, rm ? 200 : 300);
+    } else if (out.partial && given) {
+      set.points += out.points;
+      sfx.partial();
+      const flash: Fx['flash'] = [{ region: given as Region, kind: 'wrong' }];
+      if (card.answer !== 'OUT') flash.push({ region: card.answer, kind: 'truth' });
+      const pct = Math.round(out.share * 100);
+      fxNext({
+        flash,
+        reason: { card, timeout: false },
+        gain: { points: out.points, kind: 'part', label: `Partly right · ${pct}% credit`, total: game.run.score },
+      });
+      later(advance, 1250);
     } else {
       sfx.sortMiss();
       game.misses.push({ card, given, labels: set.ref.challenge.reagents.map((r) => r.label) as [string, string, string] });
@@ -327,6 +366,7 @@ export function SortRush({ packs, onExit, seed, autoStart }: { packs: ContentPac
         flash,
         noneKind: card.answer === 'OUT' ? 'truth' : given === 'OUT' ? 'wrong' : null,
         reason: { card, timeout: given === null },
+        gain: { points: 0, kind: 'miss', label: given === null ? 'Too slow · −1 heart' : 'Wrong · −1 heart', total: game.run.score },
         shake: !rm,
       });
       later(advance, out.run.lives <= 0 ? 1400 : 1250);
@@ -397,6 +437,7 @@ export function SortRush({ packs, onExit, seed, autoStart }: { packs: ContentPac
   const reagents = set?.ref.challenge.reagents;
   const mult = comboMult(run.streak);
   const toNext = run.streak % COMBO_STEP;
+  const summary = summarize(run);
   const isNewBest = phase === 'over' && run.score > prevBest && run.score > 0;
   const collectionTotal = [...new Set(refs.map((r) => r.pack))].reduce((n, p) => n + p.entities.length, 0);
 
@@ -550,10 +591,11 @@ export function SortRush({ packs, onExit, seed, autoStart }: { packs: ContentPac
             )}
           </div>
           {phase === 'intro' && set && reagents && (
-            <button className="sr-intro" onClick={skipIntro} key={`intro${set.number}`} aria-label="Start this set">
+            <div className="sr-intro" key={`intro${set.number}`} role="dialog" aria-label="Read the conditions">
               <span className="sr-intro-set">
-                {POOL_ICON[set.ref.pack.packId] ?? '◆'} SET {set.number}
+                {POOL_ICON[set.ref.pack.packId] ?? '◆'} SET {set.number} · {poolTitle(set.ref.pack).toUpperCase()}
               </span>
+              <h2 className="sr-intro-q">Where does each card belong?</h2>
               {reagents.map((r, i) => (
                 <span key={r.id} className={`sr-intro-clue ${'abc'[i]} ${set.fresh[i] ? 'fresh' : 'kept'}`} style={{ ['--i' as string]: i } as CSSProperties}>
                   <i>{LETTERS[i]}</i>
@@ -561,10 +603,25 @@ export function SortRush({ packs, onExit, seed, autoStart }: { packs: ContentPac
                   {!set.fresh[i] && <small className="sr-kept-tag">stays</small>}
                 </span>
               ))}
-              <span className="sr-intro-go">GO!</span>
-            </button>
+              <button className="btn primary big sr-start" onClick={skipIntro} onPointerDown={(e) => e.stopPropagation()} autoFocus>
+                Start Sorting <kbd>Enter</kbd>
+              </button>
+              {game.lastSet && (
+                <p className="sr-recap" data-testid="set-recap">
+                  Set {game.lastSet.number}: <b className="mono">+{game.lastSet.points.toLocaleString('en-GB')}</b> · <span className="ok">{game.lastSet.correct} correct</span> ·{' '}
+                  <span className="part">{game.lastSet.partial} partial</span> · <span className="bad">{game.lastSet.wrong} wrong</span>
+                </p>
+              )}
+            </div>
           )}
         </div>
+        {fx.gain && (
+          <div key={`gain${fx.id}`} className={`sr-gain ${fx.gain.kind}`} aria-live="polite">
+            <strong className="mono">+{fx.gain.points.toLocaleString('en-GB')} points</strong>
+            <span>{fx.gain.label}</span>
+            <small className="mono">Total {fx.gain.total.toLocaleString('en-GB')}</small>
+          </div>
+        )}
         {fx.callout && (
           <div key={`co${fx.id}`} className={`sr-callout ${fx.callout.kind}`} aria-live="polite">
             {fx.callout.text}
@@ -576,7 +633,7 @@ export function SortRush({ packs, onExit, seed, autoStart }: { packs: ContentPac
         <div className="sr-pips" aria-label={set ? `Card ${set.index + 1} of ${SET_SIZE}` : undefined}>
           {set &&
             Array.from({ length: SET_SIZE }, (_, i) => (
-              <i key={i} className={set.results[i] === true ? 'ok' : set.results[i] === false ? 'bad' : i === set.index && phase !== 'intro' ? 'now' : ''} />
+              <i key={i} className={set.results[i] ?? (i === set.index && phase !== 'intro' ? 'now' : '')} />
             ))}
         </div>
         <div className="sr-dock-row">
@@ -645,18 +702,22 @@ export function SortRush({ packs, onExit, seed, autoStart }: { packs: ContentPac
             <span className="sr-over-eyebrow">GAME OVER</span>
             <strong className="sr-over-score mono">{run.score.toLocaleString('en-GB')}</strong>
             {isNewBest ? <span className="sr-newbest">NEW BEST!</span> : <span className="sr-over-best">Best {save.best.toLocaleString('en-GB')}</span>}
-            <div className="sr-over-stats">
-              <div>
-                <b className="mono">{run.sorted}</b>
-                <small>sorted</small>
+            <div className="sr-over-stats four" data-testid="run-summary">
+              <div className="ok">
+                <b className="mono">{summary.correct}</b>
+                <small>correct</small>
+              </div>
+              <div className="part">
+                <b className="mono">{summary.partial}</b>
+                <small>partial</small>
+              </div>
+              <div className="bad">
+                <b className="mono">{summary.wrong}</b>
+                <small>wrong</small>
               </div>
               <div>
-                <b className="mono">{run.bestStreak}</b>
+                <b className="mono">{summary.bestStreak}</b>
                 <small>best combo</small>
-              </div>
-              <div>
-                <b className="mono">×{run.bestMult}</b>
-                <small>top multiplier</small>
               </div>
             </div>
             <Collection finds={game.finds} total={collectionTotal} found={game.found.size} />

@@ -136,6 +136,11 @@ class Sfx {
   heart() {
     [659, 880, 1319].forEach((f, i) => this.tone(f, 0.14, 'triangle', 0.28, undefined, i * 0.08));
   }
+  /** A partly right answer: a half-step that neither cheers nor buzzes. */
+  partial() {
+    this.tone(523.25, 0.09, 'triangle', 0.28);
+    this.tone(587.33, 0.14, 'triangle', 0.22, undefined, 0.07);
+  }
   /** A rare specimen card is dealt: a shimmer so the player notices the stakes. */
   rareAppear() {
     [1568, 2093, 1760].forEach((f, i) => this.tone(f, 0.08, 'sine', 0.14, undefined, i * 0.04));

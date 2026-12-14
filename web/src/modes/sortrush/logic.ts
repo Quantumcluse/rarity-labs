@@ -63,9 +63,9 @@ function weightedPick<T>(xs: T[], weight: (x: T) => number, rng: Rng): T | undef
 
 /* ------------------------------------------------------------------ timing */
 
-/** Fuse for the n-th card of a run (0-based): 5 s at the start, easing towards 2.2 s. */
+/** Fuse for the n-th card of a run (0-based): 7 s at the start, easing towards 3.5 s. */
 export function fuseMs(n: number): number {
-  return Math.round(2200 + 2800 * Math.exp(-n / 20));
+  return Math.round(3500 + 3500 * Math.exp(-n / 25));
 }
 
 /** Extra reading time on the first card after new conditions appear. */
@@ -105,19 +105,41 @@ export interface RunState {
   streak: number;
   bestStreak: number;
   bestMult: number;
+  /** Fully correct answers. */
   sorted: number;
+  /** Partly right answers (shared a circle with the truth). */
+  partials: number;
+  /** Wrong answers and burnt fuses. */
+  wrongs: number;
   dealt: number;
   /** No miss so far in the current set. */
   clean: boolean;
 }
 
 export function newRun(): RunState {
-  return { score: 0, lives: MAX_LIVES, streak: 0, bestStreak: 0, bestMult: 1, sorted: 0, dealt: 0, clean: true };
+  return { score: 0, lives: MAX_LIVES, streak: 0, bestStreak: 0, bestMult: 1, sorted: 0, partials: 0, wrongs: 0, dealt: 0, clean: true };
+}
+
+/**
+ * How much of a guess overlaps the truth, by circles: shared circles / circles in either (0..1).
+ * A+B when the truth is A gives 1/2; A when the truth is A+B+C gives 1/3. NONE never overlaps.
+ */
+export function overlapShare(given: Answer, truth: Answer): number {
+  if (given === truth) return 1;
+  if (given === 'OUT' || truth === 'OUT') return 0;
+  const a = new Set(given.split(''));
+  const b = new Set(truth.split(''));
+  const shared = [...a].filter((x) => b.has(x)).length;
+  return shared / new Set([...a, ...b]).size;
 }
 
 export interface AnswerOutcome {
   run: RunState;
   correct: boolean;
+  /** Partly right: the guess shares a circle with the truth. Pays a share, keeps hearts, ends the combo. */
+  partial: boolean;
+  /** Overlap share of the guess (1 for correct, 0 for a miss). */
+  share: number;
   points: number;
   /** The combo multiplier went up with this card. */
   levelUp: boolean;
@@ -127,7 +149,12 @@ export interface AnswerOutcome {
 export function applyAnswer(run: RunState, card: Card, given: Answer | null, timeLeft: number): AnswerOutcome {
   const dealt = run.dealt + 1;
   if (given !== card.answer) {
-    return { run: { ...run, dealt, lives: run.lives - 1, streak: 0, clean: false }, correct: false, points: 0, levelUp: false };
+    const share = given === null ? 0 : overlapShare(given, card.answer);
+    if (share > 0) {
+      const points = Math.max(5, Math.round((cardPoints(card.answer, card.entity.tier, 0, timeLeft) * share) / 5) * 5);
+      return { run: { ...run, dealt, score: run.score + points, partials: run.partials + 1, streak: 0, clean: false }, correct: false, partial: true, share, points, levelUp: false };
+    }
+    return { run: { ...run, dealt, lives: run.lives - 1, wrongs: run.wrongs + 1, streak: 0, clean: false }, correct: false, partial: false, share: 0, points: 0, levelUp: false };
   }
   const streak = run.streak + 1;
   const points = cardPoints(card.answer, card.entity.tier, streak, timeLeft);
@@ -143,9 +170,24 @@ export function applyAnswer(run: RunState, card: Card, given: Answer | null, tim
       bestMult: Math.max(run.bestMult, mult),
     },
     correct: true,
+    partial: false,
+    share: 1,
     points,
     levelUp: mult > comboMult(streak - 1),
   };
+}
+
+export interface RunSummary {
+  score: number;
+  correct: number;
+  partial: number;
+  wrong: number;
+  bestStreak: number;
+}
+
+/** What the game-over card reports. */
+export function summarize(run: RunState): RunSummary {
+  return { score: run.score, correct: run.sorted, partial: run.partials, wrong: run.wrongs, bestStreak: run.bestStreak };
 }
 
 /** End of a set: a clean set restores a heart and pays a bonus. */

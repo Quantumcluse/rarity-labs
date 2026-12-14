@@ -540,3 +540,57 @@ unchanged.
 the keyboard up (844x200, 740x180). New checks: no horizontal scroll, answer bar and tools fully on screen,
 three nameplates on screen, apart and on the correct sides, sideways layout with the board beside the
 console. Also inspected by screenshot: 1280x800, 1536x864, 1280x1024, 2560x1440, 390x844 and 390x450.
+
+## 29. M21: Sort Rush becomes PLAY (14 December 2026)
+
+The typed round worked but felt like a quiz. Three prototype agents (Sort Rush, Decode, Hunt) were
+running in parallel and all editing the same home and app files; they were stopped and their work left
+unmerged in `.claude/worktrees/`. Sort Rush became the main loop; Decode and Hunt were not merged.
+
+- **PLAY** opens Sort Rush (`web/src/modes/sortrush/`): one specimen card at a time on a fuse; tap its
+  region (keys 1–7) or NONE (0). Combos, three hearts, sets of 10, a clean set heals.
+- **Rarity drives score:** tier multiplier ×1 (common) to ×6 (legend); rare, exotic and legend cards are
+  foil and have their own sound.
+- **Lab Collection:** the first correct sort of a specimen pays a discovery bonus by tier and is saved
+  (`rarity-labs-sortrush` in localStorage); game over lists the run's finds, home shows progress.
+- **Linked sets:** the next experiment keeps a shared condition on its circle (`permuteChallenge`), so
+  only the new circles need reading. No two core experiments share two conditions, so one carries over.
+- All four pools play (Food and Objects join Geography and Animals); specimens do not repeat in a run.
+- The typed round stays as **Classic**, Daily and Archive.
+
+Commits: `d1d3e5f`, `68dfafa`, `e22c570`.
+
+## 30. M22: reading phase, partial credit and points feedback (14 December 2026)
+
+- **Reading phase:** every set opens on a panel with the pool, the question ("Where does each card
+  belong?") and the three conditions in large type. No card is dealt and no clock runs until the player
+  presses **Start Sorting** (or Enter/Space). From set 2 the panel also recaps the last set: points, correct,
+  partial and wrong.
+- **Longer fuses:** 7 s per card at the start, easing to 3.5 s (was 5 s to 2.2 s).
+- **Partial credit, by logic, not by tap position:** the tapped region and the card's true region are both
+  sets of circles. Credit = shared circles ÷ circles in either (`overlapShare` in `logic.ts`):
+  exact region 100%; A when the truth is A+B 50%; A+B when the truth is A+B+C 67%; A+C when the truth is
+  A+B 33%; no shared circle (or NONE vs a circle) 0. Partial points = the card's full points × credit,
+  without the combo multiplier. A partial answer keeps your hearts but ends the combo and spoils a perfect
+  set; a 0-credit answer or a burnt fuse costs a heart, as before.
+- **Points popup after every pick:** `+N points` with a label (Correct / Partly right · N% credit / Wrong
+  or Too slow) and the running total. Green for full, gold for partial, red for zero. Beside the board on
+  wide screens, in the gap above the card on phones, so it covers neither the diagram nor the card. A
+  set-end callout shows the set's total.
+- **Run summary:** game over shows the score, correct, partial and wrong counts and best combo, then the
+  Lab Collection finds and the last missed cards.
+
+Files: `web/src/modes/sortrush/{logic.ts,SortRush.tsx,sortrush.css,logic.test.ts}`, `web/src/ui/audio.ts`
+(partial-answer tone), `web/src/ui/App.test.tsx`, `web/scripts/rush-play.mjs` (bot presses Start Sorting and
+gives some partial answers).
+
+**Tests:** Vitest 65/65. New: overlap shares; full, partial and zero scoring; a running total with
+correct/partial/wrong counts (`summarize`); a full UI flow: reading phase with no card until Start Sorting,
+a perfect set with a `+N points` popup per card, the set recap, a partial answer, a `+0 points` miss, three
+misses to game over and the summary tiles. Typecheck and production build clean. Browser: scripted Edge
+runs at 1440x900 and 390x844 to game over with no console errors, inspected by screenshot.
+
+**Limitations:** no human playtesting yet; the bot answers from the game state. Partial credit is
+generous on purpose (a partial answer never costs a heart), which lengthens runs. Some clue facts are
+debatable, and a miss on those can feel unfair. `scripts/qa.mjs` still crashes headless Edge during typed
+Classic rounds, as it did before M21.
