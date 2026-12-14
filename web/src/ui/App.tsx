@@ -11,9 +11,10 @@ import { Archive, Home, Stats } from './home';
 import { Play } from './Play';
 import { Recap, Results } from './screens';
 import { Settings } from './Settings';
+import { SortRush } from '../modes/sortrush/SortRush';
 import { HISTORY_LENGTH, defaultSave, loadSave, writeSave, type Flag, type SaveData } from './storage';
 
-type Screen = 'title' | 'archive' | 'stats' | 'play' | 'recap' | 'results';
+type Screen = 'title' | 'archive' | 'stats' | 'play' | 'recap' | 'results' | 'rush';
 
 export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: number }) {
   const resolvers = useMemo(() => new Map(packs.map((p) => [p.packId, new Resolver(p)])), [packs]);
@@ -182,7 +183,7 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
   const sessionScore = summaries.reduce((s, r) => s + r.score.points, 0);
 
   return (
-    <div className={`app ${settingsOpen ? 'modal-open' : ''} ${screen === 'play' ? 'playing' : ''}`}>
+    <div className={`app ${settingsOpen ? 'modal-open' : ''} ${screen === 'play' || screen === 'rush' ? 'playing' : ''}`}>
       <div className="bg-grid" aria-hidden="true" />
       <div className="bg-glow" aria-hidden="true" />
       <div className="topbar">
@@ -210,13 +211,15 @@ export function App({ packs = PACKS, seed }: { packs?: ContentPack[]; seed?: num
           <Home
             packs={packs}
             save={save}
-            onPlay={start}
+            onPlay={() => setScreen('rush')}
+            onClassic={start}
             onDaily={startDaily}
             onArchive={() => setScreen('archive')}
             onStats={() => setScreen('stats')}
             onSettings={() => setSettingsOpen(true)}
           />
         )}
+        {screen === 'rush' && <SortRush packs={packs} seed={seed} autoStart onExit={() => setScreen('title')} />}
         {screen === 'archive' && <Archive packs={packs} save={save} onPlayOne={playOne} onPlayPool={playPool} onBack={() => setScreen('title')} />}
         {screen === 'stats' && <Stats packs={packs} save={save} onBack={() => setScreen('title')} />}
         {screen === 'play' && ch && (

@@ -24,13 +24,15 @@ interface HomeProps {
   packs: ContentPack[];
   save: SaveData;
   onPlay: () => void;
+  /** The original typed round (one experiment, name what fits). */
+  onClassic?: () => void;
   onDaily: () => void;
   onArchive: () => void;
   onStats: () => void;
   onSettings: () => void;
 }
 
-export function Home({ packs, save, onPlay, onDaily, onArchive, onStats, onSettings }: HomeProps) {
+export function Home({ packs, save, onPlay, onClassic, onDaily, onArchive, onStats, onSettings }: HomeProps) {
   const [howTo, setHowTo] = useState(false);
   const today = dayKey();
   const daily = useMemo(() => dailyRef(packs, today), [packs, today]);
@@ -58,11 +60,16 @@ export function Home({ packs, save, onPlay, onDaily, onArchive, onStats, onSetti
         <h1 className="logo">
           RARITY<span>LABS</span>
         </h1>
-        <p className="tagline">Three conditions. Sixty seconds. Name what fits.</p>
+        <p className="tagline">Three circles. Sort fast. Hunt the rare ones.</p>
         <div className="title-actions">
           <button className="btn primary big play-btn" onClick={onPlay} autoFocus>
             PLAY <kbd>Enter</kbd>
           </button>
+          {onClassic && (
+            <button className="btn ghost classic-btn" onClick={onClassic} title="Type answers for one experiment">
+              Classic
+            </button>
+          )}
         </div>
         {daily && (
           <button className={`daily-card ${dailyScore !== undefined ? 'done' : ''}`} onClick={onDaily} aria-label="Daily experiment">
