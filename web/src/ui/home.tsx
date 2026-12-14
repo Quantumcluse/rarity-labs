@@ -4,6 +4,7 @@ import type { Challenge, ContentPack } from '../engine/types';
 import { dailyRef, dayKey, liveStreak, rankFor, rankProgress, starsText } from '../engine/progress';
 import type { SaveData } from './storage';
 import { TierBadge } from './screens';
+import { loadRushSave } from '../modes/sortrush/save';
 
 /** Pool accent colour, used for chips and badges (falls back to the lab cyan). */
 export function accentOf(pack: ContentPack): string {
@@ -41,7 +42,8 @@ export function Home({ packs, save, onPlay, onClassic, onDaily, onArchive, onSta
   const rank = rankFor(save.records.lifetimePoints);
   const starTotal = Object.values(save.records.stars).reduce((n, v) => n + v, 0);
   const starMax = packs.reduce((n, p) => n + p.challenges.length * 3, 0);
-  const active = packs.filter((p) => isActive(p));
+  const rush = useMemo(() => loadRushSave(), []);
+  const poolTotal = packs.reduce((n, p) => n + p.entities.length, 0);
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Enter' && !(e.target instanceof HTMLButtonElement) && !(e.target instanceof HTMLInputElement)) onPlay();
@@ -65,6 +67,14 @@ export function Home({ packs, save, onPlay, onClassic, onDaily, onArchive, onSta
           <button className="btn primary big play-btn" onClick={onPlay} autoFocus>
             PLAY <kbd>Enter</kbd>
           </button>
+          {rush.runs > 0 && (
+            <p className="rush-line" data-testid="rush-line">
+              Best <b className="mono">{rush.best.toLocaleString('en-GB')}</b> · Lab Collection{' '}
+              <b className="mono">
+                {rush.found.length}/{poolTotal}
+              </b>
+            </p>
+          )}
           {onClassic && (
             <button className="btn ghost classic-btn" onClick={onClassic} title="Type answers for one experiment">
               Classic
@@ -99,7 +109,7 @@ export function Home({ packs, save, onPlay, onClassic, onDaily, onArchive, onSta
           </div>
         </div>
         <ul className="pool-chips" aria-label="Pools in today's rotation">
-          {active.map((p) => (
+          {packs.map((p) => (
             <li key={p.packId}>
               <PoolBadge pack={p} />
             </li>

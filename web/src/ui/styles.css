@@ -356,6 +356,16 @@ kbd {
   gap: 12px;
   margin-top: 26px;
 }
+.rush-line {
+  order: 3;
+  flex-basis: 100%;
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.rush-line b {
+  color: var(--text);
+}
 .title-records {
   display: flex;
   flex-wrap: wrap;
