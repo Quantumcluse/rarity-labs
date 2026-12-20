@@ -1,0 +1,35 @@
+# Tests the offline content pipeline. The Geography builds are slow, so each
+# test file runs in its own job, in parallel.
+name: Pipeline tests
+
+on:
+  push:
+    branches: [main]
+    paths: ["pipeline/**", "content/**", ".github/workflows/pipeline.yml"]
+  pull_request:
+    paths: ["pipeline/**", "content/**", ".github/workflows/pipeline.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        file: [test_data_policy, test_determinism, test_logic, test_pack, test_pack_v11, test_pools]
+    defaults:
+      run:
+        working-directory: pipeline
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+      - run: pip install -r requirements.txt && pip install -e . --no-deps
+      - run: python -m pytest -q tests/${{ matrix.file }}.py
