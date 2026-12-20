@@ -18,8 +18,8 @@ The build output in `web/dist/` is a static site (HTML, JS, CSS). It is hosted o
 https://quantumcluse.github.io/rarity-labs/: `.github/workflows/pages.yml` tests, builds (with
 `--base /rarity-labs/`) and deploys it on every push to `main`.
 
-On the development machine Node lives in `D:\tools\node`. If `node` is not found in a fresh shell:
-`$env:Path = "D:\tools\node;$env:Path"`.
+If `node` is not found in a fresh shell, add the folder that contains `node.exe` to `PATH`, for
+example `$env:Path = "C:\path\to\node;$env:Path"`.
 
 ## Content pipeline (optional, offline)
 

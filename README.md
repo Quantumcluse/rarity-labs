@@ -37,8 +37,7 @@ npm run build
 npm run preview      # http://localhost:4173
 ```
 
-On this machine Node lives in `D:\tools\node`. If `node` is not found in a fresh shell, run
-`$env:Path = "D:\tools\node;$env:Path"` first.
+If `node` is not found, install Node.js or add the folder that contains `node.exe` to `PATH`.
 
 ## How to play
 
